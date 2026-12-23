@@ -8,33 +8,53 @@ placement  'first'  the up to 6 functions that look closest to the task are oper
            ''       off
 Which one runs: rei/defaults.py textbook_place (TEXTBOOK_DEFAULT per mode; REI_TEXTBOOK=0 | first | last; never under the legacy switch).
 
+The volumes are the files of rei/knowledge/MANIFEST.json that have a `volume` number: a file and its hash, no code here. `picker`: how many of
+its functions, from the first, the picker looks at; `steps`: the cost of single functions (without it a cautious one). Of a volume, the functions
+whose types REI can hold are used (entries): a list of integers, or an integer, and at most one more integer. A function of ONE integer works on
+each element of the list, as each_<name>; if it returns a list, the lists are joined. A function on other kinds (text, true/false, tuples, grids,
+several arguments) is held in its own form, for tasks of those kinds: rei/textbook_kinds.py. A function on one or two integers is held both ways.
+
 A function is the operator d_tb_<name> (list) or (list, number); d_tb_<name>_k<k> has the k the picker chose built in. They are in the
 kernel's table only while something needs them: a solve that was offered them, the check of an answer that came from such a solve, and
 wherever library entries or kept solutions that call them are installed (Rei._named). A program that leaves a solve calls d_tb_*
 operators, never the solve's temporary library entries, so it can be kept, translated and compiled (rei/to_python.py).
 
 The picker's work grows with the length of the lists, so it has a limit: SHARE of the allowance, and never more than is left. A picker that
-reaches it stops before the work that would exceed it, and the solve goes on without functions. In real time the clock stops it as well.
+reaches it stops before the work that would exceed it, and the solve gets the best of the functions it had looked at. In real time the clock stops it as well.
 
 Charge, on top of the evaluator's own: one visit per 8 steps, rounded up (steps); a call above MAX_STEPS is refused.
 """
 from __future__ import annotations
 
+import ast
 import contextlib
 import hashlib
 import importlib.util
-import inspect
+import json
+import os
 import time as _time                                        # the machine's clock; rei/work.py does not replace it here
-from math import isqrt
+import math
 from pathlib import Path
 
-FILE = Path(__file__).resolve().parent / 'knowledge' / 'textbook_v1.py'
-SHA256 = 'd3d19578f4eb4ea808f5fa75f405c58c84b254a81c4e9d59670735cd92dbf3ee'
-VERSION = 'textbook-v1'
+from rei import defaults as _defaults, kinds, textbook_kinds
+
+SHELF = Path(__file__).resolve().parent / 'knowledge'
+VOLUMES = sorted(((v['volume'], n, v) for n, v in json.loads((SHELF / 'MANIFEST.json').read_text(encoding='utf-8'))['files'].items() if 'volume' in v), key=lambda v: v[0])
+VERSION = '+'.join(v['version'] for _, _, v in VOLUMES)
 PLACES = ('first', 'last')
 PREFIX = 'd_tb_'
 OFFERED = 6
-FIRST_FUNCTIONS = 50                                       # the picker chooses among the first 50, "most useful first"
+SHORTLIST = int(os.environ.get('REI_TEXTBOOK_SHORTLIST') or 50)                                             # functions the probe pass sends on to the picker
+N_PROBES = 12                                              # fixed probe inputs per argument kind, run once per function and process
+LAST_PICKER = 0.6                                          # placement 'last' with the probe pass: the most of the reserve the picker may use; the search needs the rest
+OVERRUN = 5e-5                                             # placement 'last': COMPOSE-1 looks at its clock too rarely on long lists; seconds kept back per visible value
+COMPARED = [0]                                             # functions of the task's kind the last picker run chose from
+REACHED = [()]                                             # positions of the functions the last picker run finished
+SECOND = [int(os.environ.get('REI_TEXTBOOK_SECOND') or _defaults.TEXTBOOK_SECOND)]  # places for second pieces chosen on the first pieces' outputs (0: off)
+ADDED = [int(os.environ.get('REI_TEXTBOOK_ADDED') or _defaults.TEXTBOOK_ADDED)]  # probe pass: places beside the usual OFFERED for functions only the probe finds (0: the probe replaces the usual ones)
+ADDED_FROM = 10                                             # so many of them, the closest, go to the picker
+SECOND_FROM = 3                                            # the best first pieces whose outputs the second search reads
+SECOND_ROOM = 1.0                                          # the second search may use at most this many times the first search's visits
 SHARE = 0.2                                                # placement 'last': the reserve; both: the most of an allowance the picker may use
 STEPS_PER_VISIT = 8
 MAX_STEPS = 100_000
@@ -44,33 +64,101 @@ MAX_CASES = 8
 QUADRATIC = {'count_pairs_summing_to', 'count_inversions', 'sort_by_frequency', 'group_equal', 'next_greater', 'earlier_occurrences',
              'suffix_sums', 'new_records', 'values_occurring_once', 'most_common', 'remove_smallest', 'dense_ranks', 'alternate_low_high',
              'shared_by_halves', 'longest_increasing_block', 'running_products', 'product', 'number_from_digits'}
-# a call's steps by function name (source text: rei/to_python.py puts the same expression into compiled programs)
+# volume 1: a call's steps by function name (source text: rei/to_python.py puts the same expression into compiled programs)
 STEPS = {**{n: 'n * n + 1' for n in QUADRATIC},
          **{n: 'n + sum(math.isqrt(abs(x)) for x in xs)' for n in ('divisor_counts', 'keep_primes')},
          'window_sums': 'n * max(1, min(k, n)) + 1', 'repeat_each': 'n * (1 + max(0, k)) + 1', 'extend_by_last_two': 'n + max(0, k) ** 2 + 1'}
-_BOOK, _SPECS, _CALLS = [], {}, {}                          # once per process: caches elsewhere know operators by name and function
+_BOOK, _SPECS, _CALLS, _SHELF = [], {}, {}, []                          # once per process: caches elsewhere know operators by name and function
 _ACTIVE = [None]                                           # the First of the running solve
 GIVEN = [None]                                             # in a worker of rei/portfolio_pool.py: what the parent's picker chose
 LAST = None                                                # the last solve's record; None: nothing was offered to it
 
 
+def each(fn, flat):
+    """a function of one integer (and k) as a function of a list: every element's value, or their lists joined"""
+    if flat: return lambda xs, *k: [y for x in xs for y in fn(x, *k)]
+    return lambda xs, *k: [fn(x, *k) for x in xs]
+
+
+def entries(functions, v):
+    """the functions of a volume that REI can hold, in its order, in one form: name, fn, param (it takes k), returns ('list' | 'int'), base (the
+    function's own name), args, ret (its annotations; () for each_<name>), kinds (its operator is one of rei/textbook_kinds.py), each (None | 'one' | 'joined'), steps (source text of n, xs, k), picker (the picker looks at it)"""
+    out = []
+    for i, e in enumerate(functions):
+        args = e.get('args') or ['list[int]'] + ['int'] * bool(e['param']); returns = {'list': 'list[int]'}.get(e['returns'], e['returns'])
+        own = {'base': e['name'], 'volume': v['volume'], 'picker': i < v['picker'], 'args': tuple(args), 'ret': returns}
+        flat = args[0] in ('list[int]', 'int') and args[1:] in ([], ['int']) and returns in ('list[int]', 'int')
+        if textbook_kinds.held(args, returns):
+            own.update(parsed=tuple(map(kinds.parse, args)), gives=kinds.parse(returns))
+            if not flat or args[0] == 'int':
+                cost = v.get('steps', {}).get(e['name']) or 'n + sum(x * x for x in xs)' + (' + n * k * k' if len(args) == 2 else '') + ' + 1'
+                out.append({**own, 'name': e['name'], 'fn': e['fn'], 'param': len(args) > 1 and args[-1] == 'int', 'returns': returns, 'each': None, 'kinds': True, 'steps': cost,
+                            'count': eval(f'lambda n, xs, k: {cost}', {'math': math})})  # noqa: S307  (shipped text)
+        if not flat: continue
+        k = len(args) == 2; one = None if args[0] == 'list[int]' else 'joined' if returns == 'list[int]' else 'one'
+        cost = STEPS.get(e['name'], 'n + 1') if v['volume'] == 1 else v.get('steps', {}).get(e['name']) or \
+            ('n * n' if one is None else 'n + sum(x * x for x in xs)') + ('' if not k else ' + n * abs(k)' if one is None else ' + n * k * k') + ' + 1'
+        out.append({**own, 'name': ('each_' if one else '') + e['name'], 'fn': each(e['fn'], one == 'joined') if one else e['fn'], 'param': k,
+                    'returns': 'list' if one or returns == 'list[int]' else 'int', 'each': one, 'kinds': False, 'steps': cost,
+                    'count': eval(f'lambda n, xs, k: {cost}', {'math': math})})  # noqa: S307  (shipped text)
+    for e in out:
+        if e['each']: e['args'] = ()                        # its own form stands for it on tasks of other kinds
+    return out
+
+
 def book():
+    """every function REI can hold, volume after volume"""
     if not _BOOK:
-        if hashlib.sha256(FILE.read_bytes()).hexdigest() != SHA256: raise ValueError(f'{FILE.name} is not the shipped file')
-        s = importlib.util.spec_from_file_location('rei_textbook_v1', FILE); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
-        _BOOK.extend(m.FUNCTIONS)
+        got = []; _SHELF.clear()
+        for number, file, v in VOLUMES:
+            path = SHELF / file
+            if hashlib.sha256(path.read_bytes()).hexdigest() != v['sha256']: raise ValueError(f'{file} is not the shipped file')
+            s = importlib.util.spec_from_file_location(f'rei_textbook_v{number}', path); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+            mine = entries(m.FUNCTIONS, v); got += mine; _SHELF.append({'volume': number, 'functions': len(m.FUNCTIONS), 'usable': len({e['base'] for e in mine}), 'skipped': len(m.FUNCTIONS) - len({e['base'] for e in mine}),
+                           'integer_lists': sum(not e['kinds'] for e in mine), 'picker': len({e['base'] for e in mine if e['picker']})})
+        names = [e['name'] for e in got]
+        if len(set(names)) != len(names): raise ValueError(f'two functions of one name: {sorted({n for n in names if names.count(n) > 1})}')
+        _BOOK.extend(got)
     return _BOOK
 
 
+def shelf():
+    """per volume: its functions, how many REI can hold, how many are skipped for their types, how many the picker looks at"""
+    book(); return list(_SHELF)
+
+
+def volumes_on():
+    """the volumes the picker looks at: REI_TEXTBOOK_VOLUMES ('1', '1-4', '1,3'; to measure them), else rei/defaults.py TEXTBOOK_VOLUMES"""
+    from rei import defaults
+    out = set()
+    for part in (os.environ.get('REI_TEXTBOOK_VOLUMES') or defaults.TEXTBOOK_VOLUMES).replace(',', ' ').split():
+        a, _, b = part.partition('-'); out |= set(range(int(a), int(b or a) + 1))
+    return out
+
+
+def probing():
+    """the probe pass: every function is compared with the task, whatever its place in its volume. REI_TEXTBOOK_PROBE=1 | 0, else rei/defaults.py"""
+    from rei import defaults
+    s = os.environ.get('REI_TEXTBOOK_PROBE', ''); return defaults.TEXTBOOK_PROBE if s == '' else s != '0'
+
+
+def looked_at():
+    """[(position, entry)] for the picker: the volumes that are on, of each the first `picker` functions (with the probe pass: all of them).
+    In turns, one of each volume, so that a picker that is stopped has seen something of every volume"""
+    on, whole, turn, out = volumes_on(), probing(), {}, []
+    for i, e in enumerate(book()):
+        if e['volume'] in on and (whole or e['picker']): v = e['volume'], e['kinds']; turn[v] = turn.get(v, -1) + 1; out.append((turn[v], i, e))
+    return [(i, e) for _, i, e in sorted(out, key=lambda t: t[:2])]
+
+
+def by_volume(positions):
+    out = {}
+    for i in positions: out[book()[i]['volume']] = out.get(book()[i]['volume'], 0) + 1
+    return {str(v): n for v, n in sorted(out.items())}
+
+
 # ---- the operators ---------------------------------------------------------------------------------------------------
-def steps(name, xs, k):
-    n = len(xs)
-    if name in QUADRATIC: return n * n + 1
-    if name in ('divisor_counts', 'keep_primes'): return n + sum(isqrt(abs(x)) for x in xs)
-    if name == 'window_sums': return n * max(1, min(k, n)) + 1
-    if name == 'repeat_each': return n * (1 + max(0, k)) + 1
-    if name == 'extend_by_last_two': return n + max(0, k) ** 2 + 1
-    return n + 1
+def steps(e, xs, k): return e['count'](len(xs), xs, k)
 
 
 def visits(count): return -(-count // STEPS_PER_VISIT)
@@ -80,7 +168,7 @@ def apply(e, xs, k, charge):
     """The function's value. ValueError if it is undefined, too large or too long; charge(visits) is called before the work."""
     if type(xs) is not list or any(type(x) is not int for x in xs) or (e['param'] and type(k) is not int):
         charge(1); raise ValueError('textbook: integers only')
-    s = steps(e['name'], xs, k)
+    s = steps(e, xs, k)
     if s > MAX_STEPS:
         charge(1); raise ValueError('textbook: too many steps')
     charge(visits(s))
@@ -104,6 +192,7 @@ def _charge_active(v):
 def spec(e, k=None):
     """(operator name, operator); k: the function with that k built in."""
     n = PREFIX + e['name'] + ('' if k is None else f'_k{k}')
+    if n not in _SPECS and e['kinds']: _SPECS[n] = textbook_kinds.spec(e, k, _charge_active)
     if n not in _SPECS:
         out = 'list' if e['returns'] == 'list' else 'number'
         if e['param'] and k is None: _SPECS[n] = (('list', 'number'), out, lambda x, j, e=e: apply(e, x, j, _charge_active))
@@ -162,19 +251,37 @@ def for_memory(name, m):
             for n in added: cosmos.OPS.pop(n, None)
 
 
+def own_source(e):
+    """source lines a function needs to run alone: its file's imports, then the constants and functions of the file it uses, itself last"""
+    file = next(f for n, f, _ in VOLUMES if n == e['volume'])
+    if file not in _CALLS:
+        text = (SHELF / file).read_text(encoding='utf-8'); tops = ast.parse(text).body
+        named = {t.id: n for n in tops if isinstance(n, ast.Assign) for t in n.targets if isinstance(t, ast.Name)} | {n.name: n for n in tops if isinstance(n, ast.FunctionDef)}
+        _CALLS[file] = text.splitlines(), [n for n in tops if isinstance(n, (ast.Import, ast.ImportFrom)) and getattr(n, 'module', '') != '__future__'], named
+    text, imports, named = _CALLS[file]; order = []
+
+    def visit(name):
+        if name in order: return
+        for n in ast.walk(named[name]):
+            if isinstance(n, ast.Name) and n.id in named and n.id != name and n.id not in order: visit(n.id)
+        order.append(name)
+    visit(e['base'])
+    return [l.rstrip() for n in [*imports, *(named[o] for o in order)] for l in text[n.lineno - 1:n.end_lineno]]      # a def's lineno: without its decorator
+
+
 def source(name):
     """(signature, source lines of _<name>) for rei/to_python.py, or None: the function's own code with apply's checks"""
     got = parse(name)
     if got is None: return None
     e, k = got; (ins, out, _) = spec(e, k)[1]
-    own = [l.rstrip() for l in inspect.getsource(e['fn']).splitlines() if not l.startswith('@')]
-    call = e['name'] + ('(list(xs), k)' if e['param'] else '(list(xs))')
-    lines = [f'def _{name}({"xs, k" if len(ins) == 2 else "xs"}):',
-             '    import math', '    from collections import Counter', '    from itertools import accumulate, groupby', '    from math import gcd, isqrt, prod']
+    if e['kinds']: return textbook_kinds.source(name, e, k, own_source(e))
+    k_ = ', k' if e['param'] else ''; one = f"{e['base']}(x{k_})"
+    call = {None: f"{e['base']}(list(xs){k_})", 'one': f'[{one} for x in xs]', 'joined': f'[y for x in xs for y in {one}]'}[e['each']]
+    lines = [f'def _{name}({"xs, k" if len(ins) == 2 else "xs"}):', '    import math']
     if k is not None: lines.append(f'    k = {k}')
     lines += ['    if type(xs) is not list or any(type(x) is not int for x in xs)' + (' or type(k) is not int' if e['param'] else '') + ": raise ValueError('argument')",
-              '    n = len(xs)', f"    if {STEPS.get(e['name'], 'n + 1')} > {MAX_STEPS}: raise ValueError('too many steps')"]
-    lines += ['    ' + l if l else l for l in own]
+              '    n = len(xs)', f"    if {e['steps']} > {MAX_STEPS}: raise ValueError('too many steps')"]
+    lines += ['    ' + l if l else l for l in own_source(e)]
     lines += ['    try: y = ' + call, "    except Exception as err: raise ValueError('undefined') from None",
               '    v = ' + ('y' if out == 'list' else '[y]'),
               f"    if type(v) is not list or any(type(a) is not int or abs(a) > {MAX_NUMBER} for a in v): raise ValueError('value')", '    return y']
@@ -194,7 +301,7 @@ def _after(outs, ys):
     for _, f in AFTER:
         try:
             if all(f(o) == y for o, y in zip(outs, ys)): return True
-        except (ValueError, IndexError): pass
+        except (ValueError, IndexError, TypeError): pass
     return False
 
 
@@ -202,11 +309,222 @@ class Stop(Exception):
     """the picker reached its limit"""
 
 
-def pick(cases, entries, n, room=None, until=None):
-    """([(textbook position, k or None)] best first, at most n; visits). Deterministic: ties go to the earlier function, then the smaller k.
-    room: the most visits it may use; Stop before the work that would exceed it. until: the same for the clock (perf_counter), real time only"""
-    from exnihilo import macfac, semantic_memory as SM
-    from rei.solver import Rei
+class _Enough(Exception):
+    """the second search reached its own share; the first search's choice stands"""
+
+
+# ---- the kind filter: before anything runs, only functions that can take the task's input and give its output's family -------
+FAMILY = {'int': 'number', 'float': 'number', 'str': 'text', 'bool': 'truth'}
+
+
+def integer_form(entries): return [(i, e) for i, e in entries if not e['kinds']]
+
+
+def signature(e):
+    """(argument kinds, result kind) of an entry: volume 1's entries in its own terms (list of integers, optional integer k),
+    later volumes by their declared 'args' and 'returns'"""
+    if e.get('kinds', 'args' in e): return tuple(e['args']), e['returns']
+    return (('list[int]', 'int') if e['param'] else ('list[int]',)), ('list[int]' if e['returns'] == 'list' else 'int')
+
+
+def value_kind(v):
+    if type(v) is bool: return 'bool'
+    if type(v) in (int, float, str): return type(v).__name__
+    if isinstance(v, tuple): return 'tuple[' + ','.join(value_kind(a) for a in v) + ']'
+    if isinstance(v, list):
+        ks = {value_kind(a) for a in v}
+        return 'list[?]' if not ks else 'list[' + ks.pop() + ']' if len(ks) == 1 else 'list[mixed]'
+    return 'other'
+
+
+def _one(kinds):
+    """the one kind of a set of value kinds (an empty list fits any list), or None"""
+    ks = set(kinds)
+    if len(ks) > 1 and 'list[?]' in ks and all(k.startswith('list[') for k in ks): ks.discard('list[?]')
+    return ks.pop() if len(ks) == 1 else None
+
+
+def family(kind):
+    """number, text, truth, pair or None (unknown); a list has its elements' family"""
+    if kind is None: return None
+    inner = kind[5:-1] if kind.startswith('list[') else kind
+    return 'pair' if inner.startswith('tuple[') else FAMILY.get(inner)
+
+
+_INDEX = {}                                                # one per entry list (by identity of its entries): built once per process
+
+
+def _key(entries):
+    """identity of an entry list: its positions and entry objects (hashing ids, no function runs)"""
+    return hash(tuple((i, id(e)) for i, e in entries))
+
+
+def kind_index(entries):
+    """{(first argument kind, result family): [(i, e)] in book order}, plus {(kind, None): every entry for that kind}; built once.
+    Entries whose other argument is not a single integer k are left out (the picker chooses no other argument)."""
+    key = _key(entries)
+    if key not in _INDEX:
+        ix = {}
+        for i, e in entries:
+            args, ret = signature(e)
+            if len(args) > 2 or any(a != 'int' for a in args[1:]):
+                continue
+            ix.setdefault((args[0], family(ret)), []).append((i, e)); ix.setdefault((args[0], None), []).append((i, e))
+        _INDEX[key] = ix
+    return _INDEX[key]
+
+
+def kind_filter(cases, entries):
+    """the entries whose first argument is the task's input kind, whose other argument (if any) is an integer k (the only one the
+    picker chooses), and whose result has the family of the task's outputs (any family when the outputs' family is unknown, as for
+    empty lists). Static: no function runs and nothing is charged; a lookup in an index built once per entry list, so the cost per
+    task does not grow with the number of functions. On integer-list tasks every volume-1 entry passes."""
+    tin = _one(value_kind(c['input']) for c in cases); tout = family(_one(value_kind(c['output']) for c in cases))
+    if tin is None: return []
+    return list(kind_index(entries).get((tin, tout), []))
+
+
+# ---- the probe pass: every kind-matching function is compared with the task by cheap properties; the best go to the picker -----
+_TABLE = {}                                                # (index key) -> {unit: properties}: built once per entry list and process
+WORDS = ('apple', 'bat', 'cat', 'dog', 'egg', 'fig', 'go', 'hi', 'ink', 'jam', 'Kit', 'LOW', 'mix', 'no', 'odd', 'pi')
+
+
+def _split(k):
+    out, depth, cur = [], 0, ''
+    for ch in k:
+        depth += (ch == '[') - (ch == ']')
+        if ch == ',' and depth == 0: out.append(cur); cur = ''
+        else: cur += ch
+    return out + [cur]
+
+
+def _gen(kind, rng):
+    if kind == 'int': return rng.randint(-9, 30)
+    if kind == 'float': return round(rng.uniform(-10, 10), 2)
+    if kind == 'bool': return rng.random() < 0.5
+    if kind == 'str': return ' '.join(rng.choice(WORDS) for _ in range(rng.randint(0, 4)))
+    if kind.startswith('list['): return [_gen(kind[5:-1], rng) for _ in range(rng.randint(1, 7))]
+    if kind.startswith('tuple['):
+        parts = _split(kind[6:-1])
+        if len(parts) == 2 and parts[1] == '...': return tuple(_gen(parts[0], rng) for _ in range(rng.randint(1, 4)))
+        return tuple(_gen(q, rng) for q in parts)
+    raise ValueError(kind)
+
+
+def probes(kind):
+    import random
+    rng = random.Random('textbook-probes-' + kind)
+    return [_gen(kind, rng) for _ in range(N_PROBES)]
+
+
+def _shape(v):
+    if type(v) is bool: return 'bool'
+    if type(v) in (int, float): return 'num'
+    if type(v) is str: return 'str'
+    if isinstance(v, tuple): return 'tuple'
+    if isinstance(v, list): return 'pairs' if v and isinstance(v[0], tuple) else 'list'
+    return 'other'
+
+
+def _prop(x, y):
+    """cheap properties of one (input, output) pair: output shape, length against input length, order kept, values taken from the
+    input or new, sortedness, range, simple numeric relations"""
+    f = {'y:' + _shape(y): 1.0}; seq = ('list', 'str', 'tuple', 'pairs')
+    if type(y) in (int, float) and type(y) is not bool:
+        f['y:zero'] = float(y == 0); f['y:neg'] = float(y < 0); f['y:small'] = float(0 <= y <= 9)
+        if _shape(x) in seq:
+            f['n:len'] = float(y == len(x)); f['n:le_len'] = float(0 <= y <= len(x))
+            nums = [v for v in x if type(v) in (int, float) and type(v) is not bool]
+            if nums:
+                f['n:in_x'] = float(y in nums); f['n:sum'] = float(y == sum(nums)); f['n:max'] = float(y == max(nums))
+                f['n:min'] = float(y == min(nums)); f['n:ends'] = float(y in (x[0], x[-1])); f['n:ge_max'] = float(y >= max(nums))
+        elif type(x) in (int, float):
+            f['n:gt'] = float(y > x); f['n:lt'] = float(y < x); f['n:eq'] = float(y == x)
+    if type(y) is bool: f['b:true'] = float(y)
+    if _shape(y) in seq and _shape(x) in seq:
+        lx, ly = len(x), len(y)
+        f['l:eq'] = float(ly == lx); f['l:lt'] = float(ly < lx); f['l:gt'] = float(ly > lx); f['l:0'] = float(ly == 0)
+        f['l:minus1'] = float(ly == lx - 1); f['l:double'] = float(lx > 0 and ly == 2 * lx)
+        try:
+            sx = set(map(repr, x)); sy = set(map(repr, y))
+            f['e:subset'] = float(sy <= sx); f['e:new'] = float(bool(sy - sx)); f['e:perm'] = float(sorted(map(repr, x)) == sorted(map(repr, y)))
+            it = iter(list(x)); f['o:subseq'] = float(all(v in it for v in list(y))); f['o:prefix'] = float(list(y) == list(x)[:ly])
+            f['o:reverse'] = float(list(y) == list(x)[::-1]); f['o:agree'] = sum(a == b for a, b in zip(x, y)) / max(lx, ly, 1)
+            f['y:sorted'] = float(ly > 1 and all(a <= b for a, b in zip(y, y[1:])))
+            f['y:unique'] = float(len(sy) == ly)
+        except Exception: pass  # noqa: BLE001
+    return f
+
+
+def properties(pairs):
+    """the averaged _prop of (input, output) pairs, plus whether the output is constant and the share of distinct outputs"""
+    acc, n, outs = {}, 0, []
+    for x, y in pairs:
+        for k, v in _prop(x, y).items(): acc[k] = acc.get(k, 0.0) + v
+        n += 1; outs.append(repr(y))
+    out = {k: v / n for k, v in acc.items()} if n else {}
+    if n: out['y:const'] = float(len(set(outs)) == 1); out['y:distinct'] = len(set(outs)) / n
+    return out
+
+
+def _run(e, x, k):
+    a = list(x) if isinstance(x, list) else x
+    return e['fn'](a, k) if (e.get('param') or len(signature(e)[0]) == 2) else e['fn'](a)
+
+
+def probe_table(entries):
+    """{position: [(k, properties on the probes of its argument kind, error share)]} for every entry, computed once per entry list and
+    process (no task material; uncharged like every process-level cache)"""
+    key = _key(entries)
+    if key not in _TABLE:
+        tab = {}
+        for i, e in entries:
+            args, _ = signature(e)
+            if len(args) > 2 or any(a != 'int' for a in args[1:]): continue
+            xs = probes(args[0]); rows = []
+            for k in (KS if len(args) == 2 else (None,)):
+                pairs, err = [], 0
+                for x in xs:
+                    try: pairs.append((x, _run(e, x, k)))
+                    except Exception: err += 1  # noqa: BLE001
+                rows.append((k, properties(pairs), err / len(xs)))
+            tab[i] = rows
+        _TABLE[key] = tab
+    return _TABLE[key]
+
+
+def shortlist(cases, entries, n=SHORTLIST, table_of=None):
+    """(the n kind-matching entries whose probe properties are closest to the task's, in that order; visits for the comparison).
+    Every matching entry is compared, whatever its place in the book: L1 distance between the task's properties (visible cases) and
+    each k's probe properties, plus the error share; an entry's distance is its best k's."""
+    tab = probe_table(table_of if table_of is not None else entries)
+    t = properties([(c['input'], c['output']) for c in cases[:MAX_CASES]]); ranked = []; work_ = 0
+    for i, e in entries:
+        best = None
+        for k, p, err in tab.get(i, ()):
+            keys = set(t) | set(p); work_ += len(keys)
+            d = sum(abs(t.get(q, 0.0) - p.get(q, 0.0)) for q in keys) + 2.0 * err
+            if best is None or d < best: best = d
+        if best is not None: ranked.append((best, i, e))
+    ranked.sort(key=lambda r: (r[0], r[1]))
+    return [(i, e) for _, i, e in ranked[:n]], visits(work_)
+
+
+def usual(entries):
+    """the entries the picker compares without the probe pass: the first `picker` functions of the first volume that is on"""
+    first = min((e['volume'] for _, e in entries), default=None)
+    return [(i, e) for i, e in entries if e['volume'] == first and e['picker']]
+
+
+def pick(cases, entries, n, room=None, until=None, second=0, base=None, added=0):
+    """([(textbook position, k or None)] best first, at most n; visits; whether it was stopped, and these are the best of what it had finished).
+    Deterministic: ties go to the earlier function, then the smaller k.
+    room: the most visits it may use; it stops before the work that would exceed it. until: the same for the clock (perf_counter), real time only.
+    second: places kept for SECOND pieces (0: off). The SECOND_FROM best first pieces that give integer lists are applied to the inputs, and every
+    entry is scored on their outputs against the targets; an entry whose output there scores above its first piece alone takes one of the last
+    `second` places (best pair first). That search may use at most SECOND_ROOM times the first search's visits (and never more than room); when it
+    reaches that, the places found so far stand.
+    base: positions with n places of their own; every other entry competes only for `added` places after them (second pieces come first there)."""
     spent = [0]
 
     def charge(v):
@@ -214,9 +532,31 @@ def pick(cases, entries, n, room=None, until=None):
         if room is not None and spent[0] > room or until is not None and _time.perf_counter() > until: raise Stop
     xs = [c['input'] for c in cases[:MAX_CASES]]; ys = [c['output'] for c in cases[:MAX_CASES]]
     ints = lambda v: isinstance(v, list) and all(type(a) is int for a in v)  # noqa: E731
+    ranked, same = [], set(); REACHED[0] = done = []
+
+    def used(): return spent[0] if room is None else min(spent[0], room)                          # the charge that crossed the limit came before its work
+
+    def top(): return [(i, k) for _, i, k in sorted(ranked, key=lambda r: r[:2])]
+
+    def seats():
+        if base is None: return top()[:n], n
+        own = [t for t in top() if t[0] in base][:n]
+        return own + [t for t in top() if t[0] not in base], len(own) + added
+    try: score = _rank(xs, ys, ints, entries, charge, ranked, same, done)
+    except Stop: order, n_ = seats(); return order[:n_], used(), True
+    order, n_ = seats()
+    if not second or not ranked: return order[:n_], used(), False
+    if base is None: order = top()
+    return _second(order, n_, second, entries, xs, score, charge, spent, room, until, top()), used(), False
+
+
+def _rank(xs, ys, ints, entries, charge, ranked, same, done):
+    """fills ranked with (-score, position, k); returns the score"""
+    from exnihilo import macfac, semantic_memory as SM
+    from rei.solver import Rei
     charge(visits(sum(map(size, xs)) + sum(map(size, ys))))
     if not xs or not all(map(ints, xs)) or not (all(map(ints, ys)) or all(type(y) is int for y in ys)):
-        return [], spent[0]
+        return
     ft = macfac.features(list(zip(xs, ys))); seen = {}
 
     def score(outs):
@@ -236,12 +576,11 @@ def pick(cases, entries, n, room=None, until=None):
     for name, f in BEFORE:
         zs = [f(x) for x in xs]; charge(visits(sum(map(size, xs))))
         if zs != xs: inputs.append((name, zs))
-    ranked, same = [], set()
     for i, e in entries:
         best = None
         for k in (KS if e['param'] else (None,)):
             key = []
-            for name, zs in inputs:
+            for name, zs in inputs[:1] if e.get('each') else inputs:                      # element by element: a reordering after it is the same
                 try: outs = [apply(e, z, k, charge) for z in zs]
                 except ValueError: key.append(None); continue
                 key.append(repr(outs))
@@ -250,7 +589,48 @@ def pick(cases, entries, n, room=None, until=None):
                 if best is None or s > best[0]: best = (s, k, key)
         if best is not None and tuple(best[2]) not in same:                                      # behaves like a function already ranked
             same.add(tuple(best[2])); ranked.append((-best[0], i, best[1]))
-    return [(i, k) for _, i, k in sorted(ranked, key=lambda r: r[:2])[:n]], spent[0]
+        done.append(i)
+    return score
+
+
+def _second(top, n, second, entries, xs, score, charge, spent, room, until, best):
+    """pick()'s second search; returns the offer. top: the order of the places; best: the pieces by score"""
+    first = top[:max(0, n - second)]
+    limit = spent[0] + int(SECOND_ROOM * spent[0])
+    book_ = dict(entries)
+
+    def charge2(v):                                         # the second search never stops the picker: it ends at its own share
+        if spent[0] + v > limit or room is not None and spent[0] + v > room or until is not None and _time.perf_counter() > until:
+            raise _Enough
+        charge(v)
+    pairs = []
+    try:
+        for i, k in best[:SECOND_FROM]:
+            try: mids = [apply(book_[i], x, k, charge2) for x in xs]
+            except ValueError: continue
+            if not all(isinstance(m, list) for m in mids): continue
+            try: alone = score(mids)
+            except Stop: raise _Enough
+            for j, e in entries:
+                if j == i: continue
+                for k2 in (KS if e['param'] else (None,)):
+                    try: outs = [apply(e, m, k2, charge2) for m in mids]
+                    except ValueError: continue
+                    if outs == mids or all(o == outs[0] for o in outs) and len(outs) > 1: continue
+                    try: s = score(outs)
+                    except Stop: raise _Enough
+                    if s > alone: pairs.append((-s, j, k2 if k2 is not None else -1, i))
+    except _Enough:
+        pass
+    offer = list(first); taken = {i for i, _ in offer}
+    for _, j, k2, i in sorted(pairs):
+        if len(offer) >= n: break
+        if j in taken or i not in taken: continue
+        offer.append((j, None if k2 == -1 else k2)); taken.add(j)
+    for i, k in top[len(first):]:                           # places no second piece took: the next first pieces, as without it
+        if len(offer) >= n: break
+        if i not in taken: offer.append((i, k)); taken.add(i)
+    return offer
 
 
 def visits_in(seconds):
@@ -264,26 +644,39 @@ def picked(task, seconds):
     """(the picker's choice, its visits, whether it was stopped) with at most `seconds`: of charged work under a work budget, else also of
     the clock"""
     from rei import work
-    m = work.active(); entries = list(enumerate(book()))[:FIRST_FUNCTIONS]; room = visits_in(seconds)
-    a = (task['cases'], entries, OFFERED, room, _time.perf_counter() + seconds if m is None or m.limit is None else None)
-    try: return *(pick(*a) if m is None else work._excluded(m, 'textbook.pick', pick, a, {})), False
-    except Stop: return [], room, True
+    m = work.active(); room = visits_in(seconds); until = _time.perf_counter() + seconds if m is None or m.limit is None else None
+    textbook_kinds.DIRECT[0] = None; other = textbook_kinds.typed(task); pre = 0; every = looked_at()
+    if other is not None:
+        a = (other, every, OFFERED, room, until)
+        return textbook_kinds.pick(*a) if m is None else work._excluded(m, 'textbook.pick', textbook_kinds.pick, a, {})
+    every = integer_form(every); looked = kind_filter(task['cases'], every); COMPARED[0] = len(looked)
+    base, added = None, 0
+    if probing() and ADDED[0]:
+        own = usual(looked); base = {i for i, _ in own}; added = ADDED[0]
+        near, pre = shortlist(task['cases'], [t for t in looked if t[0] not in base], ADDED_FROM, table_of=every); looked = own + near
+    elif probing(): looked, pre = shortlist(task['cases'], looked, table_of=every)
+    if pre > room: REACHED[0] = (); return [], room, True
+    a = (task['cases'], looked, OFFERED, room - pre, until, SECOND[0], base, added)
+    offer, v, stopped = pick(*a) if m is None else work._excluded(m, 'textbook.pick', pick, a, {})
+    return offer, v + pre, stopped
 
 
 def chosen(picks):
     """([(name, operator, body or None)] in textbook order; the picker's visits; what the record says of it) of picked()"""
     offer, v, stopped = picks
-    if stopped: return [], v, {'offered': 0, 'picker_visits': v, 'names': [], 'picker_stopped': True}
     out = []
     for i, k in sorted(offer, key=lambda o: o[0]):          # textbook order, not rank: pools are cached by the set of names
         e = book()[i]
         for name, op in [spec(e)] + ([spec(e, k)] if k is not None else []):
-            out.append((name, op, [name, ['input']] if len(op[0]) == 1 and op[1] == 'list' else None))
-    return out, v, {'offered': len(offer), 'picker_visits': v, 'names': [book()[i]['name'] + ('' if k is None else f' k={k}') for i, k in offer]}
+            out.append((name, op, [name, ['input']] if len(op[0]) == 1 and op[1] == 'list' and not e['kinds'] else None))
+    return out, v, {'offered': len(offer), 'picker_visits': v, 'names': [book()[i]['name'] + ('' if k is None else f' k={k}') for i, k in offer],
+                    'compared': COMPARED[0], 'reached': by_volume(REACHED[0]), 'volumes': by_volume(i for i, _ in offer),
+                    'picker_stopped': stopped}
 
 
 def takes(task):
-    """what both the picker and COMPOSE-1 accept: a list of integers in and out in every case"""
+    """what both the picker and COMPOSE-1 accept: a list of integers in and out in every case; or a task of other kinds"""
+    if textbook_kinds.typed(task) is not None: return True
     return bool(task['cases']) and all(type(v) is list and all(type(a) is int for a in v) for c in task['cases'] for v in (c['input'], c['output']))
 
 
@@ -425,14 +818,16 @@ class Last:
         from exnihilo.cosmos import size as nodes
         from rei import compose1, scheduler
         self.ran = True; LAST.update(ran=True, start_s=round(scheduler.now() - self.t0, 6))
-        offer, spent, record = chosen(picked(self.task, budget.seconds)); LAST.update(record)
+        offer, spent, record = chosen(picked(self.task, (LAST_PICKER if probing() else 1.0) * budget.seconds)); LAST.update(record)
         _charge_active(spent)
-        seconds = min(compose1.SHARE * snap['S0'], budget.left())
+        keep = OVERRUN * sum(size(v) for c in task['cases'] for v in (c['input'], c['output']))
+        seconds = min(compose1.SHARE * snap['S0'], budget.left() - keep)
         if not offer or seconds <= 0: return
         kept = False
         try:
             self.ops = install(n for n, _, _ in offer)
-            p = compose1.stage(snap['rei'], {'cases': task['cases']}, seconds, snap['offer'])
+            p = textbook_kinds.DIRECT[0]
+            if p is None or not self.fits(p, task['cases']): p = compose1.stage(snap['rei'], {'cases': task['cases']}, seconds, snap['offer'])
             if p is not None:
                 fits = self.fits(p, task['cases']); LAST['refused'] = not fits    # COMPOSE-1 checked it already: always False
                 kept = fits and not over()
@@ -471,3 +866,7 @@ def activation(rei, task, place, seconds):
     global LAST
     LAST = None
     return First(rei, task, seconds) if place == 'first' else Last(rei, task) if place == 'last' else Off()
+
+
+if __name__ == '__main__':
+    for row in shelf(): print(' '.join(f'{k} {v}' for k, v in row.items()))

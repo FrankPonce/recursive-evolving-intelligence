@@ -1987,6 +1987,8 @@ fn rei_native(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(units_to_seconds, m)?)?;
     m.add_function(wrap_pyfunction!(reach::concept_reach, m)?)?;
     m.add_function(wrap_pyfunction!(text::dump_text, m)?)?;
+    m.add_function(wrap_pyfunction!(text::key_text, m)?)?;
+    m.add_function(wrap_pyfunction!(run::same_value, m)?)?;
     m.add_function(wrap_pyfunction!(run::run_execute, m)?)?;
     m.add_function(wrap_pyfunction!(run::run_all, m)?)?;
     m.add_function(wrap_pyfunction!(run::run_fits, m)?)?;

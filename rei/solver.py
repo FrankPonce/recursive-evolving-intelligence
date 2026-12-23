@@ -599,6 +599,9 @@ class Rei:
         """The first program that fits the visible cases, within `seconds` of wall time. Returns
         {'program', 'via', 'ok'}: ok(cases) checks the program in the context it was found in. The mode's profile
         (rei/defaults.py: single-shot mechanisms, or nothing for lifelong / legacy) is active for exactly this solve."""
+        if _types1.SWITCH[0] and not self.__dict__.get('_types_inside'):     # TYPES-1: raw values of new kinds; None = this task as it is
+            d = _types1.enter(task)
+            if d is not None: return _types1.solve(self, d, seconds)
         if not self.__dict__.get('_one_inside') and _defaults.lifelong_one(self):    # lifelong default = ONE REI's loop
             from rei import lifelong_one
             return lifelong_one.solve(self, task, seconds)
@@ -753,6 +756,9 @@ class Rei:
         """Remember a solution REI found herself (visible cases only): semantic memory now, library material later."""
         if program is None:
             return
+        if _types1.SWITCH[0] and not self.__dict__.get('_types_inside'):
+            d = _types1.enter(task)
+            if d is not None: return _types1.learn(self, d, program, via=via, source=source)
         if _defaults.lifelong_one(self):                 # lifelong default = ONE REI's loop: the Learner keeps it
             from rei import lifelong_one
             return lifelong_one.learn(self, task, program)
@@ -869,7 +875,7 @@ class Rei:
 
 # Defaults (2026-12-20, owner decision): rei/defaults.py installs the measured winners; REI_LEGACY_DEFAULTS=1 restores the
 # earlier defaults. Applied at import so every Rei() and every stage reads them. (Independent of rei/backend.py's switches.)
-from rei import defaults as _defaults  # noqa: E402
+from rei import defaults as _defaults, types1 as _types1  # noqa: E402  (types1: the TYPES-1 front door; off: REI_TYPES=0)
 _defaults.apply()
 from rei import textbook as _textbook  # noqa: E402
 from rei import backend as _backend  # noqa: E402

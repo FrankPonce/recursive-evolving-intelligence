@@ -95,6 +95,7 @@ These shares are computed from the measured picker costs, not from runs. A cheap
 | score against today | | +17 (51 gained, 8 lost) | +28 (44 gained, 0 lost) |
 | wall on the 724, all tasks | 461 s | 1,062 s | 566 s |
 
+- **Only the first 50 of the 100 functions were used:** the picker looks at no others, so the result says nothing about the second half.
 - **The scores are those of the first run,** as expected: the corrections act only at the picker's limit and outside a work budget.
 - **Unit suites:** 222 modules, 1,434 tests per place, no module fails that passes in main.
 - **The choice rests on one point.** `last` loses no answer, has fewer wrong ones, scores 11 points higher on F and takes about half the time. The rule counted the 724 only.

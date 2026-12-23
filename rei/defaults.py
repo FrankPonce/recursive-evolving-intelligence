@@ -81,6 +81,8 @@ REI_RELATIVE=0 switches it off.
 Textbook (rei/textbook.py; experiments/TEXTBOOK-1 to -3, TEXTBOOK-DEFAULT): ordinary list functions REI was taught, at most 6 per solve,
 chosen from the visible cases. TEXTBOOK_DEFAULT names the placement per mode ('' = off): tried last, 259 / 10 -> 295 / 10 on the 724 in single shot, general board unchanged (first: 302 / 13, but -4 on general; docs/build-log.md); lifelong not measured. REI_TEXTBOOK=0 switches it off in every mode;
 REI_TEXTBOOK=first | last puts it on in both; any other value belongs to the experiments' own harness, and the default is then off.
+Build 2 (docs/build-log.md): volumes 1-4, the probe pass, second pieces and more kinds of data (rei/types1.py, REI_TYPES=0): 295 / 10 -> 300 / 10 on
+the 724, general 11 / 46 -> 44 / 63. Off one by one: REI_TEXTBOOK_VOLUMES=1, REI_TEXTBOOK_PROBE=0, REI_TEXTBOOK_ADDED=0, REI_TEXTBOOK_SECOND=0.
 
 Lessons (COMPONENT-2, experiments/COMPONENT-2/RESULT.md): a taught step (rei.lessons.learn_step) first searches programs that
 call every piece kept at its own sub-steps (SEEDED+H+PIECES); 30 -> 40 of 95 concepts. REI_LESSON_PIECES=0 switches it off
@@ -416,6 +418,10 @@ def teach_enabled(rei):
 
 
 # ---- the textbook (rei/textbook.py) ------------------------------------------------------------------------------------
+TEXTBOOK_VOLUMES = '1-4'                # the volumes the picker looks at (rei/knowledge/README.md); more only after a scoreboard run
+TEXTBOOK_PROBE = True                   # the probe pass over all functions (rei/textbook.py shortlist); False: the first 50 of a volume
+TEXTBOOK_ADDED = 2                      # probe pass: places beside the usual 6 for functions only the probe finds; 0: it replaces the usual ones
+TEXTBOOK_SECOND = 2                     # the last places of the offer, for functions that fit after another one; 0: none
 TEXTBOOK_DEFAULT = {'single-shot': 'last', 'lifelong': ''}
 
 

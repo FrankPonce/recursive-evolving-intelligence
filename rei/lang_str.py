@@ -85,6 +85,32 @@ def _mentions(t, prim):
     return False
 
 
+def _has_rows(t):
+    """a list whose elements are lists"""
+    if isinstance(t, ST.Seq): return isinstance(t.elem, (ST.Seq, ST.Tup)) or _has_rows(t.elem)
+    return isinstance(t, ST.Tup) and any(map(_has_rows, t.items))
+
+
+FLAG_OP = 'd_b2n'                                    # TYPES-1: true/false -> 1/0, only in tasks whose output holds a list of true/false
+
+
+def _b2n(v):
+    if type(v) is not bool: raise ValueError('bool required')
+    return 1 if v else 0
+
+
+FLAG_SPEC = (('bool',), 'number', _b2n)
+QUOT_OP = 'd_quot'                                   # TYPES-1 step 3: Python's own division, only in tasks with decimals (rei/decimals.py)
+
+
+def _quot(a, b):
+    if type(a) not in (int, float) or type(b) not in (int, float) or b == 0: raise ValueError('division')
+    return a // b if type(a) is type(b) is int and a % b == 0 else a / b
+
+
+QUOT_SPEC = (('number', 'number'), 'number', _quot)
+
+
 def selectors_for(task):
     tt = ST.task_types(task)
     if tt is not None:
@@ -109,7 +135,12 @@ def selectors_for(task):
 def plan(task):
     tt = ST.task_types(task) if isinstance(task, dict) else None
     strings = tt is not None and any(_mentions(t, ST.Char) for t in tt)
-    return {'strings': strings, 'per_task': selectors_for(task)}
+    front = tt is not None and bool(task['types'].get('front'))          # TYPES-1 (rei/types1.py): only its own tasks
+    per = selectors_for(task)
+    if front and _mentions(tt[1], ST.Flag): per[FLAG_OP] = FLAG_SPEC
+    if front and task['types'].get('decimals'): per[QUOT_OP] = QUOT_SPEC
+    return {'strings': strings, 'per_task': per, 'rows': strings or front and any(_has_rows(t) for t in tt),
+            'front': tt if front else None}
 
 
 # ---- pools: number pools (char primitives included), row pools for row bodies -------------------------------------
@@ -191,10 +222,11 @@ def native_layer():
 
 
 @contextlib.contextmanager
-def python_backend():
+def python_backend(force=False):
     """The native ports (rei/backend.py native3) do not know the layer's operators, so a solve with the layer installed
     runs on the Python reference path: every backend switch is set to its 'python' value for the block and restored
-    after (rei.backend.EXPLICIT is not touched). Nothing changes when the switches are already Python."""
+    after (rei.backend.EXPLICIT is not touched). Nothing changes when the switches are already Python. `force`: also when the
+    native ports know the layer (TYPES-1: they compare decimals by exact text)."""
     import sys
     from rei import solver, work
     saved = []
@@ -202,7 +234,7 @@ def python_backend():
     def put(obj, attr, val):
         if obj is not None and hasattr(obj, attr) and getattr(obj, attr) != val:
             saved.append((obj, attr, getattr(obj, attr))); setattr(obj, attr, val)
-    if native_layer():
+    if native_layer() and not force:
         yield; return
     put(solver, 'BIDIR_ENUMERATOR', None); put(solver, 'REIBEST_NATIVE', False); put(solver, 'NATIVE_FITSCAN', False)
     put(work, 'NATIVE_EXEC', False)
@@ -237,27 +269,33 @@ def install_literal(text):
 def task_context(task, literals=()):
     pl = plan(task)
     lits = sorted({n for n in literals if literal_spec(n) is not None})
-    if not pl['strings'] and not pl['per_task'] and not lits:
+    if not pl['rows'] and not pl['per_task'] and not lits and not pl['front']:
         STATS['inactive_tasks'] += 1
         yield pl; return
     STATS['string_tasks'] += pl['strings']; STATS['packed_tasks'] += bool(pl['per_task'])
     from exnihilo import typed
-    ops = dict(seqops.ALL) if pl['strings'] else {}
+    ops = dict(seqops.ALL) if pl['strings'] else dict(seqops.GENERIC) if pl['front'] else {}
     ops.update(pl['per_task']); ops.update({n: literal_spec(n) for n in lits})
     added_ops, added_h = [], []
+    from rei import deduce
+    old_args = deduce.ARGS
     _LIVE.append([])
     try:
+        if pl['front']:                        # TYPES-1: deduce's first step for this task's arguments and flags
+            from rei import types1
+            deduce.ARGS = lambda t, deadline: types1.first_step(t, *pl['front'], deadline)
         for name, spec in ops.items():
             if name in cosmos.OPS and SEL_RE.match(name) and getattr(cosmos.OPS[name][2], 'selector', None) == name:
                 continue                       # the same generic selector, already installed by an enclosing context
             if name in cosmos.OPS or name in cosmos.HIGHER: raise ValueError(f'name taken: {name}')
             cosmos.OPS[name] = spec; added_ops.append(name)
-        if pl['strings']:
+        if pl['rows']:
             for name, spec in typed.SPECS.items():
                 if name not in cosmos.HIGHER: cosmos.HIGHER[name] = spec; added_h.append(name)
-        with pools_patched(rows=pl['strings']), python_backend():
+        with pools_patched(rows=pl['rows']), python_backend():
             yield pl
     finally:
+        deduce.ARGS = old_args
         for n in added_ops + _LIVE.pop(): cosmos.OPS.pop(n, None)
         for n in added_h: cosmos.HIGHER.pop(n, None)
 
@@ -312,7 +350,7 @@ def calls(p):
 
 
 def uses_layer(p):
-    return any(n in LAYER or per_task_name(n) for n in calls(p))
+    return any(n in LAYER or n in (FLAG_OP, QUOT_OP) or per_task_name(n) for n in calls(p))
 
 
 def active():

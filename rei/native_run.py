@@ -32,6 +32,8 @@ LOG = os.environ.get('REI_RUN_LOG', '')
 ERR = (ValueError, TypeError, KeyError, OverflowError, RecursionError, ZeroDivisionError, IndexError, MemoryError)
 COUNTS = {'execute': 0, 'run_all': 0, 'fits': 0, 'first_fit': 0, 'different': 0}      # 'check' only
 RN = None                                              # rei_native while installed
+SAME = [None]                                          # TYPES-1 decimals (rei/decimals.py), only inside such a task: same(value, expected) in place of equal text;
+                                                       # its attribute `ty` is the output type for Rust, or None: Python compares
 
 
 def _log(text):
@@ -55,7 +57,14 @@ def uninstall():
 def _python_all(execute, p, xs): return [execute(p, x, {}) for x in xs]
 
 
+def _equal(v, want): return cosmos.dump(v) == cosmos.dump(want) if SAME[0] is None else SAME[0](v, want)
+
+
+def _ty(): return {} if SAME[0] is None else {'ty': SAME[0].ty}
+
+
 def _python_fits(execute, p, cases, start=0):
+    if SAME[0] is not None: return all(SAME[0](execute(p, c['input'], {}), c['output']) for c in cases[start:])
     return all(cosmos.dump(execute(p, c['input'], {})) == cosmos.dump(c['output']) for c in cases[start:])
 
 
@@ -102,17 +111,17 @@ class Runner:
     def _rest(self, p, cases, i, v):
         c = cases[i]
         if v is NotImplemented: v = self.back(p, c['input'])
-        return cosmos.dump(v) == cosmos.dump(c['output']) and _python_fits(self.python, p, cases, i + 1)
+        return _equal(v, c['output']) and _python_fits(self.python, p, cases, i + 1)
 
     def fits(self, K, p, cases):
-        r = RN.run_fits(K, self.meter, p, cases)
+        r = RN.run_fits(K, self.meter, p, cases, **_ty())
         return r if type(r) is bool else self._rest(p, cases, *r)
 
     def first_fit(self, K, programs, cases, seconds=None):
         t0 = time.perf_counter(); i = 0
         while True:
             left = None if seconds is None else seconds - (time.perf_counter() - t0)
-            i, state, rest = RN.run_first_fit(K, self.meter, programs, cases, i, left)
+            i, state, rest = RN.run_first_fit(K, self.meter, programs, cases, i, left, **_ty())
             if state != 'python': return i, state
             try:
                 if self._rest(programs[i], cases, *rest): return i, 'fits'
@@ -179,13 +188,13 @@ def run_all(execute, p, xs):
 
 
 def fits(execute, p, cases):
-    r, K = _find(execute, cases)
+    r, K = _find(execute, cases) if SAME[0] is None or SAME[0].ty is not None else (None, None)
     return _python_fits(execute, p, cases) if r is None else r.fits(K, p, cases)
 
 
 def first_fit(execute, programs, cases, seconds=None):
     """(index, 'fits'), (number of programs, 'none') or, with `seconds` of real time, (first program not tested, 'time')"""
-    r, K = _find(execute, cases)
+    r, K = _find(execute, cases) if SAME[0] is None or SAME[0].ty is not None else (None, None)
     return _python_first(execute, programs, cases, seconds) if r is None else r.first_fit(K, programs, cases, seconds)
 
 

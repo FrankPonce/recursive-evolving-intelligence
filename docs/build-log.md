@@ -28,6 +28,8 @@ changes, so they overstate the gain. Score = right minus 2 x wrong, 10 s work bu
 | 2026-12-23 | 34d15fc | the same with a preference for common functions (REI_TEXTBOOK_COMMON), not adopted | 292 / 10 | 272 | 45 / 63 | -81 | |
 | 2026-12-23 | 34d15fc | the same with both, not adopted | 292 / 10 | 272 | 44 / 63 | -82 | |
 | 2026-12-23 | cfc92cb1 | **build 2, adopted:** the same group, and the probe adds up to 2 functions instead of replacing the usual 6 | 300 / 10 | 280 | 44 / 63 | -82 | |
+| 2026-12-23 | 7224d342 | build 2 as the default, no switches set | 300 / 10 | 280 | 44 / 63 | -82 | |
+| 2026-12-23 | 296ed042 | trial: build 2 with the hold-back check (`REI_EVIDENCE=1`, up to 5 cases); meets the rule, waits for the version for any number of cases | 298 / 5 | 288 | 38 / 21 | -4 | |
 
 **Starting line on general (job gs1, aef9cb1, 2026-12-23):** public 9 right, 36 wrong, 70 unanswered of 115 (39 of a kind REI cannot take); blind 1 right, 4 wrong, 155
 unanswered of 160 (105 cannot take). 19 problems ended in an IndexError and count as unanswered; the cause is being looked at.
@@ -66,3 +68,20 @@ with small connecting steps (252) 3, 15 and 36 (combiner on; without it 14 and 2
 **Lost jobs:** at 12:05 the watchdog deleted four working machines after one empty process listing (PICK-L's training, a scoreboard run, the evidence check, the lesson exam). It now needs five readings of zero in a row.
 
 **Combiner on build 2 (job bh1, 782365bd, `REI_COMBINE=S6`):** against build 2 (300 / 10; 44 / 63) lists are 298 / 10 (6 newly right, 8 lost) and general 44 / 64 (1 newly right, 1 lost, 1 newly wrong): 2 points less on each. Not adopted; it stays off.
+
+**Build 2 as the default (job bd3):** with no switches set, the general scoreboard gives the same result on every problem as the measured build, and lists the same 300 / 10. Full checks (job bk1): with the old settings all 724
+list results are the same as in the main version before it, the determinism gate passed, and one unit test failed because it still expected the old choice of functions; it now sets that choice itself.
+
+**Hold-back check (jobs ev1 to ev4):** she answers only when a small model finds the evidence good enough. Fitted on made-up problems only, on build 2: general 44 / 63 to 38 / 21 (the 115 public problems
+11 / 54 to 5 / 12; the 160 blind ones unchanged at 33 / 9), lists 300 / 10 to 298 / 5. That is 78 points more on general and 8 on lists. An earlier version was fitted partly on scoreboard problems, so
+its result does not count. The chance she states is not yet honest on general: on 64 answers she says 0.40 on average and is right on 0.19. It lowers the number of right answers, so on a benchmark that counts only
+right answers it is switched off, and that is said. ev4 (any number of cases) stopped in its smoke test; no result.
+
+**Choosing pieces with a small network (jobs ch2, ch3, cbn5):** on made-up problems from textbook functions, choosing among 24, its places hold every needed piece on 0.85 of problems
+(today's picker 0.29, chance 0.14), and on 0.36 when chains run to 4 pieces (0.18, 0.03). On the real bench of 457 problems its best 6 solve 9 of 205 bare chains and 3 (1 wrong) of 252 with connecting steps, against 15 and 3 with all 24 offered. Not adopted.
+
+**Building step by step with a small network (jobs st1, cbn6):** on 600 made-up problems from textbook functions it solves 109 (11 wrong), against 5 (3 wrong) with random choices. On the real bench it solves
+0 of 457, the same as random choices. There the needed pieces are her own programs, and it ranks them hardly better than chance (0.295 of them in its top 6 of 24, chance 0.25). A fault is not ruled out and is being
+looked for. Not adopted.
+
+**Combiner, searching from both ends (job cbn4):** worse than the plain one with only the right pieces offered (bare chains 136 to 105 right, with connecting steps 36 to 35). Stays off.

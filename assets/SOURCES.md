@@ -21,6 +21,7 @@ profile the scoreboard is measured with; "lifelong" is the default `Rei()`. Unma
 | 5 Concept graph | `engine/exnihilo/concept_graph.py` (peer `conceptgraph-v1`) | |
 | 6 Decomposition | `engine/exnihilo/decompose.py` (peer `decompose-v1`) | |
 | State machines | `rei/cover.py` (COVER-4) via `rei/sm_router.py`, `DEFAULT_SPECIALISTS` | single shot |
+| Textbook | `rei/textbook.py`, `rei/knowledge/`, placement `last` in `rei/defaults.py`; tried after the stages when nothing fits | single shot |
 | Operand scorer | `rei/neuro_c2.py` (`stage`), model `rei/neuro_c2_model.json`, `DEFAULT_NC2` | single shot |
 | Policy | `rei/meta1.py`, model `rei/meta1_mh2_policy_v2.json`, `DEFAULT_META1` | single shot |
 | Verifier | `rei/verifier.py`, model `rei/verifier_model.json` | single shot |
@@ -124,7 +125,8 @@ Each value is checked by `make_graphics.py` against the record below (the run st
 | 190 / 11, 207 / 12 (724 tasks, corrected recount) | `experiments/EXT-3/P0_ERRATUM.md` |
 | 243 / 9 (after the audit fixes) | `experiments/AUDIT-FIXES/RESULT.md` |
 | 246 / 9 (accounting `v8+graph0`, PEER-METER) | `experiments/PEER-METER/RESULT.md` |
-| 259 / 10 (scoreboard of record, RELATIVE-1) | `experiments/RELATIVE-1/RESULT.md` |
+| 259 / 10 (RELATIVE-1) | `experiments/RELATIVE-1/RESULT.md` |
+| 300 / 10 (build 2, with the textbook) | `docs/build-log.md` |
 | 34, 3, 3 of 160 (AB-2) | `experiments/AB-2-search-reach/RESULT.md` |
 | 61 vs 93 of 127 (ARENA-1) | `experiments/ARENA-1/RESULT.md` |
 | lifelong negative transfer | `experiments/LIFE-1-lifelong-transfer/RESULT.md` |

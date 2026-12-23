@@ -22,6 +22,7 @@ DATA = [
     ('score_243', (243, 9), 'experiments/AUDIT-FIXES/RESULT.md', '**243 / 9**'),
     ('score_246', (246, 9), 'experiments/PEER-METER/RESULT.md', '246/9 against 243/9'),
     ('score_259', (259, 10), 'experiments/RELATIVE-1/RESULT.md', '| **the 724** | **246 / 9** | **259 / 10** |'),
+    ('score_300', (300, 10), 'docs/build-log.md', '| 2026-12-23 | cfc92cb1 | **build 2, adopted:** the same group, and the probe adds up to 2 functions instead of replacing the usual 6 | 300 / 10 | 280 | 44 / 63 |'),
     ('ab2_recursive', 34, 'experiments/AB-2-search-reach/RESULT.md', 'the recursive arm solves **34 of 160** tasks'),
     ('ab2_onestep', 3, 'experiments/AB-2-search-reach/RESULT.md', 'the one-step library solves 3'),
     ('ab2_none', 3, 'experiments/AB-2-search-reach/RESULT.md', 'search solves 3.'),
@@ -47,8 +48,9 @@ SCOREBOARD = [  # milestones on the 724 development tasks, work budget 10 refere
     ('earlier default', 'score_190'),
     ('integrated', 'score_207'),
     ('audit fixes', 'score_243'),
-    ('metered stages', 'score_246'),
-    ('today (record)', 'score_259'),
+    ('metered', 'score_246'),
+    ('relative', 'score_259'),
+    ('today', 'score_300'),
 ]
 
 # -------------------------------------------------------------------------------------------------------------- themes
@@ -212,13 +214,16 @@ def node(s, x, y, w, h, title, sub, kind, status, file=None):
 
 
 # ------------------------------------------------------------------------------------------------------------- banner
-def banner(theme):
+def banner(theme, wide=False):
+    """wide: 16:5 with the top right corner free, for pages that crop to that shape and lay a label there"""
     t = THEMES[theme]
-    s = Svg(1200, 300, "REI, Recursive Evolving Intelligence",
+    s = Svg(1200, 375 if wide else 300, "REI, Recursive Evolving Intelligence",
             'Banner: REI, Recursive Evolving Intelligence. A program-synthesis learner that keeps what it learns, '
             'measured with pre-registered experiments and published negatives. On the right, a real program REI found: '
             'filter(x greater than 6) applied to d_l9238e22e of the input, where d_l9238e22e is a library entry REI had '
             'learned earlier, map(x times 3) over the input.', t)
+    if wide:
+        s.add('<g transform="translate(0,58)">')
     s.text(60, 128, 'REI', size=84, weight=800)
     s.text(64, 170, 'Recursive Evolving Intelligence', size=26, weight=600, color=t['search'])
     s.text(64, 212, 'A program-synthesis learner that keeps what it learns,', size=17, color=t['muted'])
@@ -252,7 +257,9 @@ def banner(theme):
     pill(*m, 'map', t['learn'], t['card']); pill(*mul, 'x * 3', t['faint'], t['card'], w=70)
     pill(*mi, 'input', t['faint'], t['card'], w=70)
     s.text(790, 268, 'a program REI found by calling a piece it had learned', size=12.5, color=t['muted'], anchor='middle')
-    s.save('banner', theme)
+    if wide:
+        s.top.append('</g>')
+    s.save('banner-wide' if wide else 'banner', theme)
 
 
 # ------------------------------------------------------------------------------- detailed component map (block)
@@ -361,6 +368,7 @@ NET_NODES = {   # (x, y, r, label, sub, region, ring) ring: '' solid, 'life' lon
     'graph': (370, 320, 28, 'Concept graph', '5', 'search', ''),
     'decomp': (245, 320, 32, 'Decomposition', '6', 'search', ''),
     'sm': (245, 440, 22, 'State machines', 'routed, single shot', 'search', ''),
+    'textbook': (352, 484, 14, 'Textbook', 'single shot', 'search', ''),
     'nc2': (660, 165, 22, 'Operand scorer', 'proposes', 'helper', ''),
     'policy': (660, 255, 22, 'Policy', 'when to try more', 'helper', ''),
     'verifier': (660, 345, 22, 'Verifier', 'reranks', 'helper', ''),
@@ -417,7 +425,7 @@ def brain(theme):
             "Network of REI's components, drawn from the code. Perception: examples come in and are typed and routed. "
             "Search: six stages run in plan order (composition, deduction including relative comparisons, bidirectional "
             "search with acquired witnesses, recall, concept graph, decomposition), and routed tasks go to a state-machine "
-            "specialist. Learned helpers (operand scorer, scheduling policy, verifier) only propose or rerank. Every "
+            "specialist. If nothing fits, a textbook of ready-made functions is tried last. Learned helpers (operand scorer, scheduling policy, verifier) only propose or rerank. Every "
             "candidate passes the check, which runs it on every example, before it becomes the answer. The solving route "
             "runs from the examples through the six stages and the check to the program. The learning route runs from the "
             "checked program to consolidation, the library of named entries and back into the search; solved programs are "
@@ -453,6 +461,7 @@ def brain(theme):
     route(N['check'], N['program'], solve, 'ahs', 2.8)
     s.text(552, 504, 'first fit leaves', size=11.5, color=solve, weight=600, anchor='end')
     # other connections
+    _edge(s, (352, 432, 0), N['textbook'], solve, 1.4, dash='5 3', marker='ahs')
     _edge(s, N['types'], N['sm'], t['faint'], 1.3, bend=-20, label='routes', lpos=0.62, ldy=16)
     _edge(s, N['nc2'], N['check'], helper, 1.4, dash='5 3', marker='ahv', ctrl=(800, 165), label='candidates', lpos=0.42, ldy=-2)
     _edge(s, N['policy'], N['alts'], helper, 1.4, dash='5 3', marker='ahv', ctrl=(780, 310))
@@ -480,7 +489,7 @@ def brain(theme):
         if num:
             s.text(x, y + 5, num, size=14, weight=800, color=t['card'], anchor='middle')
         rest = sub[1:].strip() if num else sub
-        if k == 'lineage':
+        if k in ('lineage', 'textbook'):
             s.text(x + r + 8, y - 2, label, size=14, weight=700, color=t['ink'])
             s.text(x + r + 8, y + 13, rest, size=11.5, color=t['muted'])
             continue
@@ -603,7 +612,7 @@ def results(theme, v):
     s = Svg(1200, 620, 'Results, with right and wrong answers',
             'Results chart. Left: right and wrong answers on 724 development tasks at a work budget of 10 reference '
             f'seconds, from {v["score_190"][0]} right and {v["score_190"][1]} wrong for an earlier default to '
-            f'{v["score_259"][0]} right and {v["score_259"][1]} wrong today. Middle: on sealed task families, a library '
+            f'{v["score_300"][0]} right and {v["score_300"][1]} wrong today. Middle: on sealed task families, a library '
             f'grown recursively solved {v["ab2_recursive"]} of 160 harder tasks, against {v["ab2_onestep"]} for a library '
             f'learned once and {v["ab2_none"]} with no library, in one run. Right: on 127 published string tasks, REI '
             f'solved {v["arena"][0]} and CrossBeam {v["arena"][1]}. Below: what did not work.', t)
@@ -615,14 +624,14 @@ def results(theme, v):
     s.rect(x0, y0, 520, 360, fill=t['card'], stroke=t['line'])
     s.text(x0 + 16, y0 + 26, 'Scoreboard: 724 development tasks', size=15, weight=700)
     s.text(x0 + 16, y0 + 44, 'right and wrong answers, work budget 10 reference s', size=12, color=t['muted'])
-    base, top = y0 + 300, 270.0
-    for gv in (0, 100, 200, 250):
+    base, top = y0 + 300, 315.0
+    for gv in (0, 100, 200, 300):
         yy = base - gv / top * 230
         s.add(f'<line x1="{x0 + 40}" y1="{yy:.1f}" x2="{x0 + 504}" y2="{yy:.1f}" stroke="{t["grid"]}" stroke-width="1"/>')
         s.text(x0 + 34, yy + 4, str(gv), size=10.5, color=t['faint'], anchor='end')
     for i, (label, key) in enumerate(SCOREBOARD):
         r, wr = v[key]
-        cx = x0 + 58 + i * 92
+        cx = x0 + 50 + i * 77
         hr, hw = r / top * 230, wr / top * 230
         s.add(f'<rect x="{cx}" y="{base - hr:.1f}" width="46" height="{hr:.1f}" fill="{t["right"]}" rx="3"/>')
         s.add(f'<rect x="{cx + 50}" y="{base - hw:.1f}" width="22" height="{hw:.1f}" fill="{t["wrong"]}" rx="2"/>')
@@ -633,7 +642,7 @@ def results(theme, v):
     s.text(x0 + 34, y0 + 65, 'right', size=11.5, color=t['muted'])
     s.add(f'<rect x="{x0 + 80}" y="{y0 + 54}" width="12" height="12" fill="{t["wrong"]}" rx="2"/>')
     s.text(x0 + 98, y0 + 65, 'wrong: fits the examples, fails hidden cases', size=11.5, color=t['muted'])
-    s.text(x0 + 16, y0 + 344, 'The last two use accounting v8+graph0 (a concept graph built uncharged); the first three v7 or v8.', size=10.5, color=t['faint'])
+    s.text(x0 + 16, y0 + 344, 'The last bar adds a textbook of ready-made functions. Accounting: v8+graph0 in the last three.', size=10.5, color=t['faint'])
     # panel B: AB-2
     x1 = 566
     s.rect(x1, y0, 290, 360, fill=t['card'], stroke=t['line'])
@@ -717,7 +726,7 @@ def roadmap(theme):
 def main():
     v = check_data()
     for theme in THEMES:
-        banner(theme); brain(theme); components(theme); worked(theme); loop(theme); results(theme, v); roadmap(theme)
+        banner(theme); banner(theme, wide=True); brain(theme); components(theme); worked(theme); loop(theme); results(theme, v); roadmap(theme)
     print('wrote', sorted(p.name for p in OUT.glob('*.svg')))
     if PROBLEMS:
         raise SystemExit('text collisions:\n  ' + '\n  '.join(PROBLEMS))

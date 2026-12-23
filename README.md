@@ -33,7 +33,7 @@ its learning does and does not do.
 
 | | |
 |---|---|
-| **Scoreboard** <!-- the one place to update; see assets/SOURCES.md --> | **259 right, 10 wrong** of 724 development tasks at a work budget of 10 reference seconds (2026-12-22, accounting `v8+graph0`). Development tasks the system was tuned on, written by language models of the implementer's vendor |
+| **Scoreboard** <!-- the one place to update; see assets/SOURCES.md --> | **300 right, 10 wrong** of 724 development tasks at a work budget of 10 reference seconds (2026-12-23, accounting `v8+graph0`). The 41 more than on 2026-12-22 came mainly from a textbook of ready-made functions, not from learning. On 275 general coding problems (115 public, 160 written blind) it has 44 right and 63 wrong ([`docs/build-log.md`](docs/build-log.md)). Development tasks the system was tuned on, written by language models of the implementer's vendor |
 | **Strongest learning result** | On four sealed task families written blind, a library grown level by level solved 31 more of 160 harder tasks than a library learned once (31 wins, 0 losses). One run of an older configuration; one family gives 17 of the 31; not yet repeated |
 | **Biggest limit** | Most solves come from search stages a developer wrote, not from knowledge REI acquired. On a public benchmark of string tasks an earlier version of REI was clearly behind CrossBeam, an outside system (61 against 93 of 127) |
 | **Evidence** | Development evidence unless stated. No independent replication and no material written by anyone other than same-vendor models |
@@ -47,7 +47,7 @@ into every search stage.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brain-dark.svg">
-  <img src="assets/brain-light.svg" width="100%" alt="How REI thinks: a network of REI's components, drawn from the code. Perception: examples come in and are typed and routed. Search: six stages run in plan order (composition, deduction including relative comparisons, bidirectional search with acquired witnesses, recall, concept graph, decomposition), and routed tasks go to a state-machine specialist. Learned helpers (operand scorer, scheduling policy, verifier) only propose or rerank. Every candidate passes the check, which runs it on every example, before it becomes the answer. The solving route runs from the examples through the six stages and the check to the program. The learning route runs from the checked program to consolidation, the library of named entries and back into the search; solved programs are also remembered for recall. Context memory and the lineage, which saves the library and memories, are opt-in. A work meter, a Rust core and the kernel underlie everything.">
+  <img src="assets/brain-light.svg" width="100%" alt="How REI thinks: a network of REI's components, drawn from the code. Perception: examples come in and are typed and routed. Search: six stages run in plan order (composition, deduction including relative comparisons, bidirectional search with acquired witnesses, recall, concept graph, decomposition), and routed tasks go to a state-machine specialist. If nothing fits, a textbook of ready-made functions is tried last. Learned helpers (operand scorer, scheduling policy, verifier) only propose or rerank. Every candidate passes the check, which runs it on every example, before it becomes the answer. The solving route runs from the examples through the six stages and the check to the program. The learning route runs from the checked program to consolidation, the library of named entries and back into the search; solved programs are also remembered for recall. Context memory and the lineage, which saves the library and memories, are opt-in. A work meter, a Rust core and the kernel underlie everything.">
 </picture>
 
 <details>
@@ -60,12 +60,35 @@ into every search stage.
 
 </details>
 
+The same as a short flow, for one task:
+
+```mermaid
+flowchart LR
+    E["Examples<br/>inputs and outputs"] --> T{"Which types?"}
+    T -->|"state machine"| SM["State-machine<br/>specialist"]
+    T --> S["Six search stages<br/>composition, deduction,<br/>bidirectional, recall,<br/>concept graph, decomposition"]
+    S -->|"a program fits"| C{"Exact check<br/>on every example"}
+    SM --> C
+    S -->|"nothing fits"| B["Textbook<br/>at most 8 ready-made<br/>functions, tried last"]
+    B --> C
+    C -->|"passes"| P(["Program"])
+    C -->|"no fit in the budget"| N(["No answer"])
+    H["Three small learned models<br/>propose, rank, schedule"] -.-> S
+    classDef search fill:#f59e0b22,stroke:#d97706
+    classDef check fill:#22c55e22,stroke:#16a34a
+    classDef helper fill:#8b5cf622,stroke:#7c3aed
+    class S,SM,B search
+    class C,P check
+    class H helper
+```
+
 In words:
 1. **Examples in.** A task is only its examples; there is no description.
 2. **A search plan.** Stages run in a fixed order, each with a share of the budget: deduction works backward from the
    outputs; composition and decomposition build from parts; bidirectional search meets forward enumeration with
    witness functions that work backward; recall and a concept graph reuse past solutions. The first program that fits
-   every example wins, and unused budget passes on.
+   every example wins, and unused budget passes on. In single-shot mode, if nothing fits, a textbook of ready-made
+   functions, written for REI and not learned by it, is tried last.
 3. **Learned helpers that only propose.** Three small models, trained offline on generated tasks, rank operands, rerank
    candidates and decide when extra hypotheses are worth their cost. None of them can accept an answer; the kernel's
    exact check does that.
@@ -82,6 +105,21 @@ In words:
 </picture>
 
 ### The learning loop
+
+In lifelong mode, a solved task can change how the next one is searched:
+
+```mermaid
+flowchart LR
+    A["Solve a task"] --> K{"Exact check"}
+    K -->|"passes"| M["Remember the<br/>whole solution"]
+    K -->|"passes"| R["Consolidate<br/>recurring parts"]
+    R --> L["Library<br/>named pieces that can<br/>call earlier pieces"]
+    M -->|"recall"| X["Next task"]
+    L -->|"offered to the search"| X
+    X --> A
+    classDef learn fill:#14b8a622,stroke:#0d9488
+    class M,R,L learn
+```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/learning-loop-dark.svg">
@@ -118,7 +156,7 @@ the mechanism; they are not evidence.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img src="assets/results-light.svg" width="100%" alt="Results. Left: right and wrong answers on 724 development tasks at a work budget of 10 reference seconds, from 190 right and 11 wrong for an earlier default to 259 right and 10 wrong today. Middle: on sealed task families, a library grown recursively solved 34 of 160 harder tasks, against 3 for a library learned once and 3 with no library, in one run. Right: on 127 published string tasks, REI solved 61 and CrossBeam 93. Below: what did not work, including smaller lessons, which opened 1 of 23 hard concepts where 5 were required.">
+  <img src="assets/results-light.svg" width="100%" alt="Results. Left: right and wrong answers on 724 development tasks at a work budget of 10 reference seconds, from 190 right and 11 wrong for an earlier default to 300 right and 10 wrong today. Middle: on sealed task families, a library grown recursively solved 34 of 160 harder tasks, against 3 for a library learned once and 3 with no library, in one run. Right: on 127 published string tasks, REI solved 61 and CrossBeam 93. Below: what did not work, including smaller lessons, which opened 1 of 23 hard concepts where 5 were required.">
 </picture>
 
 Every number in the chart is checked against its committed record when the chart is built

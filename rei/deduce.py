@@ -348,12 +348,17 @@ def candidates_for(mids, outs, deadline):
                     yield ['h_map', b, ['h_filter', p, X]]
 
 
+ARGS = None     # TYPES-1 (rei/types1.py first_step), set only inside a front-door task: ARGS(task, deadline) -> a program or None
 PROBE = None    # observation hook (rei/observe.py, failure profiler): PROBE(depth, frontier size); None: nothing runs
 
 
 def deduce(task, lib, seconds, max_chain=3):
     t0 = time.perf_counter(); deadline = t0 + seconds
     xs = [c['input'] for c in task['cases']]; outs = [c['output'] for c in task['cases']]
+    if ARGS is not None:
+        p = ARGS(task, deadline)
+        if p is not None:
+            return p
     rev_outs = [o[::-1] for o in outs]
     ops = STRUCT(lib)
     frontier = [(IDENT, xs)]; seen = {dump(xs)}

@@ -197,7 +197,8 @@ def solve_only_spec(name):
     from rei import scanz, seqops, sm_plan, textbook
     if name in scanz.SPECS: return 'higher', scanz.SPECS[name]
     if name in sm_plan.HIGHER: return 'higher', sm_plan.HIGHER[name]
-    spec = seqops.ALL.get(name) or lang_str.literal_spec(name) or (lang_str.selector_spec(name) if lang_str.SEL_RE.match(name) else None) or textbook.known(name)
+    spec = seqops.ALL.get(name) or lang_str.literal_spec(name) or (lang_str.selector_spec(name) if lang_str.SEL_RE.match(name) else None) \
+        or textbook.known(name) or {lang_str.FLAG_OP: lang_str.FLAG_SPEC, lang_str.QUOT_OP: lang_str.QUOT_SPEC}.get(name)          # TYPES-1
     return ('ops', spec) if spec is not None else None
 
 

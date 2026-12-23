@@ -50,3 +50,9 @@ log and `ENGINE-INTEGRITY.json` were added.
 Note on `59404fe`: the line-ending conversion makes `git diff` against the import show every line of `cosmos.py` as
 changed. Use `git diff --ignore-cr-at-eol 3b04db9 <commit> -- engine/` to see the content changes (109 lines added and
 19 removed across the five files at main `9b41a81`).
+
+Note on TYPES-1 step 3 (2026-12-23, native crate and `rei/` only, no `engine/` file): `native/rei_native/src/run.rs` takes an optional
+type argument in its fit tests and then compares decimals by `experiments/TYPES-1/DECIMALS-RULE.md`; `text.rs` adds `key_text`, the rounded text
+for lookups. Without the argument both run as before, so there is no intended change to any result or count outside tasks with a declared or
+visible decimal, and those are taken only with `REI_TYPES=1` and `REI_TYPES_DECIMALS=1` (both on by default since build 2, 2026-12-23; off under `REI_LEGACY_DEFAULTS=1`).
+Checks: `tests/test_decimals`, `tests/test_native_run`, `tests/test_native_text`. The Gate 0 determinism gate has not been run on it.

@@ -71,7 +71,7 @@ fn text_of<'a>(o: &'a Bound<'_, PyAny>) -> Option<&'a str> {
 }
 
 /// Appends the JSON text of `o`; None: Python must do it.
-fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
+fn write(o: &Bound<'_, PyAny>, depth: usize, key: bool, s: &mut String) -> Option<()> {
     if o.is_exact_instance_of::<PyInt>() {
         push_int(o.extract::<i64>().ok()?, s);
     } else if o.is_exact_instance_of::<PyString>() {
@@ -81,7 +81,7 @@ fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
         s.push('[');
         for (i, x) in o.downcast::<PyList>().ok()?.iter().enumerate() {
             if i > 0 { s.push(','); }
-            write(&x, depth + 1, s)?;
+            write(&x, depth + 1, key, s)?;
         }
         s.push(']');
     } else if o.is_exact_instance_of::<PyBool>() {
@@ -89,6 +89,11 @@ fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
     } else if o.is_exact_instance_of::<PyFloat>() {
         let f = o.extract::<f64>().ok()?;
         if !f.is_finite() { return None; }
+        let f = if key {
+            let r = key_decimal(f)?;
+            if r.abs() < 1e15 && r == r.trunc() { push_int(r as i64, s); return Some(()); }
+            r
+        } else { f };
         let at = s.len();
         py_float_repr(f, s);
         if maybe_tie(f, &s[at..]) { return None; }
@@ -99,7 +104,7 @@ fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
         s.push('[');
         for (i, x) in o.downcast::<PyTuple>().ok()?.iter().enumerate() {
             if i > 0 { s.push(','); }
-            write(&x, depth + 1, s)?;
+            write(&x, depth + 1, key, s)?;
         }
         s.push(']');
     } else if o.is_exact_instance_of::<PyDict>() {
@@ -114,7 +119,7 @@ fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
             if i > 0 { s.push(','); }
             push_text(k, s);
             s.push(':');
-            write(x, depth + 1, s)?;
+            write(x, depth + 1, key, s)?;
         }
         s.push('}');
     } else {
@@ -126,8 +131,25 @@ fn write(o: &Bound<'_, PyAny>, depth: usize, s: &mut String) -> Option<()> {
 /// cosmos.dump(x), or None when Python must do it.
 pub(crate) fn text(x: &Bound<'_, PyAny>) -> Option<String> {
     let mut s = String::with_capacity(96);
-    write(x, 0, &mut s)?;
+    write(x, 0, false, &mut s)?;
     Some(s)
+}
+
+/// A decimal as rei/decimals.py's lookup key rounds it: 9 places, or 10 significant digits from 1 up. None where the dropped digits may be an
+/// exact half (Rust and Python can round those differently): Python must do it.
+fn key_decimal(f: f64) -> Option<f64> {
+    let (short, long, keep) = if f.abs() >= 1.0 { (format!("{:.9e}", f), format!("{:.40e}", f), 10) } else { (format!("{:.9}", f), format!("{:.40}", f), 10) };
+    let digits: Vec<u8> = long.split('e').next().unwrap().bytes().filter(u8::is_ascii_digit).collect();
+    if digits[keep] == b'5' && digits[keep + 1..].iter().all(|d| *d == b'0') { return None; }
+    short.parse().ok()
+}
+
+/// rei.decimals.key(x): the JSON text with rounded decimals; None: Python must do it.
+#[pyfunction]
+pub(crate) fn key_text<'py>(py: Python<'py>, x: &Bound<'py, PyAny>) -> Option<Bound<'py, PyString>> {
+    let mut s = String::new();
+    write(x, 0, true, &mut s)?;
+    Some(PyString::new(py, &s))
 }
 
 #[pyfunction]

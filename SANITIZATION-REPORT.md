@@ -1,6 +1,6 @@
 # Sanitization report
 
-This tree was assembled from commit `5cefb12bf561831c7b3aad5e5308a58c6662d97e` of the private development repository by a script. The private history is
+This tree was assembled from commit `ee1ad8d549db3189bcb11cfac309a3be5f3b2d1b` of the private development repository by a script. The private history is
 not included. Commits named in the experiment records (freeze commits, for example) are commits of that repository.
 
 ## Left out

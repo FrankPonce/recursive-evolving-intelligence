@@ -11,6 +11,8 @@ SM-0, DREAM-1, native) consumes this interface instead of defining its own.
      Tok        int: stable id of a symbolic token (tok_id)     number
      State      int: stable id of a state / event (tok_id)      number
      Bool       bool                                            bool
+     Flag       int 1 / 0: a true/false inside a list (TYPES-1) number
+     Dec        int or float: a decimal position (TYPES-1)       number
      Text       str (the kernel's own text; opaque here)        text
      Seq[T]     list of T values                                list
      Tup[A,B..] fixed-arity list (pairs, windows, fold states)  list
@@ -57,9 +59,9 @@ EQ, ORD, ARITH, SCALAR = 'EQ', 'ORD', 'ARITH', 'SCALAR'
 CAPS = (EQ, ORD, ARITH, SCALAR)
 PRIM_CAPS = {'Int': frozenset({EQ, ORD, ARITH, SCALAR}), 'Char': frozenset({EQ, ORD, SCALAR}),
              'Tok': frozenset({EQ, SCALAR}), 'State': frozenset({EQ, SCALAR}), 'Bool': frozenset({EQ}),
-             'Text': frozenset({EQ}), 'Rec': frozenset({EQ})}
+             'Text': frozenset({EQ}), 'Rec': frozenset({EQ}), 'Flag': frozenset({EQ, ORD, ARITH, SCALAR}), 'Dec': frozenset({EQ, ORD, ARITH, SCALAR})}
 KERNEL_KIND = {'Int': 'number', 'Char': 'number', 'Tok': 'number', 'State': 'number', 'Bool': 'bool', 'Text': 'text',
-               'Rec': 'record'}
+               'Rec': 'record', 'Flag': 'number', 'Dec': 'number'}
 
 
 class TypeErr(ValueError):
@@ -89,7 +91,7 @@ class Var:
     caps: frozenset = field(default=frozenset())
 
 
-Int, Char, Tok, State, Bool, Text, Rec = (Prim(n) for n in ('Int', 'Char', 'Tok', 'State', 'Bool', 'Text', 'Rec'))
+Int, Char, Tok, State, Bool, Text, Rec, Flag, Dec = (Prim(n) for n in ('Int', 'Char', 'Tok', 'State', 'Bool', 'Text', 'Rec', 'Flag', 'Dec'))
 Str = Seq(Char)
 _ids = itertools.count(1)
 
@@ -260,6 +262,8 @@ _SIG_SRC = {
     'd_cdigit': (['Char'], 'Bool'), 'd_calpha': (['Char'], 'Bool'), 'd_cupper': (['Char'], 'Bool'),
     'd_clower': (['Char'], 'Bool'), 'd_cspace': (['Char'], 'Bool'), 'd_cup': (['Char'], 'Char'),
     'd_clow': (['Char'], 'Char'), 'd_cswap': (['Char'], 'Char'), 'd_words': (['Str'], 'Seq[Str]'),
+    'd_b2n': (['Bool'], 'Flag'),                                          # TYPES-1 (rei/types1.py)
+    'd_quot': (['a:ARITH', 'a'], 'a'),                                    # TYPES-1 step 3 (rei/decimals.py)
     'd_parse': (['Str'], 'Int'), 'd_fmt': (['Int'], 'Str'), 'd_ksp': (['*'], 'Str'),
 }
 _HSIG_SRC = {
@@ -457,6 +461,12 @@ def encode(v, t):
         if n == 'Bool':
             if type(v) is not bool: raise ValueError('Bool expected')
             return v
+        if n == 'Flag':
+            if type(v) is not bool: raise ValueError('Flag expected (a bool)')
+            return int(v)
+        if n == 'Dec':
+            if type(v) not in (int, float) or not abs(v) <= 1e12: raise ValueError('Dec expected (a finite number up to 1e12)')
+            return v
         return v
     if isinstance(t, Seq):
         if t.elem == Char and type(v) is str: return [ord(c) for c in v]
@@ -484,6 +494,12 @@ def decode(v, t):
         if n == 'Bool':
             if type(v) is not bool: raise ValueError('Bool expected')
             return v
+        if n == 'Flag':
+            if type(v) not in (int, float) or v not in (0, 1): raise ValueError('flag 1 / 0 expected')
+            return bool(v)
+        if n == 'Dec':
+            if type(v) not in (int, float) or not abs(v) <= 1e12: raise ValueError('Dec expected')
+            return float(v)
         return v
     if isinstance(t, Seq):
         if not isinstance(v, list): raise ValueError('sequence expected')

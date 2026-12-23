@@ -4,7 +4,9 @@ import json
 import os
 import pickle
 import random
+import subprocess
 import sys
+import tempfile
 import time
 import unittest
 from pathlib import Path
@@ -20,6 +22,7 @@ from exnihilo import cosmos, reasoning  # noqa: E402
 XS = [[4, 9, 2, 7, 5], [1, 8, 3, 3, 6, 2], [12, 5, 7], [3, 1, 4, 1, 5, 9, 2], [10, 20, 6, 8], [7, 7, 1, 0, 2, 5]]
 HID = [[2, 11, 5, 3, 8, 8], [9, 4, 16, 1], [6, 0, 13, 2, 7, 1, 5]]
 F = {e['name']: e for e in B.book()}
+INTS = [e for e in B.book() if not e['kinds']]             # the operators on integer lists; the others: tests/test_textbook_kinds.py
 SECS = 6.0
 
 
@@ -40,15 +43,76 @@ def mine(): return [n for n in cosmos.OPS if n.startswith('d_tb_')]
 
 class TestTheBook(unittest.TestCase):
     def test_same_book_same_picker(self):
-        self.assertEqual((B.SHA256, B.FILE.read_bytes()), (T.SHA256, (T.HERE / 'textbook.py').read_bytes()))
-        man = json.loads((ROOT / 'rei/knowledge/MANIFEST.json').read_text(encoding='utf-8'))['files']['textbook_v1.py']; self.assertEqual(man['sha256'], B.SHA256)
+        _, name, v = B.VOLUMES[0]; self.assertEqual((v['sha256'], (B.SHELF / name).read_bytes()), (T.SHA256, (T.HERE / 'textbook.py').read_bytes()))
+        self.assertEqual([(e['name'], e['fn'].__name__) for e in INTS[:100]], [(e['name'], e['name']) for e in T.book()])
         r = random.Random(3); mk = lambda: [r.randint(-5, 20) for _ in range(r.randint(0, 9))]  # noqa: E731
         for j in range(12):
-            e = r.choice(B.book()[:50]); xs = [mk() for _ in range(5)]; cases = []
+            e = r.choice(INTS[:50]); xs = [mk() for _ in range(5)]; cases = []
             for x in xs:
                 y = e['fn'](list(x), 2) if e['param'] else e['fn'](list(x))
                 cases.append({'input': x, 'output': y[::-1] if j % 2 and isinstance(y, list) else y})
-            self.assertEqual(B.pick(cases, list(enumerate(B.book()))[:50], 6), T.pick(cases, list(enumerate(T.book()))[:50], 6))
+            self.assertEqual(B.pick(cases, list(enumerate(B.book()))[:50], 6), (*T.pick(cases, list(enumerate(T.book()))[:50], 6), False))
+
+    def test_volumes(self):
+        """a volume is a file, its hash and a number in the manifest; what REI cannot hold is left out"""
+        self.assertEqual({e['volume'] for e in B.book()}, {v for v, _, _ in B.VOLUMES}); e = F['each_power']
+        self.assertEqual((e['param'], e['returns'], e['fn']([2, 3], 3)), (True, 'list', [8, 27])); self.assertEqual(F['each_prime_factors']['fn']([12, 5]), [2, 2, 3, 5])
+        for name in ('each_factorial', 'each_fibonacci', 'each_power', 'each_list_divisors'):       # never hangs on large numbers
+            with self.assertRaises(ValueError): B.apply(F[name], [10 ** 12] * 9, 10 ** 12, lambda v: None)
+        text = '''import math
+from itertools import accumulate
+FUNCTIONS, STEP = [], 2
+def entry(args, returns, doc):
+    def register(fn):
+        FUNCTIONS.append({'name': fn.__name__, 'fn': fn, 'args': args, 'returns': returns, 'doc': doc}); return fn
+    return register
+def helper(x): return x * STEP
+STEP = 3
+@entry(['list[int]', 'int'], 'list[int]',
+       'two lines')
+def new_one(xs, k):
+    return [helper(x) + k for x in accumulate(xs)]
+@entry(['str'], 'str', '')
+def of_text(s): return s
+@entry(['dict[str,int]'], 'int', '')
+def of_a_kind_nobody_holds(d): return len(d)
+@entry(['int'], 'int', '')
+def new_two(x): return math.gcd(x, 12)
+'''
+        import hashlib
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / 'v9.py'; p.write_text(text, encoding='utf-8'); v = {'volume': 9, 'sha256': hashlib.sha256(p.read_bytes()).hexdigest(), 'picker': 50}
+            with mock.patch.object(B, 'SHELF', Path(d)), mock.patch.object(B, 'VOLUMES', [(9, 'v9.py', v)]), mock.patch.object(B, '_BOOK', []), \
+                 mock.patch.object(B, '_SPECS', {}), mock.patch.object(B, '_CALLS', {}), mock.patch.object(B, '_SHELF', []):
+                self.assertEqual([e['name'] for e in B.book()], ['new_one', 'of_text', 'new_two', 'each_new_two'])
+                for n, want in (('d_tb_new_one_k1', [4, 10, 22]), ('d_tb_each_new_two', [1, 2, 4])):
+                    ns = {}; exec('\n'.join(TP._per_task(n)[1]), ns); self.assertEqual((ns['_' + n]([1, 2, 4]), B.known(n)[2]([1, 2, 4])), (want, want))  # noqa: S102
+                self.assertEqual(B.shelf(), [{'volume': 9, 'functions': 4, 'usable': 3, 'skipped': 1, 'integer_lists': 2, 'picker': 3}]); B._BOOK.clear(); v['sha256'] = '0'
+                with self.assertRaises(ValueError): B.book()
+
+    def test_worked_examples(self):
+        """the author's own example of every function REI holds, from volume 3 on"""
+        import importlib.util
+        for number, file, _ in B.VOLUMES[2:]:
+            s = importlib.util.spec_from_file_location(f'examples_{number}', B.SHELF / file); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); n = 0
+            for e in INTS:
+                if e['volume'] != number: continue
+                (x, *k), y = m.EXAMPLES[e['base']]; n += 1
+                self.assertEqual(B.apply(e, [x] if e['each'] else x, *(k or [None]), lambda v: None), [y] if e['each'] == 'one' else y, e['name'])
+            self.assertGreater(n, 10)
+
+    def test_every_volume_gets_its_turn(self):
+        with mock.patch.dict(os.environ, {'REI_TEXTBOOK_VOLUMES': '1-4', 'REI_TEXTBOOK_PROBE': '0'}):
+            got = [e['volume'] for _, e in B.integer_form(B.looked_at())]; self.assertEqual(got[:8], [1, 2, 3, 4] * 2); n = len(B.looked_at())
+            with mock.patch.dict(os.environ, {'REI_TEXTBOOK_PROBE': '1'}): self.assertEqual(len(B.looked_at()), n + 50)
+        with mock.patch.dict(os.environ, {'REI_TEXTBOOK_VOLUMES': '1', 'REI_TEXTBOOK_PROBE': '0'}): self.assertEqual(B.looked_at(), list(enumerate(B.book()))[:50])
+        t = task(woven)
+        with mock.patch.dict(os.environ, {'REI_TEXTBOOK_VOLUMES': '1-4', 'REI_TEXTBOOK_PROBE': '0'}): picks = B.pick(t['cases'], B.integer_form(B.looked_at()), 6, 60_000); _, _, r = B.chosen(picks)          # stopped early
+        self.assertTrue(picks[2]); self.assertEqual(sorted(r['reached']), ['1', '2', '3', '4']); self.assertEqual(sum(r['volumes'].values()), r['offered'])
+
+    def test_which_volumes(self):
+        for s, want in (('', {1, 2, 3, 4}), ('1', {1}), ('1-3', {1, 2, 3}), ('1,4', {1, 4})):
+            with mock.patch.dict(os.environ, {'REI_TEXTBOOK_VOLUMES': s}): self.assertEqual(B.volumes_on(), want)
 
     def test_compiled_functions(self):
         r = random.Random(5); inputs = [[], [0], [True], ['a'], [3, [1]], 5, list(range(400)), [10 ** 7] * 9] + [[r.randint(-9, 30) for _ in range(r.randint(1, 12))] for _ in range(25)]
@@ -56,8 +120,8 @@ class TestTheBook(unittest.TestCase):
         def value(f, *a):
             try: return f(*a)
             except Exception: return 'error'  # noqa: BLE001
-        for e in B.book():
-            self.assertEqual([B.steps(e['name'], x, 3) for x in inputs[8:]], [T.steps(e['name'], x, 3) for x in inputs[8:]])
+        for e in INTS:
+            if e['volume'] == 1: self.assertEqual([B.steps(e, x, 3) for x in inputs[8:]], [T.steps(e['name'], x, 3) for x in inputs[8:]])
             for k in (None, 0, 3) if e['param'] else (None,):
                 n, op = B.spec(e, k); (ins, out), lines = TP._per_task(n); self.assertEqual((ins, out), op[:2]); ns = {}
                 exec('\n'.join(lines), ns)  # noqa: S102  (REI's own shipped file)
@@ -92,11 +156,14 @@ class TestSolves(unittest.TestCase):
     def test_first_is_the_measured_arm(self):
         for g in (woven, lambda x: woven(x)[::-1], lambda x: [a + 5 for a in x], lambda x: woven(x[1:])):
             t = task(g); rei = self.rei(); m = W.Meter()
+            for e in B.book():                              # the arm knew volume 1 only
+                p = mock.patch.dict(e, picker=e['picker'] and e['volume'] == 1); p.start(); self.addCleanup(p.stop)
             with mock.patch.dict(os.environ, {'REI_TEXTBOOK': 'PICK6'}), self.language(), T.ctx(rei, t) as info:
                 self.assertEqual(defaults.textbook_place(rei), '')
                 with W.work_mode(m), rei.exam(): r = rei.solve({'cases': t['cases']}, SECS)
                 right = r['program'] is not None and bool(r['ok'](t['hidden']))
-            new, right2, units, last = self.solve(t, 'first')
+            with mock.patch.dict(os.environ, {'REI_TEXTBOOK_PROBE': '0'}), mock.patch.object(B, 'ADDED', [0]), mock.patch.object(B, 'SECOND', [0]):  # the arm: 6 places, no probe pass
+                new, right2, units, last = self.solve(t, 'first')
             self.assertEqual((right2, new['via'], units, last['names'], last['picker_visits']), (right, r['via'], m.solves[-1]['units'], info['names'], info['picker_visits']))
             entries = {lib_name([n, ['input']]): n for n in {B.spec(e, k)[0] for e in B.book() for k in ((None, *B.KS) if e['param'] else (None,))}}
             self.assertEqual(new['program'], B.rename(r['program'], entries)); self.assertFalse(calls(new['program'] or ['input']) & set(entries))
@@ -145,21 +212,41 @@ class TestSolves(unittest.TestCase):
                 for place in B.PLACES:
                     _, right, units, last = self.solve(t, place, secs); cost = last['picker_visits'] * W.RATES['visits_logical']
                     self.assertLessEqual(units, max((secs + 0.05) * W.SCALE, plain[2]), (n, secs, place)); self.assertLessEqual(cost, 0.2 * secs + 1e-9)
-                    if place == 'first' or last['ran']: self.assertTrue(last['picker_stopped'], last); self.assertEqual(last['offered'], 0)
+                    if place == 'first' or last['ran']: self.assertTrue(last['picker_stopped'], last); self.assertLessEqual(last['offered'], B.OFFERED + B.ADDED[0])
                     if n > 6: self.assertEqual(right, plain[1])
         with env('first'), self.language():                 # real time: the same limit
             x = [[r.randrange(50) for _ in range(3000)] for _ in range(5)]; f = B.First(self.none, {'cases': [{'input': v, 'output': v[::-1]} for v in x]}, 1.0); t0 = time.monotonic()
-            with f: self.assertEqual((f.offer, B.LAST['picker_stopped']), ([], True))
+            with f: self.assertTrue(B.LAST['picker_stopped'])
             self.assertLess(time.monotonic() - t0, 5.0)
 
+    def test_probe_pass(self):
+        """with every volume on, all functions of the task's kind are compared and the picker finishes"""
+        with mock.patch.dict(os.environ, {'REI_TEXTBOOK_VOLUMES': '1-4', 'REI_TEXTBOOK_PROBE': '1'}):
+            for place in B.PLACES:
+                r, right, units, last = self.solve(task(woven), place, 10.0); self.assertTrue(right); self.assertEqual((last['compared'], last['picker_stopped']), (len(INTS), False)); self.assertLessEqual(units, 10 * W.SCALE)
+
+    def test_the_measured_defaults(self):
+        """build 2 without any switch, and each switch alone turns its part off"""
+        show = ("from rei import engine, defaults as D, textbook as T, types1 as Y; from rei.solver import Rei; "
+                "print(sorted(T.volumes_on()), T.probing(), T.ADDED[0], T.SECOND[0], Y.enabled(), Y.DECIMALS[0], repr(D.textbook_place(Rei(mode='single-shot'))), repr(D.textbook_place(Rei())))")
+        clean = {k: v for k, v in os.environ.items() if not k.startswith(('REI_TEXTBOOK', 'REI_TYPES', 'REI_LEGACY'))}
+        on = "[1, 2, 3, 4] True 2 2 True True 'last' ''"
+        for e, want in (({}, on), ({'REI_TEXTBOOK_VOLUMES': '1'}, on.replace('[1, 2, 3, 4]', '[1]')), ({'REI_TEXTBOOK_PROBE': '0'}, on.replace('True 2 2', 'False 2 2')),
+                        ({'REI_TEXTBOOK_ADDED': '0'}, on.replace('2 2 True', '0 2 True')), ({'REI_TEXTBOOK_SECOND': '0'}, on.replace('2 2 True', '2 0 True')),
+                        ({'REI_TYPES': '0'}, on.replace('2 2 True True', '2 2 False True')), ({'REI_TYPES_DECIMALS': '0'}, on.replace('2 2 True True', '2 2 True False')),
+                        ({'REI_TEXTBOOK': '0'}, on.replace("'last'", "''")), ({'REI_LEGACY_DEFAULTS': '1'}, on.replace('2 2 True True', '2 2 False True').replace("'last'", "''"))):
+            out = subprocess.run([sys.executable, '-c', show], cwd=ROOT, env={**clean, **e}, capture_output=True, text=True, check=True, timeout=600).stdout
+            self.assertEqual(out.strip(), want, e)
+
     def test_the_limit_changes_nothing_below_it(self):
-        t = task(woven); b = list(enumerate(B.book()))[:50]; offer, v = B.pick(t['cases'], b, 6)
-        self.assertEqual(B.pick(t['cases'], b, 6, v), (offer, v))
-        with self.assertRaises(B.Stop): B.pick(t['cases'], b, 6, v - 1)
-        self.assertEqual(B.pick(t['cases'], b, 6, v, time.perf_counter() + 600), (offer, v))
-        with self.assertRaises(B.Stop): B.pick(t['cases'], b, 6, v, time.perf_counter())       # real time: the clock stops it too
+        t = task(woven); b = list(enumerate(B.book()))[:50]; offer, v, stopped = B.pick(t['cases'], b, 6); self.assertFalse(stopped)
+        self.assertEqual(B.pick(t['cases'], b, 6, v), (offer, v, False))
+        less = B.pick(t['cases'], b, 6, v - 1); self.assertEqual(less[1:], (v - 1, True)); self.assertTrue(less[0])   # stopped: the best so far
+        self.assertEqual(B.pick(t['cases'], b, 6, 1), ([], 1, True))
+        self.assertEqual(B.pick(t['cases'], b, 6, v, time.perf_counter() + 600), (offer, v, False))
+        got = B.pick(t['cases'], b, 6, v, time.perf_counter()); self.assertEqual((got[0], got[2]), ([], True))       # real time: the clock stops it too
         m = W.Meter()
-        with W.work_mode(m), mock.patch.object(B, 'pick', return_value=([], 0)) as p:             # under a work budget only the work counts
+        with W.work_mode(m), mock.patch.object(B, 'pick', return_value=([], 0, False)) as p:             # under a work budget only the work counts
             m.limit = 10 * W.SCALE; B.picked(t, 2.0); self.assertIsNone(p.call_args.args[4])
             m.limit = None; B.picked(t, 2.0); self.assertIsNotNone(p.call_args.args[4])
 

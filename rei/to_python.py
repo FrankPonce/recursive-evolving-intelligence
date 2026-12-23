@@ -708,6 +708,11 @@ LAYER_STR = frozenset(_STR) | frozenset(_HIGHER_STR) | frozenset(_HIGHER_EXT)
 
 def _per_task(name):
     """(signature, source lines) of a LANG-STR per-task operator (selector or literal) or a textbook operator, or None."""
+    if name == 'd_quot':                                       # TYPES-1 step 3 (rei/lang_str.py QUOT_OP)
+        return ((('number', 'number'), 'number'), ['def _d_quot(a, b):', "    if type(a) not in (int, float) or type(b) not in (int, float) or b == 0: raise ValueError('division')",
+                                                   '    return a // b if type(a) is type(b) is int and a % b == 0 else a / b'])
+    if name == 'd_b2n':                                        # TYPES-1 (rei/lang_str.py FLAG_OP)
+        return ((('bool',), 'number'), ['def _d_b2n(v):', "    if type(v) is not bool: raise ValueError('bool required')", '    return 1 if v else 0'])
     m = _SEL_RE.match(name)
     if m:
         i, k = int(m.group(1)), m.group(2)

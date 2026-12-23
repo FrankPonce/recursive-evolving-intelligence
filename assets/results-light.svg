@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title id="t">Results, with right and wrong answers</title><desc id="d">Results chart. Left: right and wrong answers on 724 development tasks at a work budget of 10 reference seconds, from 190 right and 11 wrong for an earlier default to 259 right and 10 wrong today. Middle: on sealed task families, a library grown recursively solved 34 of 160 harder tasks, against 3 for a library learned once and 3 with no library, in one run. Right: on 127 published string tasks, REI solved 61 and CrossBeam 93. Below: what did not work.</desc>
+<title id="t">Results, with right and wrong answers</title><desc id="d">Results chart. Left: right and wrong answers on 724 development tasks at a work budget of 10 reference seconds, from 190 right and 11 wrong for an earlier default to 300 right and 10 wrong today. Middle: on sealed task families, a library grown recursively solved 34 of 160 harder tasks, against 3 for a library learned once and 3 with no library, in one run. Right: on 127 published string tasks, REI solved 61 and CrossBeam 93. Below: what did not work.</desc>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5c6673"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
 <rect x="0" y="0" width="1200" height="620" rx="18" fill="#fbfaf7" stroke="#cdd3da"/>
 <text x="30" y="44" font-size="24" fill="#1c2430" font-weight="800" text-anchor="start">Results</text>
@@ -9,42 +9,47 @@
 <text x="46" y="140" font-size="12" fill="#5c6673" font-weight="400" text-anchor="start">right and wrong answers, work budget 10 reference s</text>
 <line x1="70" y1="396.0" x2="534" y2="396.0" stroke="#e5e7eb" stroke-width="1"/>
 <text x="64" y="400.0" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">0</text>
-<line x1="70" y1="310.8" x2="534" y2="310.8" stroke="#e5e7eb" stroke-width="1"/>
-<text x="64" y="314.81481481481484" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">100</text>
-<line x1="70" y1="225.6" x2="534" y2="225.6" stroke="#e5e7eb" stroke-width="1"/>
-<text x="64" y="229.62962962962965" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">200</text>
-<line x1="70" y1="183.0" x2="534" y2="183.0" stroke="#e5e7eb" stroke-width="1"/>
-<text x="64" y="187.03703703703704" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">250</text>
-<rect x="88" y="234.1" width="46" height="161.9" fill="#1d4ed8" rx="3"/>
-<rect x="138" y="386.6" width="22" height="9.4" fill="#c2410c" rx="2"/>
-<text x="111" y="228.14814814814815" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">190</text>
-<text x="149" y="380.6296296296296" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">11</text>
-<text x="124" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">earlier default</text>
-<rect x="180" y="219.7" width="46" height="176.3" fill="#1d4ed8" rx="3"/>
-<rect x="230" y="385.8" width="22" height="10.2" fill="#c2410c" rx="2"/>
-<text x="203" y="213.66666666666666" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">207</text>
-<text x="241" y="379.77777777777777" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">12</text>
-<text x="216" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">integrated</text>
-<rect x="272" y="189.0" width="46" height="207.0" fill="#1d4ed8" rx="3"/>
-<rect x="322" y="388.3" width="22" height="7.7" fill="#c2410c" rx="2"/>
-<text x="295" y="183.0" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">243</text>
-<text x="333" y="382.3333333333333" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">9</text>
-<text x="308" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">audit fixes</text>
-<rect x="364" y="186.4" width="46" height="209.6" fill="#1d4ed8" rx="3"/>
-<rect x="414" y="388.3" width="22" height="7.7" fill="#c2410c" rx="2"/>
-<text x="387" y="180.44444444444446" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">246</text>
-<text x="425" y="382.3333333333333" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">9</text>
-<text x="400" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">metered stages</text>
-<rect x="456" y="175.4" width="46" height="220.6" fill="#1d4ed8" rx="3"/>
-<rect x="506" y="387.5" width="22" height="8.5" fill="#c2410c" rx="2"/>
-<text x="479" y="169.37037037037038" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">259</text>
-<text x="517" y="381.48148148148147" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">10</text>
-<text x="492" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">today (record)</text>
+<line x1="70" y1="323.0" x2="534" y2="323.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64" y="326.984126984127" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">100</text>
+<line x1="70" y1="250.0" x2="534" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64" y="253.96825396825398" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">200</text>
+<line x1="70" y1="177.0" x2="534" y2="177.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="64" y="180.95238095238096" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="end">300</text>
+<rect x="80" y="257.3" width="46" height="138.7" fill="#1d4ed8" rx="3"/>
+<rect x="130" y="388.0" width="22" height="8.0" fill="#c2410c" rx="2"/>
+<text x="103" y="251.26984126984127" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">190</text>
+<text x="141" y="381.968253968254" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">11</text>
+<text x="116" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">earlier default</text>
+<rect x="157" y="244.9" width="46" height="151.1" fill="#1d4ed8" rx="3"/>
+<rect x="207" y="387.2" width="22" height="8.8" fill="#c2410c" rx="2"/>
+<text x="180" y="238.85714285714286" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">207</text>
+<text x="218" y="381.23809523809524" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">12</text>
+<text x="193" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">integrated</text>
+<rect x="234" y="218.6" width="46" height="177.4" fill="#1d4ed8" rx="3"/>
+<rect x="284" y="389.4" width="22" height="6.6" fill="#c2410c" rx="2"/>
+<text x="257" y="212.57142857142856" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">243</text>
+<text x="295" y="383.42857142857144" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">9</text>
+<text x="270" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">audit fixes</text>
+<rect x="311" y="216.4" width="46" height="179.6" fill="#1d4ed8" rx="3"/>
+<rect x="361" y="389.4" width="22" height="6.6" fill="#c2410c" rx="2"/>
+<text x="334" y="210.38095238095238" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">246</text>
+<text x="372" y="383.42857142857144" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">9</text>
+<text x="347" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">metered</text>
+<rect x="388" y="206.9" width="46" height="189.1" fill="#1d4ed8" rx="3"/>
+<rect x="438" y="388.7" width="22" height="7.3" fill="#c2410c" rx="2"/>
+<text x="411" y="200.88888888888889" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">259</text>
+<text x="449" y="382.6984126984127" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">10</text>
+<text x="424" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">relative</text>
+<rect x="465" y="177.0" width="46" height="219.0" fill="#1d4ed8" rx="3"/>
+<rect x="515" y="388.7" width="22" height="7.3" fill="#c2410c" rx="2"/>
+<text x="488" y="170.95238095238096" font-size="12.5" fill="#1c2430" font-weight="700" text-anchor="middle">300</text>
+<text x="526" y="382.6984126984127" font-size="11.5" fill="#c2410c" font-weight="400" text-anchor="middle">10</text>
+<text x="501" y="414" font-size="11" fill="#5c6673" font-weight="400" text-anchor="middle">today</text>
 <rect x="46" y="150" width="12" height="12" fill="#1d4ed8" rx="2"/>
 <text x="64" y="161" font-size="11.5" fill="#5c6673" font-weight="400" text-anchor="start">right</text>
 <rect x="110" y="150" width="12" height="12" fill="#c2410c" rx="2"/>
 <text x="128" y="161" font-size="11.5" fill="#5c6673" font-weight="400" text-anchor="start">wrong: fits the examples, fails hidden cases</text>
-<text x="46" y="440" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="start">The last two use accounting v8+graph0 (a concept graph built uncharged); the first three v7 or v8.</text>
+<text x="46" y="440" font-size="10.5" fill="#8a939e" font-weight="400" text-anchor="start">The last bar adds a textbook of ready-made functions. Accounting: v8+graph0 in the last three.</text>
 <rect x="566" y="96" width="290" height="360" rx="10" fill="#ffffff" stroke="#cdd3da" stroke-width="1.5"/>
 <text x="582" y="122" font-size="15" fill="#1c2430" font-weight="700" text-anchor="start">Learning that compounds</text>
 <text x="582" y="140" font-size="12" fill="#5c6673" font-weight="400" text-anchor="start">sealed families, harder tasks (of 160),</text>
