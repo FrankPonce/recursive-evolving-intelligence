@@ -1,0 +1,68 @@
+
+=== 2026-12-21T08:41:55Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T08:41:55Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T08:43:40Z [1 min] 2 single shot, work 10 s: B vs W on dev592, dev83, SM55; W replicate on dev83
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+MH2W": {"tasks": 592, "visible_fit": 78, "hidden_valid": 76, "wrong_fit": 2, "compiled_disagree": 0, "errors": 99}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+MH2W": {"tasks": 77, "visible_fit": 25, "hidden_valid": 15, "wrong_fit": 6, "compiled_disagree": 0, "errors": 10}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+MH2W": {"tasks": 55, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 31}}
+{"NEW+ALL+M2r+W2+MH2W": {"tasks": 77, "visible_fit": 25, "hidden_valid": 15, "wrong_fit": 6, "compiled_disagree": 0, "errors": 10}}
+
+=== 2026-12-21T08:46:56Z [5 min] 3 wall 10 s on dev83
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+MH2W": {"tasks": 77, "visible_fit": 47, "hidden_valid": 32, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T08:49:15Z [7 min] 4 summary (frozen rule)
+   "oracle_any": 33,
+   "oracle_tasks": 42
+  },
+  "W": {
+   "tasks": 77,
+   "hidden_valid": 32,
+   "wrong_fit": 10,
+   "errors": 0,
+   "mh_tasks": 47,
+   "multi_behaviour_tasks": 28,
+   "behaviours": 195,
+   "candidates": 473,
+   "widen_tasks": 47,
+   "widen_rounds": 235,
+   "widen_generated": 2221009,
+   "widen_harvested": 247,
+   "oracle_any": 35,
+   "oracle_tasks": 42
+  }
+ },
+ "totals": {
+  "B": {
+   "hidden_valid": 235,
+   "wrong_fit": 9
+  },
+  "W": {
+   "hidden_valid": 97,
+   "wrong_fit": 8
+  }
+ },
+ "rule1_each_set": false,
+ "rule2_more_solves": false,
+ "rule3_wrong_not_more": true,
+ "rule4_wall_dev83": true,
+ "rule5_unit_gate": true,
+ "rule6_determinism": true,
+ "errors": 140,
+ "verdict": "KEEP OFF"
+}
+MULTIHYP-2 VERDICT: KEEP OFF
+MULTIHYP-2 SCREEN DONE in 7 min

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "REI (Recursive Evolving Intelligence): a persistent program-synthesis system that learns across sessions"
+type: software
+authors:
+  - family-names: Ponce
+    given-names: Frank
+    affiliation: "Åbo Akademi University"
+abstract: >-
+  Research code, pre-registered experiments and negative results for REI, a program-synthesis system that writes
+  programs from input-output examples and keeps named abstractions and procedural memories across sessions.
+  Recursive self-improvement is a research objective, not a demonstrated capability. Implementation and experiments
+  were AI-assisted (Claude, Anthropic).
+license: Apache-2.0

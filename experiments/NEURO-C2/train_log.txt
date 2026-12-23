@@ -1,0 +1,5 @@
+untrained {'tasks': 60, 'solved': 6}
+{'iter': 1, 'collect': {'tasks': 150, 'decisions': 456, 'missed_actions': 432}, 'samples': 456, 'eval': {'tasks': 60, 'solved': 12}, 'seconds': 76.0}
+{'iter': 2, 'collect': {'tasks': 150, 'decisions': 427, 'missed_actions': 383}, 'samples': 883, 'eval': {'tasks': 60, 'solved': 12}, 'seconds': 75.0}
+{'iter': 3, 'collect': {'tasks': 150, 'decisions': 464, 'missed_actions': 392}, 'samples': 1347, 'eval': {'tasks': 60, 'solved': 15}, 'seconds': 78.6}
+wrote rei/neuro_c2_model.json

@@ -1,0 +1,7 @@
+operators through Python: ['lines', 'lower', 'words']
+corpus, native operators: 507536 evaluations, 0 mismatches
+corpus, evaluator only: 507536 evaluations, 0 mismatches
+fuzz (random and corpus programs, adversarial inputs): 1000000 evaluations, 0 mismatches
+serialization fuzz: 20000 values, 0 mismatches
+speed on 200000 corpus evaluations: python 8.03 s, native 0.58 s (x13.9), evaluator-only 1.69 s (x4.8)
+TOTAL MISMATCHES 0

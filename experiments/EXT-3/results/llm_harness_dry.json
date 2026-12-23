@@ -1,0 +1,184 @@
+{
+ "config": {
+  "backend": "dry",
+  "model": null,
+  "think": "off",
+  "mode": "program",
+  "track": "examples",
+  "policy": "visible-2",
+  "max_tokens": 4096,
+  "ctx": 16384,
+  "seed": 20261220,
+  "workers": 1,
+  "history": "bounded",
+  "harness_sha256": "8c682d5606e16c902b72a5dd29deab3e300f5396a87be32bbced2f65410b797a",
+  "sandbox_sha256": "f947c034790ee89c51cf0aa7f7838eaa140d69d2dfdc5dfe562a2851e0f2bc20",
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 2.0
+  }
+ },
+ "summary": {
+  "tasks": 3,
+  "hidden_scored": 3,
+  "hidden_pass": 2,
+  "visible_pass": 2,
+  "errors": 0,
+  "calls": 5,
+  "completion_tokens": 0,
+  "prompt_tokens": 0,
+  "truncated_calls": 0,
+  "no_answer_calls": 0,
+  "latency_s_sum": 0,
+  "wall_s": 0.5,
+  "workers": 1,
+  "gpu": null,
+  "outcomes": {
+   "truncated": 0,
+   "repetitive": 0,
+   "no_answer": 0,
+   "no_code": 0,
+   "invalid_syntax": 1,
+   "load_error": 0,
+   "runtime_error": 0,
+   "visible_fail": 0,
+   "visible_pass": 0,
+   "hidden_fail": 0,
+   "pass": 2
+  },
+  "call_outcomes": {
+   "truncated": 0,
+   "repetitive": 0,
+   "no_answer": 0,
+   "no_code": 0,
+   "invalid_syntax": 2,
+   "load_error": 0,
+   "runtime_error": 0,
+   "visible_fail": 1,
+   "visible_pass": 2,
+   "hidden_fail": 0,
+   "pass": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "smoke/double",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 8,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": null,
+     "completion_tokens": null,
+     "reasoning_tokens": null,
+     "latency_s": 0.0,
+     "finish_reason": null,
+     "response_sha256": "97caa71fd989faaf",
+     "answer": true,
+     "chars_total": 73,
+     "chars_answer": 54,
+     "repetitive": false,
+     "outcome": "visible_pass"
+    }
+   ],
+   "outcome": "pass",
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ]
+  },
+  {
+   "id": "smoke/sort-desc",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 8,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": null,
+     "completion_tokens": null,
+     "reasoning_tokens": null,
+     "latency_s": 0.0,
+     "finish_reason": null,
+     "response_sha256": "5961b737d6835fe6",
+     "answer": true,
+     "chars_total": 46,
+     "chars_answer": 46,
+     "repetitive": false,
+     "outcome": "visible_fail"
+    },
+    {
+     "prompt_tokens": null,
+     "completion_tokens": null,
+     "reasoning_tokens": null,
+     "latency_s": 0.0,
+     "finish_reason": null,
+     "response_sha256": "3f540661620639e5",
+     "answer": true,
+     "chars_total": 60,
+     "chars_answer": 60,
+     "repetitive": false,
+     "outcome": "visible_pass"
+    }
+   ],
+   "outcome": "pass",
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ]
+  },
+  {
+   "id": "smoke/sum",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": null,
+     "completion_tokens": null,
+     "reasoning_tokens": null,
+     "latency_s": 0.0,
+     "finish_reason": null,
+     "response_sha256": "3a0c990c87a16cde",
+     "answer": true,
+     "chars_total": 38,
+     "chars_answer": 38,
+     "repetitive": false,
+     "outcome": "invalid_syntax"
+    },
+    {
+     "prompt_tokens": null,
+     "completion_tokens": null,
+     "reasoning_tokens": null,
+     "latency_s": 0.0,
+     "finish_reason": null,
+     "response_sha256": "3a0c990c87a16cde",
+     "answer": true,
+     "chars_total": 38,
+     "chars_answer": 38,
+     "repetitive": false,
+     "outcome": "invalid_syntax"
+    }
+   ],
+   "outcome": "invalid_syntax",
+   "load_error": "SyntaxError: expected ':' (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ]
+  }
+ ]
+}

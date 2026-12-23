@@ -1,0 +1,31 @@
+{
+ "smoke": true,
+ "secs": 0.3,
+ "sessions": 3,
+ "arms": [
+  "LOCAL+MEM",
+  "LOCAL+MEM+ACT"
+ ],
+ "specs": 10,
+ "spec errors": 0,
+ "session errors": 0,
+ "compared groups": 6,
+ "differing groups": 0,
+ "differing (first 10)": [],
+ "over-allowance accepted solves": 0,
+ "learn-phase state changes by outcome (SEQ)": {
+  "solved": {
+   "solves": 14,
+   "changed any": 0,
+   "by component": {}
+  },
+  "exhausted": {
+   "solves": 22,
+   "changed any": 22,
+   "by component": {
+    "witness statistics": 22
+   }
+  }
+ },
+ "wall s": 52
+}

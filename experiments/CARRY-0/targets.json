@@ -1,0 +1,2929 @@
+{
+"source": "TEXTBOOK-3 job tb3 (frozen c4f5f29), results/textbook3/dev/*.jsonl, ids and flags only",
+"sha256": {
+"BASE": "db1bdc1bf339ca2e9bc5ae2e0b9134aa05020541b792b044e0726928fa7457ee",
+"PICK6": "0f314e4ceb4eb6bdab02a52b828482779fbb335fb3bcb3bc4afea353155c6d53",
+"LAST": "e4b5abfec58c0ea9c630ee8f306215ec9c3ccea88979a0a876f199a3381be104"
+},
+"tasks": [
+{
+"id": "S0A:S0-A-C-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-C-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L1-01",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "S0A:S0-A-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L1-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S0A:S0-A-L1-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L1-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L1-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S0A:S0-A-L2-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S0A:S0-A-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0A:S0-A-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-C-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-C-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S0B:S0-B-C-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-C-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L1-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-04",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "S0B:S0-B-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S0B:S0-B-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-C-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-C-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-C-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-C-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L1-06",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S1A:S1-A-L1-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1A:S1-A-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-C-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-C-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-C-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L1-11",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "S1B:S1-B-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S1B:S1-B-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-C-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L1-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L1-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2A:S2-A-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-C-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L1-12",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "S2B:S2-B-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S2B:S2-B-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-C-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L1-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L1-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L1-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L1-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3A:S3-A-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-C-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-C-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L1-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L2-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-01",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-02",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-03",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-04",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-05",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-06",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-07",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-08",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-09",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-10",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-11",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-12",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-13",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-14",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-15",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-16",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-17",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-18",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-19",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "S3B:S3-B-L3-20",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D1:SM0-D1-symparity2-P",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D1:SM0-D1-symparity2-T",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D2:SM0-D2-modk53-C1",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D2:SM0-D2-modk53-C2",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D2:SM0-D2-modk53-O",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "SM0-D3:SM0-D3-reset5-C2",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D3:SM0-D3-reset5-O",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D3:SM0-D3-reset5-P",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D3:SM0-D3-satreset4-C2",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D3:SM0-D3-satreset4-P",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D4:SM0-D4-track6-C2",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D4:SM0-D4-track6-O",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D4:SM0-D4-track6-P",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D4:SM0-D4-track6-T",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "SM0-D5:SM0-D5-lock3a3-O",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D5:SM0-D5-lock3a3-P",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D5:SM0-D5-lock3a3-T",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D6:SM0-D6-random3x3s12-O",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "SM0-D6:SM0-D6-random4x2s13-C2",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "humanevalplus/HumanEval/69",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c002",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "list_functions/c017",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c019",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c024",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c033",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c040",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c044",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c047",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c055",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c063",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "list_functions/c069",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c094",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c096",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c101",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c111",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c123",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c125",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c130",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c135",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c141",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c148",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c149",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c159",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c168",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c174",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "right",
+"BASE": "right"
+},
+{
+"id": "list_functions/c195",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c201",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c204",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c205",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c209",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c210",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c215",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c229",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c232",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c243",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "list_functions/c250",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "mbppplus/463",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "mbppplus/476",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "mbppplus/57",
+"line": "no_answer",
+"PICK6": "none",
+"LAST": "none",
+"BASE": "none"
+},
+{
+"id": "mbppplus/620",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "mbppplus/734",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "mbppplus/751",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+},
+{
+"id": "mbppplus/784",
+"line": "wrong",
+"PICK6": "wrong",
+"LAST": "wrong",
+"BASE": "wrong"
+}
+]
+}

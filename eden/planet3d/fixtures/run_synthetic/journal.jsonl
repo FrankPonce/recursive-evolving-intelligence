@@ -1,0 +1,12 @@
+{"i": 0, "step": 2, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "p2", "synthetic": true}
+{"i": 1, "step": 5, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "m2", "synthetic": true}
+{"i": 2, "step": 9, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "p5", "synthetic": true}
+{"i": 3, "step": 12, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "home", "synthetic": true}
+{"i": 4, "step": 13, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "m0", "synthetic": true}
+{"i": 5, "step": 18, "period": 0, "event": "moved", "provenance": "taught", "ref": null, "to": "p3", "synthetic": true}
+{"i": 6, "step": 21, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "m3", "synthetic": true}
+{"i": 7, "step": 26, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "home", "synthetic": true}
+{"i": 8, "step": 27, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "p1", "synthetic": true}
+{"i": 9, "step": 30, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "p0", "synthetic": true}
+{"i": 10, "step": 33, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "p2", "synthetic": true}
+{"i": 11, "step": 36, "period": 1, "event": "moved", "provenance": "taught", "ref": null, "to": "home", "synthetic": true}

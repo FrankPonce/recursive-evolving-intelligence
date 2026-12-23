@@ -1,0 +1,22 @@
+{
+ "dev_visible_tasks": 724,
+ "teach": {
+  "generated": 55,
+  "kept": 38,
+  "excluded_dev_match": 17
+ },
+ "nc2gen": {
+  "generated": 18,
+  "kept": 12,
+  "excluded_dev_match": 5,
+  "degenerate": 1
+ },
+ "sm": {
+  "machines": 2,
+  "skipped_dev_machine": 0
+ },
+ "rows": 58,
+ "train": 38,
+ "heldout": 20,
+ "sha256": "32653195b073b4fd9cb946a5e2dd835b845b5941b42d2606b7edd7a274c1f86d"
+}

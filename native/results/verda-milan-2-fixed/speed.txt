@@ -1,0 +1,20 @@
+5000 0 python 0.191s native 0.011s x17.4 identical True
+5000 1 python 0.187s native 0.010s x18.3 identical True
+5000 2 python 0.187s native 0.010s x18.1 identical True
+20000 0 python 1.192s native 0.068s x17.4 identical True
+20000 1 python 1.223s native 0.059s x20.9 identical True
+20000 2 python 1.228s native 0.058s x21.1 identical True
+60000 0 python 2.904s native 0.138s x21.0 identical True
+60000 1 python 2.976s native 0.138s x21.6 identical True
+60000 2 python 2.950s native 0.136s x21.6 identical True
+120000 0 python 6.772s native 0.337s x20.1 identical True
+120000 1 python 6.835s native 0.323s x21.2 identical True
+120000 2 python 6.863s native 0.318s x21.6 identical True
+200000 0 python 13.867s native 0.718s x19.3 identical True
+200000 1 python 14.019s native 0.694s x20.2 identical True
+200000 2 python 14.052s native 0.675s x20.8 identical True
+5000: python 26685/s, native 481838/s, ratio x18.1, all identical True
+20000: python 16352/s, native 341461/s, ratio x20.9, all identical True
+60000: python 20337/s, native 436275/s, ratio x21.6, all identical True
+120000: python 17556/s, native 372014/s, ratio x21.2, all identical True
+200000: python 14267/s, native 288256/s, ratio x20.2, all identical True

@@ -1,0 +1,83 @@
+{"family": 11, "mode": "active", "error": null, "wall_s": 3.9, "explore_steps": 25, "identified_at_step": 22, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 7, "work_units": 5330292192784}
+{"family": 11, "mode": "random", "error": null, "wall_s": 13.7, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.9212962962962963, "goal_A": false, "transfer_identification_B": 0.9409090909090909, "transfer_goal_B": false, "prediction_errors": 7, "work_units": 3629854040812}
+{"family": 12, "mode": "active", "error": null, "wall_s": 0.6, "explore_steps": 8, "identified_at_step": null, "identification_after_explore": 0.0, "goal_A": false, "transfer_identification_B": 0.0, "transfer_goal_B": false, "prediction_errors": 3, "work_units": 128253018810}
+{"family": 12, "mode": "random", "error": null, "wall_s": 13.3, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.47368421052631576, "goal_A": true, "transfer_identification_B": 0.42105263157894735, "transfer_goal_B": false, "prediction_errors": 8, "work_units": 3072539740624}
+{"family": 13, "mode": "active", "error": null, "wall_s": 26.5, "explore_steps": 49, "identified_at_step": 49, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 10, "work_units": 9263492563274}
+{"family": 13, "mode": "random", "error": null, "wall_s": 9.5, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.8942307692307693, "goal_A": false, "transfer_identification_B": 0.8796296296296297, "transfer_goal_B": false, "prediction_errors": 3, "work_units": 1902344051174}
+{"family": 14, "mode": "active", "error": null, "wall_s": 0.9, "explore_steps": 7, "identified_at_step": null, "identification_after_explore": 0.0, "goal_A": false, "transfer_identification_B": 0.0, "transfer_goal_B": false, "prediction_errors": 1, "work_units": 515265408842}
+{"family": 14, "mode": "random", "error": null, "wall_s": 9.4, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.4583333333333333, "goal_A": false, "transfer_identification_B": 0.4270833333333333, "transfer_goal_B": false, "prediction_errors": 4, "work_units": 1076745277984}
+{"family": 15, "mode": "active", "error": null, "wall_s": 12.4, "explore_steps": 32, "identified_at_step": 29, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 11, "work_units": 7147087721200}
+{"family": 15, "mode": "random", "error": null, "wall_s": 13.4, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.4537037037037037, "goal_A": false, "transfer_identification_B": 0.45689655172413796, "transfer_goal_B": false, "prediction_errors": 5, "work_units": 2116867479114}
+{"family": 16, "mode": "active", "error": null, "wall_s": 20.3, "explore_steps": 41, "identified_at_step": 41, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 11, "work_units": 7630948718204}
+{"family": 16, "mode": "random", "error": null, "wall_s": 30.5, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.36792452830188677, "goal_A": false, "transfer_identification_B": 0.3333333333333333, "transfer_goal_B": false, "prediction_errors": 4, "work_units": 2372682449042}
+{"family": 17, "mode": "active", "error": null, "wall_s": 13.1, "explore_steps": 35, "identified_at_step": 32, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 10, "work_units": 6478922693100}
+{"family": 17, "mode": "random", "error": null, "wall_s": 12.1, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.0, "goal_A": false, "transfer_identification_B": 0.0, "transfer_goal_B": false, "prediction_errors": 3, "work_units": 5681104211414}
+{"family": 18, "mode": "active", "error": null, "wall_s": 19.5, "explore_steps": 34, "identified_at_step": 34, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 9, "work_units": 6644603281844}
+{"family": 18, "mode": "random", "error": null, "wall_s": 9.5, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.3915094339622642, "goal_A": false, "transfer_identification_B": 0.4330357142857143, "transfer_goal_B": false, "prediction_errors": 4, "work_units": 2147033149798}
+{"family": 19, "mode": "active", "error": null, "wall_s": 6.6, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.0, "goal_A": false, "transfer_identification_B": 0.0, "transfer_goal_B": false, "prediction_errors": 1, "work_units": 18493434786084}
+{"family": 19, "mode": "random", "error": null, "wall_s": 12.5, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.9525862068965517, "goal_A": false, "transfer_identification_B": 0.9259259259259259, "transfer_goal_B": false, "prediction_errors": 7, "work_units": 4689426739396}
+{"family": 20, "mode": "active", "error": null, "wall_s": 5.9, "explore_steps": 21, "identified_at_step": 14, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 0.9821428571428571, "transfer_goal_B": true, "prediction_errors": 12, "work_units": 5263085166972}
+{"family": 20, "mode": "random", "error": null, "wall_s": 18.3, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.965, "goal_A": true, "transfer_identification_B": 0.9821428571428571, "transfer_goal_B": true, "prediction_errors": 11, "work_units": 5370864452198}
+{"family": 21, "mode": "active", "error": null, "wall_s": 11.0, "explore_steps": 26, "identified_at_step": 18, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 10, "work_units": 8375618244020}
+{"family": 21, "mode": "random", "error": null, "wall_s": 15.2, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.6744186046511628, "goal_A": true, "transfer_identification_B": 0.5263157894736842, "transfer_goal_B": true, "prediction_errors": 6, "work_units": 4320584604802}
+{"family": 22, "mode": "active", "error": null, "wall_s": 11.9, "explore_steps": 27, "identified_at_step": 27, "identification_after_explore": 1.0, "goal_A": true, "transfer_identification_B": 1.0, "transfer_goal_B": true, "prediction_errors": 11, "work_units": 8343094945194}
+{"family": 22, "mode": "random", "error": null, "wall_s": 14.0, "explore_steps": 60, "identified_at_step": null, "identification_after_explore": 0.4537037037037037, "goal_A": false, "transfer_identification_B": 0.44339622641509435, "transfer_goal_B": false, "prediction_errors": 5, "work_units": 2152635274798}
+{
+ "median_I": {
+  "active": 33.0,
+  "random": 61.0
+ },
+ "I": {
+  "active": [
+   22,
+   61,
+   49,
+   61,
+   29,
+   41,
+   32,
+   34,
+   61,
+   14,
+   18,
+   27
+  ],
+  "random": [
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61
+  ]
+ },
+ "F_mean": {
+  "active": 0.75,
+  "random": 0.584
+ },
+ "goal_A": {
+  "active": 9,
+  "random": 3
+ },
+ "transfer_goal_B": {
+  "active": 9,
+  "random": 2
+ },
+ "determinism": [
+  true,
+  true
+ ],
+ "rule": {
+  "1_median_I_lower": true,
+  "2_F_not_lower_in_8_of_12": true,
+  "3_transfer": true,
+  "4_integrity": true,
+  "active_better": true
+ }
+}

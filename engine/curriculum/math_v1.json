@@ -1,0 +1,1870 @@
+{
+ "version": "math_v1",
+ "note": "docs/INVENTION_ENGINE.md section 63; examples from independent Python references",
+ "lessons": [
+  {
+   "id": "arith.mean",
+   "level": 0,
+   "concept": "arithmetic mean",
+   "prerequisites": [
+    "reduce.sum",
+    "reduce.count",
+    "arith.division"
+   ],
+   "program": [
+    "d_div",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 2.8
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 4.666666666667
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 1
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": 5.5
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 3.5
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 5.333333333333
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "arith.half_total",
+   "level": 0,
+   "concept": "half of the total",
+   "prerequisites": [
+    "reduce.sum",
+    "arith.division"
+   ],
+   "program": [
+    "d_div",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k2",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 7
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 14
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 1.5
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": 11
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 7.5
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 10.5
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 8
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "arith.floor_mean",
+   "level": 0,
+   "concept": "mean rounded down",
+   "prerequisites": [
+    "arith.mean",
+    "arith.floor"
+   ],
+   "program": [
+    "d_floor",
+    [
+     "d_div",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "length",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 2
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 1
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 5
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dcalc.difference",
+   "level": 2,
+   "concept": "discrete derivative: consecutive differences",
+   "prerequisites": [
+    "window.differences"
+   ],
+   "program": [
+    "delta",
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      -2,
+      3,
+      -3,
+      4
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      5,
+      -6,
+      7,
+      -6,
+      6
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      -4
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      -5,
+      3,
+      -5
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      0,
+      0
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      -5,
+      2
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dcalc.second_difference",
+   "level": 2,
+   "concept": "second discrete derivative",
+   "prerequisites": [
+    "dcalc.difference"
+   ],
+   "program": [
+    "delta",
+    [
+     "delta",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      5,
+      -6,
+      7
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      -11,
+      13,
+      -13,
+      12
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      8,
+      -8
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      0
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      7
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dcalc.telescoping",
+   "level": 2,
+   "concept": "the sum of the differences equals last minus first",
+   "prerequisites": [
+    "dcalc.difference",
+    "reduce.sum"
+   ],
+   "program": [
+    "sum",
+    [
+     "delta",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 2
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 6
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": -4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": -7
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": -3
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dcalc.integral_of_derivative",
+   "level": 2,
+   "concept": "running sum of differences: each value minus the first",
+   "prerequisites": [
+    "dcalc.difference",
+    "scan.prefix_sum"
+   ],
+   "program": [
+    "e_scan0",
+    [
+     "add",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "delta",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      -2,
+      1,
+      -2,
+      2
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      5,
+      -1,
+      6,
+      0,
+      6
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      -4
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      -5,
+      -2,
+      -7
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      0,
+      0
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      -5,
+      -3
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "stat.median_odd",
+   "level": 4,
+   "concept": "median of an odd-length list",
+   "prerequisites": [
+    "seq.sort",
+    "arith.division",
+    "arith.floor"
+   ],
+   "program": [
+    "d_nth",
+    [
+     "sort",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_floor",
+     [
+      "d_div",
+      [
+       "length",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 5
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "stat.mean_of_squares",
+   "level": 4,
+   "concept": "second moment: mean of squares",
+   "prerequisites": [
+    "map.square",
+    "arith.mean"
+   ],
+   "program": [
+    "d_div",
+    [
+     "sum",
+     [
+      "h_map",
+      [
+       "d_mul",
+       [
+        "input"
+       ],
+       [
+        "input"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 10.4
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 31
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": 20
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": 37.5
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 25
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 15.166666666667
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 32.666666666667
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "stat.range",
+   "level": 4,
+   "concept": "spread: maximum minus minimum",
+   "prerequisites": [
+    "reduce.max",
+    "reduce.min"
+   ],
+   "program": [
+    "subtract",
+    [
+     "d_max",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_min",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 7
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": 7
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": 5
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "stat.total_deviation_from_first",
+   "level": 4,
+   "concept": "sum of deviations from the first value",
+   "prerequisites": [
+    "dcalc.integral_of_derivative",
+    "reduce.sum"
+   ],
+   "program": [
+    "sum",
+    [
+     "e_scan0",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "delta",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": -1
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": 16
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": -4
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": 3
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": -14
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": 15
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": -8
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "la.dot",
+   "level": 3,
+   "concept": "dot product of two vectors given as a list of pairs",
+   "prerequisites": [
+    "reduce.sum",
+    "pairs"
+   ],
+   "program": [
+    "sum",
+    [
+     "e_mapn",
+     [
+      "d_mul",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "output": 14
+    },
+    {
+     "input": [
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "output": 11
+    },
+    {
+     "input": [
+      [
+       3,
+       3
+      ]
+     ],
+     "output": 9
+    },
+    {
+     "input": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "output": 15
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "la.vector_sum",
+   "level": 3,
+   "concept": "elementwise sum of two vectors given as pairs",
+   "prerequisites": [
+    "pairs"
+   ],
+   "program": [
+    "e_mapn",
+    [
+     "add",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "output": [
+      3,
+      7
+     ]
+    },
+    {
+     "input": [
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "output": [
+      7,
+      2,
+      7
+     ]
+    },
+    {
+     "input": [
+      [
+       3,
+       3
+      ]
+     ],
+     "output": [
+      6
+     ]
+    },
+    {
+     "input": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "output": [
+      1,
+      1,
+      4
+     ]
+    },
+    {
+     "input": [
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "output": [
+      5,
+      5,
+      6,
+      2
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "la.l1_distance",
+   "level": 3,
+   "concept": "Manhattan distance between two vectors given as pairs",
+   "prerequisites": [
+    "pairs",
+    "reduce.sum"
+   ],
+   "program": [
+    "sum",
+    [
+     "e_mapn",
+     [
+      "abs",
+      [
+       "subtract",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "output": 2
+    },
+    {
+     "input": [
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "output": 10
+    },
+    {
+     "input": [
+      [
+       3,
+       3
+      ]
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "output": 2
+    },
+    {
+     "input": [
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "output": 10
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dp.max_subarray",
+   "level": 5,
+   "concept": "maximum subarray sum (Kadane), empty subarray allowed",
+   "prerequisites": [
+    "fold2",
+    "reduce.max"
+   ],
+   "program": [
+    "d_max",
+    [
+     "e_fold2",
+     [
+      "pair",
+      [
+       "d_max",
+       [
+        "pair",
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_max",
+       [
+        "d_init",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      1,
+      -3,
+      4,
+      -1,
+      2,
+      1,
+      -5,
+      4
+     ],
+     "output": 6
+    },
+    {
+     "input": [
+      -2,
+      -1,
+      -3
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      2,
+      -1,
+      2,
+      -1,
+      2
+     ],
+     "output": 4
+    },
+    {
+     "input": [
+      3,
+      -4,
+      5,
+      -2,
+      1
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      -1,
+      6,
+      -2,
+      3
+     ],
+     "output": 7
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "dp.min_via_state",
+   "level": 5,
+   "concept": "minimum tracked through a fold state",
+   "prerequisites": [
+    "fold2"
+   ],
+   "program": [
+    "d_head",
+    [
+     "e_fold2h",
+     [
+      "pair",
+      [
+       "d_min",
+       [
+        "pair",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      1,
+      -3,
+      4,
+      -1,
+      2,
+      1,
+      -5,
+      4
+     ],
+     "output": -5
+    },
+    {
+     "input": [
+      -2,
+      -1,
+      -3
+     ],
+     "output": -3
+    },
+    {
+     "input": [
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      2,
+      -1,
+      2,
+      -1,
+      2
+     ],
+     "output": -1
+    },
+    {
+     "input": [
+      3,
+      -4,
+      5,
+      -2,
+      1
+     ],
+     "output": -4
+    },
+    {
+     "input": [
+      -1,
+      6,
+      -2,
+      3
+     ],
+     "output": -2
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  }
+ ],
+ "rejected": [],
+ "blocked": [
+  {
+   "id": "stat.variance",
+   "concept": "population variance",
+   "blocked_by": "needs mean of squares minus squared mean: depth fits, but float rounding differs from the reference; exact rationals needed"
+  },
+  {
+   "id": "stat.mode",
+   "concept": "most frequent value",
+   "blocked_by": "needs counting into a table (histogram records are not numeric)"
+  },
+  {
+   "id": "alg.poly_eval",
+   "concept": "evaluate a polynomial at x",
+   "blocked_by": "needs a closure over x inside the fold step"
+  },
+  {
+   "id": "calc.symbolic_derivative",
+   "concept": "differentiate an expression",
+   "blocked_by": "planned as program-transformation lessons (level 5)"
+  },
+  {
+   "id": "cs.graph_bfs",
+   "concept": "breadth-first search",
+   "blocked_by": "no graph values, no general recursion"
+  }
+ ]
+}

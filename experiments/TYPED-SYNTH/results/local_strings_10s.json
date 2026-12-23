@@ -1,0 +1,556 @@
+{
+ "summary": {
+  "A": {
+   "hidden": 24,
+   "wrong_fit": 5,
+   "via_poly": 0
+  },
+  "POLY": {
+   "hidden": 24,
+   "wrong_fit": 5,
+   "via_poly": 6
+  }
+ },
+ "rows": [
+  {
+   "arm": "A",
+   "id": "str-reverse",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"reverse\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-upper",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_cup\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-swapcase",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_cswap\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-length",
+   "via": "const1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"add\", [\"length\", [\"d_tail\", [\"input\"]]], [\"c_1\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-first_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_head\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-last_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_last\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-drop_first",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_tail\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-drop_last",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_init\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-every_other",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_every2\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-sort_chars",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_nsort\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-dedup_consecutive",
+   "via": "compose1",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"concat\", [\"d_snoc\", [\"d_init\", [\"unique\", [\"input\"]]], [\"d_nth\", [\"input\"], [\"d_k7\", [\"input\"]]]], [\"d_drop\", [\"input\"], [\"d_k8\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-run_groups",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_runs\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-run_lengths",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"e_mapn\", [\"length\", [\"input\"]], [\"d_runs\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-digits_only",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_filter\", [\"d_cdigit\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-letters_only",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_filter\", [\"d_calpha\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-count_upper",
+   "via": "const1",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_mod\", [\"sum\", [\"input\"]], [\"c_1\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-is_palindrome",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"equal\", [\"input\"], [\"reverse\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-halves_equal",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_clower\", [\"sum\", [\"d_every2\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-rotate_left",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"concat\", [\"d_tail\", [\"input\"]], [\"d_single\", [\"d_head\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-mirror",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"concat\", [\"input\"], [\"reverse\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-words",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_words\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-reverse_words",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_join\", [\"reverse\", [\"d_words\", [\"input\"]]], [\"d_ksp\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-word_count",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"length\", [\"d_words\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-spaces_to_underscores",
+   "via": "const1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_ifn\", [\"d_gt\", [\"c_95\"], [\"input\"]], [\"c_95\"], [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-remove_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_remove\", [\"flatten\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-count_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"length\", [\"intersect\", [\"input\"], [\"d_a0l\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-has_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_calpha\", [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-take_k",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_take\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-char_at_k",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_nth\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "A",
+   "id": "str-upper_reversed_dedup",
+   "via": null,
+   "fit": false,
+   "hidden": false,
+   "program": null,
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-reverse",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"reverse\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-upper",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_cup\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-swapcase",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_cswap\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-length",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"length\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-first_char",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_head\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-last_char",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_last\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-drop_first",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_tail\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-drop_last",
+   "via": "poly",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_init\", [\"input\"]]",
+   "poly_how": "exact"
+  },
+  {
+   "arm": "POLY",
+   "id": "str-every_other",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_every2\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-sort_chars",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_nsort\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-dedup_consecutive",
+   "via": "compose1",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"concat\", [\"d_snoc\", [\"d_init\", [\"unique\", [\"input\"]]], [\"d_nth\", [\"input\"], [\"d_k7\", [\"input\"]]]], [\"d_drop\", [\"input\"], [\"d_k8\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-run_groups",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_runs\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-run_lengths",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"e_mapn\", [\"length\", [\"input\"]], [\"d_runs\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-digits_only",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_filter\", [\"d_cdigit\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-letters_only",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_filter\", [\"d_calpha\", [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-count_upper",
+   "via": "const1",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_mod\", [\"sum\", [\"input\"]], [\"c_1\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-is_palindrome",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"equal\", [\"input\"], [\"reverse\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-halves_equal",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_clower\", [\"sum\", [\"d_every2\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-rotate_left",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"concat\", [\"d_tail\", [\"input\"]], [\"d_single\", [\"d_head\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-mirror",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"concat\", [\"input\"], [\"reverse\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-words",
+   "via": "compose1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_words\", [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-reverse_words",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_join\", [\"reverse\", [\"d_words\", [\"input\"]]], [\"d_ksp\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-word_count",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"length\", [\"d_words\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-spaces_to_underscores",
+   "via": "const1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"h_map\", [\"d_ifn\", [\"d_gt\", [\"c_95\"], [\"input\"]], [\"c_95\"], [\"input\"]], [\"input\"]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-remove_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_remove\", [\"flatten\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-count_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"length\", [\"intersect\", [\"input\"], [\"d_a0l\", [\"input\"]]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-has_char",
+   "via": "bidir",
+   "fit": true,
+   "hidden": false,
+   "program": "[\"d_calpha\", [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-take_k",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_take\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-char_at_k",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden": true,
+   "program": "[\"d_nth\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "poly_how": null
+  },
+  {
+   "arm": "POLY",
+   "id": "str-upper_reversed_dedup",
+   "via": null,
+   "fit": false,
+   "hidden": false,
+   "program": null,
+   "poly_how": null
+  }
+ ]
+}

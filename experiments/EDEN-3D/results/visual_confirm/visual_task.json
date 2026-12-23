@@ -1,0 +1,6750 @@
+{
+ "test": [
+  12,
+  24
+ ],
+ "covered": [
+  14,
+  24
+ ],
+ "teach": [
+  59,
+  72
+ ],
+ "errors": [],
+ "persisted": true,
+ "seeds": [
+  {
+   "seed": 1,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      182,
+      382,
+      -3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         139.1,
+         126.7,
+         155.0,
+         158.5
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.747,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.153
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         80.6,
+         126.7,
+         97.5,
+         160.4
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.741,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.159
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -139,
+      -280,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21276,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         105.3,
+         127.2,
+         118.8,
+         154.1
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.196,
+        "value": 0.894,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.078,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         153.8,
+         127.2,
+         168.0,
+         155.5
+        ],
+        "p_sound": 0.984,
+        "novelty": 0.5,
+        "value": 1.001,
+        "terms": {
+         "expected_sound": 0.984,
+         "visual_novelty": 0.2,
+         "walking_cost": -0.183
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      379,
+      60,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o911077d98a",
+        "box": [
+         145.5,
+         126.9,
+         160.8,
+         157.4
+        ],
+        "p_sound": 0.114,
+        "novelty": 0.347,
+        "value": 0.089,
+        "terms": {
+         "expected_sound": 0.114,
+         "visual_novelty": 0.139,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         93.8,
+         127.0,
+         108.3,
+         156.0
+        ],
+        "p_sound": 0.695,
+        "novelty": 0.243,
+        "value": 0.618,
+        "terms": {
+         "expected_sound": 0.695,
+         "visual_novelty": 0.097,
+         "walking_cost": -0.174
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      267,
+      -12,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21620,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         139.7,
+         127.0,
+         154.3,
+         156.1
+        ],
+        "p_sound": 0.263,
+        "novelty": 0.31,
+        "value": 0.219,
+        "terms": {
+         "expected_sound": 0.263,
+         "visual_novelty": 0.124,
+         "walking_cost": -0.168
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         87.8,
+         127.0,
+         102.6,
+         156.6
+        ],
+        "p_sound": 0.937,
+        "novelty": 0.113,
+        "value": 0.807,
+        "terms": {
+         "expected_sound": 0.937,
+         "visual_novelty": 0.045,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -304,
+      99,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21792,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         91.3,
+         126.9,
+         106.9,
+         158.0
+        ],
+        "p_sound": 0.979,
+        "novelty": 0.055,
+        "value": 0.838,
+        "terms": {
+         "expected_sound": 0.979,
+         "visual_novelty": 0.022,
+         "walking_cost": -0.163
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         144.7,
+         127.0,
+         159.2,
+         156.1
+        ],
+        "p_sound": 0.204,
+        "novelty": 0.393,
+        "value": 0.19,
+        "terms": {
+         "expected_sound": 0.204,
+         "visual_novelty": 0.157,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -1,
+      43,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21956,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         85.6,
+         126.9,
+         101.1,
+         157.9
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.035,
+        "value": 0.832,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.014,
+         "walking_cost": -0.169
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         139.0,
+         127.0,
+         153.5,
+         155.8
+        ],
+        "p_sound": 0.639,
+        "novelty": 0.421,
+        "value": 0.638,
+        "terms": {
+         "expected_sound": 0.639,
+         "visual_novelty": 0.168,
+         "walking_cost": -0.169
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      312,
+      56,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22124,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         141.0,
+         126.9,
+         155.9,
+         156.8
+        ],
+        "p_sound": 0.85,
+        "novelty": 0.344,
+        "value": 0.824,
+        "terms": {
+         "expected_sound": 0.85,
+         "visual_novelty": 0.138,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         88.6,
+         127.0,
+         103.5,
+         156.8
+        ],
+        "p_sound": 0.667,
+        "novelty": 0.461,
+        "value": 0.678,
+        "terms": {
+         "expected_sound": 0.667,
+         "visual_novelty": 0.184,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "oe0bea18c4b",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      338,
+      -166,
+      -3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22288,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         134.3,
+         127.1,
+         148.2,
+         154.9
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.123,
+        "value": 0.863,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.049,
+         "walking_cost": -0.173
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         83.3,
+         127.1,
+         98.0,
+         156.3
+        ],
+        "p_sound": 0.886,
+        "novelty": 0.343,
+        "value": 0.842,
+        "terms": {
+         "expected_sound": 0.886,
+         "visual_novelty": 0.137,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      312,
+      56,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22464,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         141.0,
+         126.9,
+         155.9,
+         156.8
+        ],
+        "p_sound": 0.765,
+        "novelty": 1.0,
+        "value": 1.001,
+        "terms": {
+         "expected_sound": 0.765,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         88.6,
+         127.0,
+         103.5,
+         156.8
+        ],
+        "p_sound": 0.76,
+        "novelty": 0.844,
+        "value": 0.925,
+        "terms": {
+         "expected_sound": 0.76,
+         "visual_novelty": 0.338,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      338,
+      -166,
+      -3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22628,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         134.3,
+         127.1,
+         148.2,
+         154.9
+        ],
+        "p_sound": 0.869,
+        "novelty": 0.525,
+        "value": 0.906,
+        "terms": {
+         "expected_sound": 0.869,
+         "visual_novelty": 0.21,
+         "walking_cost": -0.173
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         83.3,
+         127.1,
+         98.0,
+         156.3
+        ],
+        "p_sound": 0.726,
+        "novelty": 0.876,
+        "value": 0.895,
+        "terms": {
+         "expected_sound": 0.726,
+         "visual_novelty": 0.35,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "o2050048e69",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5256
+   },
+   "vision_cpu_s": 0.016,
+   "life_cpu_s": 0.0,
+   "wall_s": 52.3
+  },
+  {
+   "seed": 2,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -307,
+      -314,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob274286cdd",
+        "box": [
+         104.4,
+         127.1,
+         118.0,
+         154.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.721,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         152.4,
+         127.2,
+         166.2,
+         154.7
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.713,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.187
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -227,
+      353,
+      0
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21288,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         96.1,
+         126.7,
+         112.3,
+         159.0
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.167,
+        "value": 0.908,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.067,
+         "walking_cost": -0.154
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         152.9,
+         126.8,
+         169.0,
+         159.1
+        ],
+        "p_sound": 0.989,
+        "novelty": 0.395,
+        "value": 0.986,
+        "terms": {
+         "expected_sound": 0.989,
+         "visual_novelty": 0.158,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -143,
+      220,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         93.5,
+         126.8,
+         109.2,
+         158.2
+        ],
+        "p_sound": 0.775,
+        "novelty": 0.191,
+        "value": 0.692,
+        "terms": {
+         "expected_sound": 0.775,
+         "visual_novelty": 0.077,
+         "walking_cost": -0.16
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         148.4,
+         126.9,
+         163.8,
+         157.7
+        ],
+        "p_sound": 0.15,
+        "novelty": 0.209,
+        "value": 0.069,
+        "terms": {
+         "expected_sound": 0.15,
+         "visual_novelty": 0.083,
+         "walking_cost": -0.164
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      221,
+      -364,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21616,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         137.5,
+         127.2,
+         150.8,
+         153.8
+        ],
+        "p_sound": 0.317,
+        "novelty": 0.282,
+        "value": 0.248,
+        "terms": {
+         "expected_sound": 0.317,
+         "visual_novelty": 0.113,
+         "walking_cost": -0.182
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         89.5,
+         127.2,
+         103.3,
+         154.7
+        ],
+        "p_sound": 0.771,
+        "novelty": 0.298,
+        "value": 0.703,
+        "terms": {
+         "expected_sound": 0.771,
+         "visual_novelty": 0.119,
+         "walking_cost": -0.187
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      41,
+      253,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21792,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         151.0,
+         126.8,
+         167.1,
+         158.8
+        ],
+        "p_sound": 0.317,
+        "novelty": 0.291,
+        "value": 0.273,
+        "terms": {
+         "expected_sound": 0.317,
+         "visual_novelty": 0.116,
+         "walking_cost": -0.16
+        }
+       },
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         96.0,
+         126.8,
+         111.4,
+         157.7
+        ],
+        "p_sound": 0.953,
+        "novelty": 0.109,
+        "value": 0.836,
+        "terms": {
+         "expected_sound": 0.953,
+         "visual_novelty": 0.044,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      340,
+      121,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21956,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe222be0eee",
+        "box": [
+         142.6,
+         126.9,
+         157.9,
+         157.4
+        ],
+        "p_sound": 0.175,
+        "novelty": 0.25,
+        "value": 0.113,
+        "terms": {
+         "expected_sound": 0.175,
+         "visual_novelty": 0.1,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "o4544e1389a",
+        "box": [
+         89.6,
+         126.9,
+         104.6,
+         157.0
+        ],
+        "p_sound": 0.993,
+        "novelty": 0.184,
+        "value": 0.896,
+        "terms": {
+         "expected_sound": 0.993,
+         "visual_novelty": 0.074,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      157,
+      55,
+      4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22124,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         151.9,
+         126.9,
+         167.3,
+         157.8
+        ],
+        "p_sound": 0.983,
+        "novelty": 0.171,
+        "value": 0.885,
+        "terms": {
+         "expected_sound": 0.983,
+         "visual_novelty": 0.068,
+         "walking_cost": -0.166
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         99.8,
+         127.0,
+         114.2,
+         155.8
+        ],
+        "p_sound": 0.98,
+        "novelty": 0.434,
+        "value": 0.983,
+        "terms": {
+         "expected_sound": 0.98,
+         "visual_novelty": 0.173,
+         "walking_cost": -0.17
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -126,
+      -364,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22292,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "odd351c7be9",
+        "box": [
+         91.3,
+         127.1,
+         105.3,
+         155.0
+        ],
+        "p_sound": 0.76,
+        "novelty": 0.541,
+        "value": 0.793,
+        "terms": {
+         "expected_sound": 0.76,
+         "visual_novelty": 0.216,
+         "walking_cost": -0.183
+        }
+       },
+       {
+        "token": "oe73aed541f",
+        "box": [
+         139.4,
+         127.2,
+         152.5,
+         153.4
+        ],
+        "p_sound": 0.997,
+        "novelty": 0.262,
+        "value": 0.916,
+        "terms": {
+         "expected_sound": 0.997,
+         "visual_novelty": 0.105,
+         "walking_cost": -0.186
+        }
+       }
+      ],
+      "chosen": "oe73aed541f",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      157,
+      55,
+      4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22472,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         151.9,
+         126.9,
+         167.3,
+         157.8
+        ],
+        "p_sound": 0.809,
+        "novelty": 0.478,
+        "value": 0.834,
+        "terms": {
+         "expected_sound": 0.809,
+         "visual_novelty": 0.191,
+         "walking_cost": -0.166
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         99.8,
+         127.0,
+         114.2,
+         155.8
+        ],
+        "p_sound": 0.863,
+        "novelty": 0.672,
+        "value": 0.962,
+        "terms": {
+         "expected_sound": 0.863,
+         "visual_novelty": 0.269,
+         "walking_cost": -0.17
+        }
+       }
+      ],
+      "chosen": "ob0b62af920",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      -126,
+      -364,
+      -4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22640,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2050048e69",
+        "box": [
+         91.3,
+         127.1,
+         105.3,
+         155.0
+        ],
+        "p_sound": 0.853,
+        "novelty": 0.54,
+        "value": 0.886,
+        "terms": {
+         "expected_sound": 0.853,
+         "visual_novelty": 0.216,
+         "walking_cost": -0.183
+        }
+       },
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         139.4,
+         127.2,
+         152.5,
+         153.4
+        ],
+        "p_sound": 0.941,
+        "novelty": 0.429,
+        "value": 0.927,
+        "terms": {
+         "expected_sound": 0.941,
+         "visual_novelty": 0.172,
+         "walking_cost": -0.186
+        }
+       }
+      ],
+      "chosen": "o2050048e69",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5288
+   },
+   "vision_cpu_s": 0.094,
+   "life_cpu_s": 0.0,
+   "wall_s": 66.0
+  },
+  {
+   "seed": 3,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      206,
+      157,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         139.5,
+         126.9,
+         154.6,
+         157.1
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.738,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         85.0,
+         126.9,
+         100.7,
+         158.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.733,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -22,
+      218,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21284,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         99.5,
+         126.9,
+         114.7,
+         157.3
+        ],
+        "p_sound": 0.992,
+        "novelty": 0.297,
+        "value": 0.949,
+        "terms": {
+         "expected_sound": 0.992,
+         "visual_novelty": 0.119,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         154.2,
+         126.8,
+         170.2,
+         158.9
+        ],
+        "p_sound": 0.994,
+        "novelty": 0.229,
+        "value": 0.924,
+        "terms": {
+         "expected_sound": 0.994,
+         "visual_novelty": 0.092,
+         "walking_cost": -0.162
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      240,
+      194,
+      -3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21448,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o911077d98a",
+        "box": [
+         137.2,
+         126.8,
+         152.3,
+         157.2
+        ],
+        "p_sound": 0.993,
+        "novelty": 0.221,
+        "value": 0.921,
+        "terms": {
+         "expected_sound": 0.993,
+         "visual_novelty": 0.088,
+         "walking_cost": -0.16
+        }
+       },
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         81.6,
+         126.9,
+         97.6,
+         158.9
+        ],
+        "p_sound": 0.994,
+        "novelty": 0.219,
+        "value": 0.915,
+        "terms": {
+         "expected_sound": 0.994,
+         "visual_novelty": 0.088,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      220,
+      -387,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21608,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         147.0,
+         127.2,
+         160.8,
+         154.6
+        ],
+        "p_sound": 0.057,
+        "novelty": 0.201,
+        "value": -0.046,
+        "terms": {
+         "expected_sound": 0.057,
+         "visual_novelty": 0.08,
+         "walking_cost": -0.183
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         100.3,
+         127.3,
+         113.3,
+         153.4
+        ],
+        "p_sound": 0.991,
+        "novelty": 0.209,
+        "value": 0.887,
+        "terms": {
+         "expected_sound": 0.991,
+         "visual_novelty": 0.084,
+         "walking_cost": -0.188
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -135,
+      164,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21788,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         93.9,
+         126.8,
+         109.3,
+         157.8
+        ],
+        "p_sound": 0.973,
+        "novelty": 0.163,
+        "value": 0.876,
+        "terms": {
+         "expected_sound": 0.973,
+         "visual_novelty": 0.065,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         147.9,
+         126.9,
+         163.1,
+         157.3
+        ],
+        "p_sound": 0.138,
+        "novelty": 0.208,
+        "value": 0.055,
+        "terms": {
+         "expected_sound": 0.138,
+         "visual_novelty": 0.083,
+         "walking_cost": -0.166
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -204,
+      334,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21952,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         101.9,
+         126.8,
+         117.6,
+         158.2
+        ],
+        "p_sound": 0.986,
+        "novelty": 0.095,
+        "value": 0.869,
+        "terms": {
+         "expected_sound": 0.986,
+         "visual_novelty": 0.038,
+         "walking_cost": -0.155
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         158.7,
+         126.8,
+         175.4,
+         160.0
+        ],
+        "p_sound": 0.366,
+        "novelty": 0.324,
+        "value": 0.335,
+        "terms": {
+         "expected_sound": 0.366,
+         "visual_novelty": 0.13,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      153,
+      162,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22112,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         150.4,
+         126.8,
+         166.1,
+         158.3
+        ],
+        "p_sound": 0.955,
+        "novelty": 0.165,
+        "value": 0.859,
+        "terms": {
+         "expected_sound": 0.955,
+         "visual_novelty": 0.066,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         96.9,
+         126.9,
+         111.8,
+         156.8
+        ],
+        "p_sound": 0.723,
+        "novelty": 0.286,
+        "value": 0.671,
+        "terms": {
+         "expected_sound": 0.723,
+         "visual_novelty": 0.114,
+         "walking_cost": -0.166
+        }
+       }
+      ],
+      "chosen": "oe0bea18c4b",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      6,
+      254,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22276,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         143.8,
+         126.8,
+         159.2,
+         157.7
+        ],
+        "p_sound": 0.969,
+        "novelty": 0.202,
+        "value": 0.889,
+        "terms": {
+         "expected_sound": 0.969,
+         "visual_novelty": 0.081,
+         "walking_cost": -0.161
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         88.1,
+         126.8,
+         104.1,
+         158.8
+        ],
+        "p_sound": 0.728,
+        "novelty": 0.398,
+        "value": 0.726,
+        "terms": {
+         "expected_sound": 0.728,
+         "visual_novelty": 0.159,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "oe73aed541f",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      153,
+      162,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22440,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         150.4,
+         126.8,
+         166.1,
+         158.3
+        ],
+        "p_sound": 0.948,
+        "novelty": 0.557,
+        "value": 1.009,
+        "terms": {
+         "expected_sound": 0.948,
+         "visual_novelty": 0.223,
+         "walking_cost": -0.162
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         96.9,
+         126.9,
+         111.8,
+         156.8
+        ],
+        "p_sound": 0.657,
+        "novelty": 0.984,
+        "value": 0.885,
+        "terms": {
+         "expected_sound": 0.657,
+         "visual_novelty": 0.394,
+         "walking_cost": -0.166
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      6,
+      254,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22604,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         143.8,
+         126.8,
+         159.2,
+         157.7
+        ],
+        "p_sound": 0.93,
+        "novelty": 0.582,
+        "value": 1.002,
+        "terms": {
+         "expected_sound": 0.93,
+         "visual_novelty": 0.233,
+         "walking_cost": -0.161
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         88.1,
+         126.8,
+         104.1,
+         158.8
+        ],
+        "p_sound": 0.928,
+        "novelty": 0.685,
+        "value": 1.041,
+        "terms": {
+         "expected_sound": 0.928,
+         "visual_novelty": 0.274,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5226
+   },
+   "vision_cpu_s": 0.0,
+   "life_cpu_s": 0.0,
+   "wall_s": 49.8
+  },
+  {
+   "seed": 4,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -90,
+      -295,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob274286cdd",
+        "box": [
+         102.6,
+         127.2,
+         116.1,
+         154.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.719,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.181
+        }
+       },
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         150.8,
+         127.1,
+         164.7,
+         155.0
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.717,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.183
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      90,
+      -242,
+      -3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21288,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         138.2,
+         127.1,
+         151.8,
+         154.3
+        ],
+        "p_sound": 0.991,
+        "novelty": 0.35,
+        "value": 0.952,
+        "terms": {
+         "expected_sound": 0.991,
+         "visual_novelty": 0.14,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         88.7,
+         127.1,
+         103.0,
+         155.7
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.185,
+        "value": 0.888,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.074,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -332,
+      -380,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21460,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         107.1,
+         127.2,
+         120.4,
+         153.7
+        ],
+        "p_sound": 0.976,
+        "novelty": 0.096,
+        "value": 0.833,
+        "terms": {
+         "expected_sound": 0.976,
+         "visual_novelty": 0.038,
+         "walking_cost": -0.181
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         154.6,
+         127.2,
+         168.3,
+         154.7
+        ],
+        "p_sound": 0.227,
+        "novelty": 0.184,
+        "value": 0.112,
+        "terms": {
+         "expected_sound": 0.227,
+         "visual_novelty": 0.074,
+         "walking_cost": -0.189
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      162,
+      -104,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21636,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         135.6,
+         127.1,
+         149.6,
+         155.0
+        ],
+        "p_sound": 0.467,
+        "novelty": 0.225,
+        "value": 0.385,
+        "terms": {
+         "expected_sound": 0.467,
+         "visual_novelty": 0.09,
+         "walking_cost": -0.172
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         83.8,
+         127.0,
+         98.8,
+         156.9
+        ],
+        "p_sound": 0.991,
+        "novelty": 0.199,
+        "value": 0.894,
+        "terms": {
+         "expected_sound": 0.991,
+         "visual_novelty": 0.08,
+         "walking_cost": -0.177
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -173,
+      132,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21808,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         104.9,
+         126.9,
+         119.7,
+         156.5
+        ],
+        "p_sound": 0.978,
+        "novelty": 0.158,
+        "value": 0.878,
+        "terms": {
+         "expected_sound": 0.978,
+         "visual_novelty": 0.063,
+         "walking_cost": -0.163
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         158.9,
+         126.9,
+         174.8,
+         158.7
+        ],
+        "p_sound": 0.293,
+        "novelty": 0.148,
+        "value": 0.184,
+        "terms": {
+         "expected_sound": 0.293,
+         "visual_novelty": 0.059,
+         "walking_cost": -0.168
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -32,
+      -117,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21972,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         92.1,
+         127.0,
+         106.6,
+         156.1
+        ],
+        "p_sound": 0.981,
+        "novelty": 0.099,
+        "value": 0.847,
+        "terms": {
+         "expected_sound": 0.981,
+         "visual_novelty": 0.04,
+         "walking_cost": -0.174
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         142.7,
+         127.1,
+         156.7,
+         155.2
+        ],
+        "p_sound": 0.248,
+        "novelty": 0.203,
+        "value": 0.154,
+        "terms": {
+         "expected_sound": 0.248,
+         "visual_novelty": 0.081,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -292,
+      -132,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22144,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oabf86b2249",
+        "box": [
+         99.0,
+         127.0,
+         113.4,
+         155.7
+        ],
+        "p_sound": 0.978,
+        "novelty": 0.359,
+        "value": 0.949,
+        "terms": {
+         "expected_sound": 0.978,
+         "visual_novelty": 0.143,
+         "walking_cost": -0.172
+        }
+       },
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         149.1,
+         127.1,
+         163.2,
+         155.3
+        ],
+        "p_sound": 0.984,
+        "novelty": 0.165,
+        "value": 0.871,
+        "terms": {
+         "expected_sound": 0.984,
+         "visual_novelty": 0.066,
+         "walking_cost": -0.179
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -374,
+      256,
+      0
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22312,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "odd351c7be9",
+        "box": [
+         99.8,
+         126.8,
+         115.6,
+         158.2
+        ],
+        "p_sound": 0.975,
+        "novelty": 0.345,
+        "value": 0.957,
+        "terms": {
+         "expected_sound": 0.975,
+         "visual_novelty": 0.138,
+         "walking_cost": -0.156
+        }
+       },
+       {
+        "token": "oe73aed541f",
+        "box": [
+         155.1,
+         126.9,
+         170.8,
+         158.3
+        ],
+        "p_sound": 0.998,
+        "novelty": 0.153,
+        "value": 0.892,
+        "terms": {
+         "expected_sound": 0.998,
+         "visual_novelty": 0.061,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      -292,
+      -132,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22472,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob0b62af920",
+        "box": [
+         99.0,
+         127.0,
+         113.4,
+         155.7
+        ],
+        "p_sound": 0.632,
+        "novelty": 0.769,
+        "value": 0.768,
+        "terms": {
+         "expected_sound": 0.632,
+         "visual_novelty": 0.308,
+         "walking_cost": -0.172
+        }
+       },
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         149.1,
+         127.1,
+         163.2,
+         155.3
+        ],
+        "p_sound": 0.803,
+        "novelty": 0.574,
+        "value": 0.854,
+        "terms": {
+         "expected_sound": 0.803,
+         "visual_novelty": 0.23,
+         "walking_cost": -0.179
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      -374,
+      256,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22648,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2050048e69",
+        "box": [
+         99.8,
+         126.8,
+         115.6,
+         158.2
+        ],
+        "p_sound": 0.494,
+        "novelty": 0.811,
+        "value": 0.663,
+        "terms": {
+         "expected_sound": 0.494,
+         "visual_novelty": 0.325,
+         "walking_cost": -0.156
+        }
+       },
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         155.1,
+         126.9,
+         170.8,
+         158.3
+        ],
+        "p_sound": 0.842,
+        "novelty": 0.675,
+        "value": 0.945,
+        "terms": {
+         "expected_sound": 0.842,
+         "visual_novelty": 0.27,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5257
+   },
+   "vision_cpu_s": 0.0,
+   "life_cpu_s": 0.0,
+   "wall_s": 47.2
+  },
+  {
+   "seed": 5,
+   "train_side": "right",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      359,
+      -33,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         147.6,
+         126.9,
+         162.6,
+         157.0
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.733,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         97.1,
+         127.1,
+         111.2,
+         155.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.723,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.177
+        }
+       }
+      ],
+      "chosen": "oc4074a2f7b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -371,
+      76,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21284,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         99.1,
+         126.9,
+         114.2,
+         157.1
+        ],
+        "p_sound": 0.978,
+        "novelty": 0.594,
+        "value": 1.053,
+        "terms": {
+         "expected_sound": 0.978,
+         "visual_novelty": 0.238,
+         "walking_cost": -0.163
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         151.8,
+         127.0,
+         166.6,
+         156.7
+        ],
+        "p_sound": 0.996,
+        "novelty": 0.146,
+        "value": 0.881,
+        "terms": {
+         "expected_sound": 0.996,
+         "visual_novelty": 0.058,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      264,
+      -347,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21448,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o911077d98a",
+        "box": [
+         136.9,
+         127.2,
+         150.2,
+         153.9
+        ],
+        "p_sound": 0.867,
+        "novelty": 0.227,
+        "value": 0.777,
+        "terms": {
+         "expected_sound": 0.867,
+         "visual_novelty": 0.091,
+         "walking_cost": -0.181
+        }
+       },
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         88.6,
+         127.2,
+         102.5,
+         154.8
+        ],
+        "p_sound": 0.01,
+        "novelty": 0.309,
+        "value": -0.053,
+        "terms": {
+         "expected_sound": 0.01,
+         "visual_novelty": 0.124,
+         "walking_cost": -0.187
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -285,
+      -20,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21624,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "of45eee5002",
+        "box": [
+         106.1,
+         127.0,
+         120.4,
+         155.7
+        ],
+        "p_sound": 0.251,
+        "novelty": 0.218,
+        "value": 0.17,
+        "terms": {
+         "expected_sound": 0.251,
+         "visual_novelty": 0.087,
+         "walking_cost": -0.168
+        }
+       },
+       {
+        "token": "o2c2804d912",
+        "box": [
+         158.0,
+         127.0,
+         173.2,
+         157.3
+        ],
+        "p_sound": 0.982,
+        "novelty": 0.112,
+        "value": 0.852,
+        "terms": {
+         "expected_sound": 0.982,
+         "visual_novelty": 0.045,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "o2c2804d912",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -148,
+      -11,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21796,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         105.5,
+         127.0,
+         119.8,
+         155.6
+        ],
+        "p_sound": 0.06,
+        "novelty": 0.085,
+        "value": -0.075,
+        "terms": {
+         "expected_sound": 0.06,
+         "visual_novelty": 0.034,
+         "walking_cost": -0.169
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         157.5,
+         127.0,
+         172.9,
+         157.6
+        ],
+        "p_sound": 0.99,
+        "novelty": 0.247,
+        "value": 0.916,
+        "terms": {
+         "expected_sound": 0.99,
+         "visual_novelty": 0.099,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o59bf2f7856",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -296,
+      187,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21968,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         96.8,
+         126.8,
+         112.4,
+         157.9
+        ],
+        "p_sound": 0.137,
+        "novelty": 0.256,
+        "value": 0.079,
+        "terms": {
+         "expected_sound": 0.137,
+         "visual_novelty": 0.102,
+         "walking_cost": -0.16
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         151.1,
+         126.9,
+         166.3,
+         157.4
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.111,
+        "value": 0.872,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.045,
+         "walking_cost": -0.168
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -387,
+      348,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22136,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oabf86b2249",
+        "box": [
+         97.4,
+         126.7,
+         113.6,
+         159.2
+        ],
+        "p_sound": 0.908,
+        "novelty": 0.242,
+        "value": 0.853,
+        "terms": {
+         "expected_sound": 0.908,
+         "visual_novelty": 0.097,
+         "walking_cost": -0.152
+        }
+       },
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         153.9,
+         126.8,
+         169.9,
+         158.7
+        ],
+        "p_sound": 0.846,
+        "novelty": 0.426,
+        "value": 0.854,
+        "terms": {
+         "expected_sound": 0.846,
+         "visual_novelty": 0.171,
+         "walking_cost": -0.163
+        }
+       }
+      ],
+      "chosen": "oe0bea18c4b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      17,
+      -114,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22304,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         141.9,
+         127.1,
+         155.9,
+         155.2
+        ],
+        "p_sound": 0.345,
+        "novelty": 0.389,
+        "value": 0.327,
+        "terms": {
+         "expected_sound": 0.345,
+         "visual_novelty": 0.156,
+         "walking_cost": -0.174
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         91.2,
+         127.0,
+         105.7,
+         156.2
+        ],
+        "p_sound": 0.97,
+        "novelty": 0.301,
+        "value": 0.915,
+        "terms": {
+         "expected_sound": 0.97,
+         "visual_novelty": 0.12,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      -387,
+      348,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22476,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob0b62af920",
+        "box": [
+         97.4,
+         126.7,
+         113.6,
+         159.2
+        ],
+        "p_sound": 0.857,
+        "novelty": 0.801,
+        "value": 1.025,
+        "terms": {
+         "expected_sound": 0.857,
+         "visual_novelty": 0.32,
+         "walking_cost": -0.152
+        }
+       },
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         153.9,
+         126.8,
+         169.9,
+         158.7
+        ],
+        "p_sound": 0.94,
+        "novelty": 0.657,
+        "value": 1.04,
+        "terms": {
+         "expected_sound": 0.94,
+         "visual_novelty": 0.263,
+         "walking_cost": -0.163
+        }
+       }
+      ],
+      "chosen": "ob0b62af920",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      17,
+      -114,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22632,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         141.9,
+         127.1,
+         155.9,
+         155.2
+        ],
+        "p_sound": 0.972,
+        "novelty": 0.5,
+        "value": 0.998,
+        "terms": {
+         "expected_sound": 0.972,
+         "visual_novelty": 0.2,
+         "walking_cost": -0.174
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         91.2,
+         127.0,
+         105.7,
+         156.2
+        ],
+        "p_sound": 0.929,
+        "novelty": 0.976,
+        "value": 1.144,
+        "terms": {
+         "expected_sound": 0.929,
+         "visual_novelty": 0.39,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "o2050048e69",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5276
+   },
+   "vision_cpu_s": 0.031,
+   "life_cpu_s": 0.0,
+   "wall_s": 46.5
+  },
+  {
+   "seed": 6,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      96,
+      380,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         146.5,
+         126.7,
+         162.8,
+         159.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.745,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.155
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         89.4,
+         126.7,
+         105.6,
+         159.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.743,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.157
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -363,
+      -400,
+      -2
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21276,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         99.9,
+         127.2,
+         113.5,
+         154.3
+        ],
+        "p_sound": 0.996,
+        "novelty": 0.12,
+        "value": 0.862,
+        "terms": {
+         "expected_sound": 0.996,
+         "visual_novelty": 0.048,
+         "walking_cost": -0.182
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         146.9,
+         127.3,
+         160.0,
+         153.5
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.447,
+        "value": 0.975,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.179,
+         "walking_cost": -0.191
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      278,
+      200,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21460,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o911077d98a",
+        "box": [
+         148.0,
+         126.8,
+         163.9,
+         158.5
+        ],
+        "p_sound": 0.338,
+        "novelty": 0.238,
+        "value": 0.274,
+        "terms": {
+         "expected_sound": 0.338,
+         "visual_novelty": 0.095,
+         "walking_cost": -0.159
+        }
+       },
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         94.2,
+         126.9,
+         109.2,
+         157.0
+        ],
+        "p_sound": 0.873,
+        "novelty": 0.217,
+        "value": 0.793,
+        "terms": {
+         "expected_sound": 0.873,
+         "visual_novelty": 0.087,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      377,
+      352,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21624,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         142.7,
+         126.7,
+         158.9,
+         159.2
+        ],
+        "p_sound": 0.729,
+        "novelty": 0.342,
+        "value": 0.714,
+        "terms": {
+         "expected_sound": 0.729,
+         "visual_novelty": 0.137,
+         "walking_cost": -0.152
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         86.3,
+         126.8,
+         102.3,
+         158.7
+        ],
+        "p_sound": 0.981,
+        "novelty": 0.268,
+        "value": 0.925,
+        "terms": {
+         "expected_sound": 0.981,
+         "visual_novelty": 0.107,
+         "walking_cost": -0.163
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -73,
+      388,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21788,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         83.8,
+         126.6,
+         100.8,
+         160.6
+        ],
+        "p_sound": 0.977,
+        "novelty": 0.153,
+        "value": 0.883,
+        "terms": {
+         "expected_sound": 0.977,
+         "visual_novelty": 0.061,
+         "walking_cost": -0.155
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         142.1,
+         126.8,
+         157.9,
+         158.2
+        ],
+        "p_sound": 0.484,
+        "novelty": 0.412,
+        "value": 0.492,
+        "terms": {
+         "expected_sound": 0.484,
+         "visual_novelty": 0.165,
+         "walking_cost": -0.157
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -121,
+      100,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21948,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         94.1,
+         126.9,
+         109.3,
+         157.3
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.138,
+        "value": 0.877,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.055,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         147.3,
+         126.9,
+         162.2,
+         156.8
+        ],
+        "p_sound": 0.808,
+        "novelty": 0.34,
+        "value": 0.776,
+        "terms": {
+         "expected_sound": 0.808,
+         "visual_novelty": 0.136,
+         "walking_cost": -0.168
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      347,
+      23,
+      4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22112,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         148.0,
+         126.9,
+         163.3,
+         157.4
+        ],
+        "p_sound": 0.986,
+        "novelty": 0.143,
+        "value": 0.878,
+        "terms": {
+         "expected_sound": 0.986,
+         "visual_novelty": 0.057,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         96.8,
+         127.1,
+         111.1,
+         155.5
+        ],
+        "p_sound": 0.968,
+        "novelty": 0.357,
+        "value": 0.936,
+        "terms": {
+         "expected_sound": 0.968,
+         "visual_novelty": 0.143,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      152,
+      298,
+      -3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22280,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         139.3,
+         126.8,
+         154.8,
+         157.9
+        ],
+        "p_sound": 0.991,
+        "novelty": 0.141,
+        "value": 0.89,
+        "terms": {
+         "expected_sound": 0.991,
+         "visual_novelty": 0.056,
+         "walking_cost": -0.157
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         82.3,
+         126.8,
+         98.7,
+         159.6
+        ],
+        "p_sound": 0.967,
+        "novelty": 0.24,
+        "value": 0.902,
+        "terms": {
+         "expected_sound": 0.967,
+         "visual_novelty": 0.096,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "oe73aed541f",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      347,
+      23,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22440,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         148.0,
+         126.9,
+         163.3,
+         157.4
+        ],
+        "p_sound": 0.925,
+        "novelty": 0.716,
+        "value": 1.046,
+        "terms": {
+         "expected_sound": 0.925,
+         "visual_novelty": 0.286,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         96.8,
+         127.1,
+         111.1,
+         155.5
+        ],
+        "p_sound": 0.863,
+        "novelty": 0.764,
+        "value": 0.993,
+        "terms": {
+         "expected_sound": 0.863,
+         "visual_novelty": 0.305,
+         "walking_cost": -0.175
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      152,
+      298,
+      -3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22604,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         139.3,
+         126.8,
+         154.8,
+         157.9
+        ],
+        "p_sound": 0.958,
+        "novelty": 0.665,
+        "value": 1.067,
+        "terms": {
+         "expected_sound": 0.958,
+         "visual_novelty": 0.266,
+         "walking_cost": -0.157
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         82.3,
+         126.8,
+         98.7,
+         159.6
+        ],
+        "p_sound": 0.814,
+        "novelty": 0.765,
+        "value": 0.959,
+        "terms": {
+         "expected_sound": 0.814,
+         "visual_novelty": 0.306,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.523
+   },
+   "vision_cpu_s": 0.062,
+   "life_cpu_s": 0.0,
+   "wall_s": 46.7
+  },
+  {
+   "seed": 7,
+   "train_side": "right",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -246,
+      4,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob274286cdd",
+        "box": [
+         90.9,
+         126.9,
+         106.1,
+         157.4
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.733,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         143.1,
+         127.1,
+         157.3,
+         155.5
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.726,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.174
+        }
+       }
+      ],
+      "chosen": "oc4074a2f7b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -326,
+      148,
+      -3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21288,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         93.6,
+         126.8,
+         109.2,
+         158.1
+        ],
+        "p_sound": 0.97,
+        "novelty": 0.685,
+        "value": 1.083,
+        "terms": {
+         "expected_sound": 0.97,
+         "visual_novelty": 0.274,
+         "walking_cost": -0.161
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         147.3,
+         127.0,
+         162.1,
+         156.6
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.165,
+        "value": 0.891,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.066,
+         "walking_cost": -0.17
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -26,
+      196,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         84.7,
+         126.8,
+         100.8,
+         159.0
+        ],
+        "p_sound": 0.029,
+        "novelty": 0.108,
+        "value": -0.091,
+        "terms": {
+         "expected_sound": 0.029,
+         "visual_novelty": 0.043,
+         "walking_cost": -0.163
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         140.2,
+         126.9,
+         155.2,
+         156.9
+        ],
+        "p_sound": 0.967,
+        "novelty": 0.162,
+        "value": 0.869,
+        "terms": {
+         "expected_sound": 0.967,
+         "visual_novelty": 0.065,
+         "walking_cost": -0.163
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      119,
+      -181,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21620,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         136.1,
+         127.1,
+         149.8,
+         154.6
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.229,
+        "value": 0.902,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.091,
+         "walking_cost": -0.176
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         85.3,
+         127.1,
+         100.0,
+         156.4
+        ],
+        "p_sound": 0.484,
+        "novelty": 0.395,
+        "value": 0.463,
+        "terms": {
+         "expected_sound": 0.484,
+         "visual_novelty": 0.158,
+         "walking_cost": -0.179
+        }
+       }
+      ],
+      "chosen": "o2c2804d912",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -312,
+      44,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21792,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         104.2,
+         126.9,
+         118.9,
+         156.3
+        ],
+        "p_sound": 0.137,
+        "novelty": 0.247,
+        "value": 0.071,
+        "terms": {
+         "expected_sound": 0.137,
+         "visual_novelty": 0.099,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         156.7,
+         127.0,
+         172.0,
+         157.4
+        ],
+        "p_sound": 0.974,
+        "novelty": 0.24,
+        "value": 0.897,
+        "terms": {
+         "expected_sound": 0.974,
+         "visual_novelty": 0.096,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o59bf2f7856",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -329,
+      -154,
+      -3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21964,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         95.7,
+         127.0,
+         110.2,
+         156.0
+        ],
+        "p_sound": 0.04,
+        "novelty": 0.062,
+        "value": -0.107,
+        "terms": {
+         "expected_sound": 0.04,
+         "visual_novelty": 0.025,
+         "walking_cost": -0.172
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         145.6,
+         127.2,
+         159.4,
+         154.7
+        ],
+        "p_sound": 0.994,
+        "novelty": 0.154,
+        "value": 0.875,
+        "terms": {
+         "expected_sound": 0.994,
+         "visual_novelty": 0.062,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      164,
+      34,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22140,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         136.1,
+         127.0,
+         150.6,
+         155.9
+        ],
+        "p_sound": 0.393,
+        "novelty": 0.429,
+        "value": 0.398,
+        "terms": {
+         "expected_sound": 0.393,
+         "visual_novelty": 0.172,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         82.4,
+         126.9,
+         97.9,
+         157.9
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.157,
+        "value": 0.879,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.063,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      179,
+      -274,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22308,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         140.4,
+         127.1,
+         154.1,
+         154.5
+        ],
+        "p_sound": 0.467,
+        "novelty": 0.46,
+        "value": 0.472,
+        "terms": {
+         "expected_sound": 0.467,
+         "visual_novelty": 0.184,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         91.7,
+         127.1,
+         105.6,
+         154.9
+        ],
+        "p_sound": 0.988,
+        "novelty": 0.107,
+        "value": 0.848,
+        "terms": {
+         "expected_sound": 0.988,
+         "visual_novelty": 0.043,
+         "walking_cost": -0.183
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      164,
+      34,
+      -4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22484,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         136.1,
+         127.0,
+         150.6,
+         155.9
+        ],
+        "p_sound": 0.965,
+        "novelty": 0.64,
+        "value": 1.054,
+        "terms": {
+         "expected_sound": 0.965,
+         "visual_novelty": 0.256,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         82.4,
+         126.9,
+         97.9,
+         157.9
+        ],
+        "p_sound": 0.934,
+        "novelty": 0.612,
+        "value": 1.008,
+        "terms": {
+         "expected_sound": 0.934,
+         "visual_novelty": 0.245,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      179,
+      -274,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22652,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         140.4,
+         127.1,
+         154.1,
+         154.5
+        ],
+        "p_sound": 0.977,
+        "novelty": 0.643,
+        "value": 1.055,
+        "terms": {
+         "expected_sound": 0.977,
+         "visual_novelty": 0.257,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         91.7,
+         127.1,
+         105.6,
+         154.9
+        ],
+        "p_sound": 0.977,
+        "novelty": 0.528,
+        "value": 1.005,
+        "terms": {
+         "expected_sound": 0.977,
+         "visual_novelty": 0.211,
+         "walking_cost": -0.183
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5244
+   },
+   "vision_cpu_s": 0.0,
+   "life_cpu_s": 0.0,
+   "wall_s": 47.9
+  },
+  {
+   "seed": 8,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -21,
+      -16,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob274286cdd",
+        "box": [
+         91.0,
+         127.0,
+         106.0,
+         156.8
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.729,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.171
+        }
+       },
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         142.9,
+         127.0,
+         157.3,
+         155.8
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.729,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -203,
+      321,
+      -4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21284,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         87.3,
+         126.7,
+         103.9,
+         159.9
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.16,
+        "value": 0.903,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.064,
+         "walking_cost": -0.156
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         144.2,
+         126.8,
+         159.6,
+         157.7
+        ],
+        "p_sound": 0.99,
+        "novelty": 0.381,
+        "value": 0.981,
+        "terms": {
+         "expected_sound": 0.99,
+         "visual_novelty": 0.152,
+         "walking_cost": -0.161
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -313,
+      -260,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21448,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         100.2,
+         127.1,
+         114.1,
+         154.9
+        ],
+        "p_sound": 0.986,
+        "novelty": 0.165,
+        "value": 0.875,
+        "terms": {
+         "expected_sound": 0.986,
+         "visual_novelty": 0.066,
+         "walking_cost": -0.177
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         148.8,
+         127.2,
+         162.4,
+         154.5
+        ],
+        "p_sound": 0.174,
+        "novelty": 0.309,
+        "value": 0.113,
+        "terms": {
+         "expected_sound": 0.174,
+         "visual_novelty": 0.124,
+         "walking_cost": -0.185
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      118,
+      -186,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21620,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         147.6,
+         127.1,
+         161.9,
+         155.6
+        ],
+        "p_sound": 0.165,
+        "novelty": 0.355,
+        "value": 0.131,
+        "terms": {
+         "expected_sound": 0.165,
+         "visual_novelty": 0.142,
+         "walking_cost": -0.176
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         98.4,
+         127.1,
+         112.2,
+         154.8
+        ],
+        "p_sound": 0.902,
+        "novelty": 0.114,
+        "value": 0.769,
+        "terms": {
+         "expected_sound": 0.902,
+         "visual_novelty": 0.046,
+         "walking_cost": -0.179
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      257,
+      -369,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21792,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         146.5,
+         127.2,
+         160.2,
+         154.7
+        ],
+        "p_sound": 0.137,
+        "novelty": 0.198,
+        "value": 0.034,
+        "terms": {
+         "expected_sound": 0.137,
+         "visual_novelty": 0.079,
+         "walking_cost": -0.182
+        }
+       },
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         99.6,
+         127.3,
+         112.7,
+         153.5
+        ],
+        "p_sound": 0.993,
+        "novelty": 0.255,
+        "value": 0.907,
+        "terms": {
+         "expected_sound": 0.993,
+         "visual_novelty": 0.102,
+         "walking_cost": -0.188
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      99,
+      64,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21968,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe222be0eee",
+        "box": [
+         149.0,
+         126.9,
+         164.2,
+         157.3
+        ],
+        "p_sound": 0.59,
+        "novelty": 0.375,
+        "value": 0.573,
+        "terms": {
+         "expected_sound": 0.59,
+         "visual_novelty": 0.15,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "o4544e1389a",
+        "box": [
+         96.6,
+         127.0,
+         111.3,
+         156.4
+        ],
+        "p_sound": 0.751,
+        "novelty": 0.23,
+        "value": 0.674,
+        "terms": {
+         "expected_sound": 0.751,
+         "visual_novelty": 0.092,
+         "walking_cost": -0.169
+        }
+       }
+      ],
+      "chosen": "o4544e1389a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      106,
+      186,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": null,
+     "outcome": null
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      12,
+      -309,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": null,
+     "outcome": null
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      106,
+      186,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": null,
+     "outcome": null
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      12,
+      -309,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": null,
+     "outcome": null
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 23,
+    "timeouts": 119,
+    "latency_median_s": 0.5098
+   },
+   "vision_cpu_s": 0.031,
+   "life_cpu_s": 0.0,
+   "wall_s": 2467.2
+  },
+  {
+   "seed": 9,
+   "train_side": "right",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      227,
+      -18,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         142.3,
+         127.0,
+         157.0,
+         156.3
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.732,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.168
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         90.8,
+         127.0,
+         105.5,
+         156.3
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.726,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.174
+        }
+       }
+      ],
+      "chosen": "oc4074a2f7b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -259,
+      -210,
+      -4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21284,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         92.7,
+         127.0,
+         107.2,
+         155.9
+        ],
+        "p_sound": 0.985,
+        "novelty": 0.487,
+        "value": 1.005,
+        "terms": {
+         "expected_sound": 0.985,
+         "visual_novelty": 0.195,
+         "walking_cost": -0.175
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         142.3,
+         127.2,
+         155.8,
+         154.2
+        ],
+        "p_sound": 0.994,
+        "novelty": 0.224,
+        "value": 0.901,
+        "terms": {
+         "expected_sound": 0.994,
+         "visual_novelty": 0.089,
+         "walking_cost": -0.182
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -54,
+      114,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21456,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         101.0,
+         126.9,
+         115.8,
+         156.5
+        ],
+        "p_sound": 0.23,
+        "novelty": 0.291,
+        "value": 0.181,
+        "terms": {
+         "expected_sound": 0.23,
+         "visual_novelty": 0.116,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         154.2,
+         126.9,
+         169.9,
+         158.1
+        ],
+        "p_sound": 0.973,
+        "novelty": 0.282,
+        "value": 0.919,
+        "terms": {
+         "expected_sound": 0.973,
+         "visual_novelty": 0.113,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      219,
+      -318,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21624,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         143.4,
+         127.1,
+         157.1,
+         154.6
+        ],
+        "p_sound": 0.995,
+        "novelty": 0.149,
+        "value": 0.875,
+        "terms": {
+         "expected_sound": 0.995,
+         "visual_novelty": 0.06,
+         "walking_cost": -0.18
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         95.6,
+         127.2,
+         109.1,
+         154.2
+        ],
+        "p_sound": 0.17,
+        "novelty": 0.296,
+        "value": 0.103,
+        "terms": {
+         "expected_sound": 0.17,
+         "visual_novelty": 0.118,
+         "walking_cost": -0.185
+        }
+       }
+      ],
+      "chosen": "o2c2804d912",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      167,
+      231,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21800,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         136.8,
+         126.8,
+         152.0,
+         157.2
+        ],
+        "p_sound": 0.977,
+        "novelty": 0.211,
+        "value": 0.902,
+        "terms": {
+         "expected_sound": 0.977,
+         "visual_novelty": 0.084,
+         "walking_cost": -0.159
+        }
+       },
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         80.3,
+         126.8,
+         96.6,
+         159.5
+        ],
+        "p_sound": 0.492,
+        "novelty": 0.454,
+        "value": 0.51,
+        "terms": {
+         "expected_sound": 0.492,
+         "visual_novelty": 0.182,
+         "walking_cost": -0.164
+        }
+       }
+      ],
+      "chosen": "o59bf2f7856",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      345,
+      -12,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21964,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe222be0eee",
+        "box": [
+         136.4,
+         126.9,
+         150.9,
+         155.9
+        ],
+        "p_sound": 0.992,
+        "novelty": 0.142,
+        "value": 0.882,
+        "terms": {
+         "expected_sound": 0.992,
+         "visual_novelty": 0.057,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "o4544e1389a",
+        "box": [
+         84.0,
+         127.0,
+         99.0,
+         157.0
+        ],
+        "p_sound": 0.365,
+        "novelty": 0.243,
+        "value": 0.286,
+        "terms": {
+         "expected_sound": 0.365,
+         "visual_novelty": 0.097,
+         "walking_cost": -0.176
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      320,
+      62,
+      2
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22132,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         144.7,
+         126.9,
+         159.9,
+         157.2
+        ],
+        "p_sound": 0.973,
+        "novelty": 0.297,
+        "value": 0.928,
+        "terms": {
+         "expected_sound": 0.973,
+         "visual_novelty": 0.119,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         92.7,
+         127.0,
+         107.4,
+         156.3
+        ],
+        "p_sound": 0.992,
+        "novelty": 0.111,
+        "value": 0.864,
+        "terms": {
+         "expected_sound": 0.992,
+         "visual_novelty": 0.045,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "oe0bea18c4b",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -240,
+      -228,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22296,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "odd351c7be9",
+        "box": [
+         98.7,
+         127.1,
+         112.8,
+         155.1
+        ],
+        "p_sound": 0.994,
+        "novelty": 0.129,
+        "value": 0.87,
+        "terms": {
+         "expected_sound": 0.994,
+         "visual_novelty": 0.052,
+         "walking_cost": -0.176
+        }
+       },
+       {
+        "token": "oe73aed541f",
+        "box": [
+         147.7,
+         127.2,
+         161.5,
+         154.7
+        ],
+        "p_sound": 0.765,
+        "novelty": 0.37,
+        "value": 0.731,
+        "terms": {
+         "expected_sound": 0.765,
+         "visual_novelty": 0.148,
+         "walking_cost": -0.182
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      320,
+      62,
+      2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22468,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         144.7,
+         126.9,
+         159.9,
+         157.2
+        ],
+        "p_sound": 0.941,
+        "novelty": 0.827,
+        "value": 1.108,
+        "terms": {
+         "expected_sound": 0.941,
+         "visual_novelty": 0.331,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         92.7,
+         127.0,
+         107.4,
+         156.3
+        ],
+        "p_sound": 0.947,
+        "novelty": 0.795,
+        "value": 1.092,
+        "terms": {
+         "expected_sound": 0.947,
+         "visual_novelty": 0.318,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "ob0b62af920",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      -240,
+      -228,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22636,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2050048e69",
+        "box": [
+         98.7,
+         127.1,
+         112.8,
+         155.1
+        ],
+        "p_sound": 0.983,
+        "novelty": 0.479,
+        "value": 0.999,
+        "terms": {
+         "expected_sound": 0.983,
+         "visual_novelty": 0.192,
+         "walking_cost": -0.176
+        }
+       },
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         147.7,
+         127.2,
+         161.5,
+         154.7
+        ],
+        "p_sound": 0.99,
+        "novelty": 0.446,
+        "value": 0.986,
+        "terms": {
+         "expected_sound": 0.99,
+         "visual_novelty": 0.178,
+         "walking_cost": -0.182
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5628
+   },
+   "vision_cpu_s": 0.203,
+   "life_cpu_s": 0.0,
+   "wall_s": 76.6
+  },
+  {
+   "seed": 10,
+   "train_side": "left",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      39,
+      94,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         138.6,
+         127.0,
+         153.2,
+         156.2
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.734,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.166
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         84.4,
+         126.9,
+         100.1,
+         158.3
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.733,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "ob274286cdd",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -189,
+      73,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21280,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         103.7,
+         126.9,
+         118.4,
+         156.3
+        ],
+        "p_sound": 0.005,
+        "novelty": 0.166,
+        "value": -0.094,
+        "terms": {
+         "expected_sound": 0.005,
+         "visual_novelty": 0.066,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         156.7,
+         126.9,
+         172.2,
+         157.9
+        ],
+        "p_sound": 0.012,
+        "novelty": 0.417,
+        "value": 0.009,
+        "terms": {
+         "expected_sound": 0.012,
+         "visual_novelty": 0.167,
+         "walking_cost": -0.17
+        }
+       }
+      ],
+      "chosen": "of4ba9fab49",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -116,
+      269,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         90.4,
+         126.8,
+         106.5,
+         158.9
+        ],
+        "p_sound": 0.007,
+        "novelty": 0.288,
+        "value": -0.037,
+        "terms": {
+         "expected_sound": 0.007,
+         "visual_novelty": 0.115,
+         "walking_cost": -0.159
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         146.2,
+         126.9,
+         161.6,
+         157.8
+        ],
+        "p_sound": 0.005,
+        "novelty": 0.168,
+        "value": -0.09,
+        "terms": {
+         "expected_sound": 0.005,
+         "visual_novelty": 0.067,
+         "walking_cost": -0.162
+        }
+       }
+      ],
+      "chosen": "o180a6f13dc",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -365,
+      133,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21612,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "of45eee5002",
+        "box": [
+         106.5,
+         126.9,
+         121.4,
+         156.8
+        ],
+        "p_sound": 0.128,
+        "novelty": 0.217,
+        "value": 0.054,
+        "terms": {
+         "expected_sound": 0.128,
+         "visual_novelty": 0.087,
+         "walking_cost": -0.161
+        }
+       },
+       {
+        "token": "o2c2804d912",
+        "box": [
+         160.6,
+         126.9,
+         176.4,
+         158.5
+        ],
+        "p_sound": 0.011,
+        "novelty": 0.209,
+        "value": -0.077,
+        "terms": {
+         "expected_sound": 0.011,
+         "visual_novelty": 0.083,
+         "walking_cost": -0.171
+        }
+       }
+      ],
+      "chosen": "of45eee5002",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -65,
+      -323,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21776,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         96.3,
+         127.2,
+         110.1,
+         154.6
+        ],
+        "p_sound": 0.621,
+        "novelty": 0.077,
+        "value": 0.47,
+        "terms": {
+         "expected_sound": 0.621,
+         "visual_novelty": 0.031,
+         "walking_cost": -0.182
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         144.3,
+         127.2,
+         157.8,
+         154.2
+        ],
+        "p_sound": 0.038,
+        "novelty": 0.251,
+        "value": -0.046,
+        "terms": {
+         "expected_sound": 0.038,
+         "visual_novelty": 0.1,
+         "walking_cost": -0.184
+        }
+       }
+      ],
+      "chosen": "od7d2c78cff",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      363,
+      -31,
+      -4
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21952,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe222be0eee",
+        "box": [
+         132.4,
+         127.0,
+         146.7,
+         155.6
+        ],
+        "p_sound": 0.482,
+        "novelty": 0.198,
+        "value": 0.394,
+        "terms": {
+         "expected_sound": 0.482,
+         "visual_novelty": 0.079,
+         "walking_cost": -0.167
+        }
+       },
+       {
+        "token": "o4544e1389a",
+        "box": [
+         79.0,
+         127.0,
+         94.4,
+         157.6
+        ],
+        "p_sound": 0.065,
+        "novelty": 0.108,
+        "value": -0.069,
+        "terms": {
+         "expected_sound": 0.065,
+         "visual_novelty": 0.043,
+         "walking_cost": -0.177
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      30,
+      -258,
+      1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22120,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         146.9,
+         127.1,
+         160.8,
+         155.0
+        ],
+        "p_sound": 0.576,
+        "novelty": 0.236,
+        "value": 0.491,
+        "terms": {
+         "expected_sound": 0.576,
+         "visual_novelty": 0.095,
+         "walking_cost": -0.18
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         98.4,
+         127.1,
+         112.1,
+         154.6
+        ],
+        "p_sound": 0.963,
+        "novelty": 0.24,
+        "value": 0.878,
+        "terms": {
+         "expected_sound": 0.963,
+         "visual_novelty": 0.096,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -10,
+      31,
+      0
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22296,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "odd351c7be9",
+        "box": [
+         94.7,
+         126.9,
+         109.5,
+         156.6
+        ],
+        "p_sound": 0.736,
+        "novelty": 0.256,
+        "value": 0.669,
+        "terms": {
+         "expected_sound": 0.736,
+         "visual_novelty": 0.102,
+         "walking_cost": -0.169
+        }
+       },
+       {
+        "token": "oe73aed541f",
+        "box": [
+         146.8,
+         126.9,
+         161.7,
+         156.6
+        ],
+        "p_sound": 0.656,
+        "novelty": 0.182,
+        "value": 0.56,
+        "terms": {
+         "expected_sound": 0.656,
+         "visual_novelty": 0.073,
+         "walking_cost": -0.169
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      30,
+      -258,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22464,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         146.9,
+         127.1,
+         160.8,
+         155.0
+        ],
+        "p_sound": 0.606,
+        "novelty": 0.526,
+        "value": 0.637,
+        "terms": {
+         "expected_sound": 0.606,
+         "visual_novelty": 0.211,
+         "walking_cost": -0.18
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         98.4,
+         127.1,
+         112.1,
+         154.6
+        ],
+        "p_sound": 0.374,
+        "novelty": 0.785,
+        "value": 0.507,
+        "terms": {
+         "expected_sound": 0.374,
+         "visual_novelty": 0.314,
+         "walking_cost": -0.181
+        }
+       }
+      ],
+      "chosen": "o73dbc8e17e",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "cover",
+     "jitter": [
+      -10,
+      31,
+      0
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22640,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2050048e69",
+        "box": [
+         94.7,
+         126.9,
+         109.5,
+         156.6
+        ],
+        "p_sound": 0.737,
+        "novelty": 0.929,
+        "value": 0.94,
+        "terms": {
+         "expected_sound": 0.737,
+         "visual_novelty": 0.372,
+         "walking_cost": -0.169
+        }
+       },
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         146.8,
+         126.9,
+         161.7,
+         156.6
+        ],
+        "p_sound": 0.44,
+        "novelty": 0.923,
+        "value": 0.64,
+        "terms": {
+         "expected_sound": 0.44,
+         "visual_novelty": 0.369,
+         "walking_cost": -0.169
+        }
+       }
+      ],
+      "chosen": "o2050048e69",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.549
+   },
+   "vision_cpu_s": 0.125,
+   "life_cpu_s": 0.0,
+   "wall_s": 69.8
+  },
+  {
+   "seed": 11,
+   "train_side": "right",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      173,
+      399,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         151.1,
+         126.7,
+         167.9,
+         160.3
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.747,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.153
+        }
+       },
+       {
+        "token": "ob274286cdd",
+        "box": [
+         94.1,
+         126.8,
+         110.0,
+         158.5
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.742,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.158
+        }
+       }
+      ],
+      "chosen": "oc4074a2f7b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      62,
+      120,
+      -1
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21276,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         144.0,
+         126.9,
+         159.0,
+         157.0
+        ],
+        "p_sound": 0.992,
+        "novelty": 0.312,
+        "value": 0.952,
+        "terms": {
+         "expected_sound": 0.992,
+         "visual_novelty": 0.125,
+         "walking_cost": -0.165
+        }
+       },
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         90.4,
+         126.9,
+         105.7,
+         157.5
+        ],
+        "p_sound": 0.97,
+        "novelty": 0.692,
+        "value": 1.08,
+        "terms": {
+         "expected_sound": 0.97,
+         "visual_novelty": 0.277,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -211,
+      124,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21444,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         103.7,
+         126.9,
+         118.6,
+         156.7
+        ],
+        "p_sound": 0.14,
+        "novelty": 0.413,
+        "value": 0.142,
+        "terms": {
+         "expected_sound": 0.14,
+         "visual_novelty": 0.165,
+         "walking_cost": -0.163
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         157.5,
+         126.9,
+         173.2,
+         158.3
+        ],
+        "p_sound": 0.979,
+        "novelty": 0.113,
+        "value": 0.855,
+        "terms": {
+         "expected_sound": 0.979,
+         "visual_novelty": 0.045,
+         "walking_cost": -0.169
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      244,
+      228,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21612,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         139.1,
+         126.8,
+         154.5,
+         157.6
+        ],
+        "p_sound": 0.992,
+        "novelty": 0.043,
+        "value": 0.85,
+        "terms": {
+         "expected_sound": 0.992,
+         "visual_novelty": 0.017,
+         "walking_cost": -0.159
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         83.5,
+         126.8,
+         99.4,
+         158.7
+        ],
+        "p_sound": 0.314,
+        "novelty": 0.499,
+        "value": 0.349,
+        "terms": {
+         "expected_sound": 0.314,
+         "visual_novelty": 0.2,
+         "walking_cost": -0.165
+        }
+       }
+      ],
+      "chosen": "o2c2804d912",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -304,
+      57,
+      0
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21772,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         100.0,
+         126.9,
+         114.9,
+         156.7
+        ],
+        "p_sound": 0.377,
+        "novelty": 0.378,
+        "value": 0.364,
+        "terms": {
+         "expected_sound": 0.377,
+         "visual_novelty": 0.151,
+         "walking_cost": -0.164
+        }
+       },
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         152.4,
+         127.0,
+         167.4,
+         156.8
+        ],
+        "p_sound": 0.961,
+        "novelty": 0.215,
+        "value": 0.874,
+        "terms": {
+         "expected_sound": 0.961,
+         "visual_novelty": 0.086,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o59bf2f7856",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -255,
+      -308,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21944,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o4544e1389a",
+        "box": [
+         109.3,
+         127.1,
+         122.6,
+         153.9
+        ],
+        "p_sound": 0.048,
+        "novelty": 0.107,
+        "value": -0.088,
+        "terms": {
+         "expected_sound": 0.048,
+         "visual_novelty": 0.043,
+         "walking_cost": -0.179
+        }
+       },
+       {
+        "token": "oe222be0eee",
+        "box": [
+         157.9,
+         127.2,
+         172.2,
+         155.7
+        ],
+        "p_sound": 0.988,
+        "novelty": 0.124,
+        "value": 0.852,
+        "terms": {
+         "expected_sound": 0.988,
+         "visual_novelty": 0.05,
+         "walking_cost": -0.186
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      310,
+      249,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22120,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         134.2,
+         126.8,
+         149.5,
+         157.4
+        ],
+        "p_sound": 0.796,
+        "novelty": 0.502,
+        "value": 0.84,
+        "terms": {
+         "expected_sound": 0.796,
+         "visual_novelty": 0.201,
+         "walking_cost": -0.157
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         76.9,
+         126.8,
+         93.4,
+         159.8
+        ],
+        "p_sound": 0.977,
+        "novelty": 0.239,
+        "value": 0.907,
+        "terms": {
+         "expected_sound": 0.977,
+         "visual_novelty": 0.096,
+         "walking_cost": -0.166
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      209,
+      5,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22284,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe73aed541f",
+        "box": [
+         148.6,
+         126.9,
+         163.7,
+         157.1
+        ],
+        "p_sound": 0.971,
+        "novelty": 0.365,
+        "value": 0.949,
+        "terms": {
+         "expected_sound": 0.971,
+         "visual_novelty": 0.146,
+         "walking_cost": -0.168
+        }
+       },
+       {
+        "token": "odd351c7be9",
+        "box": [
+         97.3,
+         127.0,
+         111.6,
+         155.7
+        ],
+        "p_sound": 0.954,
+        "novelty": 0.256,
+        "value": 0.883,
+        "terms": {
+         "expected_sound": 0.954,
+         "visual_novelty": 0.102,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "oe73aed541f",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      310,
+      249,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         134.2,
+         126.8,
+         149.5,
+         157.4
+        ],
+        "p_sound": 0.891,
+        "novelty": 0.699,
+        "value": 1.014,
+        "terms": {
+         "expected_sound": 0.891,
+         "visual_novelty": 0.28,
+         "walking_cost": -0.157
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         76.9,
+         126.8,
+         93.4,
+         159.8
+        ],
+        "p_sound": 0.919,
+        "novelty": 0.67,
+        "value": 1.021,
+        "terms": {
+         "expected_sound": 0.919,
+         "visual_novelty": 0.268,
+         "walking_cost": -0.166
+        }
+       }
+      ],
+      "chosen": "ob0b62af920",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      209,
+      5,
+      3
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22616,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         148.6,
+         126.9,
+         163.7,
+         157.1
+        ],
+        "p_sound": 0.943,
+        "novelty": 0.697,
+        "value": 1.054,
+        "terms": {
+         "expected_sound": 0.943,
+         "visual_novelty": 0.279,
+         "walking_cost": -0.168
+        }
+       },
+       {
+        "token": "o2050048e69",
+        "box": [
+         97.3,
+         127.0,
+         111.6,
+         155.7
+        ],
+        "p_sound": 0.867,
+        "novelty": 0.732,
+        "value": 0.987,
+        "terms": {
+         "expected_sound": 0.867,
+         "visual_novelty": 0.293,
+         "walking_cost": -0.173
+        }
+       }
+      ],
+      "chosen": "o61065ea2c7",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5553
+   },
+   "vision_cpu_s": 0.078,
+   "life_cpu_s": 0.0,
+   "wall_s": 75.3
+  },
+  {
+   "seed": 12,
+   "train_side": "right",
+   "rows": [
+    {
+     "phase": "teach",
+     "k": 0,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -125,
+      273,
+      4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 6,
+      "timestamp": 21116,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "ob274286cdd",
+        "box": [
+         102.9,
+         126.8,
+         118.3,
+         157.5
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.742,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.158
+        }
+       },
+       {
+        "token": "oc4074a2f7b",
+        "box": [
+         158.8,
+         126.8,
+         175.4,
+         159.8
+        ],
+        "p_sound": 0.5,
+        "novelty": 1.0,
+        "value": 0.738,
+        "terms": {
+         "expected_sound": 0.5,
+         "visual_novelty": 0.4,
+         "walking_cost": -0.162
+        }
+       }
+      ],
+      "chosen": "oc4074a2f7b",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 1,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      282,
+      -42,
+      -2
+     ],
+     "chosen_ring": false,
+     "decision": {
+      "frame_id": 10,
+      "timestamp": 21280,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "of4ba9fab49",
+        "box": [
+         137.5,
+         127.0,
+         151.8,
+         155.7
+        ],
+        "p_sound": 0.996,
+        "novelty": 0.132,
+        "value": 0.88,
+        "terms": {
+         "expected_sound": 0.996,
+         "visual_novelty": 0.053,
+         "walking_cost": -0.169
+        }
+       },
+       {
+        "token": "o3e3c0748b4",
+        "box": [
+         85.5,
+         127.0,
+         100.4,
+         156.8
+        ],
+        "p_sound": 0.975,
+        "novelty": 0.634,
+        "value": 1.053,
+        "terms": {
+         "expected_sound": 0.975,
+         "visual_novelty": 0.254,
+         "walking_cost": -0.176
+        }
+       }
+      ],
+      "chosen": "o3e3c0748b4",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "silence"
+    },
+    {
+     "phase": "teach",
+     "k": 2,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      -10,
+      -389,
+      1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 14,
+      "timestamp": 21452,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o180a6f13dc",
+        "box": [
+         99.9,
+         127.2,
+         113.2,
+         153.8
+        ],
+        "p_sound": 0.007,
+        "novelty": 0.282,
+        "value": -0.065,
+        "terms": {
+         "expected_sound": 0.007,
+         "visual_novelty": 0.113,
+         "walking_cost": -0.185
+        }
+       },
+       {
+        "token": "o911077d98a",
+        "box": [
+         147.0,
+         127.2,
+         160.5,
+         154.2
+        ],
+        "p_sound": 0.98,
+        "novelty": 0.178,
+        "value": 0.866,
+        "terms": {
+         "expected_sound": 0.98,
+         "visual_novelty": 0.071,
+         "walking_cost": -0.185
+        }
+       }
+      ],
+      "chosen": "o911077d98a",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 3,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      94,
+      -120,
+      3
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 18,
+      "timestamp": 21632,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2c2804d912",
+        "box": [
+         150.3,
+         127.0,
+         164.9,
+         156.4
+        ],
+        "p_sound": 0.987,
+        "novelty": 0.11,
+        "value": 0.857,
+        "terms": {
+         "expected_sound": 0.987,
+         "visual_novelty": 0.044,
+         "walking_cost": -0.174
+        }
+       },
+       {
+        "token": "of45eee5002",
+        "box": [
+         100.3,
+         127.1,
+         114.2,
+         155.0
+        ],
+        "p_sound": 0.086,
+        "novelty": 0.223,
+        "value": -0.001,
+        "terms": {
+         "expected_sound": 0.086,
+         "visual_novelty": 0.089,
+         "walking_cost": -0.176
+        }
+       }
+      ],
+      "chosen": "o2c2804d912",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 4,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      307,
+      215,
+      -1
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 22,
+      "timestamp": 21804,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o59bf2f7856",
+        "box": [
+         139.8,
+         126.8,
+         155.2,
+         157.7
+        ],
+        "p_sound": 0.978,
+        "novelty": 0.15,
+        "value": 0.88,
+        "terms": {
+         "expected_sound": 0.978,
+         "visual_novelty": 0.06,
+         "walking_cost": -0.158
+        }
+       },
+       {
+        "token": "od7d2c78cff",
+        "box": [
+         84.7,
+         126.9,
+         100.4,
+         158.3
+        ],
+        "p_sound": 0.241,
+        "novelty": 0.351,
+        "value": 0.214,
+        "terms": {
+         "expected_sound": 0.241,
+         "visual_novelty": 0.14,
+         "walking_cost": -0.167
+        }
+       }
+      ],
+      "chosen": "o59bf2f7856",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "teach",
+     "k": 5,
+     "ring_side": "right",
+     "paint": "marks",
+     "jitter": [
+      171,
+      -399,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 26,
+      "timestamp": 21964,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe222be0eee",
+        "box": [
+         138.2,
+         127.2,
+         151.4,
+         153.6
+        ],
+        "p_sound": 0.969,
+        "novelty": 0.229,
+        "value": 0.877,
+        "terms": {
+         "expected_sound": 0.969,
+         "visual_novelty": 0.092,
+         "walking_cost": -0.184
+        }
+       },
+       {
+        "token": "o4544e1389a",
+        "box": [
+         90.7,
+         127.2,
+         104.3,
+         154.5
+        ],
+        "p_sound": 0.396,
+        "novelty": 0.409,
+        "value": 0.372,
+        "terms": {
+         "expected_sound": 0.396,
+         "visual_novelty": 0.164,
+         "walking_cost": -0.188
+        }
+       }
+      ],
+      "chosen": "oe222be0eee",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      50,
+      -24,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 30,
+      "timestamp": 22140,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "oe0bea18c4b",
+        "box": [
+         141.6,
+         127.0,
+         156.0,
+         155.8
+        ],
+        "p_sound": 0.635,
+        "novelty": 0.389,
+        "value": 0.619,
+        "terms": {
+         "expected_sound": 0.635,
+         "visual_novelty": 0.155,
+         "walking_cost": -0.171
+        }
+       },
+       {
+        "token": "oabf86b2249",
+        "box": [
+         89.8,
+         127.0,
+         104.7,
+         156.8
+        ],
+        "p_sound": 0.952,
+        "novelty": 0.184,
+        "value": 0.853,
+        "terms": {
+         "expected_sound": 0.952,
+         "visual_novelty": 0.073,
+         "walking_cost": -0.172
+        }
+       }
+      ],
+      "chosen": "oabf86b2249",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "test",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "marks",
+     "jitter": [
+      -53,
+      -185,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 34,
+      "timestamp": 22308,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "odd351c7be9",
+        "box": [
+         88.6,
+         127.1,
+         103.2,
+         156.2
+        ],
+        "p_sound": 0.96,
+        "novelty": 0.225,
+        "value": 0.873,
+        "terms": {
+         "expected_sound": 0.96,
+         "visual_novelty": 0.09,
+         "walking_cost": -0.177
+        }
+       },
+       {
+        "token": "oe73aed541f",
+        "box": [
+         138.9,
+         127.1,
+         152.6,
+         154.4
+        ],
+        "p_sound": 0.878,
+        "novelty": 0.295,
+        "value": 0.818,
+        "terms": {
+         "expected_sound": 0.878,
+         "visual_novelty": 0.118,
+         "walking_cost": -0.178
+        }
+       }
+      ],
+      "chosen": "odd351c7be9",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 0,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      50,
+      -24,
+      -2
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 38,
+      "timestamp": 22480,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o73dbc8e17e",
+        "box": [
+         141.6,
+         127.0,
+         156.0,
+         155.8
+        ],
+        "p_sound": 0.983,
+        "novelty": 0.568,
+        "value": 1.039,
+        "terms": {
+         "expected_sound": 0.983,
+         "visual_novelty": 0.227,
+         "walking_cost": -0.171
+        }
+       },
+       {
+        "token": "ob0b62af920",
+        "box": [
+         89.8,
+         127.0,
+         104.7,
+         156.8
+        ],
+        "p_sound": 0.892,
+        "novelty": 0.902,
+        "value": 1.081,
+        "terms": {
+         "expected_sound": 0.892,
+         "visual_novelty": 0.361,
+         "walking_cost": -0.172
+        }
+       }
+      ],
+      "chosen": "ob0b62af920",
+      "rule": "max value over the activity menu; 2 within 0.05: seeded coin"
+     },
+     "outcome": "sound"
+    },
+    {
+     "phase": "covered",
+     "k": 1,
+     "ring_side": "left",
+     "paint": "cover",
+     "jitter": [
+      -53,
+      -185,
+      -4
+     ],
+     "chosen_ring": true,
+     "decision": {
+      "frame_id": 42,
+      "timestamp": 22648,
+      "source": "eden-eye",
+      "candidates": [
+       {
+        "token": "o2050048e69",
+        "box": [
+         88.6,
+         127.1,
+         103.2,
+         156.2
+        ],
+        "p_sound": 0.947,
+        "novelty": 0.88,
+        "value": 1.122,
+        "terms": {
+         "expected_sound": 0.947,
+         "visual_novelty": 0.352,
+         "walking_cost": -0.177
+        }
+       },
+       {
+        "token": "o61065ea2c7",
+        "box": [
+         138.9,
+         127.1,
+         152.6,
+         154.4
+        ],
+        "p_sound": 0.968,
+        "novelty": 0.612,
+        "value": 1.035,
+        "terms": {
+         "expected_sound": 0.968,
+         "visual_novelty": 0.245,
+         "walking_cost": -0.178
+        }
+       }
+      ],
+      "chosen": "o2050048e69",
+      "rule": "max value over the activity menu"
+     },
+     "outcome": "sound"
+    }
+   ],
+   "vision_persisted_in_checkpoint": true,
+   "eye": {
+    "frames": 42,
+    "timeouts": 0,
+    "latency_median_s": 0.5619
+   },
+   "vision_cpu_s": 0.078,
+   "life_cpu_s": 0.0,
+   "wall_s": 76.5
+  }
+ ]
+}

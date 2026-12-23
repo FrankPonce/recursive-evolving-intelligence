@@ -1,0 +1,27 @@
+{
+ "code": {
+  "commit": "cba31f07c364393dc100fd387d335807f868bec1",
+  "dirty": null,
+  "source": "git archive"
+ },
+ "native": {
+  "tree_sources": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9",
+  "built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9",
+  "matches_tree": true,
+  "available": true,
+  "binary_sha256": "2fcf8a612aaeda966775de679104db43bf60c3a7428b36fa2e5aa3ab88fdeeb4"
+ },
+ "models": {
+  "rei/knowledge/MANIFEST.json": "218d5242a0749df9db24378bca7919d02d19d8ab120e6fc947ab03e13325d81a",
+  "rei/knowledge/teach_store_v1.json": "2db32f839d59f3aeb32bee7c5909563b85205b9eb91ac9e2037af0f5b695e017",
+  "rei/meta1_budget_target.json": "16f037e9edb9defcdbbdfb0216b6cf28370d7c00ba986d85d3d900801341ed44",
+  "rei/meta1_mh2_policy.json": "d0f2619456b4efea692384bce3598d55943a09ae8924231f0383f14bfe4db320",
+  "rei/meta1_mh2_policy_v2.json": "e9e84ac47be19d8c51b858e44f6958eeb86a92b3e67ddbd9484897e6f48055af",
+  "rei/neuro_c2_model.json": "6f0a696165298698f86f59a99a0c173afaaedebb07972a5539941bf2fc7ebfa6",
+  "rei/verifier_model.json": "15a7e67f4727ab804595c9d51d28f36e39783bf1407f79c3721782f52936c561",
+  "rei/verifier_model_v1.json": "a0ca5a5aea3eb9d630faa9d43576dfec3796bf04b626112b33c02489d57fa8c4"
+ },
+ "python": "3.12.3",
+ "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+ "environment": {}
+}

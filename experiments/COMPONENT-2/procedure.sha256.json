@@ -1,0 +1,12 @@
+{
+ "rei/lessons.py": "66ceb2b7e3777b3356c169035038488330b78731c3652f524022ded58258dad0",
+ "rei/taught.py": "5a4eba4c7b13c454f7498d5be1ffbdbac9938b7419ded7e93f92bc182e2b48be",
+ "rei/solver.py": "481143bde9647d26867b12214ecbb2621489c7fe53014b4719f9454ed3c8514e",
+ "rei/work.py": "2bf5cab108e56b5c9c5bb11dea8aff9a4fb62c2ad5dd4ca9e7d12243010206b2",
+ "rei/seeds.py": "f8a8ef662a1bfdfbdbb9b8f28636ca0e64296f7b83a534193b4625c784e70ef8",
+ "experiments/COMPONENT-1/comp1.py": "f114806a00dec21f2ee557bbd9cd3e78659c3a5ef2f84fc0e46c4dd33a596d85",
+ "experiments/LESSONS-3/lessons3.py": "1765920e1eccb2885ccfe6566a9d855ca10f07464daf32fbab1020eebb5513b1",
+ "experiments/LESSONS-2/lessons2.py": "5cb9d898143857fc956e558a2e2f6734d7482e5c7c770beb60423589942feb17",
+ "experiments/SMALLER-LESSONS/killtest.py": "76232c10af4424d5841e896544e9fc13a3ae8461cba0f41e3b69937bd44241d6",
+ "experiments/COMPOUND-1/material.py": "d6bf37676adbc3f88cbe8cb8f7418bbb42031b40078cd6343ee5e6707a1cddb6"
+}

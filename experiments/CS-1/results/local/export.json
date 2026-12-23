@@ -1,0 +1,42 @@
+{
+ "limits": "seq-8192",
+ "exported": "cs1-C-count0",
+ "program": [
+  "length",
+  [
+   "h_filter",
+   [
+    "d_gt",
+    [
+     "input"
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "d_l430314a4",
+    [
+     "input"
+    ]
+   ]
+  ]
+ ],
+ "via": "decompose-v1",
+ "library_dependency": "d_l430314a4",
+ "hidden_passed": 25,
+ "hidden_total": 25,
+ "scaling_passed": 4,
+ "scaling_total": 4,
+ "load_error": null,
+ "isolation": [
+  "fresh-process",
+  "isolated-mode",
+  "empty-cwd",
+  "timeout"
+ ],
+ "module_bytes": 11605
+}

@@ -1,0 +1,284 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "clamped-walk",
+ "title": "Position after each move, never below 0",
+ "types": {
+  "in": "Seq[Int]",
+  "out": "Seq[Int]"
+ },
+ "args": [
+  "xs"
+ ],
+ "requires": [],
+ "reference_python": "def solve(xs):\n    p = 0\n    out = [0]\n    for x in xs:\n        p = max(0, p + x)\n        out.append(p)\n    return out[1:]",
+ "cases": [
+  {
+   "input": [],
+   "edge": true,
+   "output": []
+  },
+  {
+   "input": [
+    -4
+   ],
+   "edge": true,
+   "output": [
+    0
+   ]
+  },
+  {
+   "input": [
+    3,
+    -5,
+    2,
+    6,
+    -1
+   ],
+   "output": [
+    3,
+    0,
+    2,
+    8,
+    7
+   ]
+  },
+  {
+   "input": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    4
+   ],
+   "output": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "input": [
+    -2,
+    7,
+    -9,
+    3
+   ],
+   "output": [
+    0,
+    7,
+    0,
+    3
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "name": "places",
+   "pattern": "state",
+   "reads": [
+    "xs"
+   ],
+   "type": "Seq[Int]",
+   "over": "xs",
+   "start": {
+    "place": "0"
+   },
+   "update": {
+    "place": "max(0, place + item)"
+   },
+   "result": {
+    "var": "place",
+    "take": "history"
+   }
+  },
+  {
+   "name": "after_moves",
+   "pattern": "direct",
+   "reads": [
+    "places"
+   ],
+   "type": "Seq[Int]",
+   "python": "places[1:]"
+  }
+ ],
+ "trace_cases": [
+  2,
+  3
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "places": {
+     "start": {
+      "place": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "item": 3,
+       "before": {
+        "place": 0
+       },
+       "after": {
+        "place": 3
+       }
+      },
+      {
+       "index": 1,
+       "item": -5,
+       "before": {
+        "place": 3
+       },
+       "after": {
+        "place": 0
+       }
+      },
+      {
+       "index": 2,
+       "item": 2,
+       "before": {
+        "place": 0
+       },
+       "after": {
+        "place": 2
+       }
+      },
+      {
+       "index": 3,
+       "item": 6,
+       "before": {
+        "place": 2
+       },
+       "after": {
+        "place": 8
+       }
+      },
+      {
+       "index": 4,
+       "item": -1,
+       "before": {
+        "place": 8
+       },
+       "after": {
+        "place": 7
+       }
+      }
+     ],
+     "value": [
+      0,
+      3,
+      0,
+      2,
+      8,
+      7
+     ]
+    },
+    "after_moves": {
+     "value": [
+      3,
+      0,
+      2,
+      8,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "places": {
+     "start": {
+      "place": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "item": 1,
+       "before": {
+        "place": 0
+       },
+       "after": {
+        "place": 1
+       }
+      },
+      {
+       "index": 1,
+       "item": 1,
+       "before": {
+        "place": 1
+       },
+       "after": {
+        "place": 2
+       }
+      },
+      {
+       "index": 2,
+       "item": -1,
+       "before": {
+        "place": 2
+       },
+       "after": {
+        "place": 1
+       }
+      },
+      {
+       "index": 3,
+       "item": -1,
+       "before": {
+        "place": 1
+       },
+       "after": {
+        "place": 0
+       }
+      },
+      {
+       "index": 4,
+       "item": -1,
+       "before": {
+        "place": 0
+       },
+       "after": {
+        "place": 0
+       }
+      },
+      {
+       "index": 5,
+       "item": 4,
+       "before": {
+        "place": 0
+       },
+       "after": {
+        "place": 4
+       }
+      }
+     ],
+     "value": [
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      4
+     ]
+    },
+    "after_moves": {
+     "value": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

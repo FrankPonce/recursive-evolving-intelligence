@@ -1,0 +1,22 @@
+{
+ "steps": 1,
+ "errors": {},
+ "status": "measured",
+ "inside": 1,
+ "grammar_ok": 1,
+ "found": 1,
+ "exact": 1,
+ "size": {
+  "4": 1
+ },
+ "level_done": {
+  "4": 1
+ },
+ "work": [
+  4.735
+ ],
+ "by_group": {
+  "unreached_element_rows:inside": 1
+ },
+ "kill1": "KILLED"
+}

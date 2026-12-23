@@ -1,0 +1,149 @@
+{
+ "sets": {
+  "dev592": {
+   "B": {
+    "tasks": 592,
+    "hidden_valid": 175,
+    "wrong_fit": 2,
+    "errors": 0,
+    "units": 382570159798804,
+    "wall_s": 360.1
+   },
+   "NA": {
+    "tasks": 592,
+    "hidden_valid": 180,
+    "wrong_fit": 3,
+    "errors": 0,
+    "units": 393812844400964,
+    "wall_s": 513.3
+   },
+   "NAs": {
+    "tasks": 592,
+    "hidden_valid": 176,
+    "wrong_fit": 2,
+    "errors": 0,
+    "units": 391006284737574,
+    "wall_s": 498.5
+   },
+   "NAe": {
+    "tasks": 592,
+    "hidden_valid": 180,
+    "wrong_fit": 3,
+    "errors": 0,
+    "units": 378107413052244,
+    "wall_s": 860.5
+   },
+   "NA_wins": 6,
+   "NA_losses": 1,
+   "NAs_wins": 2,
+   "NAs_losses": 1,
+   "NAe_wins": 6,
+   "NAe_losses": 1
+  },
+  "dev83": {
+   "B": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "errors": 0,
+    "units": 39528071097302,
+    "wall_s": 44.7
+   },
+   "NA": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong_fit": 10,
+    "errors": 0,
+    "units": 36186111779018,
+    "wall_s": 48.7
+   },
+   "NAs": {
+    "tasks": 77,
+    "hidden_valid": 23,
+    "wrong_fit": 11,
+    "errors": 0,
+    "units": 37898241631328,
+    "wall_s": 49.5
+   },
+   "NAe": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong_fit": 10,
+    "errors": 0,
+    "units": 34751851912350,
+    "wall_s": 78.8
+   },
+   "NA_wins": 7,
+   "NA_losses": 2,
+   "NAs_wins": 4,
+   "NAs_losses": 1,
+   "NAe_wins": 7,
+   "NAe_losses": 2
+  },
+  "sm55": {
+   "B": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0,
+    "units": 41212523161688,
+    "wall_s": 43.9
+   },
+   "NA": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0,
+    "units": 42483836999116,
+    "wall_s": 49.7
+   },
+   "NAs": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0,
+    "units": 41903888569378,
+    "wall_s": 47.6
+   },
+   "NAe": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0,
+    "units": 41372149247754,
+    "wall_s": 85.4
+   },
+   "NA_wins": 0,
+   "NA_losses": 0,
+   "NAs_wins": 0,
+   "NAs_losses": 0,
+   "NAe_wins": 0,
+   "NAe_losses": 0
+  }
+ },
+ "totals": {
+  "B": {
+   "hidden_valid": 207,
+   "wrong_fit": 12
+  },
+  "NA": {
+   "hidden_valid": 217,
+   "wrong_fit": 13
+  },
+  "NAs": {
+   "hidden_valid": 211,
+   "wrong_fit": 13
+  },
+  "NAe": {
+   "hidden_valid": 217,
+   "wrong_fit": 13
+  }
+ },
+ "rule1_each_set": true,
+ "rule2_more_solves": true,
+ "rule3_wrong_not_more": false,
+ "rule4_unit_gate": true,
+ "rule5_determinism": true,
+ "errors": 0,
+ "verdict": "KEEP OFF"
+}

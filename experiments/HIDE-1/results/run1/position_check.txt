@@ -1,0 +1,7 @@
+M3 + true position (oracle): 0.5176
+M4 + true position: 0.6111
+position from near misses only: 0.6098
+position from all search features: 0.5691
+F near_sim median 0.687 near_exact mean 0.324
+G near_sim median 0.59 near_exact mean 0.251
+labels by position (disc unseen): {'F': {'select': 127, 'reorder': 91, 'elementwise': 107, 'reshape': 44}, 'G': {'reshape': 76, 'select': 111, 'elementwise': 80, 'reorder': 90, 'aggregate': 12}}

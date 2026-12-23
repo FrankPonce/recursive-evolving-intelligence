@@ -1,0 +1,30 @@
+; EDEN planet (track D of docs/EDEN_BUILD.md). Written by hand; the editor may reorder it on first save.
+; The Python world (exnihilo/eden/world.py) is authoritative. This project renders a run directory and gives the
+; organism a body and a place. It decides nothing.
+
+config_version=5
+
+[application]
+
+config/name="EDEN planet (track D)"
+config/description="Replays the moved events of an EDEN run directory on a small spherical region. Viewer only."
+run/main_scene="res://core.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=0.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+anti_aliasing/quality/msaa_3d=2

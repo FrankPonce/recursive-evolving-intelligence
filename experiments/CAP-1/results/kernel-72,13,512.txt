@@ -1,0 +1,3 @@
+strict {'programs': 1341, 'with new ops': 209, 'cases': 5364, 'aborted to Python': 2222, 'mismatches': 0}
+plain {'programs': 1357, 'with new ops': 209, 'cases': 5428, 'aborted to Python': 1, 'mismatches': 0}
+TOTAL {'strict': {'programs': 1341, 'with new ops': 209, 'cases': 5364, 'aborted to Python': 2222, 'mismatches': 0}, 'plain': {'programs': 1357, 'with new ops': 209, 'cases': 5428, 'aborted to Python': 1, 'mismatches': 0}}

@@ -1,0 +1,302 @@
+{
+ "arm": "NEW+ALL+M2r+W2",
+ "comparisons": [
+  {
+   "qwen": "llm_q2b_on_32k",
+   "max_tokens": 32768,
+   "rei_run": "wall_dev83_r1",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 21,
+   "both": 11,
+   "rei_only": 20,
+   "qwen_only": 10,
+   "neither": 31,
+   "sign_test_p_two_sided": 0.0987,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 3,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     18
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_on_32k",
+   "max_tokens": 32768,
+   "rei_run": "wall_dev83_r2",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 21,
+   "both": 11,
+   "rei_only": 20,
+   "qwen_only": 10,
+   "neither": 31,
+   "sign_test_p_two_sided": 0.0987,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 3,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     18
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_on_32k",
+   "max_tokens": 32768,
+   "rei_run": "wall_dev83_r3",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 21,
+   "both": 11,
+   "rei_only": 20,
+   "qwen_only": 10,
+   "neither": 31,
+   "sign_test_p_two_sided": 0.0987,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 3,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     18
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_on_16k",
+   "max_tokens": 16384,
+   "rei_run": "wall_dev83_r1",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 18,
+   "both": 9,
+   "rei_only": 22,
+   "qwen_only": 9,
+   "neither": 32,
+   "sign_test_p_two_sided": 0.0294,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 2,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     15
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_on_16k",
+   "max_tokens": 16384,
+   "rei_run": "wall_dev83_r2",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 18,
+   "both": 9,
+   "rei_only": 22,
+   "qwen_only": 9,
+   "neither": 32,
+   "sign_test_p_two_sided": 0.0294,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 2,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     15
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_on_16k",
+   "max_tokens": 16384,
+   "rei_run": "wall_dev83_r3",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 18,
+   "both": 9,
+   "rei_only": 22,
+   "qwen_only": 9,
+   "neither": 32,
+   "sign_test_p_two_sided": 0.0294,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 2,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     15
+    ],
+    "mbppplus": [
+     10,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_off_8k",
+   "max_tokens": 8192,
+   "rei_run": "wall_dev83_r1",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 4,
+   "both": 2,
+   "rei_only": 29,
+   "qwen_only": 2,
+   "neither": 39,
+   "sign_test_p_two_sided": 0.0,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 1,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     3
+    ],
+    "mbppplus": [
+     10,
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_off_8k",
+   "max_tokens": 8192,
+   "rei_run": "wall_dev83_r2",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 4,
+   "both": 2,
+   "rei_only": 29,
+   "qwen_only": 2,
+   "neither": 39,
+   "sign_test_p_two_sided": 0.0,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 1,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     3
+    ],
+    "mbppplus": [
+     10,
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "qwen": "llm_q2b_off_8k",
+   "max_tokens": 8192,
+   "rei_run": "wall_dev83_r3",
+   "tasks": 77,
+   "scored": 72,
+   "rei": 31,
+   "qwen_solved": 4,
+   "both": 2,
+   "rei_only": 29,
+   "qwen_only": 2,
+   "neither": 39,
+   "sign_test_p_two_sided": 0.0,
+   "rei_wrong_fits": 11,
+   "qwen_visible_pass_hidden_fail": 1,
+   "by_source": {
+    "humanevalplus": [
+     1,
+     0,
+     0
+    ],
+    "list_functions": [
+     61,
+     28,
+     3
+    ],
+    "mbppplus": [
+     10,
+     3,
+     1
+    ]
+   }
+  }
+ ]
+}

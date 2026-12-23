@@ -1,0 +1,227 @@
+{
+ "per_stream": {
+  "S0-S3_WXYZ": {
+   "exams": [
+    48,
+    56
+   ],
+   "controls": [
+    29,
+    29
+   ],
+   "learn": [
+    110,
+    122
+   ],
+   "wrong": [
+    11,
+    7
+   ],
+   "offered_median": [
+    11.0,
+    10.0
+   ]
+  },
+  "S0-S3_WZYX": {
+   "exams": [
+    50,
+    53
+   ],
+   "controls": [
+    30,
+    29
+   ],
+   "learn": [
+    109,
+    114
+   ],
+   "wrong": [
+    9,
+    10
+   ],
+   "offered_median": [
+    11.0,
+    9.0
+   ]
+  },
+  "S0-S3_XWZY": {
+   "exams": [
+    45,
+    53
+   ],
+   "controls": [
+    30,
+    29
+   ],
+   "learn": [
+    104,
+    118
+   ],
+   "wrong": [
+    14,
+    8
+   ],
+   "offered_median": [
+    11.0,
+    9.0
+   ]
+  },
+  "S0-S3_XYZW": {
+   "exams": [
+    46,
+    47
+   ],
+   "controls": [
+    30,
+    29
+   ],
+   "learn": [
+    108,
+    110
+   ],
+   "wrong": [
+    11,
+    8
+   ],
+   "offered_median": [
+    11.0,
+    10.0
+   ]
+  },
+  "S0-S3_YXWZ": {
+   "exams": [
+    44,
+    49
+   ],
+   "controls": [
+    29,
+    28
+   ],
+   "learn": [
+    105,
+    116
+   ],
+   "wrong": [
+    13,
+    7
+   ],
+   "offered_median": [
+    11.0,
+    10.5
+   ]
+  },
+  "S0-S3_YZWX": {
+   "exams": [
+    45,
+    49
+   ],
+   "controls": [
+    29,
+    29
+   ],
+   "learn": [
+    104,
+    109
+   ],
+   "wrong": [
+    12,
+    8
+   ],
+   "offered_median": [
+    11.0,
+    11.0
+   ]
+  },
+  "S0-S3_ZWXY": {
+   "exams": [
+    50,
+    53
+   ],
+   "controls": [
+    30,
+    29
+   ],
+   "learn": [
+    112,
+    116
+   ],
+   "wrong": [
+    8,
+    9
+   ],
+   "offered_median": [
+    11.0,
+    9.0
+   ]
+  },
+  "S0-S3_ZYXW": {
+   "exams": [
+    51,
+    49
+   ],
+   "controls": [
+    30,
+    29
+   ],
+   "learn": [
+    109,
+    110
+   ],
+   "wrong": [
+    8,
+    8
+   ],
+   "offered_median": [
+    11.0,
+    9.0
+   ]
+  }
+ },
+ "single_shot": {
+  "dev592": {
+   "BASE": {
+    "hv": 181,
+    "wrong": 2
+   },
+   "LB": {
+    "hv": 181,
+    "wrong": 2
+   }
+  },
+  "dev83": {
+   "BASE": {
+    "hv": 24,
+    "wrong": 6
+   },
+   "LB": {
+    "hv": 24,
+    "wrong": 6
+   }
+  },
+  "sm55": {
+   "BASE": {
+    "hv": 36,
+    "wrong": 1
+   },
+   "LB": {
+    "hv": 36,
+    "wrong": 1
+   }
+  }
+ },
+ "checks": {
+  "exams >= BASE in total": true,
+  "no stream more than 1 exam below": false,
+  "controls not lower by more than 1 per stream": true,
+  "determinism replicate identical": true,
+  "improvement: exams >= BASE + 3": true,
+  "median operators offered lower": true,
+  "learning hidden-valid not lower by more than 2 per stream": true,
+  "lifelong wrong fits not higher": true,
+  "single shot complete": true,
+  "single shot not lower on any set": true,
+  "single shot wrong fits not higher": true,
+  "unit gate": true
+ },
+ "verdict": "KEEP OFF"
+}

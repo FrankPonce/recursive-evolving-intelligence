@@ -1,0 +1,3162 @@
+{
+ "config": {
+  "strategies": [
+   "deduce",
+   "bidir",
+   "dec1"
+  ],
+  "best": "deduce",
+  "tstudy": 2400.0,
+  "item": 120.0,
+  "secs": 10.0
+ },
+ "summary": {
+  "A": {
+   "L3": 5,
+   "control": 5,
+   "learn-phase solved": 24,
+   "acquired raw": 4,
+   "acquired wide": 4,
+   "library": 22,
+   "compute s": {
+    "reasoning": 299.7,
+    "studying": 0.0,
+    "consolidation": 0.0
+   }
+  },
+  "B": {
+   "L3": 5,
+   "control": 5,
+   "learn-phase solved": 26,
+   "acquired raw": 4,
+   "acquired wide": 4,
+   "library": 29,
+   "compute s": {
+    "reasoning": 1455.6,
+    "studying": 0.0,
+    "consolidation": 0.0
+   }
+  },
+  "C": {
+   "L3": 5,
+   "control": 5,
+   "learn-phase solved": 24,
+   "acquired raw": 4,
+   "acquired wide": 4,
+   "library": 25,
+   "compute s": {
+    "reasoning": 298.3,
+    "studying": 2037.2,
+    "consolidation": 0.0
+   }
+  },
+  "D": {
+   "L3": 4,
+   "control": 5,
+   "learn-phase solved": 24,
+   "acquired raw": 4,
+   "acquired wide": 4,
+   "library": 25,
+   "compute s": {
+    "reasoning": 299.6,
+    "studying": 2177.0,
+    "consolidation": 0.3
+   }
+  },
+  "E": {
+   "L3": 5,
+   "control": 5,
+   "learn-phase solved": 24,
+   "acquired raw": 4,
+   "acquired wide": 4,
+   "library": 22,
+   "compute s": {
+    "reasoning": 296.6,
+    "studying": 2126.0,
+    "consolidation": 0.0
+   }
+  }
+ },
+ "paired": {
+  "D - A (L3)": {
+   "diff": -1,
+   "wins": 0,
+   "losses": 1
+  },
+  "D - B (L3)": {
+   "diff": -1,
+   "wins": 0,
+   "losses": 1
+  },
+  "D - E (L3)": {
+   "diff": -1,
+   "wins": 0,
+   "losses": 1
+  },
+  "C - A (L3)": {
+   "diff": 0,
+   "wins": 0,
+   "losses": 0
+  },
+  "D - C (L3)": {
+   "diff": -1,
+   "wins": 0,
+   "losses": 1
+  },
+  "B - A (L3)": {
+   "diff": 0,
+   "wins": 0,
+   "losses": 0
+  }
+ },
+ "streams": [
+  {
+   "family": "P0",
+   "arm": "A",
+   "rows": [
+    {
+     "phase": "learn",
+     "task": "P0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-01",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-02",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-03",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-04",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-05",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-06",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-07",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-08",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-09",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-10",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-11",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-12",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-13",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-14",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-15",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-16",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-17",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-18",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-19",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-20",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-01",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-02",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-03",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-04",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-05",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-06",
+     "level": "control",
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-07",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-08",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-09",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-10",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    }
+   ],
+   "acquired": {
+    "c1": {
+     "raw": true,
+     "wide": true
+    },
+    "c2": {
+     "raw": false,
+     "wide": false
+    },
+    "c3": {
+     "raw": true,
+     "wide": true
+    },
+    "c4": {
+     "raw": true,
+     "wide": true
+    },
+    "c5": {
+     "raw": false,
+     "wide": false
+    },
+    "c6": {
+     "raw": true,
+     "wide": true
+    }
+   },
+   "library": 22,
+   "compute s": {
+    "reasoning": 299.7,
+    "studying": 0.0,
+    "consolidation": 0.0
+   },
+   "study log": [],
+   "queue": {
+    "unresolved": 0,
+    "supported": 0,
+    "contested": 0,
+    "verified": 0
+   },
+   "soft errors": {}
+  },
+  {
+   "family": "P0",
+   "arm": "B",
+   "rows": [
+    {
+     "phase": "learn",
+     "task": "P0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-13",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-01",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-02",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-03",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-04",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-05",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-06",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-07",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-08",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-09",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-10",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-11",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-12",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-13",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-14",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-15",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-16",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-17",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-18",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-19",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-20",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-01",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-02",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-03",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-04",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-05",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-06",
+     "level": "control",
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-07",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-08",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-09",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-10",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    }
+   ],
+   "acquired": {
+    "c1": {
+     "raw": true,
+     "wide": true
+    },
+    "c2": {
+     "raw": false,
+     "wide": false
+    },
+    "c3": {
+     "raw": true,
+     "wide": true
+    },
+    "c4": {
+     "raw": true,
+     "wide": true
+    },
+    "c5": {
+     "raw": false,
+     "wide": false
+    },
+    "c6": {
+     "raw": true,
+     "wide": true
+    }
+   },
+   "library": 29,
+   "compute s": {
+    "reasoning": 1455.6,
+    "studying": 0.0,
+    "consolidation": 0.0
+   },
+   "study log": [],
+   "queue": {
+    "unresolved": 0,
+    "supported": 0,
+    "contested": 0,
+    "verified": 0
+   },
+   "soft errors": {}
+  },
+  {
+   "family": "P0",
+   "arm": "C",
+   "rows": [
+    {
+     "phase": "learn",
+     "task": "P0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-01",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-02",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-03",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-04",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-05",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-06",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-07",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-08",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-09",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-10",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-11",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-12",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-13",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-14",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-15",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-16",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-17",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-18",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-19",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-20",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-01",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-02",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-03",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-04",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-05",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-06",
+     "level": "control",
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-07",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-08",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-09",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-10",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    }
+   ],
+   "acquired": {
+    "c1": {
+     "raw": true,
+     "wide": true
+    },
+    "c2": {
+     "raw": false,
+     "wide": false
+    },
+    "c3": {
+     "raw": true,
+     "wide": true
+    },
+    "c4": {
+     "raw": true,
+     "wide": true
+    },
+    "c5": {
+     "raw": false,
+     "wide": false
+    },
+    "c6": {
+     "raw": true,
+     "wide": true
+    }
+   },
+   "library": 25,
+   "compute s": {
+    "reasoning": 298.3,
+    "studying": 2037.2,
+    "consolidation": 0.0
+   },
+   "study log": [
+    {
+     "studied": 1,
+     "learned": 0,
+     "level": 0
+    },
+    {
+     "studied": 6,
+     "learned": 1,
+     "level": 1
+    },
+    {
+     "studied": 15,
+     "learned": 0,
+     "level": 2
+    }
+   ],
+   "queue": {
+    "unresolved": 19,
+    "supported": 1,
+    "contested": 0,
+    "verified": 0
+   },
+   "soft errors": {}
+  },
+  {
+   "family": "P0",
+   "arm": "E",
+   "rows": [
+    {
+     "phase": "learn",
+     "task": "P0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-01",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-02",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-03",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-04",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-05",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-06",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-07",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-08",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-09",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-10",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-11",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-12",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-13",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-14",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-15",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-16",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-17",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-18",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-19",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-20",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-01",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-02",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-03",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-04",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-05",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-06",
+     "level": "control",
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-07",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-08",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-09",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-10",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    }
+   ],
+   "acquired": {
+    "c1": {
+     "raw": true,
+     "wide": true
+    },
+    "c2": {
+     "raw": false,
+     "wide": false
+    },
+    "c3": {
+     "raw": true,
+     "wide": true
+    },
+    "c4": {
+     "raw": true,
+     "wide": true
+    },
+    "c5": {
+     "raw": false,
+     "wide": false
+    },
+    "c6": {
+     "raw": true,
+     "wide": true
+    }
+   },
+   "library": 22,
+   "compute s": {
+    "reasoning": 296.6,
+    "studying": 2126.0,
+    "consolidation": 0.0
+   },
+   "study log": [
+    {
+     "studied": 1,
+     "supported": 0,
+     "contested": 0,
+     "unresolved": 1,
+     "seconds": 91.5,
+     "level": 0
+    },
+    {
+     "studied": 6,
+     "supported": 1,
+     "contested": 0,
+     "unresolved": 5,
+     "seconds": 613.0,
+     "level": 1
+    },
+    {
+     "studied": 14,
+     "supported": 1,
+     "contested": 0,
+     "unresolved": 13,
+     "seconds": 1421.5,
+     "level": 2
+    }
+   ],
+   "queue": {
+    "unresolved": 18,
+    "supported": 2,
+    "contested": 0,
+    "verified": 0
+   },
+   "soft errors": {}
+  },
+  {
+   "family": "P0",
+   "arm": "D",
+   "rows": [
+    {
+     "phase": "learn",
+     "task": "P0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "learn",
+     "task": "P0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-01",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-02",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-03",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-04",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-05",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-06",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-07",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-08",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-09",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-10",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-11",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-12",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-13",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-14",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-15",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-16",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-17",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-18",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-19",
+     "level": 3,
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-L3-20",
+     "level": 3,
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-01",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-02",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-03",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-04",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-05",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-06",
+     "level": "control",
+     "fit": true,
+     "via": "bidir",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-07",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-08",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-09",
+     "level": "control",
+     "fit": true,
+     "via": "deduce",
+     "hidden_ok": true
+    },
+    {
+     "phase": "eval",
+     "task": "P0-C-10",
+     "level": "control",
+     "fit": false,
+     "via": null,
+     "hidden_ok": false
+    }
+   ],
+   "acquired": {
+    "c1": {
+     "raw": true,
+     "wide": true
+    },
+    "c2": {
+     "raw": false,
+     "wide": false
+    },
+    "c3": {
+     "raw": true,
+     "wide": true
+    },
+    "c4": {
+     "raw": true,
+     "wide": true
+    },
+    "c5": {
+     "raw": false,
+     "wide": false
+    },
+    "c6": {
+     "raw": true,
+     "wide": true
+    }
+   },
+   "library": 25,
+   "compute s": {
+    "reasoning": 299.6,
+    "studying": 2177.0,
+    "consolidation": 0.3
+   },
+   "study log": [
+    {
+     "studied": 1,
+     "supported": 0,
+     "contested": 0,
+     "unresolved": 1,
+     "seconds": 91.7,
+     "level": 0
+    },
+    {
+     "level": 0,
+     "dedupe removed": 0
+    },
+    {
+     "studied": 6,
+     "supported": 1,
+     "contested": 0,
+     "unresolved": 5,
+     "seconds": 613.1,
+     "level": 1
+    },
+    {
+     "level": 1,
+     "dedupe removed": 0
+    },
+    {
+     "studied": 14,
+     "supported": 1,
+     "contested": 0,
+     "unresolved": 13,
+     "seconds": 1472.2,
+     "level": 2
+    },
+    {
+     "level": 2,
+     "dedupe removed": 1
+    }
+   ],
+   "queue": {
+    "unresolved": 18,
+    "supported": 2,
+    "contested": 0,
+    "verified": 0
+   },
+   "soft errors": {}
+  }
+ ]
+}

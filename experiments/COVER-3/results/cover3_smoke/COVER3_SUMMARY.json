@@ -1,0 +1,150 @@
+{
+ "sets": {
+  "ss_dev592": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs+M": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_dev83": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs+M": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_sm55": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVERs+M": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  }
+ },
+ "missing_sets": [],
+ "unit_gate": true,
+ "totals": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVERs": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVERs+M": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  }
+ },
+ "determinism_vs_cover2": {
+  "compared": 18,
+  "differing": 15
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+COVERs": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": false,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": false,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+COVERs+M": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": false,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": false,
+   "qualifies": false
+  }
+ },
+ "verdict": "no extra qualifies: the single-shot default stays NEW+ALL+M2r+W2 (recorded as a negative)",
+ "adopt": null
+}

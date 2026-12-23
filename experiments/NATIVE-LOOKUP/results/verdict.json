@@ -1,0 +1,33 @@
+{
+ "wall_s": {
+  "BASE": [
+   1014.641,
+   971.755,
+   971.268
+  ],
+  "NEW": [
+   884.53,
+   860.492,
+   846.706
+  ]
+ },
+ "median": {
+  "BASE": 971.755,
+  "NEW": 860.492
+ },
+ "cut": 0.11449696682805854,
+ "gates": {
+  "every task has a row in all six runs, no error rows": true,
+  "all six runs have the same rows and accounting label": true,
+  "every work counter of every task is the same": true,
+  "one lifelong stream has the same rows": true,
+  "no unit test fails that passes at the base": true,
+  "no table changed without a version (debug mode)": true
+ },
+ "debug": {
+  "hit": 31470471,
+  "miss": 483096,
+  "plain": 86627
+ },
+ "verdict": "ADOPT"
+}

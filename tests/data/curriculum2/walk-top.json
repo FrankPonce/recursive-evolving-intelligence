@@ -1,0 +1,141 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "walk-top",
+ "title": "Highest place reached by a clamped walk, plus b",
+ "types": {
+  "in": "Pack[Seq[Int],Int]",
+  "out": "Int"
+ },
+ "args": [
+  "xs",
+  "b"
+ ],
+ "requires": [
+  "clamped-walk"
+ ],
+ "reference_python": "def solve(xs, b):\n    p = 0\n    top = 0\n    for x in xs:\n        p = max(0, p + x)\n        top = max(top, p)\n    return top + b",
+ "cases": [
+  {
+   "input": [
+    [],
+    2
+   ],
+   "edge": true,
+   "output": 2
+  },
+  {
+   "input": [
+    [
+     -4
+    ],
+    0
+   ],
+   "edge": true,
+   "output": 0
+  },
+  {
+   "input": [
+    [
+     3,
+     -5,
+     2,
+     6,
+     -1
+    ],
+    1
+   ],
+   "output": 9
+  },
+  {
+   "input": [
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     4
+    ],
+    -2
+   ],
+   "output": 2
+  },
+  {
+   "input": [
+    [
+     9,
+     -2,
+     7,
+     -9,
+     3
+    ],
+    5
+   ],
+   "output": 19
+  }
+ ],
+ "steps": [
+  {
+   "name": "places",
+   "pattern": "direct",
+   "reads": [
+    "xs"
+   ],
+   "type": "Seq[Int]",
+   "python": "[0] + clamped_walk(xs)"
+  },
+  {
+   "name": "answer",
+   "pattern": "direct",
+   "reads": [
+    "places",
+    "b"
+   ],
+   "type": "Int",
+   "python": "max(places) + b"
+  }
+ ],
+ "trace_cases": [
+  2,
+  3
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "places": {
+     "value": [
+      0,
+      3,
+      0,
+      2,
+      8,
+      7
+     ]
+    },
+    "answer": {
+     "value": 9
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "places": {
+     "value": [
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      4
+     ]
+    },
+    "answer": {
+     "value": 2
+    }
+   }
+  }
+ ]
+}

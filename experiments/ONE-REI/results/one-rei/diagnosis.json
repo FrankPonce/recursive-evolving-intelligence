@@ -1,0 +1,223 @@
+{
+ "per family": {
+  "S0": {
+   "L0 (OFF, ON)": [
+    24,
+    24
+   ],
+   "L1 (OFF, ON)": [
+    12,
+    11
+   ],
+   "L2 (OFF, ON)": [
+    7,
+    9
+   ],
+   "L3 (OFF, ON)": [
+    0,
+    0
+   ],
+   "control (OFF, ON)": [
+    7,
+    6
+   ]
+  },
+  "S1": {
+   "L0 (OFF, ON)": [
+    24,
+    24
+   ],
+   "L1 (OFF, ON)": [
+    7,
+    7
+   ],
+   "L2 (OFF, ON)": [
+    0,
+    5
+   ],
+   "L3 (OFF, ON)": [
+    0,
+    0
+   ],
+   "control (OFF, ON)": [
+    9,
+    10
+   ]
+  },
+  "S2": {
+   "L0 (OFF, ON)": [
+    24,
+    24
+   ],
+   "L1 (OFF, ON)": [
+    5,
+    5
+   ],
+   "L2 (OFF, ON)": [
+    0,
+    0
+   ],
+   "L3 (OFF, ON)": [
+    0,
+    0
+   ],
+   "control (OFF, ON)": [
+    14,
+    13
+   ]
+  },
+  "S3": {
+   "L0 (OFF, ON)": [
+    24,
+    24
+   ],
+   "L1 (OFF, ON)": [
+    10,
+    10
+   ],
+   "L2 (OFF, ON)": [
+    2,
+    2
+   ],
+   "L3 (OFF, ON)": [
+    0,
+    0
+   ],
+   "control (OFF, ON)": [
+    13,
+    12
+   ]
+  }
+ },
+ "entries per family": {
+  "S0": {
+   "stored": 64,
+   "offered at least once": 60,
+   "used at least once": 7,
+   "never offered": 4,
+   "used, by level and kind": {
+    "L0 whole": 5,
+    "L1 subtree": 2
+   },
+   "added per consolidation": [
+    23,
+    17,
+    12,
+    12
+   ]
+  },
+  "S1": {
+   "stored": 56,
+   "offered at least once": 31,
+   "used at least once": 8,
+   "never offered": 25,
+   "used, by level and kind": {
+    "L0 subtree": 1,
+    "L0 whole": 3,
+    "L1 subtree": 4
+   },
+   "added per consolidation": [
+    20,
+    12,
+    12,
+    12
+   ]
+  },
+  "S2": {
+   "stored": 27,
+   "offered at least once": 27,
+   "used at least once": 3,
+   "never offered": 0,
+   "used, by level and kind": {
+    "L0 whole": 3
+   },
+   "added per consolidation": [
+    21,
+    6,
+    0,
+    0
+   ]
+  },
+  "S3": {
+   "stored": 37,
+   "offered at least once": 36,
+   "used at least once": 3,
+   "never offered": 1,
+   "used, by level and kind": {
+    "L0 whole": 3
+   },
+   "added per consolidation": [
+    18,
+    14,
+    5,
+    0
+   ]
+  }
+ },
+ "lost (OFF hidden-valid, ON not)": [
+  {
+   "task": "S0A:S0-A-L1-05",
+   "level": 1,
+   "OFF via": "bidir",
+   "OFF work (ref s)": 4.66,
+   "ON found": false,
+   "ON via": null,
+   "ON exhausted": true,
+   "offered": 8,
+   "used": 0,
+   "mechanism": "displaced: offered entries, none used, allowance exhausted where OFF solved"
+  },
+  {
+   "task": "S0B:S0-B-C-06",
+   "level": "control",
+   "OFF via": "neuro_c2",
+   "OFF work (ref s)": 9.06,
+   "ON found": false,
+   "ON via": null,
+   "ON exhausted": true,
+   "offered": 8,
+   "used": 0,
+   "mechanism": "displaced: offered entries, none used, allowance exhausted where OFF solved"
+  },
+  {
+   "task": "S2B:S2-B-C-05",
+   "level": "control",
+   "OFF via": "multihyp:deduce",
+   "OFF work (ref s)": 5.38,
+   "ON found": true,
+   "ON via": "compose1",
+   "ON exhausted": false,
+   "offered": 8,
+   "used": 1,
+   "mechanism": "wrong entry: a learned entry led to a visible fit that fails the hidden cases"
+  },
+  {
+   "task": "S3A:S3-A-C-03",
+   "level": "control",
+   "OFF via": "decompose-v1",
+   "OFF work (ref s)": 7.95,
+   "ON found": false,
+   "ON via": null,
+   "ON exhausted": true,
+   "offered": 8,
+   "used": 0,
+   "mechanism": "displaced: offered entries, none used, allowance exhausted where OFF solved"
+  }
+ ],
+ "gained outside L2+L3": [
+  {
+   "task": "S1B:S1-B-C-01",
+   "level": "control",
+   "ON via": "compose1",
+   "used": 1
+  }
+ ],
+ "L2+L3 gains: via": {
+  "compose1": 6,
+  "decompose-v1": 1
+ },
+ "L2+L3 gains: used entry levels": {
+  "1": 7,
+  "0": 6
+ }
+}

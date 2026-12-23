@@ -1,0 +1,64 @@
+EDEN-0 E2 family 1: explore layout 1, transfer to layout 2 (active exploration)
+  explore   0: action 0 (score 3.0) -> agent [0, 1] scalars [0]
+  explore   1: action 1 (score 3.0) -> agent [0, 0] scalars [0]
+  explore   2: action 0 (score 4.0) -> agent [0, 0] scalars [0]
+  explore   3: action 2 (score 4.0) -> agent [1, 0] scalars [0]
+  explore   4: action 0 (score 4.0) -> agent [0, 0] scalars [0]
+  explore   5: action 3 (score 1.0) -> agent [0, 1] scalars [0]
+  explore   6: action 2 (score 0.0) -> agent [1, 1] scalars [0]
+  explore   7: action 2 (score 3.0) -> agent [1, 1] scalars [0]  SURPRISE (prediction error, model revised)
+  explore   8: action 3 (score 0.0) -> agent [1, 2] scalars [0]
+  explore   9: action 2 (score 0.0) -> agent [2, 2] scalars [0]
+  explore  10: action 2 (score 0.0) -> agent [3, 2] scalars [0]
+  explore  11: action 2 (score 0.0) -> agent [4, 2] scalars [0]
+  explore  12: action 2 (score 3.0) -> agent [4, 2] scalars [0]
+  explore  13: action 0 (score 0.0) -> agent [3, 2] scalars [0]
+  explore  14: action 3 (score 0.0) -> agent [3, 3] scalars [0]
+  explore  15: action 3 (score 0.0) -> agent [3, 4] scalars [0]
+  explore  16: action 2 (score 0.0) -> agent [4, 4] scalars [0]
+  explore  17: action 2 (score 4.0) -> agent [5, 4] scalars [1]  SURPRISE (prediction error, model revised)
+  explore  18: action 1 (score 4.0) -> agent [5, 3] scalars [1]  SURPRISE (prediction error, model revised)
+  explore  19: action 0 (score 2.5) -> agent [4, 3] scalars [1]  SURPRISE (prediction error, model revised)
+  explore  20: action 0 (score 1.42) -> agent [3, 3] scalars [1]  SURPRISE (prediction error, model revised)
+  explore  21: action 0 (score 0.0) -> agent [2, 3] scalars [1]
+  explore  22: action 0 (score 0.5) -> agent [2, 3] scalars [1]
+  explore  23: action 2 (score 0.0) -> agent [3, 3] scalars [1]
+  explore  24: action 2 (score 0.0) -> agent [4, 3] scalars [1]
+  explore  25: action 2 (score 0.0) -> agent [5, 3] scalars [1]
+  explore  26: action 2 (score 0.5) -> agent [5, 3] scalars [1]
+  explore  27: action 3 (score 0.5) -> agent [5, 4] scalars [0]  SURPRISE (prediction error, model revised)
+  explore  28: action 1 (score 0.5) -> agent [5, 3] scalars [0]
+  explore  29: action 0 (score 0.5) -> agent [5, 3] scalars [0]
+  explore  30: action 3 (score 0.0) -> agent [5, 4] scalars [1]
+  explore  31: action 2 (score 0.5) -> agent [5, 4] scalars [1]  SURPRISE (prediction error, model revised)
+  explore  32: action 0 (score 0.0) -> agent [4, 4] scalars [1]
+  explore  33: action 2 (score 0.0) -> agent [5, 4] scalars [0]
+  explore  34: action 2 (score 0.5) -> agent [5, 4] scalars [0]  SURPRISE (prediction error, model revised)
+  explore  35: action 0 (score 0.0) -> agent [4, 4] scalars [0]
+  explore  36: action 2 (score 0.0) -> agent [5, 4] scalars [1]
+  explore  37: action 1 (score 0.0) -> agent [5, 3] scalars [1]
+  explore  38: action 1 (score 0.0) -> agent [5, 2] scalars [1]
+  explore  39: action 2 (score 0.5) -> agent [5, 2] scalars [1]
+  explore stops at step 40: no informative action reachable
+  [goal_A] plan over the learned model: [3]
+  [goal_A] action 3 -> agent [5, 3] scalars [1] goal 1
+  [transfer_B] plan over the learned model: [0, 1, 2, 2]
+  [transfer_B] action 0 -> agent [3, 5] scalars [1] goal 0
+  [transfer_B] action 1 -> agent [3, 4] scalars [1] goal 0
+  [transfer_B] action 2 -> agent [4, 4] scalars [1] goal 0
+  [transfer_B] action 2 -> agent [5, 4] scalars [1] goal 1
+  identified (every reachable state-action predicted exactly) after 35 interactions; fraction at end of exploration 1.000
+  goal in layout A: True (1 steps); transfer layout B: identification 1.000, goal True (4 steps, no exploration)
+  acquired rules (executable REI programs; competitors = surviving consistent hypotheses):
+    disp_x    competitors=2 rows=35 log=[('eliminated', '1 of 1 hypotheses contradicted by a new observation'), ('revision', '2 consistent hypotheses from 4 rows')]
+              ["subtract",["d_k1",["input"]],["abs",["subtract",["d_head",["input"]],["d_k2",["input"]]]]]
+    disp_y    competitors=2 rows=35 log=[('eliminated', '1 of 1 hypotheses contradicted by a new observation'), ('revision', '2 consistent hypotheses from 4 rows')]
+              ["subtract",["abs",["add",["d_head",["input"]],["subtract",["d_k0",["input"]],["d_k1",["input"]]]]],["d_k1",["input"]]]
+    gate      competitors=2 rows=45 log=[('eliminated', '1 of 1 hypotheses contradicted by a new observation'), ('revision', '2 consistent hypotheses from 20 rows')]
+              ["d_ifn",["d_gt",["d_head",["input"]],["d_k0",["input"]]],["abs",["d_fdiv",["subtract",["d_head",["input"]],["d_k3",["input"]]],["d_k2",["input"]]]],["add",["d_head",["input"]],["d_k1",["input"]]]]
+    scalar_0  competitors=1 rows=45 log=[('revision', '1 consistent hypotheses from 35 rows'), ('learned', '1 consistent hypotheses from 41 rows')]
+              ["d_ifn",["equal",["d_head",["input"]],["d_k0",["input"]]],["d_ifn",["equal",["d_nth",["input"],["d_k2",["input"]]],["d_k0",["input"]]],["d_head",["input"]],["d_fdiv",["d_nth",["input"],["d_k1",["input"]]],["d_k2",["input"]]]],["d_ifn",["equal",["d_nth",["input"],["d_k2",["input"]]],["d_k0",["input"]]],["d_head",["input"]],["d_ifn",["equal",["d_nth",["input"],["d_k1",["input"]]],["d_k2",["input"]]],["d_k0",["input"]],["d_head",["input"]]]]]
+    cell      competitors=1 rows=12 log=[('eliminated', '2 of 2 hypotheses contradicted by a new observation'), ('revision', '1 consistent hypotheses from 12 rows')]
+              ["d_ifn",["d_gt",["d_head",["input"]],["d_k2",["input"]]],["d_ifn",["equal",["d_nth",["input"],["d_k1",["input"]]],["d_k0",["input"]]],["d_ifn",["equal",["d_head",["input"]],["d_k5",["input"]]],["d_k3",["input"]],["d_head",["input"]]],["d_ifn",["equal",["d_head",["input"]],["d_k4",["input"]]],["d_head",["input"]],["d_k5",["input"]]]],["d_head",["input"]]]
+    goal      competitors=3 rows=45 log=[('eliminated', '1 of 2 hypotheses contradicted by a new observation'), ('learned', '3 consistent hypotheses from 25 rows')]
+              ["d_ifn",["equal",["d_head",["input"]],["d_k0",["input"]]],["d_k1",["input"]],["d_k0",["input"]]]

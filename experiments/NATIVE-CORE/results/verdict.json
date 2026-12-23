@@ -1,0 +1,119 @@
+{
+ "verdict": "NO VERDICT (an identity gate failed)",
+ "gates": {
+  "single shot: a row for every task, no error": true,
+  "single shot: every row of every run equals main, all fields but the clock": true,
+  "every run used its own native build and its arm's switches": true,
+  "lifelong: every row of every run equals main, all fields but the clock": true,
+  "check runs: every compared call gives the same value or error and the same charges": true,
+  "check runs: enough calls of every kind compared": true,
+  "Gate 0: rows equal over 1 and 8 workers, two hash seeds, reversed order, a cut in the middle, and main": true,
+  "no unexplained fallback to Python": true,
+  "no unit test fails that passes on main": false
+ },
+ "notes": [
+  "no unit test fails that passes on main: {'tests/test_bench.py': ['test_experiment_scripts_that_measure_solves_name_the_language (test_bench.BenchTest.test_experiment_scripts_that_measure_solves_name_the_language)']}, modules missing []"
+ ],
+ "timing": {
+  "def": {
+   "main": 1665.1295,
+   "new": 1337.6244,
+   "less": 0.19668446207937584,
+   "spread": 0.003195366352467731,
+   "bound": 0.01,
+   "not_slower": true,
+   "enough": true
+  },
+  "one": {
+   "main": 1269.2473,
+   "new": 834.0273,
+   "less": 0.34289614009815106,
+   "spread": 0.0038857675726393245,
+   "bound": 0.01,
+   "not_slower": true,
+   "enough": null
+  },
+  "ss": {
+   "main": 466.654,
+   "new": 288.627,
+   "less": 0.3814967834841231,
+   "spread": 0.002103060351249089,
+   "bound": 0.01,
+   "not_slower": true,
+   "enough": true
+  }
+ },
+ "walls": {
+  "ss/M": [
+   466.626,
+   466.654,
+   467.588
+  ],
+  "ss/A": [
+   335.827,
+   335.372,
+   334.788
+  ],
+  "ss/B": [
+   301.026,
+   300.459,
+   300.507
+  ],
+  "ss/N": [
+   288.446,
+   288.627,
+   289.053
+  ],
+  "def/M": [
+   1665.2503,
+   1665.1295,
+   1662.2099
+  ],
+  "def/N": [
+   1337.5814,
+   1341.8555999999999,
+   1337.6244
+  ],
+  "one/M": [
+   1269.2473,
+   1267.1492,
+   1272.0812
+  ],
+  "one/N": [
+   834.0273,
+   834.5126,
+   832.4262
+  ]
+ },
+ "compared": {
+  "dump": 190083733,
+  "dump_left_to_python": 2,
+  "props": 284881,
+  "props_left_to_python": 0,
+  "different": 0,
+  "calls": 191782635,
+  "exhausted": 183,
+  "execute": 31463951,
+  "run_all": 389344,
+  "fits": 3723,
+  "first_fit": 1409
+ },
+ "score": {
+  "dev592": {
+   "right": 197,
+   "unsolved": 392,
+   "wrong": 3
+  },
+  "dev83": {
+   "unsolved": 41,
+   "right": 25,
+   "wrong": 6,
+   "not judged": 5
+  },
+  "sm55": {
+   "unsolved": 17,
+   "right": 37,
+   "wrong": 1
+  }
+ }
+}

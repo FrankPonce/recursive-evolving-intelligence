@@ -1,0 +1,132 @@
+{
+ "summary": {
+  "B": {
+   "valid": 143,
+   "visible_only": 3,
+   "by_backward": 0,
+   "valid_by_backward": 0,
+   "per_family": [
+    40,
+    59,
+    44
+   ],
+   "censored_mean_time": 5.579
+  },
+  "B+": {
+   "valid": 144,
+   "visible_only": 3,
+   "by_backward": 0,
+   "valid_by_backward": 0,
+   "per_family": [
+    40,
+    60,
+    44
+   ],
+   "censored_mean_time": 5.553
+  },
+  "HAND": {
+   "valid": 174,
+   "visible_only": 4,
+   "by_backward": 80,
+   "valid_by_backward": 78,
+   "per_family": [
+    52,
+    62,
+    60
+   ],
+   "censored_mean_time": 3.782
+  },
+  "COSMOS": {
+   "valid": 140,
+   "visible_only": 2,
+   "by_backward": 1,
+   "valid_by_backward": 1,
+   "per_family": [
+    39,
+    58,
+    43
+   ],
+   "censored_mean_time": 5.99
+  },
+  "COSMOS-C": {
+   "valid": 138,
+   "visible_only": 2,
+   "by_backward": 1,
+   "valid_by_backward": 1,
+   "per_family": [
+    39,
+    58,
+    41
+   ],
+   "censored_mean_time": 6.004
+  },
+  "SHAM": {
+   "valid": 140,
+   "visible_only": 2,
+   "by_backward": 0,
+   "valid_by_backward": 0,
+   "per_family": [
+    39,
+    58,
+    43
+   ],
+   "censored_mean_time": 6.017
+  }
+ },
+ "paired": {
+  "B+-B": {
+   "per_family": [
+    0,
+    1,
+    0
+   ],
+   "gained": 1,
+   "lost": 0
+  },
+  "HAND-B": {
+   "per_family": [
+    12,
+    3,
+    16
+   ],
+   "gained": 33,
+   "lost": 2
+  },
+  "COSMOS-B": {
+   "per_family": [
+    -1,
+    -1,
+    -1
+   ],
+   "gained": 0,
+   "lost": 3
+  },
+  "COSMOS-C-B": {
+   "per_family": [
+    -1,
+    -1,
+    -3
+   ],
+   "gained": 0,
+   "lost": 5
+  },
+  "SHAM-B": {
+   "per_family": [
+    -1,
+    -1,
+    -1
+   ],
+   "gained": 0,
+   "lost": 3
+  },
+  "COSMOS-HAND": {
+   "gained": 1,
+   "lost": 35
+  }
+ },
+ "families": [
+  1,
+  2,
+  3
+ ]
+}

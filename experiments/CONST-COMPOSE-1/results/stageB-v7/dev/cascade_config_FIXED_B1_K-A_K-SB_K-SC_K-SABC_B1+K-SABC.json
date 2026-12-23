@@ -1,0 +1,49 @@
+{
+ "cfg": {
+  "backend": "native2",
+  "budget": "work",
+  "secs": 10.0,
+  "smoke": false,
+  "r": 4,
+  "probe_n": 2000,
+  "cpu": null,
+  "calib_thr": null,
+  "seed": 20261220,
+  "det_stream": null,
+  "orders": [
+   "XYZW",
+   "ZWXY",
+   "YZWX",
+   "WXYZ"
+  ]
+ },
+ "io": "data/dev",
+ "sets": "DEV",
+ "streams": [
+  "S0-S3:XYZW",
+  "S0-S3:ZWXY",
+  "S0-S3:YZWX",
+  "S0-S3:WXYZ"
+ ],
+ "sessions": 8,
+ "arms": [
+  "FIXED",
+  "B1",
+  "K-A",
+  "K-SB",
+  "K-SC",
+  "K-SABC",
+  "B1+K-SABC"
+ ],
+ "order": [
+  "FIXED",
+  "DEDUCE",
+  "FORWARD",
+  "BACKWARD",
+  "MEMORY",
+  "DECOMPOSE"
+ ],
+ "accounting_version": "v7",
+ "rates_version": "rome-7b12-2",
+ "commit": ""
+}

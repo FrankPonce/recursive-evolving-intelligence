@@ -1,0 +1,58 @@
+{
+ "trials": 48,
+ "ring_chosen": {
+  "own": 48,
+  "never": 48,
+  "always": 45,
+  "covered": 23
+ },
+ "acts": {
+  "own": 1436,
+  "never": 1436,
+  "always": 1568,
+  "covered": 1535
+ },
+ "right_per_100_acts": {
+  "own": 3.34,
+  "never": 3.34,
+  "always": 2.87,
+  "covered": 1.5
+ },
+ "looks": 0,
+ "look_gain_where_she_looked": null,
+ "look_gain_where_she_did_not": -0.062,
+ "net_gain_of_her_looks": 0,
+ "by_distance": {
+  "near": {
+   "own": 24,
+   "never": 24,
+   "always": 21,
+   "covered": 11
+  },
+  "far": {
+   "own": 24,
+   "never": 24,
+   "always": 24,
+   "covered": 12
+  }
+ },
+ "teach_sounds_silences": [
+  48,
+  48
+ ],
+ "undecided": 0,
+ "timeouts": 0,
+ "restarts": 0,
+ "latency_ms_p50_p90": [
+  162,
+  175
+ ],
+ "memories_in_every_checkpoint": true,
+ "errors": [],
+ "rule": {
+  "R1_marks": true,
+  "R2_covered": true,
+  "R3_look": false,
+  "R4_integrity": true
+ }
+}

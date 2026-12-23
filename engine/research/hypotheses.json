@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "E1",
+  "claim": "Portfolio beats blind search on deep tasks",
+  "evidence": "RESULTS E1",
+  "falsifier": "",
+  "note": "confirmed",
+  "pillar": "II",
+  "dev": "supported",
+  "confirmatory": "confirmed",
+  "effect": "portfolio > random/random6 on deep tasks at equal TRIALS",
+  "limitations": [
+   "vs random only; plain enumeration wins at equal wall-clock (BC1)",
+   "panel written by the same agent"
+  ],
+  "contribution": "original"
+ },
+ {
+  "id": "E2",
+  "claim": "Heaps growth of distinctions",
+  "evidence": "RESULTS E2",
+  "falsifier": "",
+  "note": "confirmed",
+  "pillar": "II",
+  "dev": "supported",
+  "confirmatory": "confirmed",
+  "effect": "Heaps-law growth of distinctions",
+  "limitations": [],
+  "contribution": "original"
+ },
+ {
+  "id": "E5",
+  "claim": "Representation drives real-data discovery",
+  "evidence": "RESULTS E5",
+  "falsifier": "",
+  "note": "confirmed",
+  "pillar": "II",
+  "dev": "supported",
+  "confirmatory": "confirmed",
+  "effect": "representation drives real-data discovery (PowerCons)",
+  "limitations": [
+   "one dataset"
+  ],
+  "contribution": "original"
+ },
+ {
+  "id": "L1",
+  "claim": "Safeguarded memory improves unseen-task discovery",
+  "evidence": "RESULTS L-P, S-P, library ablation",
+  "falsifier": "sealed: full@16 - none and - sham CIs exclude 0 (PREREG_MEMORY M1/M2)",
+  "note": "dev-positive (3 pilots)",
+  "pillar": "I",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "memory > none in 3 portfolio pilots",
+  "limitations": [
+   "dev effects shrink; pilots disagree in size"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "L2",
+  "claim": "Remembered content beats matched structure",
+  "evidence": "S-P +0.75 [0.36,1.16]",
+  "falsifier": "sealed panel, 50 seeds",
+  "note": "dev-positive",
+  "pillar": "I",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "remembered > matched non-remembered libraries +0.75 [0.36, 1.16]",
+  "limitations": [],
+  "contribution": "integration"
+ },
+ {
+  "id": "S1",
+  "claim": "Structural scaffolding without knowledge helps",
+  "evidence": "S-P random - none -0.45",
+  "falsifier": "--",
+  "note": "not supported (dev)",
+  "pillar": "I",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "random scaffolding does not help",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "C1",
+  "claim": "Per-entry LOO counterfactual credit is reliable",
+  "evidence": "CF-R reliability ~0",
+  "falsifier": "--",
+  "note": "refuted (dev)",
+  "pillar": "M",
+  "dev": "refuted",
+  "confirmatory": "none",
+  "effect": "per-entry counterfactual credit reliability ~0",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "C2",
+  "claim": "Randomised-subset or pooled credit is reliable",
+  "evidence": "--",
+  "falsifier": "reliability > 0.5 at < 2x run cost",
+  "note": "open",
+  "pillar": "M",
+  "dev": "open",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "LA1",
+  "claim": "Library value is complementary (convex retention curve)",
+  "evidence": "RESULTS LA: 1.25/1.30/1.40/1.85/2.10; midpoint-linear -0.28 [-0.65,0.10]",
+  "falsifier": "discriminating experiment (D4)",
+  "note": "open, convex-leaning",
+  "pillar": "I",
+  "dev": "open",
+  "confirmatory": "none",
+  "effect": "convex-leaning retention curve",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "H18",
+  "claim": "Multi-parameter abstractions help on interaction tasks beyond added expressivity",
+  "evidence": "RESULTS H18-L",
+  "falsifier": "bin-affordance <= bin-random or <= unary at equal work on a sealed panel",
+  "note": "not supported (dev): invented two-hole templates 0 vs hand-supplied +1.25",
+  "pillar": "III",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "invented two-hole templates 0",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "H19",
+  "claim": "Operator contracts -> invented sub-kinds reduce wasted trials / raise depth",
+  "evidence": "--",
+  "falsifier": "no drop in error share or no gain in deep tasks per work",
+  "note": "planned",
+  "pillar": "III",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "H18b",
+  "claim": "A proposal move relating two derived values via binary operators makes interaction tasks reachable",
+  "evidence": "H18-L diagnosis",
+  "falsifier": "no gain on an easier interaction panel at equal work",
+  "note": "next",
+  "pillar": "III",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "BC1",
+  "claim": "EX NIHILO search beats classic bottom-up enumeration at equal wall-clock",
+  "evidence": "RESULTS BC",
+  "falsifier": "--",
+  "note": "refuted on dev deep panels (depth 4-5)",
+  "pillar": "M",
+  "dev": "refuted",
+  "confirmatory": "none",
+  "effect": "plain enumeration 7/7 vs portfolio 1.6 at 60 s",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "BC2",
+  "claim": "Abstractions (sleep/memory) let an enumerator reach tasks beyond its exhaustive depth faster than plain enumeration",
+  "evidence": "DreamCoder/Stitch prior art; BC",
+  "falsifier": "no gain on a panel of tasks needing >= 8 operators at equal wall-clock",
+  "note": "next",
+  "pillar": "I",
+  "dev": "open",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "SI1",
+  "claim": "Libraries compressed from solutions to self-invented problems (PowerPlay-style) make an enumerator solve deeper unseen tasks faster than plain enumeration and than libraries from undirected discoveries, at equal total wall-clock",
+  "evidence": "diagnosis: self-compressed libraries are packaging (H18-L, libenum smoke test)",
+  "falsifier": "no gain at equal wall-clock incl. self-training time, or gains only on tasks resembling the self-invented ones",
+  "note": "consensus to run after step 1 (Astra design + Codex controls); step 1 done",
+  "pillar": "I",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "LE1",
+  "claim": "Remembered abstractions extend an enumerator beyond its exhaustive depth on unseen tasks",
+  "evidence": "RESULTS LE",
+  "falsifier": "no gain on the sealed family with several independent stores and acquisition cost amortised",
+  "note": "dev: one shortcut on 1/12 tasks, near-copy of reference; arms not cost-matched (Codex)",
+  "pillar": "I",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "1/12 shortcut, near-copy",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "LF1",
+  "claim": "A substrate change (generic primitives and/or higher-order abstractions) raises expressible+learnable coverage of BIG-bench list_functions",
+  "evidence": "RESULTS LF",
+  "falsifier": "coverage does not rise, or rises without learnability gains",
+  "note": "base 6/250, A1 32/250, A2/A3 30/250 (depth cost); per-element and conditional 0",
+  "pillar": "III",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "list_functions coverage 6 -> 32 -> 43 with designed substrate",
+  "limitations": [
+   "progress of our design, not learning"
+  ],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "HO1",
+  "claim": "Higher-order primitives (map/filter/fold over first-class abstractions) make per-element and conditional list functions expressible and reachable",
+  "evidence": "LF categories: 0/45 per-element, 0/41 conditional in all substrates",
+  "falsifier": "coverage of those categories stays near 0 at equal search budget",
+  "note": "partial: coverage 30 -> 43 with map/filter; per-element/conditional still 0 (closures, longer element functions, indices needed)",
+  "pillar": "III",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "30 -> 43 with map/filter; per-element/conditional 0",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "CT1",
+  "claim": "An executable relationship learned in one representation speeds learning in another without being told they are related",
+  "evidence": "--",
+  "falsifier": "no gain vs no/sham/unrelated experience at equal budget on fresh private instances",
+  "note": "specified (docs/GENESIS.md)",
+  "pillar": "I",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "unlabelled"
+ },
+ {
+  "id": "H28",
+  "claim": "Externally designed seeds (Astra, Opus, conventional, discovered) differ in how fast an enumerating learner solves unseen problems and in how much it can still improve",
+  "evidence": "docs/RESULTS.md H28-v1; results/h28-v1-2026-12-01",
+  "falsifier": "no seed beats the empty seed on the private family at equal budget",
+  "note": "v1 done: sealed family floor effect (no seed > empty); list_functions: every seed worse than empty (Astra -16, discovered -26 significant)",
+  "pillar": "I",
+  "dev": "not-supported",
+  "confirmatory": "failed",
+  "effect": "sealed: floor effect; list_functions: every seed worse than empty",
+  "limitations": [
+   "v2 (capacity to improve) not run"
+  ],
+  "contribution": "original"
+ },
+ {
+  "id": "HD1",
+  "claim": "Purpose-free, affordance-driven discovery reaches more/deeper hidden technological targets than immediate usefulness, novelty, compression and enumeration at equal compute; its archives create option value for objectives revealed later",
+  "evidence": "docs/RESULTS.md HD1; results/hd1-2026-12-01",
+  "falsifier": "E/F do not beat C, A and enumeration at equal wall-clock",
+  "pillar": "II",
+  "note": "not supported (dev): enumeration wins and its lead grows with n; no exported archive beat bare inputs on retrospective objectives",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "enumeration wins, lead grows with n; no archive option value",
+  "limitations": [
+   "random-circuit objectives favour enumeration"
+  ],
+  "contribution": "original"
+ },
+ {
+  "id": "CA1",
+  "claim": "Cost-aware (conditional/scheduled) access to a library or archive turns negative-value knowledge positive, vs level-0 access",
+  "evidence": "--",
+  "falsifier": "no access policy makes any seed/archive beat the empty seed at equal budget",
+  "pillar": "III",
+  "note": "proposed (next; tests on H28 seeds and HD1 archives)",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "access control removes the harm (priced +3 on list_functions); no gain on HD1",
+  "limitations": [],
+  "contribution": "integration"
+ },
+ {
+  "id": "CA2",
+  "claim": "A library learned from solutions to easy tasks raises solved related held-out tasks at equal per-task time",
+  "evidence": "PREREG_CA2.md; docs/RESULTS.md CA2-C; results/ca2-confirm-2026-12-01",
+  "pillar": "I",
+  "note": "supported (dev, generated families): +11.2 [8.8, 13.5] per 40, 6/6 seeds; unrelated +1.0 n.s.",
+  "dev": "supported",
+  "confirmatory": "confirmed",
+  "effect": "dev +11.2/40 (6/6 seeds); sealed independent family +15 pp [+4, +15 tasks of 60], 9 wins / 0 losses",
+  "limitations": [
+   "one independently authored family; tasks share concepts (precision overstated)",
+   "misleading-similarity tasks: unprotected learned 0 vs empty 3",
+   "partial-overlap tasks out of reach for all arms",
+   "compression mechanism is prior art (DreamCoder/Stitch)"
+  ],
+  "contribution": "reproduced"
+ },
+ {
+  "id": "DC1",
+  "claim": "Library + grammar bootstrapping: knowledge from solved tasks lets the learner solve training tasks it could not before",
+  "evidence": "docs/RESULTS.md DC; results/loop-control-2026-12-01",
+  "pillar": "I",
+  "note": "supported (dev): +3..+15 training tasks over 2 rounds in 5/5 seeds",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "+3..+15 training tasks over 2 rounds, 5/5 seeds",
+  "limitations": [
+   "DreamCoder mechanism, not new"
+  ],
+  "contribution": "reproduced"
+ },
+ {
+  "id": "DL1",
+  "claim": "Developmental loop: laws discovered from newly acquired knowledge cause additional learning beyond the knowledge itself",
+  "evidence": "docs/RESULTS.md DC",
+  "falsifier": "grown-laws condition does not exceed base-laws condition from a shared checkpoint",
+  "pillar": "IV",
+  "note": "not supported (dev): 0 solves used a library-derived law in 5 seeds (shared-checkpoint control)",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "0 solves via library-derived laws, 5 seeds",
+  "limitations": [
+   "only inverse laws tested"
+  ],
+  "contribution": "original"
+ },
+ {
+  "id": "EI1",
+  "claim": "Cosmos-chosen experiments identify a hidden rule among Genesis hypotheses faster than random experiments",
+  "pillar": "IV",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "+6 [2, 10] of 24 identifications at 2 queries; single-number baseline overtakes at 4",
+  "limitations": [
+   "classic max-entropy active learning, no novelty",
+   "one threshold family"
+  ],
+  "evidence": "docs/RESULTS.md experiment C",
+  "contribution": "reproduced"
+ },
+ {
+  "id": "ID1",
+  "claim": "Engine-discovered executable measurements add held-out predictive information to a strong conventional time-series feature set (computational instrument discovery, Horizon demo)",
+  "evidence": "docs/findings/ID1.md; results/instrument-discovery-2026-12-01; examples/instrument_discovery.py",
+  "pillar": "II",
+  "note": "not supported (dev): PowerCons E-B -0.2 pp [-0.6, 0.0], B at ceiling (0.989 BA, 1.000 AUROC); secondary: discovered beat matched-trial random programs on both datasets",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "primary E-B balanced accuracy -0.2 pp [-0.6, 0.0] (PowerCons), -0.6 pp [-1.3, 0.0] (ItalyPower); D-C +1.6 pp [+0.3, +3.0] and +2.9 pp [+1.7, +4.2]; D-B -3.7 and -7.4 pp",
+  "limitations": [
+   "conventional baseline at ceiling on PowerCons: at most 1.1 pp headroom, endpoint nearly uninformative",
+   "both datasets used in earlier experiments (development data)",
+   "CIs resample test cases only, not search seeds",
+   "portfolio used about 1.5x the wall-clock of random6 at equal trials",
+   "engine searches only 64 unlabeled training series"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "M4A",
+  "pillar": "I",
+  "claim": "Self-generated education (random or frontier dreams, replay, deficiency-targeted sub-goals) beats practising on the external tasks at equal search budget",
+  "evidence": "docs/RESULTS.md M4; results/m4-2026-12-01 (v0, 8 seeds); results/m4v1-2026-12-01/pooled.json (v1, 7 seeds); examples/m4_dreaming.py, m4_education.py, m4_swap.py, m4_pool.py",
+  "note": "not supported (dev). Dreaming is a candidate mechanism, not a required component.",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "v1 related held-out, protected portfolio, arm - external per seed (7 seeds): replay -1.4, random -1.6, frontier -0.9, targeted -1.6 of 40 (all CIs include 0 or are negative); no arm unlocked more external training tasks than external; only consistent upside: frontier dreams +4.7 [2.3, 7.6] unrelated tasks under UNRESTRICTED access (7W/0L), gone under the portfolio (+0.1)",
+  "limitations": [
+   "curriculum generation, failed generation and consolidation not charged (favours dream arms)",
+   "sub-goal views rarely easier than the task (0/52, 0/51 solved on two seeds)",
+   "one generated family type (CA2 generator); seed 2 of v1 lost on CI",
+   "swap diagnostic: differences follow grammar prices, not new library entries"
+  ],
+  "contribution": "reproduced"
+ },
+ {
+  "id": "GP1",
+  "pillar": "I",
+  "claim": "A Genesis cognitive state is portable: reloaded in a clean, offline, single-process environment it retains what it learned and keeps learning",
+  "evidence": "docs/findings/GENESIS-AUDIT.md; results/genesis-audit-2026-12-01/report.json; examples/genesis_audit.py",
+  "note": "supported (measurement, one checkpoint lineage)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "checkpoints 7.3-29.3 KB raw (33), runtime closure 13 stdlib modules 179 KB, package 64 KB zipped; clean run retains 35/35, learns 11/12 new; peak 28 MiB",
+  "limitations": [
+   "interpreter excluded from the size",
+   "one lineage (seed 8)",
+   "new tasks from the same generator lineage"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "RS1",
+  "pillar": "II",
+  "claim": "Exploration that represents states by their observable available interventions (affordances), and retains the action sequences that opened new ones, reaches more designer-hidden deep capabilities than state novelty, BFS and random exploration at equal environment steps",
+  "evidence": "docs/RESULTS.md RS1; results/rs1-v2-2026-12-01.json; examples/rs1_v2.py (v1 rs1_reachable.py smoke, privileged signature); results/rs1-wallclock-1s-2026-12-01.json, results/rs1-wallclock-3s-2026-12-01.json (equal elapsed time); CONFIRMATION: PREREG_RS1.md, results/rs1-confirm-2026-12-01.json (sealed Codex-authored worlds)",
+  "note": "supported on our generated worlds (dev) but NOT CONFIRMED on independently authored worlds: P1 0/4, P2 1/4 families (2 families at ceiling for every arm incl. random; BFS dominates navigation 91 vs 40)",
+  "dev": "supported",
+  "confirmatory": "failed",
+  "effect": "observable affordance vs state novelty +38 to +77 pp (12/12 worlds, 4 families); learned vs observable in decoy +28.5 [17.4, 38.9]; selected vs random macros +4.9 to +34.7 pp; equal elapsed time 1 s: obs beats random/BFS/novelty/abstract-cell Go-Explore/empowerment (CI excl. 0 except decoy vs abstract +6.3); selected macros vs none +11 to +42 and vs random macros +21 to +43 (all 4 families, CI excl. 0)",
+  "limitations": [
+   "worlds generated by the same team; distractors partly favour action-set cells by construction",
+   "ceiling effects compress macro comparisons",
+   "macros selected by affordance-boundary crossing, not by measured downstream causal value",
+   "mechanisms are prior art (Go-Explore, affordance intrinsic motivation, bottleneck options)",
+   "independently authored worlds still missing (spec: research/world_spec.md)",
+   "confirmation failed: action-set cells are blind to position in navigation worlds (privileged-state BFS wins); two authored families too easy to discriminate"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "MS1A",
+  "pillar": "I",
+  "claim": "A controller that chooses, per task, among Genesis's existing search modes and their time shares (discovered offline from recorded traces) yields more valid held-out solves than the strongest frozen hand-written scheduler, and its task-conditional part adds value beyond the best fixed schedule",
+  "evidence": "docs/RESULTS.md MS1-A; results/ms1a-v2-2026-12-01/pooled.json (v2); results/ms1a-2026-12-01 (v1 diagnostic, flawed); examples/ms1_controller_v2.py",
+  "note": "mixed (dev): discovered schedules beat the strongest frozen human controller by +10 % (CI excludes 0), but the task-conditional rule adds nothing beyond the best fixed schedule (C1 - P -0.4 [-2.1, 1.0]); parameter tuning, not metacognition",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "C1 - strongest human +3.0/80 [0.6, 5.9] (+10.0 %, 6/1 lineages); P - strongest human +3.4 [0.6, 7.3]; C1 - P -0.4 [-2.1, 1.0]; C1 - random controllers +4.9 [3.5, 6.2]; transfer: foreign-lineage P - own P -3.7 [-6.5, -1.3] (6/7 worse), no better than H2",
+  "limitations": [
+   "7 lineages of one organism family; one lineage carries half the gain",
+   "CA2 development families only",
+   "acquisition (~2,100-3,700 CPU s of mode recording per lineage) is not repaid at 80 deployed tasks",
+   "prior art: algorithm selection (Rice), portfolio scheduling (SATzilla, Streeter & Golovin)",
+   "discovered schedules do not transfer between lineages (simulation on recorded v2 traces)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "RS2",
+  "pillar": "II",
+  "claim": "Retaining compound actions (macros) for their estimated downstream developmental value, measured by counterfactual forked rollouts and charged for its cost, improves later discovery more than retaining them for random choice, historical novelty, immediate utility, reuse frequency or observable affordance expansion",
+  "evidence": "docs/RESULTS.md RS2; results/rs2-2026-12-01.json; results/rs2-bigcf-2026-12-01.json; examples/rs2_counterfactual.py; results/rs2-deep-2026-12-01.json, rs2-amort8, rs2-deep-amort8",
+  "note": "not supported at feasible budgets (dev, one pilot): observable affordance expansion is the best retention policy (charged); counterfactual valuation loses when charged and, uncharged at 8x the downstream budget, beats it only in decoy worlds",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "afford - random +16 to +39 pp (all 4 families, CI excludes 0); none - random +4 to +26 (retaining random macros hurts); cf (8x500 steps, charged) worst; cf-item uncharged at 32x2000 steps - afford: decoy +19.3 [10.4, 27.6], entangled +12.0 [-3.6, 29.7], others ~0; deep-state forks worse (cf-item - afford -24 to -44 charged); amortized x8 still -0.5 to -25",
+  "limitations": [
+   "single pilot on our generated worlds; macros are world-specific so downstream is continued development in the same world, not transfer",
+   "counterfactual outcome is observable tool count, a proxy for deep discovery",
+   "no amortization: valuation reused across several downstream runs could change the cost balance"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "EH1-0",
+  "pillar": "III",
+  "claim": "On CA2 development tasks, an oracle input representation (coordinate system applied once at the leaves) gives substantially more solves than plain search AND than the same knowledge as a free macro",
+  "evidence": "docs/RESULTS.md EH1-0; results/eh1-headroom-2026-12-01.json; examples/eh1_headroom.py",
+  "note": "supported as headroom (dev, oracle): related 114/120 vs 80 (same piece as macro) vs 26 plain; without task knowledge, trying family coordinates in turn gives 45 vs 110 for free family macros: selection is the open problem",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "related: representation 114, task macro 80, family macros 110, plain 26, plain 3x budget 31 (of 120); unrelated: 71 vs 70",
+  "limitations": [
+   "oracle reads the generator's reference program",
+   "decoder = identity",
+   "related tasks are compositions by construction"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "AB1-0",
+  "pillar": "I",
+  "claim": "Sound behaviour-level pruning (oracle derived from complete solutions, so subtrees needed by parent operations are kept) would cut the enumerator's work by more than an order of magnitude on tasks it already solves",
+  "evidence": "docs/RESULTS.md AB1-0; results/ab1-headroom-2026-12-01.json; examples/ab1_headroom.py",
+  "note": "supported as headroom (dev, oracle): median 60x fewer candidates, ~100x seconds, growing with depth (9x level 2, 62x level 3, 75x level 4); soundness verified (all 93 re-found, same validity)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "candidates ratio median 59.5 (keep-all) / 59.8 (keep-one); total 1,143 s -> 22.7 s / 10.2 s; unrelated 63x, related 17x",
+  "limitations": [
+   "ceiling: assumes knowledge of which behaviours the answer needs",
+   "only tasks solvable within 60 s",
+   "deployable rules capture an unknown fraction",
+   "Collect double-executes candidates in both arms: candidate ratios unaffected, seconds ratios overstated up to 2x"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "RS2B",
+  "pillar": "II",
+  "claim": "A cheap predictor of a macro's developmental value, fitted on expensive counterfactual evaluations in training worlds, selects macros for retention better than the observable-affordance heuristic in fresh worlds, at the same deployment cost",
+  "evidence": "docs/RESULTS.md RS2-B; results/rs2b-2026-12-01.json; examples/rs2b_predictor.py; results/rs2b-controls-2026-12-01.json (controls)",
+  "note": "supported (dev): survives the shuffled-label control (ridge - shuffled +16 to +44, all 4 families); mostly explained by affordance gain + gather count; leave-one-family-out transfer in 2/4; 3 training worlds per family suffice; worth ~2-4k steps per deployment world, break-even ~190-380 worlds (12 training worlds)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "ridge - afford: distract +10.4 [1.6, 20.8], decoy +6.8 [-2.6, 16.7], entangled +10.9 [2.6, 19.3], complementary +22.4 [10.4, 35.4]; ridge - random +25 to +41 (all CI excl. 0)",
+  "limitations": [
+   "fresh worlds from the same generator",
+   "one-time training cost 3.07 M steps",
+   "learned weights concentrate on affordance gain and gather actions",
+   "learned rule is close to a simple two-feature heuristic",
+   "pays off only over hundreds of deployment worlds"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OB1-0",
+  "pillar": "I",
+  "claim": "Executable predicates mined from Genesis's own enumeration traces generalize to unseen concept families and, used as pruning, raise valid solves on fresh tasks at equal wall-clock (OUROBOROS Level 1: acquired search guidance)",
+  "evidence": "docs/RESULTS.md OB1-0; results/ob1-0-2026-12-01.json; examples/ob1_diag.py",
+  "note": "RETRACTED live result: the diagnostic harness executed non-pruned candidates twice (plain paid ~2x per candidate), which explains most of 33 -> 49; offline generalization statistics stand; fair engine: see OB1; AUC corrected for ties: E ~0.90 (not 0.998)",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "E hard pruning 49 vs plain 33 valid (240 fresh CA2 tasks, 10 s); frequency mining 38; certified type rule removes 0.3%",
+  "limitations": [
+   "measurement artifact found 2026-12-02 (double execution in ob1_diag.Pruned)",
+   "empirical rules, not certified (2/29 test tasks lose a needed behaviour)",
+   "CA2 generated families only; one run; 10 s budgets are noisy (+-10 tasks)",
+   "logistic control failed on calibration; guidance-with-fallback restart design wasted budget",
+   "D+ vs E attribution not yet tested (same algorithm in OB1-0)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OB1",
+  "pillar": "I",
+  "claim": "Mechanisms mined from Genesis's search traces (frequency, predicate synthesis with or without Cosmos exploration traces, logistic) used as guidance with a complete deferred-frontier fallback raise valid solves on fresh concept families at equal wall-clock or equal executed candidates",
+  "evidence": "docs/RESULTS.md OB1; results/ob1-dev-2026-12-02.json; examples/ob1_run.py; examples/ob1_engine.py; tests/test_ob1_engine.py; CORRECTED: results/ob1-dev2-2026-12-02.json",
+  "note": "not supported (dev, corrected run after Codex review): 10 unused families; at 10 s plain 52/51/49, D 45 (hurts), D+ 52, E 51, S 51, B2 51, E hard 53; at 9,000 candidates all within +-0.2/family; rule evaluation costs ~2x the computation it saves (saved/cost 0.25-0.67); Cosmos exploration traces add nothing (E - D+ -0.1)",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "no arm above plain; D - plain -0.7/family [-1.2, -0.1]; saved/cost < 1 for every mechanism",
+  "limitations": [
+   "CA2 families only",
+   "rule language: <= 2-atom conjunctions over 9 output features",
+   "release share 0.5 fixed"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OB2-0",
+  "pillar": "I",
+  "claim": "Computational laws mined by Cosmos (Ruler-style rewrite inference with bounded certification) let Genesis skip candidates before execution without losing behaviours, and raise valid solves on fresh concept families at equal wall-clock",
+  "evidence": "docs/RESULTS.md OB2-0; results/ob2-0-2026-12-02.json; examples/ob2_laws.py",
+  "note": "mixed (dev): soundness and productivity supported (5,231 certified laws; ~200k executions skipped before execution, ~15x a hand-written law list, no lost behaviour in deployment; random skipping at a similar rate loses tasks); no solve gain at 10 s (46-49 vs 47) because an ~11% constant-factor saving cannot complete the next level",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "certified - plain -0.1/family [-0.3, 0.0]; empirical +0.2 [0.0, 0.6]; random skip -0.3 [-0.8, 0.1]; 65% of executions are OE duplicates",
+  "limitations": [
+   "unary chain laws only",
+   "bounded certificate, not universal",
+   "offline coverage overstated (redundancy rule not applied)",
+   "CA2 families only"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PULSAR-FT",
+  "pillar": "M",
+  "claim": "Behaviour-preserving execution acceleration (PULSAR accelerated profile: compositional evaluation M1, serialization M3/M3b) raises valid hidden-case solves at an equal 10 s wall budget on fresh concept families",
+  "evidence": "docs/PULSAR.md section 9; docs/PULSAR_FIXED_TIME_PROTOCOL.md; results/pulsar-2026-12-02/fixed_time_34-43.jsonl; examples/pulsar_fixed_time.py; results/ob2-factorial-2026-12-02/summary.json",
+  "note": "supported (dev, one run, protocol frozen before the run): 61 -> 103 of 240 valid (+4.2/family, CI 2.8-5.6, 9/10 better, 0 lost); identical decisions at equal candidates (x4.62 enumeration, x5.40 Genesis wake); no extra level completed (mean 3.0 both); 5 accelerated solutions overfit visible cases; REPLICATED on families 44-53 in the OB2 factorial: 63 -> 107 (+4.4/family, CI 3.1-5.8, 10/10 better)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "valid +42 tasks (+68.9 %), 0 lost; gain from covering ~4.8x more of the unfinished level 4",
+  "limitations": [
+   "fixed wall time, not equal total compute (acquisition-free here, but CPU differs)",
+   "CA2 generated families",
+   "single run",
+   "5 visible-only fits"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OB2-F",
+  "pillar": "I",
+  "claim": "Cosmos-mined certified computational laws interact with PULSAR acceleration: they improve valid solves once execution is fast (positive interaction in a 2x2 factorial at a fixed 10 s budget)",
+  "evidence": "docs/RESULTS.md OB2 x PULSAR factorial; docs/OB2_FACTORIAL_PROTOCOL.md; results/ob2-factorial-2026-12-02/summary.json; examples/ob2_factorial.py",
+  "note": "not supported (dev, protocol frozen): laws 0.0/family without PULSAR, +0.1 [0.0, 0.3] with PULSAR; interaction +0.1 [0.0, 0.3]; PULSAR alone +4.4 [3.1, 5.8] (replicates PULSAR-FT on families 44-53)",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "A 63, B 107, C 63, D 108 of 240; laws skip 11.5 % of candidates under PULSAR without changing solves",
+  "limitations": [
+   "unary-chain laws only",
+   "CA2 families",
+   "fixed wall time"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PROP-0",
+  "pillar": "I",
+  "claim": "Bidirectional search with correct witness functions (backward decomposition of the target over a forward behaviour table) reaches valid programs beyond the accelerated forward enumerator's practical depth and raises valid solves at a fixed budget",
+  "evidence": "docs/RESULTS.md PROP-0; results/prop0-2026-12-02/summary.json; results/prop0-followup-2026-12-02/summary.json; examples/prop0_bidir.py",
+  "note": "supported (dev headroom, hand-written witnesses): 143 -> 166 valid (W20/W50), 144 -> 173 with forward resumed (labelled follow-up); 78/80 backward solutions valid, all beyond forward depth; faster solutions",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "+29 valid (+20 %) over PULSAR alone at 10 s; 33 gained / 4 lost",
+  "limitations": [
+   "8 hand-written witnesses (not acquired)",
+   "development families 1-3",
+   "follow-up arm added after run 1",
+   "reproduced machinery (FlashMeta-style)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PROP-1A-V12",
+  "pillar": "I",
+  "claim": "Witnesses Cosmos acquires autonomously, deployed through the first generic backward engine (GenericBackward), raise valid solves at 10 s",
+  "evidence": "docs/RESULTS.md PROP-1A; results/prop1-v1-2026-12-02/summary.json; results/prop1-v2-2026-12-02/summary.json; examples/prop1_witness.py",
+  "note": "not supported (v1 COSMOS 131 vs B 140; v2 140 vs 143). The parity diagnostic then traced it to a deployment defect: the engine returned unverified reconstructions (146/147 invalid). Kept as a negative run.",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "v2: COSMOS - B = -3; 1 valid backward solution",
+  "limitations": [
+   "deployment defect identified afterwards (PROP-1A-PAR)",
+   "dev families 1-3"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PROP-1A-PAR",
+  "pillar": "I",
+  "claim": "With identical forward tables and operation budgets, a generic witness engine exploits known-good witnesses at least as well as PROP-0's hand engine, and acquired witnesses come close to hand-written ones",
+  "evidence": "docs/RESULTS.md PROP-1A; results/prop1-parity-2026-12-02/summary.json (+ -run1, -run2); examples/prop1_parity.py; tests/test_prop1_parity.py",
+  "note": "supported for the corrected engine GEN1 (rebuild + kernel-kind check per proposal, continue on rejection, fused scans): 147 tasks, HAND 75, GEN1+hand 110, GEN1+acquired 106-107; old engine GEN0+acquired 1 (146 invalid returns). PROP-0's hand engine itself returns 51 type-invalid programs. Engine fixed iteratively on these tasks (runs 1-2 kept).",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "GEN1+acquired 107 vs HAND 75 vs GEN1+hand 110 (of 147)",
+  "limitations": [
+   "diagnostic on dev families 1-3",
+   "engine corrected on the same tasks",
+   "op budget not binding"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PROP-1A",
+  "pillar": "I",
+  "claim": "Witness functions Cosmos acquires autonomously (certified on a bounded exhaustive domain), deployed through a corrected generic backward engine, raise Genesis's valid solves at fixed time beyond forward search, compute-matched forward search, sham witnesses and PROP-0's hand engine",
+  "evidence": "docs/RESULTS.md PROP-1A-EXT; PREREG_PROP1A_EXT.md; results/prop1a-ext-2026-12-02/analysis.json; docs/RESULTS.md PROP-1A-C, PROP-1A; PREREG_PROP1A.md; results/prop1a-confirm-2026-12-02/analysis.json; docs/RESULTS.md PROP-1A; results/prop1-v3rep-2026-12-02/summary.json; results/prop1-v3-2026-12-02/summary.json; examples/prop1_witness.py (--v3)",
+  "note": "CONFIRMED on a sealed, independently authored family (PREREG_PROP1A_EXT; 12 families, 166 tasks, 10 s, run not compromised): B 46, B+ 47, SHAM 45, HAND 89, COSMOS 99, HAND-G 99; COSMOS-B +31.6 pp [22.6, 39.3] per family, 11/12 better, 0 worse, 53 gained / 0 lost; controls B+ and SHAM likewise. Also passed the fresh-generator-family confirmation (PREREG_PROP1A: 359 -> 611 of 800). supported; preregistered fresh-family confirmation PASSED (PREREG_PROP1A, families 54-63, 800 tasks, 10 s, run not compromised): B 359, B+ 360, SHAM 357, HAND 498, COSMOS 611, HAND-G 653; COSMOS-B +25.2/family [20.5, 28.9], 10/10 families, 261 gained / 9 lost; COSMOS-B+ +25.1 [20.4, 28.8]; COSMOS-SHAM +25.4 [21.7, 28.3]; COSMOS-HAND-G -4.2 [-6.0, -2.7]. confirmatory stays 'none' by registry rule (generator seeds, not sealed or independently authored). Dev: replicate 144 -> 206 of 240.",
+  "dev": "supported",
+  "confirmatory": "confirmed",
+  "effect": "sealed external: 46 -> 99 of 166 valid (+31.6 pp per family); generator families: 359 -> 611 of 800",
+  "limitations": [
+   "one independent author (an LLM) for the external family",
+   "witness forms and certification domain human-specified",
+   "certification is bounded-domain only",
+   "higher visible-only overfit on the external set (9/71 backward returns)",
+   "reproduced machinery (FlashMeta-style witnesses)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "PROP-1B",
+  "pillar": "I",
+  "claim": "Witnesses Cosmos has already acquired make it better at discovering witnesses for unfamiliar operators (discovery run through the bidirectional engine instead of forward enumeration), and the new witnesses add downstream utility",
+  "evidence": "docs/RESULTS.md PROP-1B; docs/PROP1B_DESIGN.md; results/prop1b-pilot1-2026-12-02/discovery_summary.json, downstream_summary.json, downstream_big_summary.json; results/prop1b-pilot2-c60k-2026-12-02/discovery_summary.json; results/prop1b-pilot3-c5k-2026-12-02/discovery_summary.json; examples/prop1b_discover.py",
+  "note": "dev, 3 pilots (11 unfamiliar operators, 23 slots x 3 sample seeds, count budgets, 6 workers). Discovery: certified instances of 69, FWD/FWD+/COSMOS/HAND/SHAM = 27/33/54/54/27 (C=20k), 33/39/53/53/33 (60k), 18/27/48/48/18 (5k); COSMOS-FWD +20..+30, 0 lost; beats 4x forward compute at ~30 % of its CPU; 0 false discoveries; SHAM = FWD. Derivation: single acquired-witness step; composed (2+ steps) only at C=5k (6, all tier H), by the engine's fixed recursion: ordinary reuse, not a generalized construction procedure. COSMOS = HAND on every instance. Downstream NEGATIVE (no headroom): 132 tasks, BASE 112, every +new arm 114, ORACLE 118; follow-up with larger sub-programs BASE 117, +COSMOS 117, ORACLE 120; added witnesses raise budget exhaustion 4 -> 15.",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "discovery: certified new witnesses 27 -> 54 of 69 (FWD+ 33, SHAM 27); downstream: +2 of 132 for any new set, ceiling +6",
+  "limitations": [
+   "operator set written by the same session (not independently authored)",
+   "23 slots, 3 sample seeds per pilot",
+   "single-witness reuse; composition only by the engine's fixed recursion",
+   "acquired and hand witnesses indistinguishable on this set (no concat/d_mul-shaped operators)",
+   "downstream generator leaves almost no headroom; all-witnesses access policy has a branching cost"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "SEL-0",
+  "pillar": "I",
+  "claim": "Selecting which acquired witnesses to deploy has headroom: accumulated witnesses raise branching (harm on distributions where they are irrelevant), and a per-task subset would recover it",
+  "evidence": "docs/RESULTS.md SEL-0; results/sel0-2026-12-02/summary.json; examples/sel0_selection.py",
+  "note": "supported (dev diagnostic, deterministic budgets): CA2 at 200k ops BASE 193 vs ALL 180 (exhausted 7 -> 57); ORACLE-SEL - ALL +6/+8 (NEWOP), +17/+17 (CA2) at ~1/30 of the operations; cheap fixed policies capture 0 at 50k, up to 14/17 at 200k; UTIL no better than RAND",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "selection headroom +4.5-7 % of tasks; second-generation knowledge costs -13 valid on an irrelevant distribution",
+  "limitations": [
+   "dev data",
+   "oracle partly a 10x-budget oracle",
+   "operator-level path sets",
+   "one second-generation witness set"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "SEL-1",
+  "pillar": "I",
+  "claim": "A deterministic, human-engineered selector (typed applicability, image guard, cost/utility order, progressive passes with retained fallback, failure memo) prevents the degradation caused by accumulated witnesses",
+  "evidence": "docs/RESULTS.md SEL-1; results/sel1-2026-12-02/summary.json; results/sel1-fixedtime-2026-12-02/summary.json; exnihilo/backward.py Selective; tests/test_backward.py; results/sel1-removal-2026-12-02/rows.json; examples/sel1_removal.py",
+  "note": "mixed (dev): pre-specified SEL1 = ALL; post-hoc SEL1-G (guarded pass, fallback only on exhaustion) recovers CA2 at 200k ops (196 vs ALL 180, BASE 193, oracle 197) but erodes with +192 irrelevant witnesses (179); at fixed 10 s on fresh dev data it recovers 2 of 9 CA2 losses (BASE 120, ALL 111, SEL1G 113); second-generation witnesses +3 on NEWOP at fixed time (80 -> 83); AUDIT (Astra, 712b88f): recursive guard-state bug fixed (SEL1-G rows confounded), guard is heuristic (now certified-only + kind-checked), fixed-time stamp was parent 'legacy'; removal diagnostic: 10 actual losses = 7 backward (BASE ~161k ops, ALL >1M; corrected SEL1-G 7/7 at 1M) + 3 resumed-forward starved (backward exhaustion 1.181 s -> 7.842 s); no single culprit group: cumulative branching of always-applicable bijection inverses",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "op-budget recovery post hoc; little recovery at fixed time; no scaling robustness",
+  "limitations": [
+   "SEL1-G designed after run 1 on the same data",
+   "dev data only",
+   "fixed-time organisms were cold-start (no priors)",
+   "recorded SEL1-G rows predate the guard-isolation fix",
+   "weak scaling test (synthetic witnesses cheap)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "REL-1",
+  "pillar": "I",
+  "claim": "Integrating backward construction with hypothesis discrimination reduces visible-only (overfit) backward solutions without losing valid ones",
+  "evidence": "docs/RESULTS.md REL-1 (registered); motivation: results/prop1a-ext-2026-12-02/analysis.json (9/71 backward returns visible-only)",
+  "note": "planned; after SEL; sealed tasks and derived programs are spent and not to be inspected for tuning",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "integration"
+ },
+ {
+  "id": "SCHED-1",
+  "pillar": "I",
+  "claim": "A protected, exactly resumable forward/backward schedule removes the losses caused by accumulated witnesses starving resumed forward search",
+  "evidence": "docs/RESULTS.md SCHED-1; results/sched1-fixedtime-2026-12-02/summary.json; exnihilo/schedule.py; tests/test_schedule.py",
+  "note": "supported for starvation, not for net utility (dev, SEL-1 loss tasks): P20-50-30 recovers 2/3 starvation losses (P20-30-50 3/3); all witnesses 194 -> 196 vs first generation 201; branching-cost losses unchanged; exact continuation +1",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "+2 of 248 for all witnesses; starvation losses recovered",
+  "limitations": [
+   "development tasks where losses were found",
+   "backward not resumable"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "SHARE-0",
+  "pillar": "I",
+  "claim": "Reducing per-goal backward cost (shared search, cheaper orders, or indexed retrieval) removes the branching-cost losses of accumulated witnesses",
+  "evidence": "docs/RESULTS.md SHARE-0; results/share0-headroom-2026-12-03/; results/share0-index-2026-12-03/index.json; results/share0-fixedtime-2026-12-03/summary.json",
+  "note": "supported via indexing, not via sharing (dev): repeated-subtree work under SEL1G is 0 % (memo already skips repeats), 99.9% of operations are pool scans; an operator-derived length index cuts the 7 losses from 571k to 118k operations (first gen 155k); fixed 10 s, same policy: both generations 204 vs first 201 of 248, 0 lost",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "-79 % backward operations; +3 / 248 net with 0 losses at fixed time",
+  "limitations": [
+   "dev tasks where the architecture was iterated",
+   "length relation bounded-domain heuristic",
+   "small effect"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "ALG-0",
+  "pillar": "I",
+  "claim": "Representing compositions of acquired list bijections directly (permutation/canonical forms) removes redundant derivation paths and lowers backward cost",
+  "evidence": "docs/RESULTS.md SHARE-0 (ALG-0 part); results/share0-headroom-2026-12-03/headroom.json",
+  "note": "analytical: 5 permutation witnesses, 155 sequences (depth <= 3) -> 6-50 distinct permutations (n=3..8); redundancy real but already merged by the failure memo (equal permutations = equal goals); not exploring permuted goals at all is untested",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "integration"
+ },
+ {
+  "id": "OURO-0",
+  "pillar": "I",
+  "claim": "OUROBOROS v0: second-generation mechanisms acquired through feedback (discovery equipped with first-generation acquired reasoning) give more downstream utility than mechanisms acquired without feedback at matched compute, without harming existing competencies",
+  "evidence": "docs/OUROBOROS_V0_PROTOCOL_DRAFT.md; docs/RESULTS.md OURO-0 dev pilot; results/ouro0-dev-2026-12-03/pilot.json",
+  "note": "open; protocol drafted, not frozen. Dev pilot (PROP-1B operators): B-A +7 on new-op (ordinary 0 change), oracle headroom 18.9 %, but B-D 0 on every distribution (feedback-only witnesses not needed); gate H2 fails, operator/distribution design next; DEV2 (structural families, bounded round): H1 oracle headroom 5.6% fails, B-D 0; link 1 strongly positive (OURO-ACQ); downstream feedback link not demonstrated with the witness route",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "B-D 0 (dev)",
+  "limitations": [
+   "no feedback-specific headroom with current operators",
+   "mixed generator too easy"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OURO-ACQ",
+  "pillar": "I",
+  "claim": "Discovery equipped with first-generation acquired witnesses certifies more new witnesses than discovery without them at matched CPU, across structurally sampled operator families (OUROBOROS link 1)",
+  "evidence": "docs/RESULTS.md OURO-DEV2; docs/OURO_DEV2_DESIGN.md; results/ouro-dev2-2026-12-03/summary.json; earlier: PROP-1B",
+  "note": "supported (dev, one bounded round, design committed before running): certified instances B 92 vs D (CPU-matched) 36, sham 39, forward 36; gain in every invertible family, none on non-invertible controls; distinct mechanisms: 31 vs 12 slots (of 57), 27 vs 9 programs",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "2.6x certified witnesses at matched CPU",
+  "limitations": [
+   "dev, sampled grammars written by us",
+   "acquisition engine is PROP-1B's (Gen1)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "OURO-EFF",
+  "pillar": "I",
+  "claim": "Feedback-acquired mechanisms reach equivalent valid performance at substantially lower total computational cost (discovery + validation + deployment) than no-feedback acquisition, where solve rates have little headroom",
+  "evidence": "docs/RESULTS.md OURO-DEV2 (descriptive only)",
+  "note": "registered prospectively (Astra); OURO-DEV2 shows no signal (CPU per valid solve ~equal across arms); a dedicated design is required",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [],
+  "contribution": "integration"
+ },
+ {
+  "id": "EH-R",
+  "pillar": "I",
+  "claim": "Representational (coordinate) headroom of EH1-0 persists against the current Genesis architecture",
+  "evidence": "docs/RESULTS.md EH-R; results/eh-recheck-2026-12-03/summary.json; examples/eh_recheck.py",
+  "note": "supported (dev, oracle): current Genesis 99/120 (plain 41); with oracle coordinates 114 at ~10x less time; 3x compute 100; within-DSL oracle (reference subtree), compositions by construction",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "+15 valid, ~10x faster",
+  "limitations": [
+   "oracle reads the reference program",
+   "within-DSL encoding",
+   "CA2 related tasks are compositions by construction"
+  ],
+  "contribution": "reproduced"
+ },
+ {
+  "id": "EH2-0",
+  "pillar": "I",
+  "claim": "Representations outside the DSL's program space give large headroom for current Genesis; fixed encode-solve-decode placement beats the same pieces as free operators",
+  "evidence": "docs/RESULTS.md EH2-0; results/eh2-oracle-2026-12-03/summary.json; examples/eh2_oracle.py",
+  "note": "supported (dev, oracle): 88 sampled tasks in 5 environments; raw 9, 3x compute 9, oracle E/D 82, E/D as operators 50, delta coding 8, random scramble 0; F-MACRO 32 gained / 0 lost, ~10x faster on shared solves; E/D not findable in the DSL in 30 s",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "+73 of 88 vs raw; +32 vs macros",
+  "limitations": [
+   "oracle supplies E/D; tasks sampled short in the latent (upper bound)",
+   "environments authored by Claude",
+   "one seed; uneven environment sizes (bits 7)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "IE-0",
+  "pillar": "I",
+  "claim": "A count of signature gains (invariants and direct solves of the organism's own level-1/2 programs, relative to the raw form) ranks the true encoding near the top of constructed candidates without any downstream search",
+  "evidence": "docs/INVENTION_ENGINE.md section 5; results/ie0-signal-2026-12-04/features.json; examples/ie0_signal.py",
+  "note": "supported (dev, oracle-labelled diagnostic): first in 13 of 16 environments under the full count, in the first 3 in 14; fails on pair-valued encodings (runs 98th, grid 120th of 201) unless inv and sol are interleaved; the full count costs 1.3 CPU s per candidate; selected signature subsets transfer worse than the unweighted count",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "true encoding ranked first in 13/16",
+  "limitations": [
+   "environments and candidates share one primitive grammar, authored by the same engineer",
+   "oracle labels; 12 procedural environments from one seed plus 4 EH2 DEV environments",
+   "signature idea is LLM-assisted scaffolding, not an invention of the organism"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "IE-1",
+  "pillar": "I",
+  "claim": "A search policy acquired from the organism's own invention experiments improves later discovery of representations, and a lineage that had it produces a better next generation than a compute-matched lineage that did not",
+  "evidence": "docs/INVENTION_ENGINE.md sections 6-8 and 10 (audit notes with three corrections); results/ie1-2026-12-04/summary.json; results/ie1-audit-2026-12-04/audit.json (examples/ie1_audit.py, recorded sessions only); examples/ie_run.py; design committed at 5dc45ba before the run",
+  "note": "mixed (dev): signature screening beats enumeration at equal CPU where the useful encoding is beyond enumeration's reach (phase 2: 45 vs 32 of 48 unseen solves; bits depth-3 encoding adopted after 54 CPU s), not at depth 2 (35 vs 33) and not at depth 4; ACQUISITION NOT SHOWN (selected policy 45 vs random policy from the grammar 44; logistic ranker 44); NO feedback-specific effect (A 37 vs B 34, identical at half budget); the derived construction prior harms transfer to EH2 DEV (7 vs 13 at half budget)",
+  "dev": "not supported",
+  "confirmatory": "none",
+  "effect": "screen vs enumeration +13 of 48 (phase 2); acquired vs unselected +1; lineage A vs B +3 / 0",
+  "limitations": [
+   "one run, one seed; 6 tasks per environment; wall-clock probes",
+   "the policy grammar is two clusters (16 of 26 adopt in round 1; enum, random and the 8 level-2 screens do not); the finalists tied and the selected policy won on 462.92 vs 463.02 summed CPU s",
+   "lineage A vs B (+3) is one second-stage probe crossing the adoption margin under identical candidate order (s11_18); the same flip separates A from A0",
+   "the screen costs 59 CPU s per environment (43 % of the session, 18 ms per candidate), is not reused across environments, and does not shorten CPU to adoption where enumeration also adopts (96 vs 91 CPU s)",
+   "no generated coding has depth 4; depth-4 evidence is perm and grid only",
+   "procedural environments share the candidate grammar",
+   "EH2 DEV environments also informed the design"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "IE-2a",
+  "pillar": "I",
+  "claim": "Relations between two of the organism's programs across input and output, p(E(x)) = q(E(y)), read from one shared execution table, carry more signal about the true encoding than the two IE-1 tests, and views of other encodings add to it",
+  "evidence": "docs/INVENTION_ENGINE.md section 12; results/ie2a-signal-2026-12-04/summary.json; examples/ie2a_signal.py; examples/ie2_table.py; tests/test_ie2.py",
+  "note": "supported in part (dev, oracle-labelled, deterministic ranks among 201): true encoding first in 7 of 16 with the two IE-1 tests, 9 with all pairs of base programs, 10 with pair-kind programs added, 11 with views of sibling true encodings, 7 with views of unrelated codings, 1 when three hand views are summed in (they fix runs and grid and wreck the generated environments); no single set is right everywhere. Engineering, credited to no acquisition: 21.1 -> 4.2 ms per candidate, all 324 pairs for 4.35 ms",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "true first 7 -> 9 (all pairs) -> 11 (with sibling views) of 16",
+  "limitations": [
+   "oracle labels; 201 sampled candidates per environment; the same 16 environments as IE-0",
+   "the sibling views are true encodings, a stand-in for what an organism might adopt",
+   "unrelated codings come from the same generator",
+   "one author for environments, candidates and tests"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "IE-2",
+  "pillar": "I",
+  "claim": "A relation set the organism selects from its own probe experience, and views taken from representations it adopted itself, improve later invention at matched work beyond the generator the experience came from, relative to fixed tests, random and unrelated views, hand views and a statistical ranker",
+  "evidence": "docs/INVENTION_ENGINE.md sections 13-14; results/ie2-2026-12-04/summary.json, mechanisms.json, test.json; examples/ie2_run.py, ie2_engine.py; design and readings committed at 78e0717 before the run",
+  "note": "not supported (dev, one seed, readings fixed before the run). Truth in the 20 probe slots, 24 environments: FIXED 12, ALLPAIRS 13, REL 14, GEN 17, UNREL 19, RAND 15, HAND 14, LR 15; unseen solved of 144 (RAW 50): 98, 96, 103, 108, 106, 108, 103, 101. ACQUIRED RELATIONS NOT SHOWN: REL +2 over FIXED but +1 over ALLPAIRS (rule: +2 over each). FEEDBACK THROUGH ACQUIRED PROGRAMS NOT SHOWN: GEN +3 over REL and +2 over RAND, 2 below UNREL, unseen equal to RAND; views help, acquisition is not shown. NO TRANSFER: on family B plus human-authored environments every non-FIXED arm has 9 of 12; GEN and UNREL lose perm. Negative transfer against FIXED: none for acquired arms (protected channels held); only ALLPAIRS loses 3. LR indistinguishable from REL. Retention holds (null, poly). Compact sets (10-13 relations) score 1.7 times more candidates at equal work. No OUROBOROS claim",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "truth in slots: REL vs FIXED +2 of 24, GEN vs REL +3, GEN vs UNREL -2, GEN vs RAND +2; unfamiliar environments 0",
+  "limitations": [
+   "one seed; the deciding differences are 1 to 3 environments of 24",
+   "the unrelated views are true codings of sibling environments from the same generator (7 of 7 correct), the organism's own views are its adoptions (2 of 7 true): the control is closer to an oracle than to an unrelated source",
+   "no random relation set of matched size and cost was run, so selection is not separated from compactness (1.7 times more candidates scored)",
+   "selection work differs by pool (2.2 M to 12.5 M units) and was reported, not matched",
+   "the random view pool contains primitives outside family A; the organism's views cannot",
+   "truth in slots is not adoption: UNREL 19 found, 15 adopted",
+   "runs, grid and s21_2d unsolved by every arm",
+   "wall-clock probes (shared per candidate, second stage repeated 3 times; 3 of 109 disagreed)",
+   "environments, candidates and tests have one author; IE-2a and DEV environments informed the design"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "REACH-0",
+  "pillar": "I",
+  "claim": "In worlds generated so that later codings are compositions of earlier ones, representations a lineage has reached, used as single moves of its representation constructor, make later true encodings constructible at a fixed budget; the effect is specific to what the lineage met, holds at a second level and at equal total compute",
+  "evidence": "docs/INVENTION_ENGINE.md sections 15.5-15.8; results/ie3-reach0b-2026-12-04/summary.json, plan.json, rows.json, worlds.json; examples/ie3_reach.py; tests/test_ie3.py; design and readings committed at 9980efb before the run, amendment after a failed launch at b7509fe (results/ie3-reach0-2026-12-04/); audit: docs/INVENTION_ENGINE.md section 15.9, results/ie3-audit-2026-12-04/audit.json, examples/ie3_audit.py",
+  "note": "supported (dev; deterministic counts; a positive control by construction; readings fixed before the run). 8 worlds, budgets 250 to 16,000 step applications. Generation 2 (39 environments): no library reaches 1, 1, 1, 3, 31, 39, 39; the lineage library 39 at every budget; median budget multiple 17. Generation 3 (46): no library 0, 0, 0, 0, 5, 5, 5 and 8 at 64,000; library 1, 45, 46 from 1,000; multiple at least about 200 (38 of 46 censored). SPECIFICITY supported: library minus the best of another world library, a matched random library and the human-authored encodings is at least 0.21 (generation 2) and 0.32 (generation 3) ladder reach in 8 of 8 worlds (rule 0.15 in 6 of 8). DOSE supported: library minus none is +0.58 with both parts met, +0.20 with one, -0.11 with none. PRICE: on never-met targets the library is about 1.8 times dearer (8 against 27 of 32 at 4,000 steps). SECOND LEVEL supported: with second-generation moves 500 steps suffice, with first-generation moves alone 2,000 (+0.28 ladder reach, 8 of 8 worlds). EQUAL TOTAL COMPUTE supported: acquisition work 1,084 steps per world. No OUROBOROS claim. AUDIT (15.9): every reach count recomputes from the rows (0 mismatches); the generation-3 multiple is a lower bound (38 of 46 censored; median 13 among the 8 reached without a library); a step application costs less CPU under the library (0.8-1.2 ms against 2.1-2.8 ms), so CPU multiples exceed step multiples (21 against 11, 127 against 42 on calibration worlds); the gain dilutes with library size (cost 1.29, 2.17, 2.91 times at 12, 26, 44 moves)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "generation 3 reached: 45 of 46 at 500 steps with the lineage library, 8 of 46 at 64,000 without; never-met targets about 1.8 times dearer with it",
+  "limitations": [
+   "positive control by construction: later codings are compositions of earlier ones because the generator was written so, from the same nine primitives the constructor uses",
+   "construction counts as adoption (IE-2: probing adopted 15 of 19 found encodings); no downstream task is measured",
+   "one author for worlds, constructor, readings and thresholds; thresholds written after a smoke test on two calibration worlds",
+   "the lineage never stalled (generations 1 and 2 reached at the smallest budget in every world), so the per-budget developmental simulation never differed from a fixed library",
+   "the unrelated-library control shares themes with the lineage in 3 of 8 worlds (small theme pool); this favours the control",
+   "a value bound (400 items, 10^6) was added after the first launch failed with a MemoryError; it applies to every arm",
+   "macro moves are exact stored compositions with fixed parameters; parameterised abstractions untested",
+   "8 worlds from one generator, 5 with the same latent family; the none-met depth-6 probes are at the floor for every arm",
+   "the price of an irrelevant library as a function of its size is not cleanly measured: large random libraries from the same grammar contain parts of the targets"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "REACH-1A",
+  "pillar": "I",
+  "claim": "Moves with parameters refitted at application (shapes) add reach over exact stored moves on environments that were not built for reuse, including a chain between human-authored encodings (bits to grid)",
+  "evidence": "docs/INVENTION_ENGINE.md sections 16.1, 16.4, 16.5, 16.6; results/ie3-reach1a-2026-12-04/summary.json, rows.json; examples/ie3_shapes.py; tests/test_ie3.py; design and predictions committed at 80d1b71 and dd6f2ca, runner at 23c36a7, before the run; functional part: results/ie3-adopt1a-2026-12-04/summary.json, rows.json; examples/ie3_adopt.py (runner 8d0e819)",
+  "note": "not supported (dev; reach part deterministic, functional part timed). Reference encodings reached of 24 at 4,000 step applications: no library 23, exact moves from IE-2 adoptions 21, the same as shape moves 15, shapes of unmet codings 18, random shapes 16, human-authored shapes 21. SHAPES OVER EXACT: gained 0, lost 6 (rule: at least 3 gained, at most 2 lost). RANDOM SHAPES NEAR NONE: does not hold (16 against 23). ONE CHAIN HOLDS: with the bits encoding as a shape, grid is constructed in 2 moves at 103 steps against 4 moves and 544 without (as an exact move: no effect). Shapes shorten constructions in moves where predicted, but a shape tries every parameter option of every step and costs 2 to 75 times more steps than no library except where it hits in one move. FUNCTIONAL PART (IE-2 organism, screening, adoption rule and recorded tasks unchanged; only the constructor library differs; 5,000 construction steps): unseen tasks solved of 144 (RAW 50, reference ceiling 123-124): no library 97, exact moves 98, shape moves 91. Reference constructed in 24, 22, 16 of 24 environments; in the 20 probe slots in 12, 11, 13; adopted as reference in 11, 10, 11. No functional gain from a library; shapes lose 6 tasks. The grid reference, built in 2 moves with the bits shape, is ranked 82nd by the tests and never probed. Three non-reference adoptions have real utility; one library-induced adoption on bits passes the margin and solves 0 of 6 unseen tasks. In these environments the limit is recognition, not construction",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "reach at 4,000 steps: shapes 15 of 24 against 23 without a library; unseen tasks 91 (shapes), 98 (exact), 97 (none) of 144; bits to grid 103 against 544 steps",
+  "limitations": [
+   "no reach headroom in these environments: plain construction reaches 23 of 24 at 4,000 steps and 24 at 8,000; the reading was fixed without measuring that first",
+   "IE-2 difficulty in these environments was recognising the reference among candidates, not constructing it; reach is the wrong endpoint for them",
+   "parameters are refitted by trying every option of every step, which multiplies the cost of each move; fitting from constraints is untested",
+   "one library source (IE-2 recorded adoptions, 7 representations), one seed of raw draws, environments from one generator plus four human-authored ones by the same author",
+   "adoption and unseen tasks are measured separately (functional part)",
+   "functional part: timed probes, one run, 6 unseen tasks per environment; the reference ceiling varied by 1 task between repeats"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "REACH-1B",
+  "pillar": "I",
+  "claim": "Given only hard targets and no curriculum, an organism that keeps its own intermediate results as moves (chosen by compression progress or by the adjacent possible) constructs true encodings that plain construction and randomly chosen stones do not reach at equal total budget",
+  "evidence": "docs/INVENTION_ENGINE.md section 16.2 (design and readings fixed before implementation); section 18 (three shaping runs on development worlds 100-103, not a test: DL 8/18 and DV 9/18 of 24 at 3,000/12,000 steps against 7/11 with no stones, after two fixes written by us)",
+  "note": "MIXED on the first judging run (section 19.1; design a88931f fixed before the run; worlds 30-37, untouched; results/ie3-ladder-judge1-2026-12-04): readings 1 and 2 fail (DL clears the 0.15 margin over NONE and over RANDOM in 4 of 8 worlds, 6 needed; AP in none); the direction at 12,000 steps holds (DL 19 of 54 against NONE 6, RANDOM 5, COMPRESS 5, UNREL 6; DV 18; ORACLE 54)",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "DL minus NONE at 12,000 steps: +13 of 54 targets (above in 5 worlds, equal in 2, below in 1); at 3,000: +9 (10 against 1)",
+  "limitations": [
+   "our own generator, in which later codings are compositions of earlier ones by construction; no independently authored worlds yet",
+   "the criterion and its two fixes were written by us after reading development runs; nothing here is self-improvement",
+   "eight worlds: five up and one down is weak at the world level (sign test p about 0.22); two worlds gain nothing",
+   "no tasks, so no functional utility; own final choice equals the reference in 17 of 19 reached targets",
+   "the frozen text assumed six targets per world (48); the worlds have 54, the absolute threshold was applied as written"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "RECOG-0",
+  "pillar": "I",
+  "claim": "Deeper explanation evidence (relations between level-1 programs across input and output, and level-2 programs as explanations) computed on a shortlist puts the reference encoding among the probed candidates where the two IE-1 tests rank it just outside; the same evidence, read on partial encodings, could steer construction step by step",
+  "evidence": "docs/INVENTION_ENGINE.md sections 17.1-17.6; results/ie3-recog0-2026-12-04/summary.json, rows.json; examples/ie3_recog.py; readings committed at 5abcf47 before the full run",
+  "note": "mixed (dev; oracle-labelled deterministic diagnostic on IE-2 recorded environments). NEAR MISSES: holds. With a shortlist of 220 re-ordered by the deeper evidence the reference is in the 20 probe slots in 19 of 24 environments against 10 for the two tests (9 of 10 near misses recovered, none lost; rule 6); with a shortlist of 60, 17 of 24 at 0.87 times the work of the two tests. COST: better than spending the same work on more probes in the two-test order (11 and about 15). BLIND SPOTS: one of four in the top 20 even when every candidate is scored (ranks 0, 33, 48, 762); runs and grid are blind to this evidence. PATH SIGNAL: does not hold. 11 of 36 proper prefixes are in the top fifth of their depth; every prefix in 2 of 21 references (rule: half). Step-by-step guidance by this evidence is not supported; some intermediate results (the two-step prefix of all four depth-4 references) are the best candidate of their depth, observed after the fact. CORRECTION (17.8): the FIXED baseline of this diagnostic was the top 16 by the two tests plus 4 in construction order, which is weaker than IE-2 real FIXED arm (12 of 24, not 10); and the near-miss result did not replicate end to end on a fresh seed (STAGED-1: 8 against 8 of 20 in the slots, 76 against 79 unseen tasks)",
+  "dev": "mixed",
+  "confirmatory": "none",
+  "effect": "reference in probe slots: 10 (two tests), 17 (staged, 60), 19 (staged, 220) of 24; every prefix distinguished in 2 of 21 references",
+  "limitations": [
+   "oracle labels; the 24 environments are development data and chose the evidence variant and shortlist sizes",
+   "no probe was run: truth in the slots is not adoption or solved tasks",
+   "cost in seconds is an estimate from an earlier timing of table units",
+   "one author for environments, tests and evidence",
+   "the baseline arm was re-derived instead of run from its own code, and was weaker than the real one"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "STAGED-1",
+  "pillar": "I",
+  "claim": "A two-stage screen (the two tests on every candidate, deeper explanation evidence on the top 60 or 220) raises the unseen tasks IE-2 organism solves on fresh generated environments, against the two tests alone, with probes, adoption rule and evaluation unchanged",
+  "evidence": "docs/INVENTION_ENGINE.md sections 17.7, 17.8; results/ie3-staged1-2026-12-04/summary.json, rows.json; examples/ie3_staged.py; design and readings committed at 7f3fff7, runner at 5e746d4, before the run",
+  "note": "not supported (dev; timed probes, one pool; fresh seed 31, 20 generated environments, 120 unseen tasks). Reference in the 20 probe slots: FIXED 8, staged on 60: 7, staged on 220: 8 (2 gained, 2 lost; rule: 4 more). Unseen tasks solved (RAW 40, reference ceiling 109): FIXED 79, staged 76 and 76 (rule: 8 more, no environment losing 2; two environments lose 5 and 3). Most unprobed references are outside the shortlist on this seed (ranks 96 to 282 by the two tests, 712 to 900 at depth 4), and the staged channel replaced the real FIXED channel A, which re-scores candidates on all tasks from two orders and catches references the two-task tests miss",
+  "dev": "not-supported",
+  "confirmatory": "none",
+  "effect": "unseen tasks 76 against 79 of 120; reference in slots 8 against 8 of 20",
+  "limitations": [
+   "one fresh seed, one run, 6 unseen tasks per environment, timed probes",
+   "the staged channel replaces IE-2 channel A instead of being added beside it; a combined channel is untested",
+   "the screen was shaped on IE-2 environments with oracle labels (RECOG-0)"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "MIRROR-0",
+  "pillar": "I",
+  "claim": "A decision rule of the engine (stone selection or access), rewritten as a bounded program over features the engine already measures and searched for by the organism from its own hindsight-labelled failures, builds better ladders on fresh targets than the hand-written rule, a random rule of equal size and a rule learned from shuffled labels, at an identical resource vector that includes the search for the rule",
+  "evidence": "docs/INVENTION_ENGINE.md section 21 (stage A census, results 21.3, results/ie3-mirror-census1-2026-12-05) and section 22 (design 90b5c91 fixed before any MIRROR code; stage B runner b48e305 before its run; results 22.5, results/ie3-mirror-calib1-2026-12-05); docs/PRIOR_ART.md 8.3 and 8.5; Astra approval in research/chatgpt_outbox.md (14), (15). Stage C numbers and judging thresholds NOT yet fixed; no rule has been constructed",
+  "note": "planned; calibration done on development worlds 30-37 and 40-47 (114 targets). Stage A: hindsight retention over generated candidates 108 against 34 for the frozen rule. Stage B1: trivial hand rules reach 63 (shortest first) and 46 (gain per step), below the 86 fixed as the line for \"a hand rule solves it\"; shortest first is above the frozen rule in 7 worlds and below in 6. Stage B2: own add-one value separates stage candidates among rejected candidates (median world area 0.85, at least 0.60 in 16 of 16; frozen rule score 0.62), so the label is usable by the rule fixed beforehand; but 1,184 of 1,280 drawn candidates have negative add-one value and the three best-labelled per world contain 17 stage candidates of 48 against 13 for the frozen rule. Label cost 31 lineages for 2% of the pools; the 1,000-step label is as good. Stage C gate (section 22.7, design 50b24f5 and runner 2379556 before the run, results/ie3-mirror-gate1-2026-12-05): BOTH readings fail. A ridge-linear rule over eight world-relative measurements, fitted leave-one-world-out and deployed on full pools, reaches 42 of 114 on own 1,000-step labels (shortest first 63; above it in 0 worlds, below in 4) and 8 of 114 when trained on the oracle stage count (random level, 0 stage stones of 48). Suspected and untested cause: the labelled sample (80 to 100 candidates) does not cover the pools (about 4,300). No rule search has been run; next is a registered tree / non-linear diagnostic and a coverage intervention. Follow-up diagnostics (section 22.9, design 565da56 and runner 0439eac before the run, results/ie3-mirror-follow1-2026-12-05): the AUDIT FAILS. The same learner trained on every candidate to imitate shortest first reaches 50 of 114 against 63 for the rule itself (57 needed), so by the rule fixed beforehand the gate and the other follow-up arms cannot be read as evidence about labels, measurements or coverage (recorded, not interpreted: complete oracle labels 17 linear, 37 quadratic, 52 tree; own labels with pessimistic pseudo-labels 59). Cause shown by the audit: least squares on a per-candidate target does not reward the top three. Independent of the learners: mean share of targets reached is 0.11, 0.05, 0.38 and 0.84 for kept sets covering 0, 1, 2 and 3 distinct true themes (208 arm-world pairs), so reaching is a property of the set. Next: a top-of-order learner that first reproduces shortest first. Repaired learner (section 22.11, design 06ad501, amendment and runner eedda55 before the run, results/ie3-mirror-rank1-2026-12-05): pairwise top-of-order ranking passes its audit (imitating shortest first: 72 of 114 and 41 of 48 first-round stones in common), so the learner is sound; with it, complete oracle stage labels give 8 of 114 (random level) and the organism's own labels 17, or 51 with pseudo-negatives, against 63 for shortest first. No learned rule from per-candidate labels beats the hand rule; by the condition fixed beforehand no rule synthesis on per-candidate values is scaled. Next: the coverage intervention and a set-level value. From stones to sets (22.15, design 2fe27d6, runner ae901d4 before the run, results/ie3-mirror-set1-2026-12-05): the coverage intervention holds (three true themes reach 1.00 of targets, two themes and a filler 0.30, all 16 worlds); a taught set-level rule that chooses stones greedily by what the pool's existing compositions achieve together reaches 95 of 114 (shortest first 63, rule 0 34, hindsight 108; above shortest first in 7 worlds, below in none) for 6 CPU-seconds of bookkeeping. Taught, development only; next a frozen test on worlds from index 50. Fresh-world judging of the set rule (22.21, worlds 50-65, design 8d7a3dc before the run): J1 FAILS (73 against 68 for shortest first on 104 targets; +10.4 needed), J2 holds (below shortest first in no world); the development effect (+32) shrank to +5; at four stones the set rule reaches 81 (better than three by the rule fixed beforehand). A 64-world replication is running (22.19). Replication on 64 fresh worlds (22.23, worlds 300-363, design 69b75f4 before the run, run on rented compute): R1 and R2 hold, set rule 318 against shortest first 222 of 436 (above in 22 worlds, below in none); the first test (22.21) still failed its margin; both stand, no pooled criterion. Prospective set value (22.24, design 67576fd before the run, judging worlds 700-763): Q1 fails by a fraction of a target (350 against 328 for the set rule, 22.3 needed; above 8, below 2), Q2 holds (350 against 268 for shortest first); 85% of remaining misses are themes never generated, so selection is no longer the bottleneck on this generator. MIRROR-1 (22.25, 22.26): a search over 576 policies built from parts on 16 development worlds selected the hand set rule at four stones with a short list of 20 (102 of 114); on 64 fresh worlds (500-563) it is equivalent to SET-GREEDY (329 against 318, +11, 21.6 needed) and to SET-GREEDY at four stones (335). No better mechanism in the space.",
+  "dev": "planned",
+  "confirmatory": "none",
+  "effect": "",
+  "limitations": [
+   "the feature set and the rule language are supplied by us; only the rule would be the organism's",
+   "a single installed rule is not recursive improvement; a second generation found while using the first is the earliest point at which that could be read",
+   "the stage A ceiling is an oracle (hidden references, stage structure of our own generator); it shows headroom, not that an organism-computable rule approaches it",
+   "the frozen rule already ranks by description-length gain and reaches 34 of 114, so the signal alone is not enough",
+   "the generic learner of the gate (22.6) did not obey the top-of-order criterion fixed in 22.5; its failures are failures of that procedure"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "GRAVITY-0",
+  "pillar": "I",
+  "claim": "The value of an individual acquired move can be measured exactly by counterfactual construction: over all (or randomly sampled) sub-libraries of a ladder's stones, reach under a counted budget with and without the move gives a Shapley-style value and pairwise interactions that (a) separate useful stones from random and unrelated ones and (b) predict which stones later stones were built on",
+  "evidence": "docs/INVENTION_ENGINE.md section 20 (design and readings G1 to G6 fixed before any GRAVITY code, commit a6e56d5; runner examples/ie3_gravity.py committed before its runs, 14a276a) and section 20.4 (results); results/ie3-gravity-judge1-2026-12-04 (worlds 40-47, untouched before the run), results/ie3-gravity-dev1-2026-12-04 (worlds 30-37, development); docs/PRIOR_ART.md 8.4",
+  "note": "SUPPORTED as development evidence on the first judging run (worlds 40-47, 60 targets, 48 stones, exact tables of 3,840 constructions at 12,000 steps; deterministic counts): G1 holds (area 0.88 for the reference Shapley value, true-stage against other stones; mean of the others -0.09); G2 holds (own value under the generic coder against reference value: Spearman 0.77 at 12,000 and 0.57 at 4,000; area 0.89); G3 \"mislead\" not recorded (add-one value at the empty library is zero for 1 of 14 valuable stones; leave-one-out from the full library is zero for 8 of 14). The registered clause (b), prediction of which stones later stones build on, was not made a thresholded reading (G5, reported only)",
+  "dev": "supported",
+  "confirmatory": "none",
+  "effect": "at 12,000 steps, of 60 targets: empty library 3, full kept library 13, best sub-library 22 (accessibility loss 9), oracle library 60 (retention gap 38); exact table costs 64 lineages; sampled estimate against exact: Pearson 0.97, Spearman 0.85",
+  "limitations": [
+   "G1 is close to true by construction: the stage label and the reference value both come from the hidden reference",
+   "the own value uses the generic coder that was patched twice by hand; on development worlds 30 and 34 (double-difference themes) the per-world correlation is 0.31 and 0.26",
+   "our own generator; eight worlds are the independent units; 48 stones with 14 true-stage stones carry the areas; no intervals",
+   "nothing was acted on: valuing stones is not yet keeping better stones; the sampled estimate was read from the exact table, not paid for on a budget of its own",
+   "expectations recorded beforehand were wrong twice (G2 expected to fail, G3 expected to record mislead)",
+   "measures reach on generated worlds; says nothing about transfer or commercial value"
+  ],
+  "contribution": "integration"
+ },
+ {
+  "id": "COMP-1",
+  "pillar": "I",
+  "claim": "Goal-directed decomposition with dynamic body synthesis (decompose-v1: map/filter/head/last/aggregate goals split into element specifications, bodies enumerated over the task's own element values) finds more expressible compositions than scheduled-best under the same per-task budget, alone and inside the REI-best plan",
+  "evidence": "PREREG_COMP1.md; results/comp1-2026-12-07 (judging seed 6909, untouched before the run); docs/INVENTION_ENGINE.md 69.7 to 69.13; development: results/dec-competence-2026-12-07, results/dec-ext2r1-2026-12-07",
+  "note": "SUPPORTED on fresh generated material: H1 DEC-v2 156 vs ST-v2 137 (+27/-8, p=0.0019, Holm 0.0038); H2 BESTD-v2 164 vs BEST-v2 153 (+16/-5, p=0.027). Development on Kimi-written EXT-2 round 1: DEC-v2 26 vs ST-v2 19 of 120 (+8/-1, p=0.039)",
+  "dev": "supported",
+  "confirmatory": "supported (generated material, own vocabulary)",
+  "effect": "+19 of 240 alone, +11 of 240 inside the plan, at 10 s per task with lower CPU (798 vs 933 s)",
+  "falsifier": "H1 not supported on seed 6909 (gains <= losses or p >= 0.05)",
+  "contribution": "first mechanism today that raises accessibility of mid-size compositions (7-13 AST nodes) on untouched material",
+  "limitations": "suite built from REI's own operators (accessibility, not breadth); one seed; engineered (taught) mechanism, not autonomous development; visible-only fits rise slightly; BESTD vs DEC depends on in-stream memory"
+ },
+ {
+  "id": "EXT-2",
+  "pillar": "I",
+  "claim": "Canonical REI (checkpoint 14, rei-best-d-v1) is competitive with a 4B local LLM (qwen3:4b, 3 attempts with feedback) on fresh, independently written integer-sequence tasks, and beats plain search",
+  "evidence": "PREREG_EXT2.md; results/ext2-2026-12-07/analysis.json; results/ext2-rei-2026-12-07; results/ext2-qwen-2026-12-07; docs/INVENTION_ENGINE.md 69.15-69.16",
+  "note": "Qwen ahead 53 vs 38 of 120 (both 30, REI-only 8, Qwen-only 23, union 61, McNemar p=0.011); REI vs plain 24/0 (p=1.2e-7); in-stream memory +1; REI ties Qwen on aggregation and arithmetic, trails on conditional, combinatorial, state-dependent; REI visible-only fits 9 vs Qwen 1, confidence flag 35/37 right when confident",
+  "dev": "n/a",
+  "confirmatory": "not supported for parity (Qwen significantly ahead); supported for REI > plain search",
+  "effect": "REI 31.7% vs qwen3:4b 44.2% vs plain 11.7% of 120; gap 12.5 points (EXT-1: 18.5 points on other tasks)",
+  "falsifier": "R1 two-sided McNemar; R2 gains <= losses or p >= 0.05",
+  "contribution": "first head-to-head of canonical REI with the new reasoning tools against an LLM on untouched external material",
+  "limitations": "unmatched compute (20 s CPU vs GPU + 3 attempts); round 1 of the same generator shaped REI-best; one run; Qwen L40S instead of A6000 (disclosed); REI tools engineered, not developed"
+ }
+]

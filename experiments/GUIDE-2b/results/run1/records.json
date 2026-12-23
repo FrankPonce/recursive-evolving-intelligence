@@ -1,0 +1,27 @@
+{
+ "worlds": 300,
+ "errors": 0,
+ "first_error": [],
+ "g_by_vocab": {
+  "base": {
+   "g": 16.65458362166783,
+   "records": 157
+  },
+  "taught": {
+   "g": 41.732723621251594,
+   "records": 143
+  }
+ },
+ "targets": {
+  "test": 632,
+  "new_ops": 316,
+  "train": 1312,
+  "val": 228
+ },
+ "top_levels": {
+  "base:4": 157,
+  "taught:3": 143
+ },
+ "flagged_share": 0.17169760338259052,
+ "python_s_per_candidate": 9.81625598361042e-05
+}

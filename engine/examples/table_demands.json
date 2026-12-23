@@ -1,0 +1,11 @@
+[
+  {
+    "id": "T1",
+    "buyer": "Synthetic API operator",
+    "metric": "latency",
+    "direction": "decrease",
+    "minimum_gain": 2,
+    "unit_value": 0.1,
+    "evidence": "Synthetic example"
+  }
+]

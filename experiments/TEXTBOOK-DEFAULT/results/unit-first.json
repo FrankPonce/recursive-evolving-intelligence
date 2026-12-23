@@ -1,0 +1,17 @@
+{
+ "part": "unit-first",
+ "checks": {
+  "first: every module passes, or fails in today's main as well": false
+ },
+ "modules": 207,
+ "tests": 1342,
+ "failing": [
+  "tests/test_parallel_batch.py",
+  "tests/test_portfolio_pool.py",
+  "tests/test_portfolio_pool_bank.py",
+  "tests/test_seq_default.py",
+  "tests/test_trace_report.py",
+  "tests/test_whymissed.py"
+ ],
+ "failing_in_main_too": []
+}

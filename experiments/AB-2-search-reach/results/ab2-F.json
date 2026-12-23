@@ -1,0 +1,108 @@
+{
+ "seconds per task": 10.0,
+ "families": {
+  "F1": {
+   "source sha256": "5df4ae7c5b49c1a6989f29e929a417ee5e3e8c43131d65cd21515175bab01c8e",
+   "solved": {
+    "1": {
+     "ref": 3,
+     "full": 5
+    },
+    "2": {
+     "ref": 0,
+     "full": 0
+    },
+    "3": {
+     "ref": 0,
+     "full": 0
+    },
+    "control": {
+     "ref": 1,
+     "full": 3
+    }
+   }
+  },
+  "F2": {
+   "source sha256": "9fe3a4ed19235242f7872eab5c2eaad2c054bb11f6b3b23f42885b9e0a79f28a",
+   "solved": {
+    "1": {
+     "ref": 1,
+     "full": 2
+    },
+    "2": {
+     "ref": 0,
+     "full": 0
+    },
+    "3": {
+     "ref": 0,
+     "full": 0
+    },
+    "control": {
+     "ref": 3,
+     "full": 4
+    }
+   }
+  },
+  "F3": {
+   "source sha256": "7bc6df0766741da96a76493124900aa2f10893a4775794a1b5b053a0b4ba53c5",
+   "solved": {
+    "1": {
+     "ref": 3,
+     "full": 5
+    },
+    "2": {
+     "ref": 2,
+     "full": 2
+    },
+    "3": {
+     "ref": 0,
+     "full": 0
+    },
+    "control": {
+     "ref": 0,
+     "full": 1
+    }
+   }
+  },
+  "F4": {
+   "source sha256": "b05ef8b485a213429a1f04b5e0c55246c1c5a888bd7794c64ac60db373b6422a",
+   "solved": {
+    "1": {
+     "ref": 3,
+     "full": 5
+    },
+    "2": {
+     "ref": 2,
+     "full": 2
+    },
+    "3": {
+     "ref": 1,
+     "full": 1
+    },
+    "control": {
+     "ref": 1,
+     "full": 2
+    }
+   }
+  }
+ },
+ "paired": {
+  "full - ref (all tasks)": {
+   "diff": 12,
+   "n": 248,
+   "wins": 12,
+   "losses": 0,
+   "boot95": [
+    6,
+    19
+   ],
+   "per family": {
+    "F1": 4,
+    "F2": 2,
+    "F3": 3,
+    "F4": 3
+   }
+  }
+ },
+ "total s": 290.5
+}

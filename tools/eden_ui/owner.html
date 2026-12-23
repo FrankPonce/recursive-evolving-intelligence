@@ -1,0 +1,80 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>EDEN - owner</title>
+<style>
+  body { font: 14px system-ui, sans-serif; margin: 0; display: grid; grid-template-columns: 640px 1fr; height: 100vh; background: #f6f4ef; color: #222; }
+  #left { padding: 12px; }
+  #right { padding: 12px; overflow: hidden; display: flex; flex-direction: column; border-left: 1px solid #ddd; }
+  canvas { background: #e9e4d6; border: 1px solid #ccc; }
+  h2 { font-size: 15px; margin: 10px 0 4px; }
+  .kv { margin: 2px 0; } .kv b { display: inline-block; width: 150px; color: #555; font-weight: 500; }
+  code { background: #fff; padding: 1px 4px; border: 1px solid #ddd; border-radius: 3px; }
+  #journal { flex: 1; overflow-y: auto; font: 12px ui-monospace, monospace; background: #fff; border: 1px solid #ddd; padding: 6px; }
+  .ev { border-bottom: 1px solid #eee; padding: 2px 0; } .agent { color: #135; } .taught { color: #666; } .scripted { color: #a40; }
+  button, select, input { font: inherit; }
+</style>
+<div id="left">
+  <canvas id="map" width="616" height="616"></canvas>
+  <div>
+    <h2>Place an object</h2>
+    <select id="kind"></select> near <select id="near"><option>pond</option><option>agent</option><option>home</option></select>
+    east <input id="e" size="5" value="0"> north <input id="n" size="5" value="2600"> mm
+    <button onclick="place()">Place</button> <span id="placed"></span>
+  </div>
+  <p style="color:#555">Minimap: east right, north up, 60 m across, centred on home; blue: the pond; red: REI and her heading.
+    The main view is the 3D planet: <a href="/3d/">in this browser</a> or the desktop window
+    (<code>Godot --path eden/planet3d -- --url=this page's address</code>). <a href="/rei">REI's inspector</a>: her senses, beliefs and the frame she last looked at.</p>
+</div>
+<div id="right">
+  <h2>REI now</h2>
+  <div id="now"></div>
+  <h2>Journal (REI's own events; agent = her choice, taught = a taught skill, scripted = world / owner)</h2>
+  <div id="journal"></div>
+</div>
+<script>
+const cv = document.getElementById('map'), cx = cv.getContext('2d'); let R = 30000, last = 0, kinds = false;
+function px(en) { return [cv.width / 2 + en[0] / R * cv.width / 2, cv.height / 2 - en[1] / R * cv.height / 2]; }
+function rgb(c) { return `rgb(${c[0]},${c[1]},${c[2]})`; }
+async function tick() {
+  const s = await (await fetch('/api/state')).json(); R = s.map.radius;
+  if (!kinds) { document.getElementById('kind').innerHTML = s.placeable.map(k => `<option>${k}</option>`).join(''); kinds = true; }
+  cx.clearRect(0, 0, cv.width, cv.height);
+  const p = px(s.map.pond.en); cx.fillStyle = '#9cc3dd'; cx.beginPath(); cx.arc(p[0], p[1], s.map.pond.radius / R * cv.width / 2, 0, 7); cx.fill();
+  for (const b of s.map.bodies) {
+    if (b.id === 'agent') continue;
+    const q = px(b.en), r = Math.max(1.5, b.radius / R * cv.width / 2);
+    cx.fillStyle = rgb(b.colour); cx.beginPath(); cx.arc(q[0], q[1], r, 0, 7); cx.fill();
+    if (b.id.startsWith('t')) { cx.strokeStyle = '#000'; cx.stroke(); }
+  }
+  const a = px(s.map.agent.en), h = s.map.agent.heading, L = Math.hypot(h[0], h[1]) || 1, ux = h[0] / L, uy = -h[1] / L;
+  cx.fillStyle = '#c22'; cx.beginPath(); cx.moveTo(a[0] + ux * 10, a[1] + uy * 10); cx.lineTo(a[0] - ux * 6 - uy * 5, a[1] - uy * 6 + ux * 5);
+  cx.lineTo(a[0] - ux * 6 + uy * 5, a[1] - uy * 6 - ux * 5); cx.fill();
+  const m = s.mind, act = m.activity || {};
+  document.getElementById('now').innerHTML = [
+    ['tick / acts', `${s.status.tick} / ${s.status.acts} (cpu ${s.status.cpu_s} s)`],
+    ['activity', `<code>${act.kind || '-'}</code> ${act.phase ? '(' + act.phase + ')' : ''} ${m.target_look ? 'target: ' + m.target_look.shape + ' r' + m.target_look.radius + ' h' + m.target_look.height + ' [' + m.target_status + ']' : ''}`],
+    ['why', (m.why || act.why || '-')],
+    ['push rule (hypothesis)', m.push_rule ? `<code>moves = ${m.push_rule}</code>` : 'none yet'],
+    ['visual memory', `${m.visual_memories} touches remembered; vision CPU ${m.vision_cpu_s} s` + (m.decision ? `; last look: frame ${m.decision.frame_id} at tick ${m.decision.timestamp}, chose ${m.decision.chosen || '-'}` : '')],
+    ['next experiment', m.next_experiment ? `${m.next_experiment.experiment}; hypotheses predict moved = ${JSON.stringify(m.next_experiment.predictions)}${m.next_experiment.look_never_pushed ? ' (a look never pushed)' : ''}` : '-'],
+    ['prior knowledge', m.prior_knowledge ? JSON.stringify(m.prior_knowledge) : 'none loaded'],
+    ['evidence / competitors', `${m.push_evidence} pushes / ${m.push_competitors} hypotheses`],
+    ['shape codes (REI\'s)', JSON.stringify(m.symbols)],
+    ['self-motion', m.turn_rate ? `${(2 * Math.PI / Math.abs(m.turn_rate)).toFixed(1)} turn steps per full turn (learned)` : 'not learned yet'],
+    ['objects', `${m.objects.known} known, ${m.objects.visible} visible, ${m.objects.occluded} occluded`],
+  ].map(([k, v]) => `<div class="kv"><b>${k}</b>${v}</div>`).join('');
+  const ev = await (await fetch('/api/journal?since=' + last)).json(); const J = document.getElementById('journal');
+  for (const e of ev) {
+    if (e.seq <= last) continue; last = e.seq;
+    const d = document.createElement('div'); d.className = 'ev ' + e.by;
+    d.textContent = `${e.tick ?? ''} ${e.by} ${e.kind} ${e.mechanism || ''} ${JSON.stringify(e.outputs || e.inputs || {}).slice(0, 260)}`;
+    J.prepend(d);
+  }
+  while (J.children.length > 400) J.lastChild.remove();
+}
+async function place() {
+  const r = await (await fetch('/api/place', { method: 'POST', body: JSON.stringify({ kind: kind.value, near: near.value, east: +e.value, north: +n.value }) })).json();
+  document.getElementById('placed').textContent = r.queued ? 'queued' : JSON.stringify(r);
+}
+setInterval(tick, 1000); tick();
+</script>

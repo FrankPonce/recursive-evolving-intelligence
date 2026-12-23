@@ -1,0 +1,14 @@
+{
+ "wall_off_s": 7.058,
+ "wall_on_s": 9.15,
+ "events": 147,
+ "trace_bytes": 146730,
+ "level": "DETAILED",
+ "identical": {
+  "actions": true,
+  "rules": true,
+  "competitors": true,
+  "work_units": true
+ },
+ "overhead_pct": 29.6
+}

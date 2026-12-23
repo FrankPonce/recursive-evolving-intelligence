@@ -1,0 +1,15 @@
+
+=== 2026-12-23T05:33:36Z [0 min] 0 data, native build, unit tests
+OK
+workers: 16
+
+=== 2026-12-23T05:33:41Z [0 min] 1 practice: generated tasks, conditions V F G T, features
+{"candidates": 3000, "errors": {}, "drops": {"F right": 793, "G right": 841, "V not right": 171}, "kept_tasks": {"train": 751, "unseen": 444}}
+
+=== 2026-12-23T06:17:02Z [43 min] 2 models and the frozen rule
+verdict: {"main": "HER SEARCH ADDS", "inventory": "HER INVENTORY ADDS", "generalization": "UNDERSTANDING", "acc_unseen_disc": 0.603, "acc_seen_disc": 0.623, "commonest_unseen_disc": 0.2534}
+items: {'train': 1186, 'seen': 316, 'unseen': 888, 'time': 600}
+
+=== 2026-12-23T06:17:03Z [43 min] 3 transfer check on ORACLE-2's dev592 failures (cannot rescue the main result)
+{"tasks": 409, "errors": {}, "still_failing": 395, "opened": 294, "auroc_piece_missing": 0.5306, "needed": 0.65, "note": "transfer check only; it cannot rescue a failed main result"}
+HIDE-1 done in 48 min

@@ -1,0 +1,14 @@
+CTX-2 item 2: overshoot_units / ceiling (ceiling = generated + executed + 8 x (executions + pulsar.FUEL x visits_logical) in units = 728,610,224), per arm, max over all per-solve records.
+gate0-v7n3/out/gate0/full/results.json ceiling(8 inputs)= 728610224
+  FRESH                  solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.3018
+  LOCAL                  solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.2672
+  LOCAL+MEM              solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.1944
+  LOCAL+MEM+ACT          solves  1244 exhausted  889 overshoot>0  889 max overshoot/ceiling 0.1726
+  LOCAL+MEM+RAND         solves  1244 exhausted  881 overshoot>0  881 max overshoot/ceiling 0.4084
+gate0-ctx2/out/results/ctx2-gate0/full/results.json ceiling(8 inputs)= 728610224
+  FRESH                  solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.3018
+  LOCAL                  solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.2672
+  LOCAL+MEM              solves  1244 exhausted  843 overshoot>0  843 max overshoot/ceiling 0.1944
+  LOCAL+MEM+ACT          solves  1244 exhausted  889 overshoot>0  889 max overshoot/ceiling 0.1726
+  LOCAL+MEM+RAND         solves  1244 exhausted  881 overshoot>0  881 max overshoot/ceiling 0.4084
+  LOCAL+MEM+RAND-pool    solves  1244 exhausted  878 overshoot>0  878 max overshoot/ceiling 0.1815

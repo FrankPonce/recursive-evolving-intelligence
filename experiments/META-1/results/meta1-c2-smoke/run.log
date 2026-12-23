@@ -1,0 +1,96 @@
+
+=== 2026-12-21T15:09:29Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+fixed 1 s; learned base 1 s + pool (cap 0.1 s)
+
+=== 2026-12-21T15:09:29Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T15:12:41Z [3 min] 2 equal work: fixed at work 1 s, then learned at base work 1 s with the pool (ledger = the fixed run of the same set)
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T15:13:32Z [4 min] 3 equal latency: wall dev83 1 s, order F1 L1 L2 F2 F3 L3 (learned funded by F1's per-task wall ledger)
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+META1V2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T15:14:25Z [4 min] 4 summary (frozen rule: six conditions)
+  "learned": {
+   "hidden_valid": 9,
+   "wrong": 3,
+   "units": 1444690202690
+  }
+ },
+ "wall_dev83 (3 interleaved runs each)": {
+  "fixed": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     7.679
+    ],
+    [
+     1,
+     3,
+     7.65
+    ],
+    [
+     1,
+     3,
+     7.501
+    ]
+   ],
+   "median total wall s": 7.65,
+   "median hidden-valid": 1
+  },
+  "learned": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     7.108
+    ],
+    [
+     1,
+     3,
+     6.824
+    ],
+    [
+     1,
+     3,
+     6.99
+    ]
+   ],
+   "median total wall s": 6.99,
+   "median hidden-valid": 1
+  }
+ },
+ "rule": {
+  "1 total work not above the fixed policy (matched work)": true,
+  "2 hidden-valid not lower on any set": true,
+  "3 hidden-valid higher in total": false,
+  "4 wrong fits not higher in total": true,
+  "5 median total wall not above the fixed policy (matched latency)": true,
+  "6 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP THE FIXED POLICY (META1V2 opt-in); failed: 3 hidden-valid higher in total"
+}
+META-1 V2 DONE in 4 min

@@ -1,0 +1,166 @@
+{
+ "design": "docs/INVENTION_ENGINE.md section 51",
+ "families": {
+  "NUM": {
+   "AU": {
+    "coverage": 0.92,
+    "cpu": 0.08,
+    "fitness": 0.91996,
+    "candidates": 57,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "S": {
+    "coverage": 0.53,
+    "cpu": 50.41,
+    "fitness": 0.50479,
+    "candidates": 5,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "FIXED": {
+    "coverage": 0.92,
+    "cpu": 247.66,
+    "fitness": 0.79617,
+    "candidates": 62,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "best": "AU",
+   "usable": false
+  },
+  "LIST2": {
+   "AU": {
+    "coverage": 0.54,
+    "cpu": 0.06,
+    "fitness": 0.53997,
+    "candidates": 54,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "S": {
+    "coverage": 0.65,
+    "cpu": 45.16,
+    "fitness": 0.62742,
+    "candidates": 4,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "FIXED": {
+    "coverage": 0.69,
+    "cpu": 268.86,
+    "fitness": 0.55557,
+    "candidates": 60,
+    "n_acq": 300,
+    "n_val": 100
+   },
+   "best": "S",
+   "usable": true
+  },
+  "COND": {
+   "AU": {
+    "coverage": 0.9818181818181818,
+    "cpu": 0.05,
+    "fitness": 0.98179,
+    "candidates": 43,
+    "n_acq": 164,
+    "n_val": 55
+   },
+   "S": {
+    "coverage": 0.8545454545454545,
+    "cpu": 51.36,
+    "fitness": 0.82887,
+    "candidates": 2,
+    "n_acq": 164,
+    "n_val": 55
+   },
+   "FIXED": {
+    "coverage": 1.0,
+    "cpu": 207.36,
+    "fitness": 0.89632,
+    "candidates": 46,
+    "n_acq": 164,
+    "n_val": 55
+   },
+   "best": "AU",
+   "usable": false
+  },
+  "HO": {
+   "AU": {
+    "coverage": 0.875,
+    "cpu": 0.0,
+    "fitness": 0.875,
+    "candidates": 16,
+    "n_acq": 69,
+    "n_val": 24
+   },
+   "S": {
+    "coverage": 0.3333333333333333,
+    "cpu": 50.55,
+    "fitness": 0.30806,
+    "candidates": 6,
+    "n_acq": 69,
+    "n_val": 24
+   },
+   "FIXED": {
+    "coverage": 0.9583333333333334,
+    "cpu": 248.47,
+    "fitness": 0.8341,
+    "candidates": 23,
+    "n_acq": 69,
+    "n_val": 24
+   },
+   "best": "AU",
+   "usable": false
+  },
+  "MIXED": {
+   "AU": {
+    "coverage": 0.6666666666666666,
+    "cpu": 0.08,
+    "fitness": 0.66663,
+    "candidates": 52,
+    "n_acq": 294,
+    "n_val": 99
+   },
+   "S": {
+    "coverage": 0.5959595959595959,
+    "cpu": 44.67,
+    "fitness": 0.57362,
+    "candidates": 4,
+    "n_acq": 294,
+    "n_val": 99
+   },
+   "FIXED": {
+    "coverage": 0.8181818181818182,
+    "cpu": 240.28,
+    "fitness": 0.69804,
+    "candidates": 57,
+    "n_acq": 294,
+    "n_val": 99
+   },
+   "best": "FIXED",
+   "usable": true
+  }
+ },
+ "material_usable": true,
+ "stamp": {
+  "commit": "ffc6d81dc9be34306ace52358dfdcad9f44cad70",
+  "dirty": true,
+  "profile": "legacy",
+  "mechanisms": {},
+  "pool": {
+   "mode": "time",
+   "cap": null,
+   "fingerprint": null
+  },
+  "seed": 0,
+  "budget": {
+   "per_procedure_cpu": 150.0,
+   "cand_rate": 12000,
+   "price": 0.0005
+  },
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "utc": "2026-12-06T01:44:08Z"
+ }
+}

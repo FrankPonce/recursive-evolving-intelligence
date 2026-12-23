@@ -1,0 +1,70 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2+NA": {
+   "tasks": 77,
+   "visible_fit": 40,
+   "hidden_valid": 25,
+   "wrong_fit": 10,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 44.6,
+   "cpu_s": 44.6,
+   "units": 36322792066978,
+   "by_src": {
+    "dev_native_all.jsonl": 25
+   },
+   "via": {
+    "bidir": 1,
+    "compose1": 22,
+    "const1": 0,
+    "deduce": 1,
+    "macfac-v1": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 76.7,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 76.9,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 76.9,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 76.1,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 76.5,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 76.1,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 74.6,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 74.3,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 12.7,
+ "energy_j": "not exposed"
+}

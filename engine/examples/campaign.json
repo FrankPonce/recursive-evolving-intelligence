@@ -1,0 +1,1 @@
+{"worlds":[{"db":"../scoring.sqlite","mode":"score","weight":1},{"db":"../ecology.sqlite","mode":"ecology","weight":1}]}

@@ -1,0 +1,148 @@
+{
+ "work": {
+  "dev592": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong": 0,
+    "units": 412447362072,
+    "wall_s": 4.395,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 6,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   },
+   "learned (pool)": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong": 0,
+    "units": 342911383422,
+    "wall_s": 3.502,
+    "mh2 skipped by the policy": 1,
+    "mh2 ran": 5,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   }
+  },
+  "dev83": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong": 3,
+    "units": 511758824794,
+    "wall_s": 5.48,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 4,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   },
+   "learned (pool)": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong": 3,
+    "units": 511758824794,
+    "wall_s": 5.455,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 4,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   }
+  },
+  "sm55": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong": 0,
+    "units": 590019994474,
+    "wall_s": 4.879,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 2,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   },
+   "learned (pool)": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong": 0,
+    "units": 590019994474,
+    "wall_s": 4.881,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 2,
+    "pool: bonus total s": 0,
+    "pool: tasks with a bonus": 0,
+    "pool: overspend tasks (spent > ledger + bonus)": 0
+   }
+  }
+ },
+ "diffs": [],
+ "total (work)": {
+  "fixed": {
+   "hidden_valid": 9,
+   "wrong": 3,
+   "units": 1514226181340
+  },
+  "learned": {
+   "hidden_valid": 9,
+   "wrong": 3,
+   "units": 1444690202690
+  }
+ },
+ "wall_dev83 (3 interleaved runs each)": {
+  "fixed": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     7.679
+    ],
+    [
+     1,
+     3,
+     7.65
+    ],
+    [
+     1,
+     3,
+     7.501
+    ]
+   ],
+   "median total wall s": 7.65,
+   "median hidden-valid": 1
+  },
+  "learned": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     7.108
+    ],
+    [
+     1,
+     3,
+     6.824
+    ],
+    [
+     1,
+     3,
+     6.99
+    ]
+   ],
+   "median total wall s": 6.99,
+   "median hidden-valid": 1
+  }
+ },
+ "rule": {
+  "1 total work not above the fixed policy (matched work)": true,
+  "2 hidden-valid not lower on any set": true,
+  "3 hidden-valid higher in total": false,
+  "4 wrong fits not higher in total": true,
+  "5 median total wall not above the fixed policy (matched latency)": true,
+  "6 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP THE FIXED POLICY (META1V2 opt-in); failed: 3 hidden-valid higher in total"
+}

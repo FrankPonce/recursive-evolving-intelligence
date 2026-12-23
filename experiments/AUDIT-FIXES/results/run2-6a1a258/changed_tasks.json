@@ -1,0 +1,20 @@
+[
+ {
+  "set": "dev592",
+  "task": "S1A:S1-A-L1-12",
+  "before": "valid",
+  "after": "unsolved",
+  "fields": [
+   "found",
+   "fit",
+   "hidden_kernel",
+   "via",
+   "program"
+  ],
+  "via": [
+   "conceptgraph-v1",
+   null
+  ],
+  "bonus before": 0.133003
+ }
+]

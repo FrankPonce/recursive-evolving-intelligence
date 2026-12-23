@@ -1,0 +1,154 @@
+{
+ "normal": {
+  "frames": [
+   [
+    21000,
+    "9fa8e782d690be3a26d5f7d89b834cf4cd2503752333816c801067c51a59497d"
+   ],
+   [
+    21004,
+    "478b88da073d9ac66fb2ee9fe2397d991577d2d415a7210af3046057d9a18d06"
+   ],
+   [
+    21008,
+    "86134cbb5775510d6ecd7fec8a089d38f5aa781ee0830c0b4b98962cf4d1e854"
+   ],
+   [
+    21012,
+    "e8919a6a02ef6f2cd589d4f505511ea45dd7d79272f5c8aabb44a24e62751780"
+   ],
+   [
+    21016,
+    "70e923c9327a5e9a2436fab85c477429cca923f707e95e04168a64e7ce189968"
+   ],
+   [
+    21020,
+    "09f48119d7edc0362e073b7e67480f124f218c2fc0330b0af6f5609007451ef2"
+   ],
+   [
+    21024,
+    "752714373254052a832f4a239f40304f6a6a91320e5f1fe00df48cc8d4204f43"
+   ],
+   [
+    21028,
+    "8b4835f388bf6b4f9931e320f7b033a7adfa04ca4aee7f971c8e14ace8dd5f46"
+   ]
+  ],
+  "stats": {
+   "frames": 8,
+   "timeouts": 0,
+   "restarts": 0,
+   "post_failures": 0,
+   "retried_frames": 0
+  },
+  "refused": [],
+  "first_latency_s": 7.3333,
+  "first_draw_ms": 5861,
+  "wall_s": 10.7
+ },
+ "forced": {
+  "frames": [
+   [
+    21000,
+    "9fa8e782d690be3a26d5f7d89b834cf4cd2503752333816c801067c51a59497d"
+   ],
+   [
+    21004,
+    "478b88da073d9ac66fb2ee9fe2397d991577d2d415a7210af3046057d9a18d06"
+   ],
+   [
+    21008,
+    "86134cbb5775510d6ecd7fec8a089d38f5aa781ee0830c0b4b98962cf4d1e854"
+   ],
+   [
+    21012,
+    "e8919a6a02ef6f2cd589d4f505511ea45dd7d79272f5c8aabb44a24e62751780"
+   ],
+   [
+    21016,
+    "70e923c9327a5e9a2436fab85c477429cca923f707e95e04168a64e7ce189968"
+   ],
+   [
+    21020,
+    "09f48119d7edc0362e073b7e67480f124f218c2fc0330b0af6f5609007451ef2"
+   ],
+   [
+    21024,
+    "752714373254052a832f4a239f40304f6a6a91320e5f1fe00df48cc8d4204f43"
+   ],
+   [
+    21028,
+    "8b4835f388bf6b4f9931e320f7b033a7adfa04ca4aee7f971c8e14ace8dd5f46"
+   ]
+  ],
+  "stats": {
+   "frames": 8,
+   "timeouts": 0,
+   "restarts": 0,
+   "post_failures": 2,
+   "retried_frames": 1
+  },
+  "refused": [
+   [
+    1,
+    "refused by test"
+   ]
+  ],
+  "first_latency_s": 3.6958,
+  "first_draw_ms": 2527,
+  "wall_s": 7.0
+ },
+ "cold": {
+  "frames": [
+   [
+    21000,
+    "9fa8e782d690be3a26d5f7d89b834cf4cd2503752333816c801067c51a59497d"
+   ],
+   [
+    21004,
+    "478b88da073d9ac66fb2ee9fe2397d991577d2d415a7210af3046057d9a18d06"
+   ],
+   [
+    21008,
+    "86134cbb5775510d6ecd7fec8a089d38f5aa781ee0830c0b4b98962cf4d1e854"
+   ],
+   [
+    21012,
+    "e8919a6a02ef6f2cd589d4f505511ea45dd7d79272f5c8aabb44a24e62751780"
+   ],
+   [
+    21016,
+    "70e923c9327a5e9a2436fab85c477429cca923f707e95e04168a64e7ce189968"
+   ],
+   [
+    21020,
+    "09f48119d7edc0362e073b7e67480f124f218c2fc0330b0af6f5609007451ef2"
+   ],
+   [
+    21024,
+    "752714373254052a832f4a239f40304f6a6a91320e5f1fe00df48cc8d4204f43"
+   ],
+   [
+    21028,
+    "8b4835f388bf6b4f9931e320f7b033a7adfa04ca4aee7f971c8e14ace8dd5f46"
+   ]
+  ],
+  "stats": {
+   "frames": 8,
+   "timeouts": 0,
+   "restarts": 0,
+   "post_failures": 0,
+   "retried_frames": 0
+  },
+  "refused": [],
+  "first_latency_s": 6.403,
+  "first_draw_ms": 5150,
+  "wall_s": 9.8
+ },
+ "rule": {
+  "every_frame_arrived": true,
+  "bytes_identical": true,
+  "failures_counted": true
+ },
+ "pass": true
+}

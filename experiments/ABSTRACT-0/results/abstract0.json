@@ -1,0 +1,305 @@
+{
+ "failed tasks (B1 static, not hidden-valid)": 466,
+ "Q1": {
+  "sources": 669,
+  "distinct tasks with sources": 211,
+  "pairs": {
+   "trivial_cross": 4872,
+   "shared_same": 320,
+   "trivial_same": 1882,
+   "shared_cross": 1199
+  },
+  "schemas (>= 2 tasks)": 56,
+  "within-family schemas": 7,
+  "cross-family schemas": 49,
+  "fixed nodes distribution": {
+   "2": 16,
+   "4": 6,
+   "9": 3,
+   "3": 14,
+   "8": 3,
+   "6": 5,
+   "5": 4,
+   "7": 4,
+   "10": 1
+  },
+  "holes distribution": {
+   "3": 5,
+   "1": 34,
+   "2": 17
+  },
+  "tasks covered per schema (median, max)": [
+   4,
+   34
+  ]
+ },
+ "Q2-Q4 any source": {
+  "reachable (visible fit)": 18,
+  "hidden-valid among them": 17,
+  "not covered by induce": 9,
+  "not covered and hidden-valid": 9,
+  "retrieved pairs": 2739,
+  "pairs that fit": 24,
+  "precision": 0.008762322015334063,
+  "tasks with >= 1 retrieved schema": null,
+  "by family": {
+   "S0": 3,
+   "S1": 1,
+   "S2": 2,
+   "S3": 3
+  },
+  "by level": {
+   "control": 5,
+   "0": 3,
+   "1": 1
+  },
+  "tasks (not covered)": [
+   "S0-A-C-08",
+   "S0-B-C-08",
+   "S0-B-L0-11",
+   "S1-B-L0-09",
+   "S2-B-C-08",
+   "S2-B-L0-09",
+   "S3-A-C-07",
+   "S3-B-C-04",
+   "S3-B-L1-01"
+  ]
+ },
+ "Q2-Q4 cross-family only": {
+  "reachable (visible fit)": 17,
+  "hidden-valid among them": 16,
+  "not covered by induce": 8,
+  "not covered and hidden-valid": 8,
+  "retrieved pairs": 2675,
+  "pairs that fit": 23,
+  "precision": 0.008598130841121496,
+  "tasks with >= 1 retrieved schema": null,
+  "by family": {
+   "S0": 3,
+   "S1": 1,
+   "S2": 2,
+   "S3": 2
+  },
+  "by level": {
+   "control": 5,
+   "0": 3
+  },
+  "tasks (not covered)": [
+   "S0-A-C-08",
+   "S0-B-C-08",
+   "S0-B-L0-11",
+   "S1-B-L0-09",
+   "S2-B-C-08",
+   "S2-B-L0-09",
+   "S3-A-C-07",
+   "S3-B-C-04"
+  ]
+ },
+ "induce available": true,
+ "go rule": {
+  "reachable not covered >= 10": false,
+  "precision >= 0.3": false
+ },
+ "verdict": "NO HEADROOM (stop archive mining)",
+ "hits": {
+  "any": {
+   "S0-A-C-08": {
+    "program": "[\"e_mapi\",[\"d_min\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-A-L1-08": {
+    "program": "[\"d_tail\",[\"d_init\",[\"e_mapw\",[\"abs\",[\"subtract\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]]],[\"input\"]]]]",
+    "schema": "[\"d_tail\",[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-B-C-08": {
+    "program": "[\"e_mapi\",[\"d_max\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-07": {
+    "program": "[\"d_init\",[\"e_mapw\",[\"add\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]],[\"input\"]]]",
+    "schema": "[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-08": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-11": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k3\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S1-A-L0-02": {
+    "program": "[\"h_filter\",[\"d_gt\",[\"add\",[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]],[\"d_k7\",[\"input\"]]],[\"input\"]],[\"input\"]]",
+    "schema": "[\"h_filter\",[\"?\",0,\"body:h_filter\"],[\"input\"]]",
+    "hidden_ok": false
+   },
+   "S1-A-L1-06": {
+    "program": "[\"e_mapi\",[\"sum\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"reverse\",[\"input\"]]],[\"d_tail\",[\"reverse\",[\"input\"]]]]]",
+    "schema": "[\"e_mapi\",[\"sum\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"?\",0,\"list\"]],[\"d_tail\",[\"?\",0,\"list\"]]]]",
+    "hidden_ok": true
+   },
+   "S1-B-L0-09": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k4\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-C-08": {
+    "program": "[\"e_mapi\",[\"d_head\",[\"delta\",[\"d_tail\",[\"flatten\",[\"input\"]]]]],[\"zip\",[\"reverse\",[\"input\"]],[\"input\"]]]",
+    "schema": "[\"e_mapi\",[\"d_head\",[\"delta\",[\"d_tail\",[\"flatten\",[\"input\"]]]]],[\"zip\",[\"?\",0,\"list\"],[\"?\",1,\"list\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-06": {
+    "program": "[\"d_init\",[\"e_mapw\",[\"add\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]],[\"input\"]]]",
+    "schema": "[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-09": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k3\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-10": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S3-A-C-07": {
+    "program": "[\"e_mapi\",[\"d_max\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S3-A-L0-12": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S3-B-C-04": {
+    "program": "[\"e_mapi\",[\"d_min\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S3-B-L0-06": {
+    "program": "[\"d_init\",[\"e_mapw\",[\"add\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]],[\"input\"]]]",
+    "schema": "[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]",
+    "hidden_ok": true
+   },
+   "S3-B-L1-01": {
+    "program": "[\"concat\",[\"reverse\",[\"d_every2\",[\"input\"]]],[\"reverse\",[\"d_every2\",[\"d_tail\",[\"input\"]]]]]",
+    "schema": "[\"concat\",[\"reverse\",[\"?\",0,\"list\"]],[\"?\",1,\"list\"]]",
+    "hidden_ok": true
+   }
+  },
+  "cross": {
+   "S0-A-C-08": {
+    "program": "[\"e_mapi\",[\"d_min\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-A-L1-08": {
+    "program": "[\"d_tail\",[\"d_init\",[\"e_mapw\",[\"abs\",[\"subtract\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]]],[\"input\"]]]]",
+    "schema": "[\"d_tail\",[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-B-C-08": {
+    "program": "[\"e_mapi\",[\"d_max\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-07": {
+    "program": "[\"d_init\",[\"e_mapw\",[\"add\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]],[\"input\"]]]",
+    "schema": "[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-08": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S0-B-L0-11": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k3\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S1-A-L0-02": {
+    "program": "[\"h_filter\",[\"d_gt\",[\"add\",[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]],[\"d_k7\",[\"input\"]]],[\"input\"]],[\"input\"]]",
+    "schema": "[\"h_filter\",[\"?\",0,\"body:h_filter\"],[\"input\"]]",
+    "hidden_ok": false
+   },
+   "S1-A-L1-06": {
+    "program": "[\"e_mapi\",[\"sum\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"reverse\",[\"input\"]]],[\"d_tail\",[\"reverse\",[\"input\"]]]]]",
+    "schema": "[\"e_mapi\",[\"sum\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"?\",0,\"list\"]],[\"d_tail\",[\"?\",0,\"list\"]]]]",
+    "hidden_ok": true
+   },
+   "S1-B-L0-09": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k4\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-C-08": {
+    "program": "[\"e_mapi\",[\"d_head\",[\"delta\",[\"d_tail\",[\"flatten\",[\"input\"]]]]],[\"zip\",[\"reverse\",[\"input\"]],[\"input\"]]]",
+    "schema": "[\"e_mapi\",[\"d_head\",[\"delta\",[\"d_tail\",[\"flatten\",[\"input\"]]]]],[\"zip\",[\"?\",0,\"list\"],[\"?\",1,\"list\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-06": {
+    "program": "[\"e_mapi\",[\"sum\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-09": {
+    "program": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"d_k3\",[\"input\"]]]]",
+    "schema": "[\"reverse\",[\"d_take\",[\"reverse\",[\"input\"]],[\"?\",0,\"const\"]]]",
+    "hidden_ok": true
+   },
+   "S2-B-L0-10": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S3-A-C-07": {
+    "program": "[\"e_mapi\",[\"d_max\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S3-A-L0-12": {
+    "program": "[\"h_map\",[\"abs\",[\"add\",[\"input\"],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]]],[\"input\"]]",
+    "schema": "[\"h_map\",[\"?\",0,\"body:h_map\"],[\"input\"]]",
+    "hidden_ok": true
+   },
+   "S3-B-C-04": {
+    "program": "[\"e_mapi\",[\"d_min\",[\"d_tail\",[\"flatten\",[\"input\"]]]],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "schema": "[\"e_mapi\",[\"?\",0,\"body:e_mapi\"],[\"zip\",[\"d_init\",[\"input\"]],[\"d_tail\",[\"input\"]]]]",
+    "hidden_ok": true
+   },
+   "S3-B-L0-06": {
+    "program": "[\"d_init\",[\"e_mapw\",[\"add\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_last\",[\"input\"]]],[\"input\"]]]",
+    "schema": "[\"d_init\",[\"e_mapw\",[\"?\",0,\"body:e_mapw\"],[\"input\"]]]",
+    "hidden_ok": true
+   }
+  }
+ },
+ "covered by induce": {
+  "S0-A-C-08": false,
+  "S0-A-L1-08": true,
+  "S0-B-C-08": false,
+  "S0-B-L0-07": true,
+  "S0-B-L0-08": true,
+  "S0-B-L0-11": false,
+  "S1-A-L0-02": true,
+  "S1-A-L1-06": true,
+  "S1-B-L0-09": false,
+  "S2-B-C-08": false,
+  "S2-B-L0-06": true,
+  "S2-B-L0-09": false,
+  "S2-B-L0-10": true,
+  "S3-A-C-07": false,
+  "S3-A-L0-12": true,
+  "S3-B-C-04": false,
+  "S3-B-L0-06": true,
+  "S3-B-L1-01": false
+ }
+}

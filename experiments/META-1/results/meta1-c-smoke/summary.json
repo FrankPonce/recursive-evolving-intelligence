@@ -1,0 +1,130 @@
+{
+ "work": {
+  "dev592": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong": 0,
+    "units": 412447362072,
+    "wall_s": 4.051,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 6
+   },
+   "learned (B_L)": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong": 0,
+    "units": 232443107150,
+    "wall_s": 1.846,
+    "mh2 skipped by the policy": 5,
+    "mh2 ran": 1
+   }
+  },
+  "dev83": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong": 3,
+    "units": 511758824794,
+    "wall_s": 5.018,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 4
+   },
+   "learned (B_L)": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong": 3,
+    "units": 642647368044,
+    "wall_s": 5.236,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 4
+   }
+  },
+  "sm55": {
+   "fixed (10 s)": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong": 0,
+    "units": 590019994474,
+    "wall_s": 4.47,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 2
+   },
+   "learned (B_L)": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong": 0,
+    "units": 578952521568,
+    "wall_s": 3.254,
+    "mh2 skipped by the policy": 2,
+    "mh2 ran": 0
+   }
+  }
+ },
+ "diffs": [],
+ "total (work)": {
+  "fixed": {
+   "hidden_valid": 9,
+   "wrong": 3,
+   "units": 1514226181340
+  },
+  "learned": {
+   "hidden_valid": 9,
+   "wrong": 3,
+   "units": 1454042996762
+  }
+ },
+ "wall_dev83 (3 interleaved runs each)": {
+  "fixed": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     7.152
+    ],
+    [
+     1,
+     3,
+     7.286
+    ],
+    [
+     1,
+     3,
+     7.259
+    ]
+   ],
+   "median total wall s": 7.259,
+   "median hidden-valid": 1
+  },
+  "learned": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     1,
+     3,
+     6.735
+    ],
+    [
+     1,
+     3,
+     7.052
+    ],
+    [
+     1,
+     3,
+     6.838
+    ]
+   ],
+   "median total wall s": 6.838,
+   "median hidden-valid": 1
+  }
+ },
+ "rule": {
+  "1 total work not above the fixed policy (matched work)": true,
+  "2 hidden-valid not lower on any set": true,
+  "3 hidden-valid higher in total": false,
+  "4 wrong fits not higher in total": true,
+  "5 median total wall not above the fixed policy (matched latency)": true,
+  "6 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP THE FIXED POLICY (opt-in META1); failed: 3 hidden-valid higher in total"
+}

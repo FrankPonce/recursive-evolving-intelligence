@@ -1,0 +1,76 @@
+{
+ "rows": 80,
+ "errors": {},
+ "SEEDED+H": {
+  "concepts": 80,
+  "acquired": 33,
+  "first_failure": {
+   "found, rejected by the gate": 22,
+   "passed the gate, not stored": 1,
+   "not found in the work budget": 19,
+   "final join failed, all pieces kept": 4,
+   "unreachable: a child piece missing": 1
+  },
+  "first_failure_kind": {
+   "found, rejected by the gate | element": 17,
+   "passed the gate, not stored | element": 1,
+   "not found in the work budget | element": 6,
+   "not found in the work budget | outer": 13,
+   "found, rejected by the gate | outer": 5,
+   "final join failed, all pieces kept | outer": 4,
+   "unreachable: a child piece missing | outer": 1
+  },
+  "first_failure_size": {
+   "4": 9,
+   "5": 5,
+   "6": 3,
+   "7": 3,
+   "8": 8,
+   "9": 2,
+   "10": 4,
+   "12": 1,
+   "13": 2,
+   "14": 3,
+   "16": 1,
+   "17": 1,
+   "19": 1,
+   "20": 1,
+   "21": 1,
+   "25": 2
+  },
+  "first_failure_io": {
+   "list->bool": 6,
+   "list->number": 14,
+   "nested->number": 1,
+   "number->number": 3,
+   "list->list": 11,
+   "number->list": 2,
+   "list->list-of-lists": 5,
+   "nested->bool": 5
+  },
+  "first_failure_children_kept": {
+   "0": 11,
+   "1": 21,
+   "2": 15
+  },
+  "failed_steps_per_concept": {
+   "1": 4,
+   "2": 9,
+   "3": 6,
+   "4": 10,
+   "5": 18
+  },
+  "one_step_from_done": 4,
+  "all_failed_steps": {
+   "gate rejected": 23,
+   "unreachable": 127,
+   "not stored": 1,
+   "not found": 25,
+   "root not found": 5
+  },
+  "kept_wrong_steps_in_failed": 3,
+  "bare_big_constant": 8,
+  "work_not_found_steps": 1361.7
+ },
+ "replay_matches": 80
+}

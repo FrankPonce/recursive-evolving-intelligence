@@ -1,0 +1,8 @@
+batches 32, evaluated ahead 7776, committed 7776, discarded 0, inputs evaluated at commit 150
+TOTAL batched runs 480, mismatching 0
+batches 2660, evaluated ahead 203468, committed 181432, discarded 22036, inputs evaluated at commit 13572
+TOTAL batched runs 1920, mismatching 0; native vs Python mismatching 0
+batches 1708, evaluated ahead 88894, committed 61508, discarded 27386, inputs evaluated at commit 6670
+TOTAL batched runs 960, mismatching 0
+batches 3606, evaluated ahead 268714, committed 254976, discarded 13738, inputs evaluated at commit 20328
+TOTAL batched runs 1920, mismatching 0

@@ -1,0 +1,1674 @@
+{
+ "per_concept": {
+  "E01": {
+   "group": "E12",
+   "episodes": 12,
+   "solved_cells_sets": 8,
+   "wrong_fit_programs": 4,
+   "strategies": {
+    "bidir": {
+     "runs": 12,
+     "work_units": 2844903194084,
+     "found": 12,
+     "generated": 0,
+     "allotted_units": 14119584000000
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 14271833367324,
+     "found": 36,
+     "generated": 0,
+     "allotted_units": 28439234000000
+    },
+    "const1": {
+     "runs": 12,
+     "work_units": 29658337056,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 11881818000000,
+     "ended_early": 12
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 24694130293732,
+     "found": 11,
+     "generated": 0,
+     "allotted_units": 26741283800000,
+     "work_bound": 25
+    },
+    "macfac-v1": {
+     "runs": 12,
+     "work_units": 105386344888,
+     "found": 12,
+     "generated": 6174,
+     "allotted_units": 955171800000
+    },
+    "mh2-alternatives": {
+     "runs": 12,
+     "work_units": 37219898271864,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "backward": 12,
+    "decompose": 16,
+    "composition": 24,
+    "conditional": 7
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E02": {
+   "group": "E12",
+   "episodes": 6,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 9,
+     "work_units": 311766748502,
+     "found": 9,
+     "generated": 0,
+     "allotted_units": 1477542900000
+    },
+    "compose1": {
+     "runs": 27,
+     "work_units": 2148533996980,
+     "found": 27,
+     "generated": 0,
+     "allotted_units": 3075034000000
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 21294459920,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1337293100000,
+     "ended_early": 9
+    },
+    "deduce": {
+     "runs": 27,
+     "work_units": 2067733502598,
+     "found": 18,
+     "generated": 0,
+     "allotted_units": 2819780900000,
+     "work_bound": 9
+    },
+    "macfac-v1": {
+     "runs": 9,
+     "work_units": 28069962656,
+     "found": 9,
+     "generated": 2596,
+     "allotted_units": 99783000000
+    },
+    "mh2-alternatives": {
+     "runs": 9,
+     "work_units": 3537383864176,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "backward": 9,
+    "decompose": 15,
+    "conditional": 12,
+    "composition": 18
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E03": {
+   "group": "E12",
+   "episodes": 9,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "compose1": {
+     "runs": 9,
+     "work_units": 959842515770,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 988804500000,
+     "work_bound": 8,
+     "ended_early": 1
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 26484808808,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 446410200000,
+     "ended_early": 9
+    },
+    "deduce": {
+     "runs": 9,
+     "work_units": 829374647480,
+     "found": 9,
+     "generated": 0,
+     "allotted_units": 1780343300000
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E04": {
+   "group": "E12",
+   "episodes": 8,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 6,
+     "work_units": 206645109456,
+     "found": 6,
+     "generated": 0,
+     "allotted_units": 988954100000
+    },
+    "compose1": {
+     "runs": 21,
+     "work_units": 1482066264610,
+     "found": 21,
+     "generated": 0,
+     "allotted_units": 2548624700000
+    },
+    "const1": {
+     "runs": 6,
+     "work_units": 13119058328,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1052348600000,
+     "ended_early": 6
+    },
+    "deduce": {
+     "runs": 18,
+     "work_units": 766346818282,
+     "found": 18,
+     "generated": 0,
+     "allotted_units": 2004600000000
+    },
+    "macfac-v1": {
+     "runs": 6,
+     "work_units": 9530990284,
+     "found": 6,
+     "generated": 606,
+     "allotted_units": 66812700000
+    },
+    "mh2-alternatives": {
+     "runs": 6,
+     "work_units": 1737452333620,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "backward": 6,
+    "decompose": 12,
+    "conditional": 12,
+    "composition": 12
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E05": {
+   "group": "E12",
+   "episodes": 8,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 9,
+     "work_units": 1500019227284,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1471106800000,
+     "work_bound": 9
+    },
+    "compose1": {
+     "runs": 27,
+     "work_units": 1524981364700,
+     "found": 27,
+     "generated": 0,
+     "allotted_units": 2567890400000
+    },
+    "conceptgraph-v1": {
+     "runs": 9,
+     "work_units": 523799161688,
+     "found": 0,
+     "generated": 25259,
+     "allotted_units": 85477100000,
+     "work_bound": 9
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 28928211984,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 946760600000,
+     "ended_early": 9
+    },
+    "decompose-v1": {
+     "runs": 5,
+     "work_units": 21375794108,
+     "found": 0,
+     "generated": 739,
+     "allotted_units": 33872900000,
+     "ended_early": 4,
+     "work_bound": 1
+    },
+    "deduce": {
+     "runs": 27,
+     "work_units": 1819933749262,
+     "found": 12,
+     "generated": 0,
+     "allotted_units": 2218638700000,
+     "work_bound": 15
+    },
+    "macfac-v1": {
+     "runs": 9,
+     "work_units": 225816728416,
+     "found": 0,
+     "generated": 10251,
+     "allotted_units": 85477100000,
+     "work_bound": 9
+    },
+    "mh2-alternatives": {
+     "runs": 9,
+     "work_units": 5068532237936,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "decompose": 4,
+    "conditional": 8,
+    "composition": 18
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E06": {
+   "group": "E12",
+   "episodes": 9,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 9,
+     "work_units": 1497636211486,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1457327300000,
+     "work_bound": 9
+    },
+    "compose1": {
+     "runs": 27,
+     "work_units": 1401168165214,
+     "found": 27,
+     "generated": 0,
+     "allotted_units": 2379573200000
+    },
+    "conceptgraph-v1": {
+     "runs": 9,
+     "work_units": 566373640012,
+     "found": 0,
+     "generated": 27000,
+     "allotted_units": 84540300000,
+     "work_bound": 9
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 32396096392,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 840895000000,
+     "ended_early": 9
+    },
+    "decompose-v1": {
+     "runs": 3,
+     "work_units": 11590780580,
+     "found": 0,
+     "generated": 338,
+     "allotted_units": 14355700000,
+     "ended_early": 1,
+     "work_bound": 2
+    },
+    "deduce": {
+     "runs": 27,
+     "work_units": 2237746169368,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 2151451700000,
+     "work_bound": 27
+    },
+    "macfac-v1": {
+     "runs": 9,
+     "work_units": 231889420532,
+     "found": 0,
+     "generated": 10140,
+     "allotted_units": 84540300000,
+     "work_bound": 9
+    },
+    "mh2-alternatives": {
+     "runs": 9,
+     "work_units": 5412785061564,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "composition": 18
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E07": {
+   "group": "E12",
+   "episodes": 15,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 15,
+     "work_units": 8699328242092,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 8463243000000,
+     "work_bound": 15
+    },
+    "compose1": {
+     "runs": 15,
+     "work_units": 3923377034006,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 4630000000000,
+     "work_bound": 10,
+     "ended_early": 5
+    },
+    "const1": {
+     "runs": 15,
+     "work_units": 60405178648,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 2118831000000,
+     "ended_early": 15
+    },
+    "deduce": {
+     "runs": 15,
+     "work_units": 8466622566840,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 8463243000000,
+     "work_bound": 15
+    },
+    "macfac-v1": {
+     "runs": 15,
+     "work_units": 9724043110560,
+     "found": 9,
+     "generated": 180792,
+     "allotted_units": 2934197000000,
+     "work_bound": 6
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E08": {
+   "group": "E12",
+   "episodes": 10,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 2,
+     "work_units": 404428066056,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 397742400000,
+     "work_bound": 2
+    },
+    "compose1": {
+     "runs": 11,
+     "work_units": 1851806100592,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 2202386000000,
+     "work_bound": 8,
+     "ended_early": 3
+    },
+    "conceptgraph-v1": {
+     "runs": 2,
+     "work_units": 332684053620,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 138285400000,
+     "work_bound": 2
+    },
+    "const1": {
+     "runs": 11,
+     "work_units": 43638650380,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1008873400000,
+     "ended_early": 11
+    },
+    "deduce": {
+     "runs": 11,
+     "work_units": 1374542792998,
+     "found": 9,
+     "generated": 0,
+     "allotted_units": 4028370300000,
+     "work_bound": 2
+    },
+    "macfac-v1": {
+     "runs": 2,
+     "work_units": 786385851872,
+     "found": 0,
+     "generated": 16593,
+     "allotted_units": 138285400000,
+     "work_bound": 2
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E09": {
+   "group": "E12",
+   "episodes": 15,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 15,
+     "work_units": 8779388598420,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 8520892000000,
+     "work_bound": 15
+    },
+    "compose1": {
+     "runs": 15,
+     "work_units": 3831479191700,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 4650000000000,
+     "work_bound": 10,
+     "ended_early": 5
+    },
+    "const1": {
+     "runs": 15,
+     "work_units": 64058646432,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 2133425900000,
+     "ended_early": 15
+    },
+    "deduce": {
+     "runs": 15,
+     "work_units": 8522451012688,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 8520892000000,
+     "work_bound": 15
+    },
+    "macfac-v1": {
+     "runs": 15,
+     "work_units": 9797261096506,
+     "found": 9,
+     "generated": 180864,
+     "allotted_units": 2951971800000,
+     "work_bound": 6
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E10": {
+   "group": "E12",
+   "episodes": 9,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 9,
+     "work_units": 1506260608832,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1472027000000,
+     "work_bound": 9
+    },
+    "compose1": {
+     "runs": 27,
+     "work_units": 1429230275514,
+     "found": 27,
+     "generated": 0,
+     "allotted_units": 2406438600000
+    },
+    "conceptgraph-v1": {
+     "runs": 9,
+     "work_units": 548952841970,
+     "found": 0,
+     "generated": 27000,
+     "allotted_units": 85468800000,
+     "work_bound": 9
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 33064197376,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 848229200000,
+     "ended_early": 9
+    },
+    "decompose-v1": {
+     "runs": 4,
+     "work_units": 15700786306,
+     "found": 0,
+     "generated": 435,
+     "allotted_units": 18739200000,
+     "ended_early": 1,
+     "work_bound": 3
+    },
+    "deduce": {
+     "runs": 27,
+     "work_units": 2275933837768,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 2179684200000,
+     "work_bound": 27
+    },
+    "macfac-v1": {
+     "runs": 9,
+     "work_units": 235989440096,
+     "found": 0,
+     "generated": 10250,
+     "allotted_units": 85468800000,
+     "work_bound": 9
+    },
+    "mh2-alternatives": {
+     "runs": 9,
+     "work_units": 5472314853510,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "composition": 18
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E11": {
+   "group": "E12",
+   "episodes": 9,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "compose1": {
+     "runs": 9,
+     "work_units": 963042570786,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 990000000000,
+     "work_bound": 9
+    },
+    "const1": {
+     "runs": 9,
+     "work_units": 26307586504,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 446847900000,
+     "ended_early": 9
+    },
+    "deduce": {
+     "runs": 9,
+     "work_units": 822378829608,
+     "found": 9,
+     "generated": 0,
+     "allotted_units": 1782129600000
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "E12": {
+   "group": "E12",
+   "episodes": 9,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 6,
+     "work_units": 202864490900,
+     "found": 6,
+     "generated": 0,
+     "allotted_units": 989365700000
+    },
+    "compose1": {
+     "runs": 21,
+     "work_units": 1160574698718,
+     "found": 21,
+     "generated": 0,
+     "allotted_units": 2275880000000
+    },
+    "const1": {
+     "runs": 6,
+     "work_units": 8348083368,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 800453000000,
+     "ended_early": 6
+    },
+    "deduce": {
+     "runs": 18,
+     "work_units": 1861471176768,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1859406200000,
+     "work_bound": 18
+    },
+    "macfac-v1": {
+     "runs": 6,
+     "work_units": 12605500088,
+     "found": 6,
+     "generated": 1248,
+     "allotted_units": 66870100000
+    },
+    "mh2-alternatives": {
+     "runs": 6,
+     "work_units": 2742733247276,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "backward": 6,
+    "decompose": 6,
+    "composition": 12
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0
+  },
+  "H01": {
+   "group": "H12",
+   "episodes": 16,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 150925749565528,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 122198245400000,
+     "ended_early": 6,
+     "work_bound": 30
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 45232833563876,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 84927430700000,
+     "ended_early": 24,
+     "work_bound": 12
+    },
+    "conceptgraph-v1": {
+     "runs": 30,
+     "work_units": 132747187126436,
+     "found": 0,
+     "generated": 1031146,
+     "allotted_units": 33122770400000,
+     "ended_early": 4,
+     "work_bound": 26
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": -19393607369246,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 62757976100000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 13,
+     "work_units": 6384852391316,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 6523844000000,
+     "ended_early": 4,
+     "work_bound": 9
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 89099249771158,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 114997425800000,
+     "ended_early": 9,
+     "work_bound": 27
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 308887781881722,
+     "found": 0,
+     "generated": 4029319,
+     "allotted_units": 60679500700000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 21,
+    "depth": 6,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H02": {
+   "group": "H12",
+   "episodes": 16,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 4,
+   "strategies": {
+    "bidir": {
+     "runs": 32,
+     "work_units": 147795832561738,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 101366307000000,
+     "ended_early": 2,
+     "work_bound": 30
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 40997527746838,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 76230501100000,
+     "ended_early": 36
+    },
+    "conceptgraph-v1": {
+     "runs": 28,
+     "work_units": 117146540955218,
+     "found": 0,
+     "generated": 1387200,
+     "allotted_units": 27655058500000,
+     "ended_early": 1,
+     "work_bound": 27
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 4185299164656,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 41027396800000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 11,
+     "work_units": 2612390697602,
+     "found": 0,
+     "generated": 92340,
+     "allotted_units": 6871940200000,
+     "ended_early": 9,
+     "work_bound": 2
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 128670083619590,
+     "found": 4,
+     "generated": 0,
+     "allotted_units": 120315016500000,
+     "ended_early": 2,
+     "work_bound": 30
+    },
+    "macfac-v1": {
+     "runs": 32,
+     "work_units": 267649732416728,
+     "found": 0,
+     "generated": 3565472,
+     "allotted_units": 59741707100000,
+     "work_bound": 32
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 22,
+    "depth": 8,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "built a program but chose another (a visible fit that is hidden-wrong)",
+   "label_confidence": "medium"
+  },
+  "H03": {
+   "group": "H12",
+   "episodes": 20,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 22,
+     "work_units": 25398815910284,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 24874657600000,
+     "work_bound": 22
+    },
+    "compose1": {
+     "runs": 29,
+     "work_units": 19002648690474,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 35817036500000,
+     "ended_early": 29
+    },
+    "conceptgraph-v1": {
+     "runs": 21,
+     "work_units": 10414302337626,
+     "found": 1,
+     "generated": 227408,
+     "allotted_units": 4404694400000,
+     "work_bound": 20
+    },
+    "const1": {
+     "runs": 29,
+     "work_units": 72521324048,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 19726774800000,
+     "ended_early": 29
+    },
+    "decompose-v1": {
+     "runs": 12,
+     "work_units": 995259439370,
+     "found": 0,
+     "generated": 33875,
+     "allotted_units": 2496922200000,
+     "ended_early": 12
+    },
+    "deduce": {
+     "runs": 37,
+     "work_units": 51561044987502,
+     "found": 7,
+     "generated": 0,
+     "allotted_units": 71226468200000,
+     "work_bound": 30
+    },
+    "macfac-v1": {
+     "runs": 22,
+     "work_units": 45449070907408,
+     "found": 0,
+     "generated": 681657,
+     "allotted_units": 6867691200000,
+     "work_bound": 22
+    },
+    "mh2-alternatives": {
+     "runs": 4,
+     "work_units": 19907575837132,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "constants": 4
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 6,
+    "depth": 4,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "acquired at some cell (no failure label)",
+   "label_confidence": "-"
+  },
+  "H04": {
+   "group": "H12",
+   "episodes": 21,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 152615707921734,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 140885671000000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 53151326653564,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 83993728300000,
+     "work_bound": 15,
+     "ended_early": 21
+    },
+    "conceptgraph-v1": {
+     "runs": 33,
+     "work_units": 139490650669124,
+     "found": 0,
+     "generated": 1925141,
+     "allotted_units": 35006149000000,
+     "work_bound": 31,
+     "ended_early": 2
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": -12301044570144,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 48330309100000,
+     "ended_early": 35,
+     "work_bound": 1
+    },
+    "decompose-v1": {
+     "runs": 14,
+     "work_units": 14181807378002,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 10806101800000,
+     "work_bound": 12,
+     "ended_early": 2
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 112169217838848,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 128482768000000,
+     "work_bound": 32,
+     "ended_early": 4
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 267902719174366,
+     "found": 0,
+     "generated": 4464572,
+     "allotted_units": 52103694600000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 24,
+    "depth": 8,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H05": {
+   "group": "H12",
+   "episodes": 25,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 149913656360984,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145389763000000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 32488285401814,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 76118677600000,
+     "ended_early": 36
+    },
+    "conceptgraph-v1": {
+     "runs": 30,
+     "work_units": 112117117889556,
+     "found": 0,
+     "generated": 2114447,
+     "allotted_units": 34847886500000,
+     "work_bound": 30
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": -5286264246548,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 36464143900000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 17,
+     "work_units": 14381762655140,
+     "found": 0,
+     "generated": 612961,
+     "allotted_units": 47062911100000,
+     "ended_early": 17
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 144549079395578,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145254260000000,
+     "work_bound": 35,
+     "ended_early": 1
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 259750944590868,
+     "found": 0,
+     "generated": 4181731,
+     "allotted_units": 50275152400000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 31,
+    "depth": 9,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H06": {
+   "group": "H12",
+   "episodes": 14,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 107893719339588,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 127262593400000,
+     "work_bound": 34,
+     "ended_early": 2
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 55610003626136,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 73460747300000,
+     "work_bound": 17,
+     "ended_early": 19
+    },
+    "conceptgraph-v1": {
+     "runs": 33,
+     "work_units": 135590038267310,
+     "found": 0,
+     "generated": 1920065,
+     "allotted_units": 34928607400000,
+     "work_bound": 33
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 2384592441594,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 44259136000000,
+     "ended_early": 34,
+     "work_bound": 2
+    },
+    "decompose-v1": {
+     "runs": 14,
+     "work_units": 20730442684696,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 19276721300000,
+     "work_bound": 12,
+     "ended_early": 2
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 131678368029880,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 140724236000000,
+     "work_bound": 35,
+     "ended_early": 1
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 257170562975342,
+     "found": 0,
+     "generated": 4451527,
+     "allotted_units": 49678926300000,
+     "work_bound": 35,
+     "ended_early": 1
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 41,
+    "depth": 8,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H07": {
+   "group": "H12",
+   "episodes": 29,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 149885879716360,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145402048100000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 40314751396582,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 76740000000000,
+     "ended_early": 36
+    },
+    "conceptgraph-v1": {
+     "runs": 35,
+     "work_units": 121539815374406,
+     "found": 0,
+     "generated": 2116345,
+     "allotted_units": 37506020900000,
+     "work_bound": 33,
+     "ended_early": 2
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 75001584448,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 36354262300000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 17,
+     "work_units": 28191603685766,
+     "found": 0,
+     "generated": 469858,
+     "allotted_units": 52656633100000,
+     "ended_early": 13,
+     "work_bound": 4
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 145409715821172,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145402048100000,
+     "work_bound": 36
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 257035125642760,
+     "found": 0,
+     "generated": 5567119,
+     "allotted_units": 50366707400000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 21,
+    "depth": 6,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H08": {
+   "group": "H12",
+   "episodes": 24,
+   "solved_cells_sets": 9,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 26,
+     "work_units": 50606344043386,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 49886883100000,
+     "work_bound": 26
+    },
+    "compose1": {
+     "runs": 34,
+     "work_units": 8756561028294,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 49112657300000,
+     "ended_early": 34
+    },
+    "conceptgraph-v1": {
+     "runs": 26,
+     "work_units": 23458235377260,
+     "found": 2,
+     "generated": 393618,
+     "allotted_units": 7543277500000,
+     "work_bound": 24
+    },
+    "const1": {
+     "runs": 34,
+     "work_units": 80342217192,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 35707705900000,
+     "ended_early": 34
+    },
+    "decompose-v1": {
+     "runs": 13,
+     "work_units": 1030859370766,
+     "found": 0,
+     "generated": 35324,
+     "allotted_units": 2568938500000,
+     "ended_early": 13
+    },
+    "deduce": {
+     "runs": 50,
+     "work_units": 87967069394146,
+     "found": 13,
+     "generated": 0,
+     "allotted_units": 107804225600000,
+     "work_bound": 37
+    },
+    "macfac-v1": {
+     "runs": 26,
+     "work_units": 53842063911920,
+     "found": 0,
+     "generated": 1008753,
+     "allotted_units": 8406395400000,
+     "work_bound": 26
+    },
+    "mh2-alternatives": {
+     "runs": 8,
+     "work_units": 105910808565576,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "constants": 8,
+    "decompose": 4,
+    "conditional": 2
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 6,
+    "depth": 4,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "acquired at some cell (no failure label)",
+   "label_confidence": "-"
+  },
+  "H09": {
+   "group": "H12",
+   "episodes": 19,
+   "solved_cells_sets": 3,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 145979769044402,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 131911897400000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 42,
+     "work_units": 70257039650774,
+     "found": 6,
+     "generated": 0,
+     "allotted_units": 103289198600000,
+     "work_bound": 12,
+     "ended_early": 24
+    },
+    "conceptgraph-v1": {
+     "runs": 33,
+     "work_units": 174148509122454,
+     "found": 0,
+     "generated": 775032,
+     "allotted_units": 25217881400000,
+     "work_bound": 32,
+     "ended_early": 1
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 139905703072,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 42481407000000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 14,
+     "work_units": 12051060124844,
+     "found": 0,
+     "generated": 43344,
+     "allotted_units": 5540148500000,
+     "ended_early": 6,
+     "work_bound": 8
+    },
+    "deduce": {
+     "runs": 42,
+     "work_units": 149558468074230,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 146213180400000,
+     "work_bound": 42
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 242586504152770,
+     "found": 0,
+     "generated": 3338469,
+     "allotted_units": 39213175900000,
+     "work_bound": 36
+    },
+    "mh2-alternatives": {
+     "runs": 3,
+     "work_units": 103667124166212,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 1800000000000,
+     "work_bound": 1
+    }
+   },
+   "hypotheses_created": {
+    "composition": 3
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 22,
+    "depth": 7,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "acquired at some cell (no failure label)",
+   "label_confidence": "-"
+  },
+  "H10": {
+   "group": "H12",
+   "episodes": 31,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 4,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 149927803062798,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145398371700000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 40329805791586,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 76740000000000,
+     "ended_early": 36
+    },
+    "conceptgraph-v1": {
+     "runs": 36,
+     "work_units": 127581412193036,
+     "found": 4,
+     "generated": 1538233,
+     "allotted_units": 41323261100000,
+     "work_bound": 32
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 78330574144,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 36353509700000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 13,
+     "work_units": 9956012513864,
+     "found": 0,
+     "generated": 390810,
+     "allotted_units": 30311322100000,
+     "ended_early": 12,
+     "work_bound": 1
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 145404772905906,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 145398371700000,
+     "work_bound": 36
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 255724456234632,
+     "found": 0,
+     "generated": 6043213,
+     "allotted_units": 50360248100000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 26,
+    "depth": 8,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "built a program but chose another (a visible fit that is hidden-wrong)",
+   "label_confidence": "medium"
+  },
+  "H11": {
+   "group": "H12",
+   "episodes": 26,
+   "solved_cells_sets": 0,
+   "wrong_fit_programs": 0,
+   "strategies": {
+    "bidir": {
+     "runs": 36,
+     "work_units": 146747836318240,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 141583056100000,
+     "work_bound": 36
+    },
+    "compose1": {
+     "runs": 36,
+     "work_units": 59325245430480,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 76740000000000,
+     "work_bound": 19,
+     "ended_early": 17
+    },
+    "conceptgraph-v1": {
+     "runs": 30,
+     "work_units": 141866928121178,
+     "found": 0,
+     "generated": 584433,
+     "allotted_units": 33253347300000,
+     "work_bound": 28,
+     "ended_early": 2
+    },
+    "const1": {
+     "runs": 36,
+     "work_units": 159468492864,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 35403737500000,
+     "ended_early": 36
+    },
+    "decompose-v1": {
+     "runs": 11,
+     "work_units": 4245023590454,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 4352798900000,
+     "work_bound": 9,
+     "ended_early": 2
+    },
+    "deduce": {
+     "runs": 36,
+     "work_units": 141586425440228,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 141583056100000,
+     "work_bound": 36
+    },
+    "macfac-v1": {
+     "runs": 36,
+     "work_units": 304985950961912,
+     "found": 0,
+     "generated": 4048551,
+     "allotted_units": 46848933800000,
+     "work_bound": 36
+    }
+   },
+   "hypotheses_created": {},
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 23,
+    "depth": 7,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "right form but too deep (strategies work-bound at the largest budget)",
+   "label_confidence": "low"
+  },
+  "H12": {
+   "group": "H12",
+   "episodes": 19,
+   "solved_cells_sets": 8,
+   "wrong_fit_programs": 4,
+   "strategies": {
+    "bidir": {
+     "runs": 25,
+     "work_units": 11390844419908,
+     "found": 14,
+     "generated": 0,
+     "allotted_units": 34863206100000,
+     "work_bound": 11
+    },
+    "compose1": {
+     "runs": 33,
+     "work_units": 20321142995512,
+     "found": 12,
+     "generated": 0,
+     "allotted_units": 35177017000000,
+     "ended_early": 16,
+     "work_bound": 5
+    },
+    "conceptgraph-v1": {
+     "runs": 17,
+     "work_units": 3130141288596,
+     "found": 0,
+     "generated": 155341,
+     "allotted_units": 3083896100000,
+     "ended_early": 1,
+     "work_bound": 16
+    },
+    "const1": {
+     "runs": 25,
+     "work_units": 55559227296,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 15255852400000,
+     "ended_early": 25
+    },
+    "decompose-v1": {
+     "runs": 11,
+     "work_units": 4266484001794,
+     "found": 0,
+     "generated": 56393,
+     "allotted_units": 4542490000000,
+     "work_bound": 7,
+     "ended_early": 4
+    },
+    "deduce": {
+     "runs": 37,
+     "work_units": 45223404140406,
+     "found": 0,
+     "generated": 0,
+     "allotted_units": 45215722200000,
+     "work_bound": 37
+    },
+    "macfac-v1": {
+     "runs": 17,
+     "work_units": 12090153702036,
+     "found": 0,
+     "generated": 320336,
+     "allotted_units": 2669546200000,
+     "work_bound": 17
+    },
+    "mh2-alternatives": {
+     "runs": 6,
+     "work_units": 44126751763534,
+     "found": 0,
+     "generated": 0
+    }
+   },
+   "hypotheses_created": {
+    "backward": 6,
+    "composition": 8
+   },
+   "hypotheses_rejected": {},
+   "episodes_truncated": 0,
+   "witness": {
+    "size_nodes": 10,
+    "depth": 5,
+    "all_operators_offered": true,
+    "operators_not_offered": 0
+   },
+   "label": "acquired at some cell (no failure label)",
+   "label_confidence": "-"
+  }
+ },
+ "H12_labels": {
+  "right form but too deep (strategies work-bound at the largest budget)": 6,
+  "built a program but chose another (a visible fit that is hidden-wrong)": 2,
+  "acquired at some cell (no failure label)": 4
+ },
+ "missing_event": "deduce / bidir / compose1 STRATEGY_FINISHED: add outputs {'stop': 'found' | 'allowance' | 'space', 'level_done', 'max_size', 'generated'} (stop reason and size reached are not recorded)"
+}

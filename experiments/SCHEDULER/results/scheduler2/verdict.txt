@@ -1,0 +1,16 @@
+(a) no specialist: rows identical to main on 6 runs: True
+    work dev592: hidden-valid none 175 specialists 174; wrong fits none 2 specialists 2
+    work dev83: hidden-valid none 24 specialists 23; wrong fits none 6 specialists 7
+    work sm55: hidden-valid none 36 specialists 36; wrong fits none 1 specialists 1
+(b) fixed work: not lower on any set, higher in total: False
+    wall dev592: hidden-valid none 193 specialists 193; wrong fits none 5 specialists 5
+    wall dev83: hidden-valid none 31 specialists 30; wrong fits none 11 specialists 12
+    wall sm55: hidden-valid none 42 specialists 42; wrong fits none 0 specialists 1
+(c) fixed latency (wall): not lower on any set, higher in total: False
+specialists measured: cond (POLY absent on this branch: the POLY part of the rule is pending)
+SCHEDULER VERDICT: DO NOT ADOPT (rule not met); the scheduler stays with no specialist by default
+    portfolio wall dev83: hidden-valid serial 31 portfolio 35; wrong fits serial 11 portfolio 10
+    portfolio wall dev592: hidden-valid serial 193 portfolio 196; wrong fits serial 5 portfolio 5
+(i) hidden-valid higher in total, not lower on any set: True; (ii) wrong fits not higher on any set: True; (iii) identity: True; (iv) unit gate: True
+portfolio determinism under the work budget (fork vs seq; requirement): tasks 77 vs 77: ROWS IDENTICAL
+PORTFOLIO VERDICT: PORTFOLIO (WITH THE SELECTOR) DEFAULT FOR MULTI-CORE LAYOUTS (rule met)

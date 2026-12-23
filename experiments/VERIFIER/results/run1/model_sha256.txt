@@ -1,0 +1,1 @@
+a0ca5a5aea3eb9d630faa9d43576dfec3796bf04b626112b33c02489d57fa8c4  rei/verifier_model.json

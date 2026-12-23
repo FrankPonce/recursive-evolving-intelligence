@@ -1,0 +1,53 @@
+{
+ "OFF": {
+  "learn_tasks": 8,
+  "learn_fits": 7,
+  "learn_hidden": 6,
+  "exam_tasks": 4,
+  "exam_hidden": 2,
+  "exam_wrong_fit": 0,
+  "exam_via_poly": 0,
+  "exam_poly_from_learned": 0,
+  "exam_calls_int_library": 0,
+  "library": 3,
+  "poly_stats": null,
+  "hidden_ids": [
+   "str-length",
+   "str-reverse"
+  ]
+ },
+ "POLY": {
+  "learn_tasks": 8,
+  "learn_fits": 7,
+  "learn_hidden": 6,
+  "exam_tasks": 4,
+  "exam_hidden": 2,
+  "exam_wrong_fit": 0,
+  "exam_via_poly": 2,
+  "exam_poly_from_learned": 1,
+  "exam_calls_int_library": 0,
+  "library": 2,
+  "poly_stats": {
+   "tasks": 12,
+   "typed_tasks": 12,
+   "considered": 1119,
+   "type_compatible": 407,
+   "tried": 673,
+   "exact": 6,
+   "exact_cross_type": 2,
+   "composed": 0,
+   "lifted": 0,
+   "projected": 0,
+   "partial": 0,
+   "schemas": 98,
+   "untyped": 17
+  },
+  "hidden_ids": [
+   "str-length",
+   "str-reverse"
+  ]
+ },
+ "wins": [],
+ "losses": [],
+ "errors": []
+}

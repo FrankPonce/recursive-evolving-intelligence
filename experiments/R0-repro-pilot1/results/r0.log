@@ -1,0 +1,5 @@
+EXPERIENCE MATCH {"coverage": 0.92, "held_out": 1794, "candidates": 18, "cpu": 29.3}
+EVOLUTION MATCH {"coverage": 0.91, "held_out": 1786, "candidates": 18, "cpu": 35.03}
+FIXED MATCH {"coverage": 0.91, "held_out": 1781, "candidates": 8, "cpu": 1077.91}
+FIXED held-out 1781 vs EXPERIENCE 1794; CPU 1077.91 vs 29.3 s
+ALL MATCH

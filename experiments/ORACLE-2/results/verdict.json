@@ -1,0 +1,52 @@
+{
+ "sets": {
+  "dev592": {
+   "N": 592,
+   "U": 409,
+   "no_family": 0,
+   "A_on_U": 0,
+   "D_on_U": 300,
+   "B_on_U": 273,
+   "P_on_U": 1,
+   "wrong_A": 2,
+   "wrong_D": 11,
+   "wrong_B": 12,
+   "wrong_P": 2,
+   "loss_A": 0,
+   "loss_D": 0,
+   "loss_B": 1,
+   "loss_P": 2
+  }
+ },
+ "pooled": {
+  "N": 592,
+  "U": 409,
+  "no_family": 0,
+  "A_on_U": 0,
+  "D_on_U": 300,
+  "B_on_U": 273,
+  "P_on_U": 1,
+  "wrong_A": 2,
+  "wrong_D": 11,
+  "wrong_B": 12,
+  "wrong_P": 2,
+  "loss_A": 0,
+  "loss_D": 0,
+  "loss_B": 1,
+  "loss_P": 2
+ },
+ "checks": {
+  "D solves >= 30% of U": true,
+  "D - P on U >= 20% of U": true,
+  "D's wrong fits - A's <= 2% of tasks": true,
+  "unit gate": true
+ },
+ "lesson": {
+  "concepts_in_U_tasks": 24,
+  "with_an_alone_task": 24,
+  "alone_task_solved_by_A": 12,
+  "alone_task_exists_but_A_fails_it": 12,
+  "no_alone_task": 0
+ },
+ "verdict": "BUILD"
+}

@@ -1,0 +1,23 @@
+{"rows": 592, "hidden_valid": 182, "wrong_fit": 2, "failed": 410, "failed_no_program": 408, "failed_traced": 410, "libraries": 1, "truncated_episodes": 0, "stats_errors": 0, "episodes_per_failed_task_max": 1}
+
+developer: cause                                     tasks  only primary unknown  coverage
+           C2 search ran out (work-bound)              410     0       0       0  work_share 0.8987
+           C8 cost misprediction                       410     0     345       0  work_share 0.3927
+           C7 repeated structure                       383     0       0       0  task_share 1.0
+           C3 useful partial solution                   40     0      39       0  work_share 0.5047
+           C1 duplicate candidates                      29     0      24       0  work_share 0.7041
+           C5 correct candidate discarded                2     0       2       0  task_share 1.0
+           C4 relevant knowledge not activated           0     0       0       0  task_share 1.0
+           C6 missing operator or abstraction            0     0       0       0  work_share 0.8987
+           no cause present (unknown)                    0             0          
+
+rei_view: cause                                     tasks  only primary unknown  coverage
+          C2 search ran out (work-bound)              410     0       0       0  work_share 0.8987
+          C8 cost misprediction                       410     0     345       0  work_share 0.3927
+          C7 repeated structure                       383     0       0       0  task_share 1.0
+          C3 useful partial solution                   40     0      39       0  work_share 0.5047
+          C1 duplicate candidates                      29     0      24       0  work_share 0.7041
+          C5 correct candidate discarded                2     0       2       0  task_share 1.0
+          C4 relevant knowledge not activated           0     0       0       0  task_share 1.0
+          C6 missing operator or abstraction            0     0       0       0  work_share 0.8987
+          no cause present (unknown)                    0             0          

@@ -1,0 +1,251 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 592,
+   "visible_fit": 184,
+   "hidden_valid": 182,
+   "wrong_fit": 2,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 1,
+   "wall_s": 1561.5,
+   "cpu_s": 1561.5,
+   "units": 474961029829638,
+   "by_src": {
+    "tasks.jsonl": 182
+   },
+   "via": {
+    "bidir": 5,
+    "compose1": 100,
+    "const1": 35,
+    "decompose-v1": 5,
+    "deduce": 22,
+    "macfac-v1": 5,
+    "multihyp:bidir": 2,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "neuro_c2": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 88.4,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": 5675246926354959137,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 86.8,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": 7721947225480050137,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 93.6,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": 1174158361065813569,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 90.7,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": 3492897300452131892,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 88.4,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": 4901279657113684538,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 87.5,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": -7179125765465028459,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 85.7,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": -2601464618456408522,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 90.6,
+   "ok": true,
+   "applied": {
+    "backend": "native3",
+    "switches": {
+     "solver.BIDIR_ENUMERATOR": "NativeEnumerator",
+     "solver.REIBEST_NATIVE": true,
+     "solver.NATIVE_FITSCAN": true,
+     "work.NATIVE_EXEC": true,
+     "work.MEMO_CONCEPTS": true,
+     "work.MEMO_FAST": true,
+     "native_exec.EXTENDED_HIGHER": true,
+     "native_factorial.LAZY_LEVELS": true,
+     "native_factorial.COMPACT": true,
+     "native_factorial.NATIVE_REACH": true,
+     "native_factorial.NATIVE_KGSEARCH": true,
+     "deduce.NATIVE": true,
+     "native_backward": true
+    },
+    "native_missing": null,
+    "fallbacks": {},
+    "str_hash": -2859450728731957805,
+    "native_built_from": "47676516d636fcaff6c571e799d96fa348e35797aea765eea027d165297f5ec9"
+   }
+  }
+ ],
+ "wall_total_s": 217.5,
+ "energy_j": "not exposed"
+}

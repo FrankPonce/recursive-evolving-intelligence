@@ -1,0 +1,105 @@
+{
+ "rows": 7500,
+ "hypotheses": {
+  "train": 5776,
+  "tune": 1283,
+  "test": 1212
+ },
+ "positive_rate_train": 0.8055747922437673,
+ "models": {
+  "logistic": {
+   "epochs": 60,
+   "tune_bce": 0.34545009570651747,
+   "auc_tune": 0.892888742641951,
+   "auc_test": 0.8810274728951948,
+   "margin": 0.02,
+   "tau": 0.0,
+   "abstain": false,
+   "tune": {
+    "tasks": 797,
+    "incumbent_correct": 633,
+    "occam_correct": 641,
+    "verifier_correct": 652,
+    "fixes": 19,
+    "breaks": 0,
+    "wrong_fits_incumbent": 164,
+    "wrong_fits_verifier": 145,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 624,
+    "fixes": 28,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 124,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test_with_abstain": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 624,
+    "fixes": 28,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 124,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   }
+  },
+  "mlp": {
+   "epochs": 60,
+   "tune_bce": 0.19976370177014308,
+   "auc_tune": 0.9549084128551059,
+   "auc_test": 0.9360360058894391,
+   "margin": 0.15,
+   "tau": 0.1,
+   "abstain": true,
+   "tune": {
+    "tasks": 797,
+    "incumbent_correct": 633,
+    "occam_correct": 641,
+    "verifier_correct": 651,
+    "fixes": 18,
+    "breaks": 0,
+    "wrong_fits_incumbent": 164,
+    "wrong_fits_verifier": 146,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 618,
+    "fixes": 22,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 130,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test_with_abstain": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 618,
+    "fixes": 22,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 86,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 44
+   }
+  }
+ },
+ "exported": {
+  "path": "rei/verifier_model.json",
+  "version": "verifier-432e1deb8fba"
+ }
+}

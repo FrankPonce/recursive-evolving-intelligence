@@ -1,0 +1,407 @@
+{
+ "errors": {},
+ "step_errors": 0,
+ "domains": 25,
+ "switches": {
+  "jobs with all three on": 2448,
+  "jobs without, by arm": {}
+ },
+ "backend": {
+  "native3": 2448
+ },
+ "batch_a": {
+  "asked": 64,
+  "acquired": 35,
+  "kept_wrong": 0
+ },
+ "domains_with_a_chance": 19,
+ "learning": {
+  "acquired": {
+   "SAME": 39,
+   "NONE": 14,
+   "OTHER": 12,
+   "HANDED": 58,
+   "SAME-FULL": 39,
+   "NONE-FULL": 34
+  },
+  "kept_wrong": {
+   "SAME": 1,
+   "NONE": 2,
+   "OTHER": 1,
+   "HANDED": 1,
+   "SAME-FULL": 1,
+   "NONE-FULL": 2
+  },
+  "work": {
+   "SAME": 2777.1,
+   "NONE": 3112.1,
+   "OTHER": 3283.1,
+   "HANDED": 2387.2,
+   "SAME-FULL": 3695.3,
+   "NONE-FULL": 3742.3
+  },
+  "SAME vs NONE": {
+   "domains": 25,
+   "net": 27,
+   "domains_up": 15,
+   "domains_down": 0,
+   "p_one_sided": 3e-05
+  },
+  "SAME vs OTHER": {
+   "domains": 25,
+   "net": 27,
+   "domains_up": 16,
+   "domains_down": 0,
+   "p_one_sided": 2e-05
+  },
+  "OTHER vs NONE": {
+   "domains": 25,
+   "net": 0,
+   "domains_up": 1,
+   "domains_down": 1,
+   "p_one_sided": 0.75
+  },
+  "HANDED vs NONE": {
+   "domains": 25,
+   "net": 46,
+   "domains_up": 23,
+   "domains_down": 0,
+   "p_one_sided": 0.0
+  },
+  "SAME-FULL vs NONE-FULL": {
+   "domains": 25,
+   "net": 7,
+   "domains_up": 5,
+   "domains_down": 1,
+   "p_one_sided": 0.10938
+  },
+  "SAME vs NONE-FULL": {
+   "domains": 25,
+   "net": 7,
+   "domains_up": 5,
+   "domains_down": 1,
+   "p_one_sided": 0.10938
+  }
+ },
+ "solving": {
+  "right": {
+   "SAME": 40,
+   "NONE": 4,
+   "OTHER": 3,
+   "JOINED": 21,
+   "PERFECT": 48,
+   "HANDED": 78,
+   "NOTHING": 3
+  },
+  "wrong": {
+   "SAME": 20,
+   "NONE": 11,
+   "OTHER": 12,
+   "JOINED": 19,
+   "PERFECT": 22,
+   "HANDED": 35,
+   "NOTHING": 9
+  },
+  "SAME vs NONE": {
+   "domains": 25,
+   "net": 18,
+   "domains_up": 12,
+   "domains_down": 4,
+   "p_one_sided": 0.03841
+  },
+  "SAME vs OTHER": {
+   "domains": 25,
+   "net": 21,
+   "domains_up": 12,
+   "domains_down": 4,
+   "p_one_sided": 0.03841
+  },
+  "OTHER vs NONE": {
+   "domains": 25,
+   "net": -3,
+   "domains_up": 0,
+   "domains_down": 1,
+   "p_one_sided": 1.0
+  },
+  "JOINED vs NONE": {
+   "domains": 25,
+   "net": 1,
+   "domains_up": 8,
+   "domains_down": 7,
+   "p_one_sided": 0.5
+  },
+  "SAME vs JOINED": {
+   "domains": 25,
+   "net": 17,
+   "domains_up": 12,
+   "domains_down": 3,
+   "p_one_sided": 0.01758
+  },
+  "PERFECT vs SAME": {
+   "domains": 25,
+   "net": 4,
+   "domains_up": 4,
+   "domains_down": 2,
+   "p_one_sided": 0.34375
+  },
+  "HANDED vs NONE": {
+   "domains": 25,
+   "net": 26,
+   "domains_up": 16,
+   "domains_down": 6,
+   "p_one_sided": 0.02624
+  },
+  "SAME vs NOTHING": {
+   "domains": 25,
+   "net": 15,
+   "domains_up": 11,
+   "domains_down": 5,
+   "p_one_sided": 0.10506
+  }
+ },
+ "wins_against_NONE": {
+  "all": 26,
+  "earlier piece elsewhere": 1,
+  "only where the lesson asked for an A concept": 25,
+  "also acquired by NONE-FULL (the full lesson alone is enough)": 20
+ },
+ "batch_b_by_use": {
+  "domains (only those with a comparison concept)": 20,
+  "True": {
+   "concepts": 60,
+   "SAME": 27,
+   "NONE": 3,
+   "OTHER": 2,
+   "HANDED": 41,
+   "SAME-FULL": 27,
+   "NONE-FULL": 21
+  },
+  "False": {
+   "concepts": 20,
+   "SAME": 9,
+   "NONE": 10,
+   "OTHER": 9,
+   "HANDED": 9,
+   "SAME-FULL": 9,
+   "NONE-FULL": 10
+  }
+ },
+ "tasks_same_arm": {
+  "every concept acquired": {
+   "tasks": 71,
+   "right": 38,
+   "wrong": 11,
+   "all needed offered": 44
+  },
+  "some": {
+   "tasks": 57,
+   "right": 0,
+   "wrong": 5,
+   "all needed offered": 0
+  },
+  "none": {
+   "tasks": 72,
+   "right": 1,
+   "wrong": 3,
+   "all needed offered": 0
+  },
+  "control": {
+   "tasks": 50,
+   "right": 1,
+   "wrong": 1,
+   "all needed offered": 50
+  }
+ },
+ "without_concepts_known_from_earlier_sets": {
+  "batch_b": 74,
+  "tasks": 191,
+  "learning, SAME vs NONE": {
+   "domains": 25,
+   "net": 23,
+   "domains_up": 14,
+   "domains_down": 0,
+   "p_one_sided": 6e-05
+  },
+  "learning, SAME vs OTHER": {
+   "domains": 25,
+   "net": 23,
+   "domains_up": 15,
+   "domains_down": 0,
+   "p_one_sided": 3e-05
+  },
+  "solving, SAME vs NONE": {
+   "domains": 25,
+   "net": 15,
+   "domains_up": 13,
+   "domains_down": 4,
+   "p_one_sided": 0.02452
+  },
+  "solving, SAME vs OTHER": {
+   "domains": 25,
+   "net": 18,
+   "domains_up": 13,
+   "domains_down": 4,
+   "p_one_sided": 0.02452
+  }
+ },
+ "by_number_of_a_concepts": {
+  "3": {
+   "domains": 14,
+   "batch_a_acquired": 25,
+   "learning, SAME vs NONE": {
+    "domains": 14,
+    "net": 17,
+    "domains_up": 8,
+    "domains_down": 0,
+    "p_one_sided": 0.00391
+   },
+   "learning, SAME vs OTHER": {
+    "domains": 14,
+    "net": 17,
+    "domains_up": 9,
+    "domains_down": 0,
+    "p_one_sided": 0.00195
+   },
+   "learning, SAME vs NONE-FULL": {
+    "domains": 14,
+    "net": 3,
+    "domains_up": 2,
+    "domains_down": 1,
+    "p_one_sided": 0.5
+   },
+   "solving, SAME vs NONE": {
+    "domains": 14,
+    "net": 15,
+    "domains_up": 8,
+    "domains_down": 2,
+    "p_one_sided": 0.05469
+   },
+   "solving, SAME vs OTHER": {
+    "domains": 14,
+    "net": 15,
+    "domains_up": 8,
+    "domains_down": 2,
+    "p_one_sided": 0.05469
+   }
+  },
+  "2": {
+   "domains": 11,
+   "batch_a_acquired": 10,
+   "learning, SAME vs NONE": {
+    "domains": 11,
+    "net": 10,
+    "domains_up": 7,
+    "domains_down": 0,
+    "p_one_sided": 0.00781
+   },
+   "learning, SAME vs OTHER": {
+    "domains": 11,
+    "net": 10,
+    "domains_up": 7,
+    "domains_down": 0,
+    "p_one_sided": 0.00781
+   },
+   "learning, SAME vs NONE-FULL": {
+    "domains": 11,
+    "net": 4,
+    "domains_up": 3,
+    "domains_down": 0,
+    "p_one_sided": 0.125
+   },
+   "solving, SAME vs NONE": {
+    "domains": 11,
+    "net": 3,
+    "domains_up": 4,
+    "domains_down": 2,
+    "p_one_sided": 0.34375
+   },
+   "solving, SAME vs OTHER": {
+    "domains": 11,
+    "net": 6,
+    "domains_up": 4,
+    "domains_down": 2,
+    "p_one_sided": 0.34375
+   }
+  }
+ },
+ "what_a_learning_win_means": {
+  "against teaching A again (NONE-FULL)": "NOT SHOWN TO BE MORE THAN TEACHING",
+  "arranged by the lesson": 25,
+  "not arranged": 1,
+  "not explained by A": 0
+ },
+ "verdict": {
+  "learning": "YES",
+  "solving": "YES"
+ },
+ "next_to_the_verdict_only_domains_with_a_comparison_concept": {
+  "domains": 20,
+  "verdict": {
+   "learning": "YES",
+   "solving": "YES"
+  },
+  "learning, SAME vs NONE": {
+   "domains": 20,
+   "net": 25,
+   "domains_up": 13,
+   "domains_down": 0,
+   "p_one_sided": 0.00012
+  },
+  "learning, SAME vs OTHER": {
+   "domains": 20,
+   "net": 25,
+   "domains_up": 14,
+   "domains_down": 0,
+   "p_one_sided": 6e-05
+  },
+  "solving, SAME vs NONE": {
+   "domains": 20,
+   "net": 13,
+   "domains_up": 10,
+   "domains_down": 3,
+   "p_one_sided": 0.04614
+  },
+  "solving, SAME vs OTHER": {
+   "domains": 20,
+   "net": 16,
+   "domains_up": 10,
+   "domains_down": 3,
+   "p_one_sided": 0.04614
+  }
+ },
+ "next_to_the_verdict_without_the_corrected_domain": {
+  "domains": 24,
+  "verdict": {
+   "learning": "YES",
+   "solving": "YES"
+  },
+  "learning, SAME vs NONE": {
+   "domains": 24,
+   "net": 27,
+   "domains_up": 15,
+   "domains_down": 0,
+   "p_one_sided": 3e-05
+  },
+  "learning, SAME vs OTHER": {
+   "domains": 24,
+   "net": 27,
+   "domains_up": 16,
+   "domains_down": 0,
+   "p_one_sided": 2e-05
+  },
+  "solving, SAME vs NONE": {
+   "domains": 24,
+   "net": 18,
+   "domains_up": 12,
+   "domains_down": 4,
+   "p_one_sided": 0.03841
+  },
+  "solving, SAME vs OTHER": {
+   "domains": 24,
+   "net": 21,
+   "domains_up": 12,
+   "domains_down": 4,
+   "p_one_sided": 0.03841
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"arm": "NEW+ALL+M2r+W2", "id": "S0A:S0-A-L0-04", "src": "S0A", "level": 0, "worker": 3, "limits": "seq-8192", "accounting": "v8", "units": 10915864692, "exhausted": false, "wall_s": 0.035, "cpu_s": 0.035, "par_batches": 0, "rss_peak_mb": 78.7, "found": true, "via": "compose1", "fit": true, "hidden_kernel": true, "program": "[\"d_tail\", [\"input\"]]", "hidden_compiled": true}

@@ -1,0 +1,316 @@
+{
+ "label": "CURRICULUM-1 phase 1 (development material)",
+ "families": [
+  "X1",
+  "Y1"
+ ],
+ "arms": [
+  "N",
+  "C0",
+  "C0R",
+  "C1",
+  "C2a",
+  "C2b",
+  "C2c",
+  "C3"
+ ],
+ "per arm": {
+  "N": {
+   "families": 2,
+   "B hidden-valid": 5,
+   "B tasks": 14,
+   "B second half hidden-valid": 2,
+   "B wrong generalizations": 0,
+   "work units per B solve": 197442699168,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 0,
+   "library at end": 5,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 2
+   }
+  },
+  "C0": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277524144161,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C0R": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277524144161,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 11,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C1": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277550594610,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 3,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C2a": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277524073454,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C2b": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277524144161,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C2c": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277524073454,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 0,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  },
+  "C3": {
+   "families": 2,
+   "B hidden-valid": 4,
+   "B tasks": 14,
+   "B second half hidden-valid": 1,
+   "B wrong generalizations": 0,
+   "work units per B solve": 277550594610,
+   "controls hidden-valid": 0,
+   "learning-phase fits": 19,
+   "learning-phase hidden-valid": 19,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 11,
+   "library at end": 14,
+   "entries calling entries": 3,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "X1": 3,
+    "Y1": 1
+   }
+  }
+ },
+ "contrasts vs C0 (B, paired by task)": {
+  "N - C0": {
+   "net": 1,
+   "wins": 1,
+   "losses": 0,
+   "sign p (one-sided, X better)": 0.5,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C0R - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C1 - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C2a - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C2b - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C2c - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  },
+  "C3 - C0": {
+   "net": 0,
+   "wins": 0,
+   "losses": 0,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 1.0,
+   "families >= 0": 2,
+   "families <= -2": 0,
+   "controls diff": 0
+  }
+ },
+ "decision rules": {
+  "R0 (C0 - N >= +10, p <= 0.05)": {
+   "C0 - N": -1,
+   "p": 1.0,
+   "pass": false
+  },
+  "R1 order sensitivity": {
+   "RS (C2 spread)": 0,
+   "X - C0": {
+    "C1": 0,
+    "C3": 0,
+    "C2a": 0,
+    "C2b": 0,
+    "C2c": 0
+   },
+   "C0R - C0": 0,
+   "order-insensitive": true,
+   "phase 2 (C4, C5)": "not built"
+  },
+  "consolidation guard (<= 1.25 x C0)": {
+   "C0": true,
+   "C0R": true,
+   "C1": true,
+   "C2a": true,
+   "C2b": true,
+   "C2c": true,
+   "C3": true
+  }
+ },
+ "integrity": {
+  "stream errors": 0,
+  "exam state changes": 0,
+  "solve errors": 0,
+  "over-allowance accepts": 0,
+  "learning work above W_L": 0,
+  "native fallbacks (streams)": 0,
+  "determinism pairs": 2,
+  "differing determinism pairs": 0,
+  "all zero": true
+ },
+ "stream errors": []
+}

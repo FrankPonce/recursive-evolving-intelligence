@@ -1,0 +1,59 @@
+
+=== 2026-12-21T13:59:20Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T13:59:20Z [0 min] 1 native build and unit gate
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T13:59:31Z [0 min] 2 lifelong, cascade, streams S0-S3:XYZW,S0-S3:ZWXY,S0-S3:YZWX,S0-S3:WXYZ,S0-S3:WZYX,S0-S3:YXWZ,S0-S3:ZYXW,S0-S3:XWZY: BASE, REFLEX
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+
+=== 2026-12-21T14:49:20Z [50 min] 3 single shot, work 10 s, arm NEW+ALL+M2r+W2: BASE vs REFLEX
+dev592 BASE: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 REFLEX: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev83 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+dev83 REFLEX: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+sm55 BASE: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+sm55 REFLEX: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T14:54:56Z [55 min] 4 frozen verdict
+| measure | BASE | REFLEX |
+|---|---|---|
+| lifelong hidden-valid | 1324 | 1322 |
+| family S0 | 419 | 418 |
+| family S1 | 262 | 262 |
+| family S2 | 319 | 319 |
+| family S3 | 324 | 323 |
+| lifelong wrong fits | 65 | 66 |
+| units on 1322 commonly hidden-valid solves (ref s) | 2161.7 | 2146.7 |
+| ... exam phases only (408) | 991.1 | 991.4 |
+| reflex activations (incorrect) | - | 23 (5) |
+| units on the activated tasks: BASE vs reflex | 25.3 | 1.1 |
+| single shot dev592 | 182 / 2 | 182 / 2 |
+| single shot dev83 | 25 / 6 | 25 / 6 |
+| single shot sm55 | 36 / 1 | 36 / 1 |
+
+- hidden-valid not lower in total: FAIL
+- no family group lower: FAIL
+- lifelong wrong fits not higher: FAIL
+- work on commonly hidden-valid solves >= 5 % lower: FAIL
+- incorrect activations <= 5 % of activations: FAIL
+- single shot complete: PASS
+- single shot not lower on any set: PASS
+- single shot wrong fits not higher: PASS
+- unit gate: PASS
+
+VERDICT: KEEP OFF
+done in 55 min

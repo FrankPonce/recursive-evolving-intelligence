@@ -1,0 +1,70 @@
+{
+ "probe": [
+  {
+   "backend": "native2",
+   "error": "Traceback (most recent call last):\n  File \"D:\\Repos\\REI\\.claude\\worktrees\\native-factorial-fd3a1f\\experiments\\NATIVE-3\\const1_native_diff.py\", line 135, in probe\n    idx, exh = K.fits_scan([['input'], p], cases, 0, None, True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fits_scan: a runtime type outside the native semantics\n"
+  },
+  {
+   "backend": "native3",
+   "error": "Traceback (most recent call last):\n  File \"D:\\Repos\\REI\\.claude\\worktrees\\native-factorial-fd3a1f\\experiments\\NATIVE-3\\const1_native_diff.py\", line 135, in probe\n    idx, exh = K.fits_scan([['input'], p], cases, 0, None, True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fits_scan: a runtime type outside the native semantics\n"
+  }
+ ],
+ "errors": {},
+ "native2": {
+  "tasks": 40,
+  "differing rows": 0,
+  "differing tasks": [],
+  "fit": 10,
+  "hidden-valid": 10,
+  "programs with literals": 5,
+  "solve errors": 0,
+  "exec_native": 1755234,
+  "exec_python": 2517,
+  "native searches": {
+   "factorial": 127,
+   "typed": 30
+  },
+  "search fallbacks": {},
+  "fit scans": {},
+  "fit scan fallbacks": {}
+ },
+ "native3": {
+  "tasks": 40,
+  "differing rows": 25,
+  "differing tasks": [
+   "S0-A-L2-07",
+   "S0-A-L3-02",
+   "S0-A-L3-17",
+   "S0-B-L1-05",
+   "S0-B-L2-08",
+   "S0-B-L3-03",
+   "S1-A-L1-06",
+   "S1-A-L2-09",
+   "S1-A-L3-04",
+   "S1-B-L2-10"
+  ],
+  "fit": 10,
+  "hidden-valid": 10,
+  "programs with literals": 5,
+  "solve errors": 0,
+  "exec_native": 1751201,
+  "exec_python": 2517,
+  "native searches": {
+   "factorial": 127,
+   "typed": 30
+  },
+  "search fallbacks": {},
+  "fit scans": {
+   "native": 65
+  },
+  "fit scan fallbacks": {}
+ },
+ "python": {
+  "tasks": 40,
+  "fit": 10,
+  "hidden-valid": 10,
+  "programs with literals": 5,
+  "const stage ran": 40,
+  "solve errors": 0
+ }
+}

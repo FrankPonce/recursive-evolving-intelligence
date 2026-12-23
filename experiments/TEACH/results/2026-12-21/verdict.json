@@ -1,0 +1,98 @@
+{
+ "lifelong": {
+  "a'_not_lower_any_group": true,
+  "b'_higher_total": true,
+  "base": [
+   130,
+   8
+  ],
+  "by_group": {
+   "S0": [
+    38,
+    38
+   ],
+   "S1": [
+    27,
+    27
+   ],
+   "S2": [
+    34,
+    34
+   ],
+   "S3": [
+    31,
+    35
+   ]
+  },
+  "c'_wrong_not_higher": true,
+  "cand": [
+   134,
+   8
+  ],
+  "complete": true,
+  "d'_unit": true,
+  "met": true,
+  "ships": "TAUGHT"
+ },
+ "single_shot": {
+  "TAUGHT": {
+   "a_not_lower_any_set": true,
+   "arm": "TAUGHT",
+   "b_higher_total": true,
+   "base": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 175,
+     "tasks": 592,
+     "wrong_fit": 2
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 24,
+     "tasks": 77,
+     "wrong_fit": 6
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 36,
+     "tasks": 55,
+     "wrong_fit": 1
+    }
+   },
+   "c_wrong_not_higher": true,
+   "cand": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 181,
+     "tasks": 592,
+     "wrong_fit": 2
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 24,
+     "tasks": 77,
+     "wrong_fit": 6
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 36,
+     "tasks": 55,
+     "wrong_fit": 1
+    }
+   },
+   "complete": true,
+   "d_unit": true,
+   "met": true,
+   "total": [
+    235,
+    241
+   ],
+   "wrong_fit": [
+    9,
+    9
+   ]
+  },
+  "TAUGHT+M": null,
+  "ships": "TAUGHT"
+ }
+}

@@ -1,0 +1,16 @@
+
+=== 2026-12-22T20:06:13Z [0 min] 1 native build and unit gate
+OK
+workers (one per physical core): 2
+
+=== 2026-12-22T20:07:00Z [0 min] 2 witnesses exact on their concepts' cases
+{"witnesses": 23, "exact": 23}
+
+=== 2026-12-22T20:07:02Z [0 min] 3 chains (each step 10 s + 5 s relearn, gate of 20; smoke: 1 s / 0.5 s unless FULL_BUDGETS=1) and the direct control at the chain's work
+invalid reasons: none
+{"concepts": 23, "H1": 11, "H2": 12, "rows": 23, "errors": {}, "missing_direct": 0, "chain": 2, "direct": 1, "K": 1, "K_H1": 1, "K_H2": 0, "K_outer_only": 1, "K_any_chain": 1, "kept_pieces": 50, "kept_wrong_share": 0.02, "root_wrong_bench": 0, "direct_wrong_bench": 0, "cap_binds_rows": 0, "work_chain_total": 916.6, "work_direct_total": 802.6, "taught_outer": 105, "taught_element": 28, "kept_outer": 35, "kept_element": 15, "kept_wrong": 1, "kept_calling_piece": 7, "store_failed": 0, "skip_repeat": 14, "skip_bare": 82, "skip_few_cases": 0, "skip_identity": 0, "skip_same_as_kept": 0, "step_errors": 0, "verdict": "STOP", "witness_check": {"witnesses": 23, "exact": 23}, "invalid_reasons": []}
+
+=== 2026-12-22T20:09:24Z [3 min] 4 summary
+invalid reasons: none
+{"concepts": 23, "H1": 11, "H2": 12, "rows": 23, "errors": {}, "missing_direct": 0, "chain": 2, "direct": 1, "K": 1, "K_H1": 1, "K_H2": 0, "K_outer_only": 1, "K_any_chain": 1, "kept_pieces": 50, "kept_wrong_share": 0.02, "root_wrong_bench": 0, "direct_wrong_bench": 0, "cap_binds_rows": 0, "work_chain_total": 916.6, "work_direct_total": 802.6, "taught_outer": 105, "taught_element": 28, "kept_outer": 35, "kept_element": 15, "kept_wrong": 1, "kept_calling_piece": 7, "store_failed": 0, "skip_repeat": 14, "skip_bare": 82, "skip_few_cases": 0, "skip_identity": 0, "skip_same_as_kept": 0, "step_errors": 0, "verdict": "STOP", "witness_check": {"witnesses": 23, "exact": 23}, "invalid_reasons": []}
+done in 3 min

@@ -1,0 +1,15 @@
+{
+ "commit": "85b6034fe55669fa2a07ecfc11f775195d64bec7",
+ "dirty": false,
+ "python": "3.12.1",
+ "sha256": {
+  "experiments/ISO-1/run.py": "93f2f593e75e821abc9989c73ce7cd4dcd212b84d42b7d38ac5f684eb170b7b8",
+  "rei/isocompute.py": "08451010e4fe192f4b2c9f858175c489a224f809f7ee8bde896517edc0032d1d",
+  "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+  "engine/results/law-mine2-2026-12-06/COND.json": "29c7b629fd7249c9ace591f3e86b025a7b873385ab9d55d58f58391ff164621b",
+  "engine/results/law-mine2-2026-12-06/HO.json": "e37b4a81c8b4457d0656a911f0f226c1abd2c5b2830b9aaa2c1add99a93f35b3",
+  "engine/results/law-mine2-2026-12-06/LIST2.json": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760",
+  "engine/results/law-mine2-2026-12-06/NUM.json": "5a6f954042a4f56b509fe8ae67c40e33a48ced9bfba68fe7eea1f1123591e980"
+ },
+ "utc": "2026-12-16T05:08:32Z"
+}

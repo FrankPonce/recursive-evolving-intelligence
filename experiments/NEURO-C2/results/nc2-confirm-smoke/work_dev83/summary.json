@@ -1,0 +1,86 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 4.8,
+   "cpu_s": 4.8,
+   "units": 511758824794,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  },
+  "NEW+ALL+M2r+W2-preNC2": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 0.6,
+   "cpu_s": 0.6,
+   "units": 502882804140,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 78.3,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 78.3,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 79.4,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 79.4,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 79.3,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 79.1,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 79.9,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 81.7,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 7.7,
+ "energy_j": "not exposed"
+}

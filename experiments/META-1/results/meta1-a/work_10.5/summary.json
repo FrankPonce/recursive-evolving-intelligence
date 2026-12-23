@@ -1,0 +1,162 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 511,
+   "visible_fit": 313,
+   "hidden_valid": 276,
+   "wrong_fit": 37,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 7,
+   "wall_s": 568.6,
+   "cpu_s": 568.6,
+   "units": 355885772021268,
+   "by_src": {
+    "tasks.jsonl": 276
+   },
+   "via": {
+    "bidir": 30,
+    "compose1": 81,
+    "conceptgraph-v1": 1,
+    "const1": 23,
+    "decompose-v1": 0,
+    "deduce": 98,
+    "macfac-v1": 8,
+    "multihyp:bidir": 3,
+    "multihyp:compose1": 5,
+    "multihyp:conceptgraph-v1": 1,
+    "multihyp:deduce": 20,
+    "multihyp:mh-const": 4,
+    "neuro_c2": 2
+   }
+  },
+  "NEW+ALL+M2r+W2-noMH2V": {
+   "tasks": 511,
+   "visible_fit": 314,
+   "hidden_valid": 276,
+   "wrong_fit": 38,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 3,
+   "wall_s": 386.4,
+   "cpu_s": 386.4,
+   "units": 240518727127754,
+   "by_src": {
+    "tasks.jsonl": 276
+   },
+   "via": {
+    "bidir": 32,
+    "compose1": 106,
+    "conceptgraph-v1": 1,
+    "const1": 23,
+    "decompose-v1": 0,
+    "deduce": 103,
+    "macfac-v1": 8,
+    "neuro_c2": 3
+   }
+  },
+  "NEW+ALL+M2r+W2-preNC2": {
+   "tasks": 511,
+   "visible_fit": 311,
+   "hidden_valid": 274,
+   "wrong_fit": 37,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 5,
+   "wall_s": 439.8,
+   "cpu_s": 439.8,
+   "units": 340684026911514,
+   "by_src": {
+    "tasks.jsonl": 274
+   },
+   "via": {
+    "bidir": 30,
+    "compose1": 81,
+    "conceptgraph-v1": 1,
+    "const1": 23,
+    "decompose-v1": 0,
+    "deduce": 98,
+    "macfac-v1": 8,
+    "multihyp:bidir": 3,
+    "multihyp:compose1": 5,
+    "multihyp:conceptgraph-v1": 1,
+    "multihyp:deduce": 20,
+    "multihyp:mh-const": 4
+   }
+  },
+  "NEW+ALL+M2r+W2-noSPEC": {
+   "tasks": 511,
+   "visible_fit": 223,
+   "hidden_valid": 188,
+   "wrong_fit": 35,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 8,
+   "wall_s": 581.8,
+   "cpu_s": 581.8,
+   "units": 395892886884724,
+   "by_src": {
+    "tasks.jsonl": 188
+   },
+   "via": {
+    "bidir": 30,
+    "compose1": 81,
+    "conceptgraph-v1": 1,
+    "const1": 23,
+    "decompose-v1": 0,
+    "deduce": 8,
+    "macfac-v1": 8,
+    "multihyp:bidir": 3,
+    "multihyp:compose1": 5,
+    "multihyp:conceptgraph-v1": 1,
+    "multihyp:deduce": 21,
+    "multihyp:mh-const": 4,
+    "neuro_c2": 3
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 100.1,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 95.1,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 101.5,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 98.8,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 97.7,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 101.7,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 102.0,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 94.8,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 288.2,
+ "energy_j": "not exposed"
+}

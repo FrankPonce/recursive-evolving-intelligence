@@ -1,0 +1,51 @@
+{
+ "wall_s": {
+  "P": [
+   1683.181,
+   1672.816,
+   1687.356
+  ],
+  "A": [
+   1325.593,
+   1338.46,
+   1331.894
+  ],
+  "B": [
+   947.149,
+   954.147,
+   951.481
+  ]
+ },
+ "median": {
+  "P": 1683.181,
+  "A": 1331.894,
+  "B": 951.481
+ },
+ "gates": {
+  "1b, stage pools": {
+   "every task has a row in every run, no error rows, one accounting label": true,
+   "rows, charged units and NEURO-C2 records equal in every run and in the check run": true,
+   "lifelong rows equal": true,
+   "every pool run compared: programs, levels, order, values, trials, table, charges": true,
+   "no unit test fails that passes in the arm before": false
+  },
+  "3a, NEURO-C2 arithmetic": {
+   "every task has a row in every run, no error rows, one accounting label": true,
+   "rows, charged units and NEURO-C2 records equal in every run and in the check run": true,
+   "lifelong rows equal": true,
+   "every propose call compared: tuples, score calls, generator": true,
+   "at least 300 tasks reached NEURO-C2": true,
+   "no unit test fails that passes in the arm before": true
+  }
+ },
+ "verdict": {
+  "1b, stage pools": "NO VERDICT (a gate failed)",
+  "3a, NEURO-C2 arithmetic": "ADOPT"
+ },
+ "tasks": 724,
+ "nc2_reached": 361,
+ "nc2_proposed": 357,
+ "propose_calls": 23695,
+ "tuples": 236950,
+ "pool_runs": 2816
+}

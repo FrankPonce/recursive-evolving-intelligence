@@ -1,0 +1,11 @@
+/root/exn/tests/test_argcompose.py:21: ResourceWarning: unclosed file <_io.TextIOWrapper name='/root/exn/experiments/CS-1/tasks/eval.jsonl' mode='r' encoding='utf-8'>
+  if t['family'] == fam: return t
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...../root/exn/tests/test_cs1.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/root/exn/experiments/CS-1/lesson_rolling.json' mode='r' encoding='utf-8'>
+  L = json.load(open(ROOT / 'experiments/CS-1/lesson_rolling.json', encoding='utf-8'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+................................
+----------------------------------------------------------------------
+Ran 37 tests in 164.424s
+
+OK

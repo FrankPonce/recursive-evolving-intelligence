@@ -1,0 +1,437 @@
+{
+ "table": {
+  "COND": {
+   "V0-AU": {
+    "mean_auc": 0.9818,
+    "sd_auc": 0.0,
+    "mean_final": 0.9818
+   },
+   "V1-S": {
+    "mean_auc": 0.6455,
+    "sd_auc": 0.0,
+    "mean_final": 0.8545
+   },
+   "V10-FIXED-NOKEEP": {
+    "mean_auc": 0.9955,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   },
+   "V2-FIXED": {
+    "mean_auc": 0.95,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   },
+   "V3-RESIDUAL": {
+    "mean_auc": 0.8318,
+    "sd_auc": 0.0,
+    "mean_final": 0.9273
+   },
+   "V4-ITERATIVE": {
+    "mean_auc": 0.8273,
+    "sd_auc": 0.0,
+    "mean_final": 0.9091
+   },
+   "V5-SEARCHFIRST": {
+    "mean_auc": 0.95,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   },
+   "V6-WIDE": {
+    "mean_auc": 0.95,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   },
+   "V7-RESTARTS": {
+    "mean_auc": 0.9,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   },
+   "V8-CONDITIONAL": {
+    "mean_auc": 0.8,
+    "sd_auc": 0.0,
+    "mean_final": 0.8
+   },
+   "V9-NOKEEP": {
+    "mean_auc": 1.0,
+    "sd_auc": 0.0,
+    "mean_final": 1.0
+   }
+  },
+  "HO": {
+   "V0-AU": {
+    "mean_auc": 0.875,
+    "sd_auc": 0.0,
+    "mean_final": 0.875
+   },
+   "V1-S": {
+    "mean_auc": 0.3646,
+    "sd_auc": 0.0,
+    "mean_final": 0.5
+   },
+   "V10-FIXED-NOKEEP": {
+    "mean_auc": 0.9271,
+    "sd_auc": 0.0,
+    "mean_final": 0.9583
+   },
+   "V2-FIXED": {
+    "mean_auc": 0.8542,
+    "sd_auc": 0.0,
+    "mean_final": 0.9167
+   },
+   "V3-RESIDUAL": {
+    "mean_auc": 0.9271,
+    "sd_auc": 0.0,
+    "mean_final": 0.9583
+   },
+   "V4-ITERATIVE": {
+    "mean_auc": 0.9271,
+    "sd_auc": 0.0,
+    "mean_final": 0.9583
+   },
+   "V5-SEARCHFIRST": {
+    "mean_auc": 0.8542,
+    "sd_auc": 0.0,
+    "mean_final": 0.9167
+   },
+   "V6-WIDE": {
+    "mean_auc": 0.9271,
+    "sd_auc": 0.0,
+    "mean_final": 0.9583
+   },
+   "V7-RESTARTS": {
+    "mean_auc": 0.9167,
+    "sd_auc": 0.0,
+    "mean_final": 0.9167
+   },
+   "V8-CONDITIONAL": {
+    "mean_auc": 0.6667,
+    "sd_auc": 0.0,
+    "mean_final": 0.6667
+   },
+   "V9-NOKEEP": {
+    "mean_auc": 0.9271,
+    "sd_auc": 0.0,
+    "mean_final": 0.9583
+   }
+  },
+  "LIST2": {
+   "V0-AU": {
+    "mean_auc": 0.54,
+    "sd_auc": 0.0,
+    "mean_final": 0.54
+   },
+   "V1-S": {
+    "mean_auc": 0.5208,
+    "sd_auc": 0.0181,
+    "mean_final": 0.6367
+   },
+   "V10-FIXED-NOKEEP": {
+    "mean_auc": 0.6758,
+    "sd_auc": 0.0058,
+    "mean_final": 0.6933
+   },
+   "V2-FIXED": {
+    "mean_auc": 0.5583,
+    "sd_auc": 0.0166,
+    "mean_final": 0.6333
+   },
+   "V3-RESIDUAL": {
+    "mean_auc": 0.5517,
+    "sd_auc": 0.0208,
+    "mean_final": 0.62
+   },
+   "V4-ITERATIVE": {
+    "mean_auc": 0.4825,
+    "sd_auc": 0.0139,
+    "mean_final": 0.62
+   },
+   "V5-SEARCHFIRST": {
+    "mean_auc": 0.5583,
+    "sd_auc": 0.0166,
+    "mean_final": 0.6333
+   },
+   "V6-WIDE": {
+    "mean_auc": 0.5817,
+    "sd_auc": 0.0014,
+    "mean_final": 0.66
+   },
+   "V7-RESTARTS": {
+    "mean_auc": 0.4842,
+    "sd_auc": 0.0088,
+    "mean_final": 0.6333
+   },
+   "V8-CONDITIONAL": {
+    "mean_auc": 0.5517,
+    "sd_auc": 0.0208,
+    "mean_final": 0.62
+   },
+   "V9-NOKEEP": {
+    "mean_auc": 0.6767,
+    "sd_auc": 0.0088,
+    "mean_final": 0.69
+   }
+  },
+  "MIXED": {
+   "V0-AU": {
+    "mean_auc": 0.6667,
+    "sd_auc": 0.0,
+    "mean_final": 0.6667
+   },
+   "V1-S": {
+    "mean_auc": 0.4983,
+    "sd_auc": 0.0015,
+    "mean_final": 0.6128
+   },
+   "V10-FIXED-NOKEEP": {
+    "mean_auc": 0.7929,
+    "sd_auc": 0.0,
+    "mean_final": 0.8148
+   },
+   "V2-FIXED": {
+    "mean_auc": 0.5808,
+    "sd_auc": 0.0,
+    "mean_final": 0.6566
+   },
+   "V3-RESIDUAL": {
+    "mean_auc": 0.4705,
+    "sd_auc": 0.0934,
+    "mean_final": 0.5589
+   },
+   "V4-ITERATIVE": {
+    "mean_auc": 0.4781,
+    "sd_auc": 0.0576,
+    "mean_final": 0.6465
+   },
+   "V5-SEARCHFIRST": {
+    "mean_auc": 0.5631,
+    "sd_auc": 0.0,
+    "mean_final": 0.6465
+   },
+   "V6-WIDE": {
+    "mean_auc": 0.585,
+    "sd_auc": 0.0015,
+    "mean_final": 0.6734
+   },
+   "V7-RESTARTS": {
+    "mean_auc": 0.5101,
+    "sd_auc": 0.0,
+    "mean_final": 0.6465
+   },
+   "V8-CONDITIONAL": {
+    "mean_auc": 0.4705,
+    "sd_auc": 0.0934,
+    "mean_final": 0.5589
+   },
+   "V9-NOKEEP": {
+    "mean_auc": 0.7694,
+    "sd_auc": 0.0229,
+    "mean_final": 0.7845
+   }
+  },
+  "NUM": {
+   "V0-AU": {
+    "mean_auc": 0.92,
+    "sd_auc": 0.0,
+    "mean_final": 0.92
+   },
+   "V1-S": {
+    "mean_auc": 0.4725,
+    "sd_auc": 0.0,
+    "mean_final": 0.53
+   },
+   "V10-FIXED-NOKEEP": {
+    "mean_auc": 0.92,
+    "sd_auc": 0.0,
+    "mean_final": 0.92
+   },
+   "V2-FIXED": {
+    "mean_auc": 0.6625,
+    "sd_auc": 0.0,
+    "mean_final": 0.68
+   },
+   "V3-RESIDUAL": {
+    "mean_auc": 0.61,
+    "sd_auc": 0.0,
+    "mean_final": 0.61
+   },
+   "V4-ITERATIVE": {
+    "mean_auc": 0.61,
+    "sd_auc": 0.0,
+    "mean_final": 0.61
+   },
+   "V5-SEARCHFIRST": {
+    "mean_auc": 0.6625,
+    "sd_auc": 0.0,
+    "mean_final": 0.68
+   },
+   "V6-WIDE": {
+    "mean_auc": 0.6625,
+    "sd_auc": 0.0,
+    "mean_final": 0.68
+   },
+   "V7-RESTARTS": {
+    "mean_auc": 0.645,
+    "sd_auc": 0.0,
+    "mean_final": 0.68
+   },
+   "V8-CONDITIONAL": {
+    "mean_auc": 0.37,
+    "sd_auc": 0.0,
+    "mean_final": 0.37
+   },
+   "V9-NOKEEP": {
+    "mean_auc": 0.9275,
+    "sd_auc": 0.0,
+    "mean_final": 0.93
+   }
+  }
+ },
+ "readings": {
+  "R1-LIST2": {
+   "best_other": "V9-NOKEEP",
+   "delta_auc_vs_fixed": 0.1183,
+   "threshold": 0.0333,
+   "headroom": true,
+   "au_only_minus_fixed": -0.0183
+  },
+  "R1-MIXED": {
+   "best_other": "V10-FIXED-NOKEEP",
+   "delta_auc_vs_fixed": 0.2121,
+   "threshold": 0.03,
+   "headroom": true,
+   "au_only_minus_fixed": 0.0859
+  },
+  "R1b-LIST2": {
+   "best_simple": "V2-FIXED",
+   "best_composed": "V9-NOKEEP",
+   "delta_auc": 0.1183,
+   "threshold": 0.0333,
+   "headroom": true
+  },
+  "R1b-MIXED": {
+   "best_simple": "V0-AU",
+   "best_composed": "V10-FIXED-NOKEEP",
+   "delta_auc": 0.1263,
+   "threshold": 0.03,
+   "headroom": true
+  },
+  "R2": {
+   "proceed_to_ISO-2": true,
+   "verdict": "compositional headroom present: run ISO-2 procedure search"
+  },
+  "R3": {
+   "best_single": "V9-NOKEEP",
+   "oracle_per_family": {
+    "NUM": "V9-NOKEEP",
+    "LIST2": "V10-FIXED-NOKEEP",
+    "COND": "V9-NOKEEP",
+    "HO": "V10-FIXED-NOKEEP"
+   },
+   "mean_gain": 0.0013,
+   "selection_headroom": false
+  },
+  "R4-LIST2": {
+   "rank_by_auc": [
+    "V9-NOKEEP",
+    "V10-FIXED-NOKEEP",
+    "V6-WIDE",
+    "V2-FIXED",
+    "V5-SEARCHFIRST",
+    "V3-RESIDUAL",
+    "V8-CONDITIONAL",
+    "V0-AU",
+    "V1-S",
+    "V7-RESTARTS",
+    "V4-ITERATIVE"
+   ],
+   "rank_by_final": [
+    "V10-FIXED-NOKEEP",
+    "V9-NOKEEP",
+    "V6-WIDE",
+    "V1-S",
+    "V2-FIXED",
+    "V5-SEARCHFIRST",
+    "V7-RESTARTS",
+    "V3-RESIDUAL",
+    "V4-ITERATIVE",
+    "V8-CONDITIONAL",
+    "V0-AU"
+   ],
+   "top_differs": true
+  },
+  "R4-MIXED": {
+   "rank_by_auc": [
+    "V10-FIXED-NOKEEP",
+    "V9-NOKEEP",
+    "V0-AU",
+    "V6-WIDE",
+    "V2-FIXED",
+    "V5-SEARCHFIRST",
+    "V7-RESTARTS",
+    "V1-S",
+    "V4-ITERATIVE",
+    "V3-RESIDUAL",
+    "V8-CONDITIONAL"
+   ],
+   "rank_by_final": [
+    "V10-FIXED-NOKEEP",
+    "V9-NOKEEP",
+    "V6-WIDE",
+    "V0-AU",
+    "V2-FIXED",
+    "V4-ITERATIVE",
+    "V5-SEARCHFIRST",
+    "V7-RESTARTS",
+    "V1-S",
+    "V3-RESIDUAL",
+    "V8-CONDITIONAL"
+   ],
+   "top_differs": false
+  }
+ },
+ "integrity": {
+  "bound_runs": 0,
+  "errors": [],
+  "max_work_over_budget": 0
+ },
+ "provenance": {
+  "commit": "85b6034fe55669fa2a07ecfc11f775195d64bec7",
+  "dirty": false,
+  "python": "3.12.1",
+  "sha256": {
+   "experiments/ISO-1/run.py": "93f2f593e75e821abc9989c73ce7cd4dcd212b84d42b7d38ac5f684eb170b7b8",
+   "rei/isocompute.py": "08451010e4fe192f4b2c9f858175c489a224f809f7ee8bde896517edc0032d1d",
+   "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+   "engine/results/law-mine2-2026-12-06/COND.json": "29c7b629fd7249c9ace591f3e86b025a7b873385ab9d55d58f58391ff164621b",
+   "engine/results/law-mine2-2026-12-06/HO.json": "e37b4a81c8b4457d0656a911f0f226c1abd2c5b2830b9aaa2c1add99a93f35b3",
+   "engine/results/law-mine2-2026-12-06/LIST2.json": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760",
+   "engine/results/law-mine2-2026-12-06/NUM.json": "5a6f954042a4f56b509fe8ae67c40e33a48ced9bfba68fe7eea1f1123591e980"
+  },
+  "utc": "2026-12-16T05:08:32Z"
+ },
+ "completion": {
+  "reason": "local run stopped after 32 of 99 jobs (about 10x the estimated cost; owner needed the PC); remainder run here",
+  "where": "verda on-demand FIN shards (2026-12-16 r1: 9 of 10 shards; 2026-12-17 r3: 4 jobs) + 6 local reruns",
+  "workers": 1,
+  "jobs_run": 0,
+  "wall_s": 0.1,
+  "python": "3.12.1",
+  "source_commit_env": "",
+  "provenance_of_completion": {
+   "commit": "ed010490b2c256d737549d8eea16d663141d2f60",
+   "dirty": true,
+   "python": "3.12.1",
+   "sha256": {
+    "experiments/ISO-1/run.py": "93f2f593e75e821abc9989c73ce7cd4dcd212b84d42b7d38ac5f684eb170b7b8",
+    "rei/isocompute.py": "08451010e4fe192f4b2c9f858175c489a224f809f7ee8bde896517edc0032d1d",
+    "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+    "engine/results/law-mine2-2026-12-06/COND.json": "29c7b629fd7249c9ace591f3e86b025a7b873385ab9d55d58f58391ff164621b",
+    "engine/results/law-mine2-2026-12-06/HO.json": "e37b4a81c8b4457d0656a911f0f226c1abd2c5b2830b9aaa2c1add99a93f35b3",
+    "engine/results/law-mine2-2026-12-06/LIST2.json": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760",
+    "engine/results/law-mine2-2026-12-06/NUM.json": "5a6f954042a4f56b509fe8ae67c40e33a48ced9bfba68fe7eea1f1123591e980"
+   },
+   "utc": "2026-12-17T00:42:33Z"
+  }
+ },
+ "smoke": false
+}

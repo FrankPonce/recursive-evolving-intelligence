@@ -1,0 +1,78 @@
+
+=== 2026-12-22T10:21:38Z [0 min] 0 data (hashes only)
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+
+=== 2026-12-22T10:21:38Z [0 min] 1 native build
+
+=== 2026-12-22T10:22:23Z [0 min] 2 positive control (a planted drop must read (a))
+: "candidate", "stage_at_end": "control-bidir", "guard_would_refuse": false, "stages_with_full_fit": [{"stage": "control-bidir", "partial_full": 1}], "stage_count": 1, "python_fitting_keys": [{"stage": "control-bidir", "class": "Enumerator", "armed": false, "kept_before_crossing": true, "units_over_limit": 0.980392, "fits_plain": true, "fits_installed": true, "installed_via": "reasoning.fits"}]}}
+
+
+=== 2026-12-22T10:22:25Z [0 min] 3 the two tasks: bench_mode alone, then instrumented (native3, DETAILED, work 10 s, 1 worker)
+{"prepared": 2}
+{"NEW+ALL+M2r+W2": {"tasks": 2, "visible_fit": 0, "hidden_valid": 0, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 2, "visible_fit": 0, "hidden_valid": 0, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T10:22:42Z [1 min] 4 identity (instrumented rows = plain rows)
+{"rows": 2, "differing": 0}
+
+=== 2026-12-22T10:22:42Z [1 min] 5 report (aggregates and stage names only)
+{
+ "tasks": {
+  "S0A:S0-A-L2-11": {
+   "reproduces": true,
+   "readings": [
+    "b"
+   ],
+   "returned_program": false,
+   "exhausted": "WorkExhausted",
+   "exhausted_at": "visits_logical",
+   "stage_at_end": null,
+   "guard_would_refuse": false,
+   "stages_with_full_fit": [
+    {
+     "stage": "conceptgraph-v1",
+     "stop": "exhausted",
+     "found": false,
+     "partial_full": 1,
+     "enumerators": 2
+    }
+   ],
+   "stage_count": 6,
+   "python_fitting_keys": []
+  },
+  "S1B:S1-B-L1-12": {
+   "reproduces": true,
+   "readings": [
+    "b"
+   ],
+   "returned_program": false,
+   "exhausted": "WorkExhausted",
+   "exhausted_at": "visits_logical",
+   "stage_at_end": null,
+   "guard_would_refuse": false,
+   "stages_with_full_fit": [
+    {
+     "stage": "conceptgraph-v1",
+     "stop": "exhausted",
+     "found": false,
+     "partial_full": 1,
+     "enumerators": 2
+    }
+   ],
+   "stage_count": 6,
+   "python_fitting_keys": []
+  }
+ },
+ "missing": [],
+ "verdict": {
+  "S0A:S0-A-L2-11": [
+   "b"
+  ],
+  "S1B:S1-B-L1-12": [
+   "b"
+  ]
+ }
+}
+done in 1 min

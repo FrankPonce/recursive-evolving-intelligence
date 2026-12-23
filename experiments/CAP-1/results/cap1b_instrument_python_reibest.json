@@ -1,0 +1,88 @@
+{
+ "capture": "F0-F3_XYZW__s0__F0-A-C-01.pkl.gz",
+ "scale": 1.0,
+ "reibest": "python",
+ "arms": {
+  "C0": {
+   "result": {
+    "fit": false,
+    "hidden_ok": false,
+    "units": 1000009729940,
+    "contaminated": false,
+    "via": null
+   },
+   "stages": {
+    "construct": {
+     "max own visits": 239,
+     "max size": 21,
+     "max depth": 8,
+     "executions": 84808
+    }
+   }
+  },
+  "C1": {
+   "result": {
+    "fit": false,
+    "hidden_ok": false,
+    "units": 1000009729940,
+    "contaminated": false,
+    "via": null
+   },
+   "stages": {
+    "broad": {
+     "max own visits": 1,
+     "max size": 1,
+     "max depth": 0,
+     "executions": 16
+    },
+    "concept": {
+     "max own visits": 239,
+     "max size": 21,
+     "max depth": 8,
+     "executions": 49564
+    },
+    "construct": {
+     "max own visits": 108,
+     "max size": 21,
+     "max depth": 8,
+     "executions": 25532
+    },
+    "verify": {
+     "max own visits": 16,
+     "max size": 11,
+     "max depth": 5,
+     "executions": 2896
+    }
+   }
+  },
+  "C1b": {
+   "result": {
+    "fit": false,
+    "hidden_ok": false,
+    "units": 1000009729940,
+    "contaminated": false,
+    "via": null
+   },
+   "stages": {
+    "broad": {
+     "max own visits": 58,
+     "max size": 11,
+     "max depth": 5,
+     "executions": 1424
+    },
+    "concept": {
+     "max own visits": 239,
+     "max size": 21,
+     "max depth": 8,
+     "executions": 49564
+    },
+    "construct": {
+     "max own visits": 108,
+     "max size": 21,
+     "max depth": 8,
+     "executions": 27020
+    }
+   }
+  }
+ }
+}

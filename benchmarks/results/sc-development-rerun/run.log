@@ -1,0 +1,143 @@
+{
+ "P": {
+  "hidden_valid": 11,
+  "hidden_valid_no_overlap": 10,
+  "visible_only": 5,
+  "gains_vs_P": [],
+  "losses_vs_P": [],
+  "cpu": 638.6
+ },
+ "PR": {
+  "hidden_valid": 11,
+  "hidden_valid_no_overlap": 10,
+  "visible_only": 4,
+  "gains_vs_P": [],
+  "losses_vs_P": [],
+  "cpu": 599.8
+ },
+ "PR-all": {
+  "hidden_valid": 11,
+  "hidden_valid_no_overlap": 10,
+  "visible_only": 5,
+  "gains_vs_P": [],
+  "losses_vs_P": [],
+  "cpu": 614.2
+ },
+ "PR-sham": {
+  "hidden_valid": 11,
+  "hidden_valid_no_overlap": 10,
+  "visible_only": 3,
+  "gains_vs_P": [],
+  "losses_vs_P": [],
+  "cpu": 607.2
+ },
+ "PR-ctx": {
+  "hidden_valid": 12,
+  "hidden_valid_no_overlap": 11,
+  "visible_only": 6,
+  "gains_vs_P": [
+   "f09"
+  ],
+  "losses_vs_P": [],
+  "cpu": 637.5
+ },
+ "SG": {
+  "hidden_valid": 13,
+  "hidden_valid_no_overlap": 10,
+  "visible_only": 4,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f25",
+   "f26"
+  ],
+  "losses_vs_P": [
+   "f04",
+   "f37"
+  ],
+  "cpu": 505.3
+ },
+ "MF": {
+  "hidden_valid": 12,
+  "hidden_valid_no_overlap": 9,
+  "visible_only": 5,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f25"
+  ],
+  "losses_vs_P": [
+   "f04",
+   "f37"
+  ],
+  "cpu": 520.7
+ },
+ "MAC": {
+  "hidden_valid": 12,
+  "hidden_valid_no_overlap": 9,
+  "visible_only": 5,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f25"
+  ],
+  "losses_vs_P": [
+   "f04",
+   "f37"
+  ],
+  "cpu": 520.8
+ },
+ "RF": {
+  "hidden_valid": 9,
+  "hidden_valid_no_overlap": 8,
+  "visible_only": 5,
+  "gains_vs_P": [],
+  "losses_vs_P": [
+   "f04",
+   "f37"
+  ],
+  "cpu": 583.5
+ },
+ "KG": {
+  "hidden_valid": 15,
+  "hidden_valid_no_overlap": 12,
+  "visible_only": 6,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f15",
+   "f25"
+  ],
+  "losses_vs_P": [],
+  "cpu": 544.0
+ },
+ "KG-path": {
+  "hidden_valid": 15,
+  "hidden_valid_no_overlap": 12,
+  "visible_only": 7,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f15",
+   "f25"
+  ],
+  "losses_vs_P": [],
+  "cpu": 542.5
+ },
+ "KG-rand": {
+  "hidden_valid": 14,
+  "hidden_valid_no_overlap": 11,
+  "visible_only": 5,
+  "gains_vs_P": [
+   "f03",
+   "f08",
+   "f15",
+   "f25"
+  ],
+  "losses_vs_P": [
+   "f37"
+  ],
+  "cpu": 556.5
+ }
+}
+accessibility []

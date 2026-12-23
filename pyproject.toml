@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rei"
+version = "0.1.0"
+description = "REI: a persistent, inspectable research organism built on the EX NIHILO engine (research code, not a product)"
+requires-python = ">=3.10"
+dependencies = []   # standard library only; the engine (engine/) is also standard library only
+
+[tool.setuptools.packages.find]
+include = ["rei*"]

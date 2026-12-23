@@ -1,0 +1,108 @@
+{
+ "sets": {
+  "dev592": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 592,
+    "hidden_valid": 175,
+    "wrong_fit": 2,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+V": {
+    "tasks": 592,
+    "hidden_valid": 166,
+    "wrong_fit": 2,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+M": {
+    "tasks": 592,
+    "hidden_valid": 174,
+    "wrong_fit": 2,
+    "errors": 0
+   },
+   "wins_V": [],
+   "losses_V": [
+    "S0A:S0-A-L2-12",
+    "S0B:S0-B-C-04",
+    "S0B:S0-B-L1-12",
+    "S1A:S1-A-L1-12",
+    "S1B:S1-B-C-04",
+    "S1B:S1-B-L1-07",
+    "S2B:S2-B-C-05",
+    "S3A:S3-A-L1-01",
+    "S3B:S3-B-L1-01"
+   ],
+   "wrong_removed_V": [],
+   "wrong_new_V": []
+  },
+  "dev83": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+V": {
+    "tasks": 77,
+    "hidden_valid": 17,
+    "wrong_fit": 4,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+M": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "errors": 0
+   },
+   "wins_V": [],
+   "losses_V": [
+    "list_functions/c114",
+    "list_functions/c118",
+    "list_functions/c179"
+   ],
+   "wrong_removed_V": [
+    "list_functions/c026",
+    "list_functions/c070",
+    "list_functions/c116",
+    "mbppplus/476",
+    "mbppplus/734",
+    "mbppplus/784"
+   ],
+   "wrong_new_V": []
+  },
+  "sm55": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+V": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+M": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "errors": 0
+   },
+   "wins_V": [],
+   "losses_V": [],
+   "wrong_removed_V": [],
+   "wrong_new_V": []
+  }
+ },
+ "wrong_total": {
+  "B": 12,
+  "V": 6,
+  "M": 12
+ },
+ "rule1_hidden_valid_each_set": false,
+ "rule2_fewer_wrong_total": true,
+ "rule3_unit_gate": true,
+ "rule4_determinism": true,
+ "errors": 0,
+ "verdict": "KEEP OFF"
+}

@@ -1,0 +1,3067 @@
+[
+ {
+  "id": "SM0-D1-parity-T",
+  "format": "T",
+  "level": 0,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 52,
+    "candidates": 212,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 11,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 52,
+    "candidates": 287,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 11,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D1-parity-P",
+  "format": "P",
+  "level": 1,
+  "ident": {
+   "Q_min": 2,
+   "true_Q": 2,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 23,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D1-parity-C1",
+  "format": "C1",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 52,
+    "candidates": 212,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 52,
+    "candidates": 287,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D1-symparity2-T",
+  "format": "T",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 9821,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_fdiv",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_fdiv",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 14,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 14309,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_fdiv",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_fdiv",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 14,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D1-symparity2-P",
+  "format": "P",
+  "level": 2,
+  "ident": {
+   "Q_min": 2,
+   "true_Q": 2,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 67,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D1-symparity2-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 9092,
+    "body": [
+     "d_mul",
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ],
+     [
+      "abs",
+      [
+       "subtract",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mul",
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "abs",
+        [
+         "subtract",
+         [
+          "d_nth",
+          [
+           "input"
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 16,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 12743,
+    "body": [
+     "d_mul",
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ],
+     [
+      "abs",
+      [
+       "subtract",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mul",
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "abs",
+        [
+         "subtract",
+         [
+          "d_nth",
+          [
+           "input"
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 16,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D2-modk32-T",
+  "format": "T",
+  "level": 0,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 52,
+    "candidates": 391,
+    "body": [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 52,
+    "candidates": 472,
+    "body": [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D2-modk32-P",
+  "format": "P",
+  "level": 1,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 211,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 143,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-C1",
+  "format": "C1",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 52,
+    "candidates": 1681,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 52,
+    "candidates": 1999,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D2-modk53-T",
+  "format": "T",
+  "level": 0,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 50,
+    "candidates": 404,
+    "body": [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 50,
+    "candidates": 495,
+    "body": [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 13,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D2-modk53-P",
+  "format": "P",
+  "level": 1,
+  "ident": {
+   "Q_min": null,
+   "search_nodes": 200027,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": null,
+   "search_nodes": 200023,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-C1",
+  "format": "C1",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 50,
+    "candidates": 1851,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 50,
+    "candidates": 2456,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D2-modk53-C2",
+  "format": "C2",
+  "level": 3
+ },
+ {
+  "id": "SM0-D3-reset3-T",
+  "format": "T",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 48,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 48,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-reset3-P",
+  "format": "P",
+  "level": 2,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 5053,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 768,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 48,
+    "candidates": 1681,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 48,
+    "candidates": 1999,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-reset5-T",
+  "format": "T",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-reset5-P",
+  "format": "P",
+  "level": 2,
+  "ident": {
+   "Q_min": null,
+   "search_nodes": 200027,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": null,
+   "search_nodes": 200023,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-reset5-C2",
+  "format": "C2",
+  "level": 3
+ },
+ {
+  "id": "SM0-D3-satreset4-T",
+  "format": "T",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-satreset4-P",
+  "format": "P",
+  "level": 2,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 160761,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 27,
+   "first_generalizes": true,
+   "all_generalize": false,
+   "fraction_generalize": 0.333,
+   "search_nodes": 6574,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 59,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D3-satreset4-C2",
+  "format": "C2",
+  "level": 3
+ },
+ {
+  "id": "SM0-D4-track6-T",
+  "format": "T",
+  "level": 1,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 77720,
+    "body": [
+     "d_fdiv",
+     [
+      "d_mul",
+      [
+       "d_k5",
+       [
+        "input"
+       ]
+      ],
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k6",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_fdiv",
+       [
+        "d_mul",
+        [
+         "d_k5",
+         [
+          "input"
+         ]
+        ],
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k6",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 16,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 87232,
+    "body": [
+     "subtract",
+     [
+      "max2",
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "subtract",
+       [
+        "d_max",
+        [
+         "pair",
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ],
+         [
+          "add",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 17,
+    "visible_ok": true,
+    "hidden_ok": false,
+    "long_ok": false
+   }
+  ]
+ },
+ {
+  "id": "SM0-D4-track6-P",
+  "format": "P",
+  "level": 2,
+  "ident": {
+   "Q_min": 6,
+   "true_Q": 6,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 200041,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D4-track6-O",
+  "format": "O",
+  "level": 2,
+  "ident": {
+   "Q_min": null,
+   "search_nodes": 200015,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D4-track6-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D4-track6-C2",
+  "format": "C2",
+  "level": 3
+ },
+ {
+  "id": "SM0-D5-lock3a2-T",
+  "format": "T",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 55,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 55,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D5-lock3a2-P",
+  "format": "P",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 8245,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-O",
+  "format": "O",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 523,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 55,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 55,
+    "candidates": 192290,
+    "body": [
+     "eq",
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_mul",
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ],
+      [
+       "eq",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "equal",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_mul",
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_ifn",
+          [
+           "equal",
+           [
+            "d_nth",
+            [
+             "input"
+            ],
+            [
+             "d_k1",
+             [
+              "input"
+             ]
+            ]
+           ],
+           [
+            "d_k2",
+            [
+             "input"
+            ]
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 28,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": false
+   }
+  ]
+ },
+ {
+  "id": "SM0-D5-lock3a3-T",
+  "format": "T",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 51,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 51,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D5-lock3a3-P",
+  "format": "P",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 200013,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-O",
+  "format": "O",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 6,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 200014,
+   "cap_hit": true
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 51,
+    "candidates": 4843,
+    "body": [
+     "d_mod",
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ],
+     [
+      "subtract",
+      [
+       "d_k4",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "subtract",
+        [
+         "d_k4",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 51,
+    "candidates": 6379,
+    "body": [
+     "min2",
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ],
+     [
+      "subtract",
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_min",
+       [
+        "pair",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "subtract",
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_nth",
+          [
+           "input"
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 16,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random3x2s11-T",
+  "format": "T",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 55,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 55,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random3x2s11-P",
+  "format": "P",
+  "level": 3,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 211,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-O",
+  "format": "O",
+  "level": 3,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 2,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 126,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 55,
+    "candidates": 249,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 11,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 55,
+    "candidates": 331,
+    "body": [
+     "abs",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "abs",
+       [
+        "subtract",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 11,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random3x3s12-T",
+  "format": "T",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 56,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 56,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random3x3s12-P",
+  "format": "P",
+  "level": 3,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 784,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-O",
+  "format": "O",
+  "level": 3,
+  "ident": {
+   "Q_min": 3,
+   "true_Q": 3,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 158,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 56,
+    "candidates": 6073,
+    "body": [
+     "d_mod",
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ],
+     [
+      "add",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ],
+       [
+        "add",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 15,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": true
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 56,
+    "candidates": 4906,
+    "body": [
+     "eq",
+     [
+      "d_nth",
+      [
+       "input"
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "subtract",
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "equal",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "subtract",
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 20,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": false
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random4x2s13-T",
+  "format": "T",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 200000,
+    "body": null
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 200000,
+    "body": null
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random4x2s13-P",
+  "format": "P",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 5985,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-O",
+  "format": "O",
+  "level": 3,
+  "ident": {
+   "Q_min": 4,
+   "true_Q": 4,
+   "consistent_at_Q_min": 1,
+   "first_generalizes": true,
+   "all_generalize": true,
+   "fraction_generalize": 1.0,
+   "search_nodes": 97,
+   "cap_hit": false
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-C1",
+  "format": "C1",
+  "level": 2,
+  "induce": [
+   {
+    "grammar": "I1",
+    "rows": 54,
+    "candidates": 30472,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_fdiv",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_fdiv",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 18,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": false
+   },
+   {
+    "grammar": "I1+cond",
+    "rows": 54,
+    "candidates": 43689,
+    "body": [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_fdiv",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    "program": [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "subtract",
+        [
+         "d_fdiv",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    "nodes": 18,
+    "visible_ok": true,
+    "hidden_ok": true,
+    "long_ok": false
+   }
+  ]
+ },
+ {
+  "id": "SM0-D6-random4x2s13-C2",
+  "format": "C2",
+  "level": 3
+ }
+]

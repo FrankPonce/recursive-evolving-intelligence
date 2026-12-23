@@ -1,0 +1,87 @@
+{
+ "work": {
+  "dev592": {
+   "default": [
+    6,
+    0
+   ],
+   "NC2": [
+    6,
+    0
+   ],
+   "tasks": [
+    6,
+    6
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    0,
+    0
+   ]
+  },
+  "dev83": {
+   "default": [
+    1,
+    3
+   ],
+   "NC2": [
+    1,
+    3
+   ],
+   "tasks": [
+    6,
+    6
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    0,
+    0
+   ]
+  },
+  "sm55": {
+   "default": [
+    2,
+    0
+   ],
+   "NC2": [
+    2,
+    0
+   ],
+   "tasks": [
+    6,
+    6
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    0,
+    0
+   ]
+  }
+ },
+ "gains": [],
+ "losses": [],
+ "wall_dev83": {
+  "default": [
+   1,
+   3
+  ],
+  "NC2": [
+   1,
+   3
+  ]
+ },
+ "total": {
+  "NEW+ALL+M2r+W2": [
+   9,
+   3
+  ],
+  "NEW+ALL+M2r+W2+NC2": [
+   9,
+   3
+  ]
+ },
+ "rule": {
+  "not lower on any work set": true,
+  "higher in total": false,
+  "wrong fits not higher": true,
+  "wall dev83 not lower": true
+ },
+ "verdict": "KEEP OFF"
+}

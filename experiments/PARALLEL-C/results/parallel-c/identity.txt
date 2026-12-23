@@ -1,0 +1,16 @@
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 legacy-256: tasks 592 vs 592: ROWS IDENTICAL
+  batches during solves: 31464 tasks with batches: 426 / 592
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+dev83 legacy-256: tasks 77 vs 77: ROWS IDENTICAL
+  batches during solves: 3340 tasks with batches: 43 / 77
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 seq-8192: tasks 592 vs 592: ROWS IDENTICAL
+  batches during solves: 31458 tasks with batches: 426 / 592
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+dev83 seq-8192: tasks 77 vs 77: ROWS IDENTICAL
+  batches during solves: 3339 tasks with batches: 43 / 77

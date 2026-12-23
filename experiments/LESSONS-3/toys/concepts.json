@@ -1,0 +1,36 @@
+{
+ "concepts": [
+  {
+   "id": "T1",
+   "group": "toy",
+   "types": [
+    "Seq[Int]",
+    "Int"
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "toy",
+   "types": [
+    "Seq[Int]",
+    "Int"
+   ]
+  },
+  {
+   "id": "T3",
+   "group": "toy",
+   "types": [
+    "Seq[Int]",
+    "Int"
+   ]
+  },
+  {
+   "id": "T4",
+   "group": "toy",
+   "types": [
+    "Seq[Int]",
+    "Int"
+   ]
+  }
+ ]
+}

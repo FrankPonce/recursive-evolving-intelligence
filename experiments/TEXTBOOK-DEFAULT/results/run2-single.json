@@ -1,0 +1,488 @@
+{
+ "part": "single",
+ "checks": {
+  "the 724, today: a row for every task, no error": true,
+  "the 724, off: a row for every task, no error": true,
+  "the 724, legacy_today: a row for every task, no error": true,
+  "the 724, legacy: a row for every task, no error": true,
+  "the 724, first: a row for every task, no error": true,
+  "the 724, last: a row for every task, no error": true,
+  "REI_TEXTBOOK=0: every row equals main's": true,
+  "REI_LEGACY_DEFAULTS=1: every row equals main's under the same switch": true,
+  "first, Gate 0: reverse order, other worker count, other hash seed: every row equal": true,
+  "first, Gate 0: in two halves, other hash seeds: every row equal": true,
+  "first: compiled programs agree with REI (as today), and every answer with a textbook function compiles": true,
+  "first: no answer of the textbook's turn refused by the check after it": true,
+  "last, Gate 0: reverse order, other worker count, other hash seed: every row equal": true,
+  "last, Gate 0: in two halves, other hash seeds: every row equal": true,
+  "last: compiled programs agree with REI (as today), and every answer with a textbook function compiles": true,
+  "last: no answer of the textbook's turn refused by the check after it": true,
+  "F0-F7: a row for every task in every arm, no error": true
+ },
+ "sets": {
+  "dev": {
+   "tasks": 724,
+   "arms": {
+    "today": {
+     "right": 259,
+     "wrong": 10,
+     "wall_s": 460.7,
+     "median_wall_s": 0.586,
+     "units_s": 5217.9
+    },
+    "first": {
+     "right": 302,
+     "wrong": 13,
+     "wall_s": 1062.2,
+     "median_wall_s": 1.486,
+     "units_s": 5434.2
+    },
+    "last": {
+     "right": 295,
+     "wrong": 10,
+     "wall_s": 566.0,
+     "median_wall_s": 0.842,
+     "units_s": 5567.6
+    }
+   },
+   "first against today": {
+    "score": 37,
+    "gained": 52,
+    "lost": 9,
+    "more_wrong": 3,
+    "p": 9.014011891940454e-09,
+    "p_harm": 0.9999999985067791
+   },
+   "last against today": {
+    "score": 36,
+    "gained": 36,
+    "lost": 0,
+    "more_wrong": 0,
+    "p": 1.4551915228366852e-11,
+    "p_harm": 1.0
+   },
+   "last against first": {
+    "score": -1,
+    "gained": 9,
+    "lost": 16,
+    "more_wrong": -3,
+    "p": 0.9461239278316498,
+    "p_harm": 0.11476147174835205
+   },
+   "by_property": {
+    "first": {
+     "cases above 7": {
+      "right": 52,
+      "wrong": 0
+     },
+     "distinct_outputs above 5": {
+      "right": 52,
+      "wrong": 0
+     },
+     "size up to 4": {
+      "right": 27,
+      "wrong": 0
+     },
+     "functions up to 1": {
+      "right": 33,
+      "wrong": 0
+     },
+     "fixed k: no": {
+      "right": 21,
+      "wrong": 1
+     },
+     "picker rank 1": {
+      "right": 42,
+      "wrong": 0
+     },
+     "behaviors among the fits: one": {
+      "right": 43,
+      "wrong": 1
+     },
+     "values shown per program node: 8 or more": {
+      "right": 26,
+      "wrong": 0
+     },
+     "work used: more": {
+      "right": 52,
+      "wrong": 0
+     },
+     "stage: compose1": {
+      "right": 38,
+      "wrong": 0
+     },
+     "fixed k: yes": {
+      "right": 31,
+      "wrong": 0
+     },
+     "values shown per program node: 3 to 8": {
+      "right": 21,
+      "wrong": 0
+     },
+     "size above 6": {
+      "right": 15,
+      "wrong": 1
+     },
+     "functions above 1": {
+      "right": 19,
+      "wrong": 1
+     },
+     "size up to 6": {
+      "right": 10,
+      "wrong": 0
+     },
+     "stage: const1": {
+      "right": 6,
+      "wrong": 0
+     },
+     "values shown per program node: under 3": {
+      "right": 5,
+      "wrong": 1
+     },
+     "picker rank 2 to 6": {
+      "right": 10,
+      "wrong": 1
+     },
+     "stage: deduce": {
+      "right": 2,
+      "wrong": 0
+     },
+     "stage: macfac-v1": {
+      "right": 4,
+      "wrong": 0
+     },
+     "behaviors among the fits: not checked": {
+      "right": 5,
+      "wrong": 0
+     },
+     "behaviors among the fits: several": {
+      "right": 4,
+      "wrong": 0
+     },
+     "stage: decompose-v1": {
+      "right": 1,
+      "wrong": 0
+     },
+     "stage: conceptgraph-v1": {
+      "right": 1,
+      "wrong": 0
+     },
+     "cases up to 3": {
+      "right": 0,
+      "wrong": 1
+     },
+     "distinct_outputs up to 3": {
+      "right": 0,
+      "wrong": 1
+     },
+     "work used: up to 4 s": {
+      "right": 0,
+      "wrong": 1
+     },
+     "stage: bidir": {
+      "right": 0,
+      "wrong": 1
+     }
+    },
+    "last": {
+     "cases above 7": {
+      "right": 36,
+      "wrong": 0
+     },
+     "distinct_outputs above 5": {
+      "right": 36,
+      "wrong": 0
+     },
+     "size up to 4": {
+      "right": 27,
+      "wrong": 0
+     },
+     "functions up to 1": {
+      "right": 22,
+      "wrong": 0
+     },
+     "fixed k: no": {
+      "right": 16,
+      "wrong": 0
+     },
+     "picker rank 1": {
+      "right": 30,
+      "wrong": 0
+     },
+     "behaviors among the fits: not checked": {
+      "right": 36,
+      "wrong": 0
+     },
+     "values shown per program node: 8 or more": {
+      "right": 21,
+      "wrong": 0
+     },
+     "work used: more": {
+      "right": 36,
+      "wrong": 0
+     },
+     "stage: textbook": {
+      "right": 36,
+      "wrong": 0
+     },
+     "fixed k: yes": {
+      "right": 20,
+      "wrong": 0
+     },
+     "values shown per program node: 3 to 8": {
+      "right": 11,
+      "wrong": 0
+     },
+     "size above 6": {
+      "right": 9,
+      "wrong": 0
+     },
+     "functions above 1": {
+      "right": 14,
+      "wrong": 0
+     },
+     "values shown per program node: under 3": {
+      "right": 4,
+      "wrong": 0
+     },
+     "picker rank 2 to 6": {
+      "right": 6,
+      "wrong": 0
+     }
+    }
+   }
+  },
+  "f": {
+   "tasks": 1184,
+   "arms": {
+    "today": {
+     "right": 312,
+     "wrong": 16,
+     "wall_s": 758.1,
+     "median_wall_s": 0.575,
+     "units_s": 9192.0
+    },
+    "first": {
+     "right": 355,
+     "wrong": 29,
+     "wall_s": 1833.6,
+     "median_wall_s": 1.602,
+     "units_s": 9603.1
+    },
+    "last": {
+     "right": 356,
+     "wrong": 24,
+     "wall_s": 1008.1,
+     "median_wall_s": 0.921,
+     "units_s": 9810.6
+    }
+   },
+   "first against today": {
+    "score": 17,
+    "gained": 51,
+    "lost": 8,
+    "more_wrong": 13,
+    "p": 4.5261955832626155e-09,
+    "p_harm": 0.9999999993205041
+   },
+   "last against today": {
+    "score": 28,
+    "gained": 44,
+    "lost": 0,
+    "more_wrong": 8,
+    "p": 5.684341886080802e-14,
+    "p_harm": 1.0
+   },
+   "last against first": {
+    "score": 11,
+    "gained": 11,
+    "lost": 10,
+    "more_wrong": -5,
+    "p": 0.5,
+    "p_harm": 0.6681880950927734
+   },
+   "by_property": {
+    "first": {
+     "cases above 7": {
+      "right": 51,
+      "wrong": 11
+     },
+     "distinct_outputs above 5": {
+      "right": 47,
+      "wrong": 10
+     },
+     "size up to 4": {
+      "right": 31,
+      "wrong": 2
+     },
+     "functions up to 1": {
+      "right": 36,
+      "wrong": 3
+     },
+     "fixed k: no": {
+      "right": 20,
+      "wrong": 4
+     },
+     "picker rank 1": {
+      "right": 47,
+      "wrong": 9
+     },
+     "behaviors among the fits: one": {
+      "right": 39,
+      "wrong": 7
+     },
+     "values shown per program node: 8 or more": {
+      "right": 30,
+      "wrong": 1
+     },
+     "work used: more": {
+      "right": 49,
+      "wrong": 11
+     },
+     "stage: compose1": {
+      "right": 38,
+      "wrong": 9
+     },
+     "functions above 1": {
+      "right": 15,
+      "wrong": 8
+     },
+     "fixed k: yes": {
+      "right": 31,
+      "wrong": 7
+     },
+     "picker rank 2 to 6": {
+      "right": 4,
+      "wrong": 2
+     },
+     "size up to 6": {
+      "right": 4,
+      "wrong": 0
+     },
+     "values shown per program node: under 3": {
+      "right": 5,
+      "wrong": 4
+     },
+     "stage: const1": {
+      "right": 5,
+      "wrong": 1
+     },
+     "behaviors among the fits: not checked": {
+      "right": 4,
+      "wrong": 0
+     },
+     "values shown per program node: 3 to 8": {
+      "right": 16,
+      "wrong": 6
+     },
+     "work used: up to 4 s": {
+      "right": 2,
+      "wrong": 0
+     },
+     "stage: bidir": {
+      "right": 2,
+      "wrong": 0
+     },
+     "size above 6": {
+      "right": 16,
+      "wrong": 9
+     },
+     "behaviors among the fits: several": {
+      "right": 8,
+      "wrong": 4
+     },
+     "distinct_outputs up to 5": {
+      "right": 4,
+      "wrong": 1
+     },
+     "stage: check of alternatives, deduce": {
+      "right": 2,
+      "wrong": 1
+     },
+     "stage: decompose-v1": {
+      "right": 2,
+      "wrong": 0
+     },
+     "stage: check of alternatives, bidir": {
+      "right": 1,
+      "wrong": 0
+     },
+     "stage: check of alternatives, decompose-v1": {
+      "right": 1,
+      "wrong": 0
+     }
+    },
+    "last": {
+     "cases above 7": {
+      "right": 43,
+      "wrong": 8
+     },
+     "distinct_outputs above 5": {
+      "right": 40,
+      "wrong": 7
+     },
+     "size up to 4": {
+      "right": 32,
+      "wrong": 1
+     },
+     "functions up to 1": {
+      "right": 31,
+      "wrong": 2
+     },
+     "fixed k: no": {
+      "right": 23,
+      "wrong": 3
+     },
+     "picker rank 1": {
+      "right": 37,
+      "wrong": 5
+     },
+     "behaviors among the fits: not checked": {
+      "right": 43,
+      "wrong": 8
+     },
+     "values shown per program node: 8 or more": {
+      "right": 30,
+      "wrong": 1
+     },
+     "work used: more": {
+      "right": 43,
+      "wrong": 8
+     },
+     "stage: textbook": {
+      "right": 43,
+      "wrong": 8
+     },
+     "picker rank 2 to 6": {
+      "right": 6,
+      "wrong": 3
+     },
+     "size above 6": {
+      "right": 11,
+      "wrong": 7
+     },
+     "functions above 1": {
+      "right": 12,
+      "wrong": 6
+     },
+     "fixed k: yes": {
+      "right": 20,
+      "wrong": 5
+     },
+     "values shown per program node: 3 to 8": {
+      "right": 9,
+      "wrong": 4
+     },
+     "distinct_outputs up to 5": {
+      "right": 3,
+      "wrong": 1
+     },
+     "values shown per program node: under 3": {
+      "right": 4,
+      "wrong": 3
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "work": {
+  "dev592": {
+   "default": [
+    181,
+    2
+   ],
+   "MH2V1": [
+    181,
+    2
+   ],
+   "tasks": [
+    592,
+    592
+   ],
+   "mh default": {
+    "selections": 183,
+    "replaced": 9,
+    "exhausted": 5,
+    "support": [
+     "reps"
+    ],
+    "n_hyps mean": 1.1
+   },
+   "mh MH2V1": {
+    "selections": 183,
+    "replaced": 9,
+    "exhausted": 5,
+    "support": [
+     "full"
+    ],
+    "n_hyps mean": 2.22
+   }
+  },
+  "dev83": {
+   "default": [
+    24,
+    6
+   ],
+   "MH2V1": [
+    24,
+    6
+   ],
+   "tasks": [
+    77,
+    77
+   ],
+   "mh default": {
+    "selections": 35,
+    "replaced": 11,
+    "exhausted": 1,
+    "support": [
+     "reps"
+    ],
+    "n_hyps mean": 1.62
+   },
+   "mh MH2V1": {
+    "selections": 35,
+    "replaced": 10,
+    "exhausted": 1,
+    "support": [
+     "full"
+    ],
+    "n_hyps mean": 2.5
+   }
+  },
+  "sm55": {
+   "default": [
+    36,
+    1
+   ],
+   "MH2V1": [
+    36,
+    1
+   ],
+   "tasks": [
+    55,
+    55
+   ],
+   "mh default": {
+    "selections": 37,
+    "replaced": 1,
+    "exhausted": 0,
+    "support": [
+     "reps"
+    ],
+    "n_hyps mean": 1.16
+   },
+   "mh MH2V1": {
+    "selections": 37,
+    "replaced": 1,
+    "exhausted": 0,
+    "support": [
+     "full"
+    ],
+    "n_hyps mean": 1.84
+   }
+  }
+ },
+ "gains": [],
+ "losses": [],
+ "selection changes": [
+  {
+   "set": "dev83",
+   "task": "mbppplus/476",
+   "replaced (default, MH2V1)": [
+    true,
+    false
+   ],
+   "hidden_valid (default, MH2V1)": [
+    false,
+    false
+   ]
+  }
+ ],
+ "wall_dev83 (3 runs)": {
+  "NEW+ALL+M2r+W2": {
+   "runs (hidden-valid, wrong)": [
+    [
+     30,
+     11
+    ],
+    [
+     30,
+     11
+    ],
+    [
+     30,
+     11
+    ]
+   ],
+   "median hidden-valid": 30
+  },
+  "NEW+ALL+M2r+W2+MH2V1": {
+   "runs (hidden-valid, wrong)": [
+    [
+     32,
+     10
+    ],
+    [
+     32,
+     10
+    ],
+    [
+     32,
+     10
+    ]
+   ],
+   "median hidden-valid": 32
+  }
+ },
+ "total (work)": {
+  "NEW+ALL+M2r+W2": [
+   241,
+   9
+  ],
+  "NEW+ALL+M2r+W2+MH2V1": [
+   241,
+   9
+  ]
+ },
+ "rule": {
+  "not lower on any work set": true,
+  "higher in total": false,
+  "wrong fits not higher": true,
+  "median wall dev83 not lower": true
+ },
+ "verdict": "KEEP MH2V (MH2V.1 stays opt-in)"
+}

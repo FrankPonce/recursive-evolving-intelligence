@@ -1,0 +1,249 @@
+{
+ "dev592_B1": {
+  "base": "B1",
+  "arms": [
+   "B0",
+   "B1",
+   "B1+K-SABC",
+   "B1+P-S",
+   "K-A",
+   "K-S",
+   "K-SA",
+   "K-SABC",
+   "K-SB",
+   "K-SC",
+   "OFF",
+   "P-S",
+   "P-concat",
+   "P-noidx",
+   "P-pair",
+   "P-typed",
+   "P-wit",
+   "P-zipn"
+  ],
+  "tasks": 592,
+  "base_fit": 133,
+  "base_correct": 126,
+  "base_wrong": 7,
+  "wrong_with_correct_alternative": 5,
+  "rules": {
+   "occam": {
+    "fixes": 5,
+    "breaks": 0,
+    "kept": 128
+   },
+   "occam_const": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 132
+   },
+   "agreement": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 132
+   },
+   "occam_if_contested": {
+    "fixes": 5,
+    "breaks": 0,
+    "kept": 128
+   }
+  },
+  "contested among base-wrong": [
+   5,
+   7
+  ],
+  "contested among base-correct": [
+   75,
+   126
+  ]
+ },
+ "dev592_B0": {
+  "base": "B0",
+  "arms": [
+   "B0",
+   "B1",
+   "B1+K-SABC",
+   "B1+P-S",
+   "K-A",
+   "K-S",
+   "K-SA",
+   "K-SABC",
+   "K-SB",
+   "K-SC",
+   "OFF",
+   "P-S",
+   "P-concat",
+   "P-noidx",
+   "P-pair",
+   "P-typed",
+   "P-wit",
+   "P-zipn"
+  ],
+  "tasks": 592,
+  "base_fit": 121,
+  "base_correct": 114,
+  "base_wrong": 7,
+  "wrong_with_correct_alternative": 5,
+  "rules": {
+   "occam": {
+    "fixes": 5,
+    "breaks": 0,
+    "kept": 116
+   },
+   "occam_const": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 120
+   },
+   "agreement": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 120
+   },
+   "occam_if_contested": {
+    "fixes": 5,
+    "breaks": 0,
+    "kept": 116
+   }
+  },
+  "contested among base-wrong": [
+   5,
+   7
+  ],
+  "contested among base-correct": [
+   75,
+   114
+  ]
+ },
+ "ext3_dev2": {
+  "base": "NEW+ALL",
+  "arms": [
+   "NEW",
+   "NEW+ALL"
+  ],
+  "tasks": 77,
+  "base_fit": 29,
+  "base_correct": 15,
+  "base_wrong": 14,
+  "wrong_with_correct_alternative": 0,
+  "rules": {
+   "occam": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 29
+   },
+   "occam_const": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 29
+   },
+   "agreement": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 29
+   },
+   "occam_if_contested": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 29
+   }
+  },
+  "contested among base-wrong": [
+   7,
+   14
+  ],
+  "contested among base-correct": [
+   0,
+   15
+  ]
+ },
+ "ext3_lib2": {
+  "base": "NEW+ALL",
+  "arms": [
+   "NEW",
+   "NEW+ALL"
+  ],
+  "tasks": 77,
+  "base_fit": 22,
+  "base_correct": 10,
+  "base_wrong": 12,
+  "wrong_with_correct_alternative": 1,
+  "rules": {
+   "occam": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 21
+   },
+   "occam_const": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 21
+   },
+   "agreement": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 21
+   },
+   "occam_if_contested": {
+    "fixes": 1,
+    "breaks": 0,
+    "kept": 21
+   }
+  },
+  "contested among base-wrong": [
+   6,
+   12
+  ],
+  "contested among base-correct": [
+   1,
+   10
+  ]
+ },
+ "c1b_dev": {
+  "base": "B1",
+  "arms": [
+   "B0",
+   "B1",
+   "B1+P-1b",
+   "OFF",
+   "P-1b",
+   "P-SW",
+   "P-SWP"
+  ],
+  "tasks": 592,
+  "base_fit": 133,
+  "base_correct": 126,
+  "base_wrong": 7,
+  "wrong_with_correct_alternative": 0,
+  "rules": {
+   "occam": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 133
+   },
+   "occam_const": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 133
+   },
+   "agreement": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 133
+   },
+   "occam_if_contested": {
+    "fixes": 0,
+    "breaks": 0,
+    "kept": 133
+   }
+  },
+  "contested among base-wrong": [
+   0,
+   7
+  ],
+  "contested among base-correct": [
+   2,
+   126
+  ]
+ }
+}

@@ -1,0 +1,3200 @@
+[
+ {
+  "task": "S0-A-L0-01",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-02",
+  "stage_s": {
+   "deduce": 0.01
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-03",
+  "stage_s": {
+   "deduce": 0.01
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-04",
+  "stage_s": {
+   "deduce": 0.73
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-05",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-06",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-07",
+  "stage_s": {
+   "deduce": 0.79
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.62
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L0-09",
+  "stage_s": {
+   "deduce": 1.39
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-10",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-11",
+  "stage_s": {
+   "deduce": 1.97
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L0-12",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L1-01",
+  "stage_s": {
+   "deduce": 0.01
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L1-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 1.22
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L1-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.38,
+   "reibest": 4.73
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.3,
+   "used_s": 0.25,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 57674,
+   "table": 1606,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.33,
+   "reibest": 4.89
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.27,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 62982,
+   "table": 1753,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.12
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.26,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 62068,
+   "table": 1912,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 145,
+   "accepted": 38,
+   "rejected": 107,
+   "on_solution_path": 0
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L1-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.39,
+   "reibest": 5.02
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.26,
+   "used_s": 0.31,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 64826,
+   "table": 1608,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 94,
+   "accepted": 50,
+   "rejected": 44,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.45,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.28,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 61460,
+   "table": 1895,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.5,
+   "reibest": 4.5
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.28,
+   "used_s": 0.23,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 38745,
+   "table": 1607,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 4341,
+   "accepted": 24,
+   "rejected": 4317,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.47,
+   "reibest": 4.44
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.39,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 47231,
+   "table": 1901,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.39,
+   "reibest": 4.54
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.29,
+   "used_s": 0.24,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 57626,
+   "table": 1697,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L1-11",
+  "stage_s": {
+   "deduce": 0.04
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S0-A-L1-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.62
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L2-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 1.43
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L2-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 4.98
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.37,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 81658,
+   "table": 2244,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.43,
+   "reibest": 5.23
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.09,
+   "used_s": 0.42,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 74179,
+   "table": 2230,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.62
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L2-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.33,
+   "reibest": 4.49
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.38,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 76022,
+   "table": 2152,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.33,
+   "reibest": 4.56
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.32,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 75170,
+   "table": 2133,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.41,
+   "reibest": 4.58
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.38,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 80559,
+   "table": 2357,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.64
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L2-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.72
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.5,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 76744,
+   "table": 2322,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 4.16
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.27,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 56605,
+   "table": 2211,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-11",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.7
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S0-A-L2-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.13,
+   "reibest": 4.79
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 1.13,
+   "found": false,
+   "end": "returned",
+   "goals": 60,
+   "ops": 99211,
+   "table": 2143,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 32305,
+   "accepted": 60,
+   "rejected": 32245,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-13",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.31,
+   "reibest": 4.43
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.47,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 84270,
+   "table": 2327,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-14",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.26,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.34,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 74234,
+   "table": 2179,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-15",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.77
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.6,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 91814,
+   "table": 2154,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 10306,
+   "accepted": 46,
+   "rejected": 10260,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-16",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.35,
+   "reibest": 4.64
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.33,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 76812,
+   "table": 2227,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-17",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 3.25,
+   "reibest": 4.68
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.81,
+   "found": false,
+   "end": "returned",
+   "goals": 48,
+   "ops": 98984,
+   "table": 2237,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 12406,
+   "accepted": 54,
+   "rejected": 12352,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-18",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.31,
+   "reibest": 4.47
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.1,
+   "used_s": 0.3,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 57087,
+   "table": 2207,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-19",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.22,
+   "reibest": 4.76
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.3,
+   "found": false,
+   "end": "returned",
+   "goals": 26,
+   "ops": 57950,
+   "table": 2054,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 5829,
+   "accepted": 26,
+   "rejected": 5803,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L2-20",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.28,
+   "reibest": 4.72
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.45,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 82150,
+   "table": 2343,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.11,
+   "reibest": 5.6
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 1.63,
+   "used_s": 0.39,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 66551,
+   "table": 2595,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.4,
+   "reibest": 4.59
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.17,
+   "used_s": 0.34,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 77987,
+   "table": 2272,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.38,
+   "reibest": 4.49
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.1,
+   "used_s": 0.14,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 22543,
+   "table": 2475,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.35,
+   "reibest": 4.37
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.36,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 59900,
+   "table": 2376,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.28,
+   "reibest": 4.71
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.35,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 80683,
+   "table": 2342,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.37,
+   "reibest": 4.35
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.09,
+   "used_s": 0.32,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 66820,
+   "table": 2588,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.32,
+   "reibest": 4.67
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.29,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 60939,
+   "table": 2285,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.4,
+   "reibest": 4.61
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.15,
+   "used_s": 0.5,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 82672,
+   "table": 2423,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.5
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.34,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 81375,
+   "table": 2391,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.74
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.53,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 81650,
+   "table": 2450,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-11",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.32,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.09,
+   "used_s": 0.3,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 62571,
+   "table": 2421,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.3,
+   "reibest": 4.61
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.1,
+   "used_s": 0.18,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 21781,
+   "table": 2444,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-13",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.27,
+   "reibest": 4.58
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.07,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 89314,
+   "table": 2591,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-14",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.39
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.28,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 57693,
+   "table": 2201,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-15",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.27,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.44,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 86856,
+   "table": 2562,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-16",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.31,
+   "reibest": 4.5
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.09,
+   "used_s": 0.34,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 65371,
+   "table": 2510,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-17",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.21,
+   "reibest": 4.63
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.45,
+   "found": false,
+   "end": "returned",
+   "goals": 54,
+   "ops": 110115,
+   "table": 2276,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 106,
+   "accepted": 66,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-18",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.18,
+   "reibest": 4.71
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.18,
+   "used_s": 0.95,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 113323,
+   "table": 2414,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 21019,
+   "accepted": 60,
+   "rejected": 20959,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-19",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.39,
+   "reibest": 4.6
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 79806,
+   "table": 2258,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-L3-20",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 4.71
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.18,
+   "used_s": 0.53,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 85378,
+   "table": 2482,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.3,
+   "reibest": 4.7
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.39,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 61038,
+   "table": 2312,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 192,
+   "accepted": 24,
+   "rejected": 168,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.21,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.64,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 108551,
+   "table": 2281,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 108,
+   "accepted": 68,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.24,
+   "reibest": 4.75
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.12,
+   "used_s": 0.46,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 91290,
+   "table": 2530,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-04",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 3.23,
+   "reibest": 4.38
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.12,
+   "used_s": 0.49,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 86802,
+   "table": 2342,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.11,
+   "reibest": 4.88
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.94,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 119823,
+   "table": 2482,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 22540,
+   "accepted": 60,
+   "rejected": 22480,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 4.76
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.18,
+   "used_s": 0.5,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 77086,
+   "table": 2349,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 8833,
+   "accepted": 38,
+   "rejected": 8795,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.18,
+   "reibest": 4.68
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.15,
+   "used_s": 0.83,
+   "found": false,
+   "end": "returned",
+   "goals": 44,
+   "ops": 106167,
+   "table": 2486,
+   "witnesses touched": 11,
+   "reasoning_calls": 11,
+   "applied": 18105,
+   "accepted": 48,
+   "rejected": 18057,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.27,
+   "reibest": 4.72
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.17,
+   "used_s": 0.38,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 79088,
+   "table": 2288,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.32,
+   "reibest": 4.67
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.18,
+   "used_s": 0.54,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 85482,
+   "table": 2378,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S0-A-C-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.36,
+   "reibest": 4.52
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.05,
+   "used_s": 0.48,
+   "found": false,
+   "end": "returned",
+   "goals": 44,
+   "ops": 74007,
+   "table": 2334,
+   "witnesses touched": 11,
+   "reasoning_calls": 11,
+   "applied": 14335,
+   "accepted": 48,
+   "rejected": 14287,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L0-01",
+  "stage_s": {
+   "deduce": 0.01
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-02",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.61
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S1-A-L0-04",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-05",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-06",
+  "stage_s": {
+   "deduce": 1.01
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-07",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.26,
+   "reibest": 4.74
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.31,
+   "used_s": 0.8,
+   "found": false,
+   "end": "returned",
+   "goals": 26,
+   "ops": 117538,
+   "table": 3490,
+   "witnesses touched": 11,
+   "reasoning_calls": 11,
+   "applied": 11558,
+   "accepted": 26,
+   "rejected": 11532,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L0-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.6
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S1-A-L0-10",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-11",
+  "stage_s": {
+   "deduce": 2.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L0-12",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-L1-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.16,
+   "reibest": 5.45
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 1.58,
+   "used_s": 0.43,
+   "found": false,
+   "end": "returned",
+   "goals": 54,
+   "ops": 91611,
+   "table": 1967,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 106,
+   "accepted": 66,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.19,
+   "reibest": 5.34
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.15,
+   "used_s": 0.43,
+   "found": false,
+   "end": "returned",
+   "goals": 38,
+   "ops": 69046,
+   "table": 2148,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 14321,
+   "accepted": 42,
+   "rejected": 14279,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.21,
+   "reibest": 5.66
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.7,
+   "found": false,
+   "end": "returned",
+   "goals": 58,
+   "ops": 102427,
+   "table": 2066,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 21788,
+   "accepted": 60,
+   "rejected": 21728,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.3,
+   "reibest": 4.69
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.29,
+   "used_s": 0.33,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 65645,
+   "table": 1911,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 3819,
+   "accepted": 38,
+   "rejected": 3781,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.22,
+   "reibest": 5.04
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.1,
+   "used_s": 0.42,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 73582,
+   "table": 2172,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.24,
+   "reibest": 4.75
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.18,
+   "used_s": 0.64,
+   "found": false,
+   "end": "returned",
+   "goals": 46,
+   "ops": 85463,
+   "table": 2016,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 9897,
+   "accepted": 54,
+   "rejected": 9843,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.35,
+   "reibest": 4.58
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.55,
+   "found": false,
+   "end": "returned",
+   "goals": 44,
+   "ops": 80926,
+   "table": 1994,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 19665,
+   "accepted": 46,
+   "rejected": 19619,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.31,
+   "reibest": 5.42
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 90375,
+   "table": 1833,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 108,
+   "accepted": 68,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.18,
+   "reibest": 5.1
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.26,
+   "used_s": 0.42,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 69354,
+   "table": 2111,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.38,
+   "reibest": 4.83
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.27,
+   "used_s": 0.24,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 50312,
+   "table": 1959,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 87,
+   "accepted": 24,
+   "rejected": 63,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L1-11",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 2.78
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.56,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 64305,
+   "table": 1971,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 13873,
+   "accepted": 38,
+   "rejected": 13835,
+   "on_solution_path": 0
+  },
+  "via": "macfac-v1"
+ },
+ {
+  "task": "S1-A-L1-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 6.63
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.47,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 95711,
+   "table": 1952,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 108,
+   "accepted": 68,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": "conceptgraph-v1"
+ },
+ {
+  "task": "S1-A-L2-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.37,
+   "reibest": 4.66
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.39,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 67795,
+   "table": 2044,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.18,
+   "reibest": 4.82
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.25,
+   "used_s": 0.5,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 89160,
+   "table": 2150,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 94,
+   "accepted": 50,
+   "rejected": 44,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.46,
+   "reibest": 4.52
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.26,
+   "used_s": 0.29,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 47838,
+   "table": 1907,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.36,
+   "reibest": 5.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.44,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 47294,
+   "table": 2006,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 5549,
+   "accepted": 24,
+   "rejected": 5525,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.17,
+   "reibest": 5.4
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.25,
+   "used_s": 0.36,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 79504,
+   "table": 1886,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 94,
+   "accepted": 50,
+   "rejected": 44,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.19,
+   "reibest": 5.3
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.4,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 87347,
+   "table": 1808,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 108,
+   "accepted": 68,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.27,
+   "reibest": 5.31
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.11,
+   "used_s": 0.49,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 76210,
+   "table": 2105,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 5.09
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.27,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 48982,
+   "table": 1931,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.24,
+   "reibest": 5.48
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.25,
+   "used_s": 0.53,
+   "found": false,
+   "end": "returned",
+   "goals": 44,
+   "ops": 80714,
+   "table": 1895,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 12494,
+   "accepted": 48,
+   "rejected": 12446,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-10",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 3.18,
+   "reibest": 5.63
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.11,
+   "used_s": 1.04,
+   "found": false,
+   "end": "returned",
+   "goals": 50,
+   "ops": 92436,
+   "table": 2043,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 28765,
+   "accepted": 54,
+   "rejected": 28711,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-11",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.32,
+   "reibest": 5.28
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.36,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 51698,
+   "table": 2008,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.13,
+   "reibest": 5.21
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.86,
+   "found": false,
+   "end": "returned",
+   "goals": 50,
+   "ops": 84292,
+   "table": 1994,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 26037,
+   "accepted": 54,
+   "rejected": 25983,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-13",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.31,
+   "reibest": 5.47
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.12,
+   "used_s": 0.12,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 17851,
+   "table": 1876,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 341,
+   "accepted": 6,
+   "rejected": 335,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-14",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.24,
+   "reibest": 5.61
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.19,
+   "used_s": 0.4,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 69556,
+   "table": 2117,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-15",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.28,
+   "reibest": 5.38
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.66,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 82308,
+   "table": 1957,
+   "witnesses touched": 8,
+   "reasoning_calls": 8,
+   "applied": 9733,
+   "accepted": 46,
+   "rejected": 9687,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-16",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 3.25,
+   "reibest": 5.9
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.17,
+   "used_s": 0.82,
+   "found": false,
+   "end": "returned",
+   "goals": 60,
+   "ops": 94531,
+   "table": 2030,
+   "witnesses touched": 10,
+   "reasoning_calls": 10,
+   "applied": 20349,
+   "accepted": 62,
+   "rejected": 20287,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-17",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.26,
+   "reibest": 4.96
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.61,
+   "found": false,
+   "end": "returned",
+   "goals": 50,
+   "ops": 90680,
+   "table": 2007,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 12197,
+   "accepted": 56,
+   "rejected": 12141,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-18",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.36,
+   "reibest": 4.82
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.39,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 65738,
+   "table": 1748,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-19",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.35,
+   "reibest": 4.63
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.31,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 67130,
+   "table": 1961,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L2-20",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 4.93
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.16,
+   "used_s": 0.37,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 75522,
+   "table": 2018,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.18,
+   "reibest": 4.81
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.4,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 66056,
+   "table": 2082,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-02",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.22,
+   "reibest": 4.96
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.28,
+   "used_s": 0.3,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 67339,
+   "table": 1995,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-03",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.34,
+   "reibest": 4.78
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.27,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 54599,
+   "table": 2147,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-04",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.51,
+   "reibest": 4.52
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.18,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 18754,
+   "table": 2027,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.48,
+   "reibest": 4.51
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.19,
+   "used_s": 0.26,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 52443,
+   "table": 2055,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.26,
+   "reibest": 5.16
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.4,
+   "found": false,
+   "end": "returned",
+   "goals": 34,
+   "ops": 72948,
+   "table": 2141,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 38,
+   "rejected": 32,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.17,
+   "reibest": 5.31
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.13,
+   "used_s": 0.69,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 79358,
+   "table": 1979,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 13100,
+   "accepted": 46,
+   "rejected": 13054,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.38,
+   "reibest": 4.54
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.12,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 19537,
+   "table": 2163,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-09",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.13,
+   "reibest": 5.23
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.19,
+   "used_s": 0.53,
+   "found": false,
+   "end": "returned",
+   "goals": 42,
+   "ops": 86252,
+   "table": 2095,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 94,
+   "accepted": 50,
+   "rejected": 44,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.54,
+   "reibest": 4.41
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.16,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 18349,
+   "table": 2021,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-11",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.41,
+   "reibest": 4.6
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.23,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 51424,
+   "table": 2014,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-12",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.23,
+   "reibest": 5.1
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.13,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 74846,
+   "table": 2105,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 44,
+   "rejected": 26,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-13",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.19,
+   "reibest": 5.33
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.2,
+   "used_s": 0.47,
+   "found": false,
+   "end": "returned",
+   "goals": 46,
+   "ops": 94112,
+   "table": 2054,
+   "witnesses touched": 6,
+   "reasoning_calls": 6,
+   "applied": 94,
+   "accepted": 58,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-14",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.2,
+   "reibest": 4.81
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.25,
+   "used_s": 0.64,
+   "found": false,
+   "end": "returned",
+   "goals": 44,
+   "ops": 82869,
+   "table": 1995,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 13208,
+   "accepted": 48,
+   "rejected": 13160,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-15",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.4,
+   "reibest": 4.67
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.13,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 18775,
+   "table": 2096,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 1092,
+   "accepted": 6,
+   "rejected": 1086,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-16",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.24,
+   "reibest": 4.74
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.28,
+   "used_s": 0.13,
+   "found": false,
+   "end": "returned",
+   "goals": 8,
+   "ops": 18985,
+   "table": 2062,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 30,
+   "accepted": 6,
+   "rejected": 24,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-17",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.34,
+   "reibest": 5.17
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.1,
+   "used_s": 0.26,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 55461,
+   "table": 2174,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-18",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.34,
+   "reibest": 4.67
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.28,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 52127,
+   "table": 2089,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-19",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.16,
+   "reibest": 5.28
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.23,
+   "used_s": 0.41,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 69638,
+   "table": 2068,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-L3-20",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.17,
+   "reibest": 5.56
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.19,
+   "used_s": 0.78,
+   "found": false,
+   "end": "returned",
+   "goals": 58,
+   "ops": 92975,
+   "table": 1977,
+   "witnesses touched": 9,
+   "reasoning_calls": 9,
+   "applied": 19341,
+   "accepted": 60,
+   "rejected": 19281,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-01",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.21,
+   "reibest": 5.09
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.61,
+   "found": false,
+   "end": "returned",
+   "goals": 56,
+   "ops": 96627,
+   "table": 2000,
+   "witnesses touched": 7,
+   "reasoning_calls": 7,
+   "applied": 108,
+   "accepted": 68,
+   "rejected": 40,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-02",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-C-03",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 3.24,
+   "reibest": 5.53
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.24,
+   "used_s": 0.35,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 71878,
+   "table": 1902,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-04",
+  "stage_s": {
+   "deduce": 2.01,
+   "bidir": 0.76
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.28,
+   "used_s": 0.03,
+   "found": true,
+   "end": "returned",
+   "goals": 8,
+   "ops": 26,
+   "table": 1897,
+   "witnesses touched": 4,
+   "reasoning_calls": 4,
+   "applied": 8,
+   "accepted": 5,
+   "rejected": 3,
+   "on_solution_path": 3
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S1-A-C-05",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.34,
+   "reibest": 4.63
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.14,
+   "used_s": 0.42,
+   "found": false,
+   "end": "returned",
+   "goals": 36,
+   "ops": 80052,
+   "table": 2247,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 70,
+   "accepted": 42,
+   "rejected": 28,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-06",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 0.62
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "bidir"
+ },
+ {
+  "task": "S1-A-C-07",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.39,
+   "reibest": 4.55
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.25,
+   "used_s": 0.32,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 55935,
+   "table": 2231,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-08",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.29,
+   "reibest": 4.83
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.21,
+   "used_s": 0.25,
+   "found": false,
+   "end": "returned",
+   "goals": 24,
+   "ops": 52211,
+   "table": 2005,
+   "witnesses touched": 5,
+   "reasoning_calls": 5,
+   "applied": 60,
+   "accepted": 24,
+   "rejected": 36,
+   "on_solution_path": 0
+  },
+  "via": null
+ },
+ {
+  "task": "S1-A-C-09",
+  "stage_s": {
+   "deduce": 0.0
+  },
+  "backward": {
+   "ran": false
+  },
+  "via": "deduce"
+ },
+ {
+  "task": "S1-A-C-10",
+  "stage_s": {
+   "deduce": 2.0,
+   "bidir": 3.15,
+   "reibest": 5.08
+  },
+  "backward": {
+   "ran": true,
+   "budget_s": 2.22,
+   "used_s": 0.77,
+   "found": false,
+   "end": "returned",
+   "goals": 48,
+   "ops": 82113,
+   "table": 2058,
+   "witnesses touched": 11,
+   "reasoning_calls": 11,
+   "applied": 22894,
+   "accepted": 58,
+   "rejected": 22836,
+   "on_solution_path": 0
+  },
+  "via": null
+ }
+]

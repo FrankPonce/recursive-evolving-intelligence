@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How REI's components combine</title><desc id="d">Component map of REI, drawn from the code. Examples enter, are typed and routed, then a search plan runs stages in order (deduction, composition, bidirectional search with acquired witness functions, recall of past solutions, a concept graph, decomposition, a routed state-machine specialist), each within its share of an exact work budget. Three small learned helpers only propose or schedule. Every candidate is checked against the examples by the kernel before it is returned. In lifelong learning, solutions are consolidated into named library entries and procedural memories that later searches use; the lineage stores the state write-once. A work meter and a Rust core underlie everything. Goals that are not built are drawn dotted.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3adb8"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2dd4bf"/></marker><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b69cff"/></marker><marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a64b"/></marker></defs>
+<rect x="0" y="0" width="1200" height="900" rx="18" fill="#0f141b" stroke="#2f3a46"/>
+<text x="30" y="44" font-size="24" fill="#e6edf3" font-weight="800" text-anchor="start">How REI's components combine</text>
+<text x="30" y="68" font-size="13" fill="#a3adb8" font-weight="400" text-anchor="start">Drawn from rei/solver.py and rei/defaults.py; every box is listed with its file in assets/SOURCES.md. "Brain" is an analogy.</text>
+<rect x="30" y="100" width="175" height="74" rx="10" fill="#141b24" stroke="#e6edf3" stroke-width="2"/>
+<text x="42" y="124" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Examples in</text>
+<text x="42" y="144" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">a few input-output</text>
+<text x="42" y="160" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">pairs, nothing else</text>
+<rect x="30" y="200" width="175" height="90" rx="10" fill="#1a2230" stroke="#9fb0c4" stroke-width="2"/>
+<text x="42" y="224" font-size="15.5" fill="#9fb0c4" font-weight="700" text-anchor="start">Types and routing</text>
+<text x="42" y="244" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">value types, strings,</text>
+<text x="42" y="260" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">routes state-machine</text>
+<text x="42" y="276" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">tasks to a specialist</text>
+<path d="M117,174 L117,198" fill="none" stroke="#a3adb8" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M205,245 L228,245" fill="none" stroke="#a3adb8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="230" y="92" width="450" height="480" rx="14" fill="none" stroke="#f0a64b" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="246" y="116" font-size="13" fill="#f0a64b" font-weight="700" text-anchor="start">Search plan: stages in order, each with a budget share</text>
+<rect x="246" y="130" width="200" height="104" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="258" y="154" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Deduction</text>
+<text x="258" y="174" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">works back from the outputs:</text>
+<text x="258" y="190" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">chains, maps and filters,</text>
+<text x="258" y="206" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">body induction, constants</text>
+<rect x="256" y="240" width="190" height="56" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="268" y="264" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Relative comparisons</text>
+<text x="268" y="284" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">vs. sum, max, length</text>
+<rect x="246" y="304" width="200" height="74" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="258" y="328" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Composition</text>
+<text x="258" y="348" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">pairs two partial</text>
+<text x="258" y="364" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">programs by lookup</text>
+<rect x="357.1" y="296" width="78.9" height="16" rx="8" fill="#0f141b" stroke="#f0a64b" stroke-width="1"/>
+<text x="396.55" y="308" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">single shot</text>
+<rect x="246" y="390" width="200" height="92" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="258" y="414" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Bidirectional search</text>
+<text x="258" y="434" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">forward enumeration meets</text>
+<text x="258" y="450" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">acquired witness functions</text>
+<text x="258" y="466" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">working backward</text>
+<rect x="466" y="130" width="200" height="74" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="478" y="154" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Recall (MAC/FAC)</text>
+<text x="478" y="174" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">finds similar past</text>
+<text x="478" y="190" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">solutions by analogy</text>
+<rect x="466" y="216" width="200" height="74" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="478" y="240" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Concept graph</text>
+<text x="478" y="260" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">combines remembered</text>
+<text x="478" y="276" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">concepts</text>
+<rect x="466" y="302" width="200" height="74" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="478" y="326" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">Decomposition</text>
+<text x="478" y="346" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">splits the task into</text>
+<text x="478" y="362" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">sub-goals</text>
+<rect x="466" y="390" width="200" height="92" rx="10" fill="#2a1f12" stroke="#f0a64b" stroke-width="2"/>
+<text x="478" y="414" font-size="15.5" fill="#f0a64b" font-weight="700" text-anchor="start">State-machine</text>
+<text x="478" y="434" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">conditional trees,</text>
+<text x="478" y="450" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">only for routed tasks</text>
+<rect x="577.1" y="382" width="78.9" height="16" rx="8" fill="#0f141b" stroke="#f0a64b" stroke-width="1"/>
+<text x="616.55" y="394" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">single shot</text>
+<text x="246" y="512" font-size="12" fill="#a3adb8" font-weight="400" text-anchor="start">The first program that fits the examples wins; unused budget</text>
+<text x="246" y="528" font-size="12" fill="#a3adb8" font-weight="400" text-anchor="start">passes on. Library entries and memories are offered to the</text>
+<text x="246" y="544" font-size="12" fill="#a3adb8" font-weight="400" text-anchor="start">stages as operators.</text>
+<rect x="700" y="92" width="220" height="330" rx="14" fill="none" stroke="#b69cff" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="714" y="116" font-size="13" fill="#b69cff" font-weight="700" text-anchor="start">Small learned helpers</text>
+<text x="714" y="132" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">trained offline; they only</text>
+<text x="714" y="146" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">propose or schedule</text>
+<rect x="712" y="158" width="196" height="80" rx="10" fill="#211a36" stroke="#b69cff" stroke-width="2"/>
+<text x="724" y="182" font-size="15.5" fill="#b69cff" font-weight="700" text-anchor="start">Operand scorer</text>
+<text x="724" y="202" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">ranks values to combine</text>
+<text x="724" y="218" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">(CrossBeam-style)</text>
+<rect x="819.1" y="150" width="78.9" height="16" rx="8" fill="#0f141b" stroke="#b69cff" stroke-width="1"/>
+<text x="858.55" y="162" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">single shot</text>
+<rect x="712" y="246" width="196" height="80" rx="10" fill="#211a36" stroke="#b69cff" stroke-width="2"/>
+<text x="724" y="270" font-size="15.5" fill="#b69cff" font-weight="700" text-anchor="start">Verifier</text>
+<text x="724" y="290" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">reranks candidate</text>
+<text x="724" y="306" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">programs</text>
+<rect x="819.1" y="238" width="78.9" height="16" rx="8" fill="#0f141b" stroke="#b69cff" stroke-width="1"/>
+<text x="858.55" y="250" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">single shot</text>
+<rect x="712" y="334" width="196" height="80" rx="10" fill="#211a36" stroke="#b69cff" stroke-width="2"/>
+<text x="724" y="358" font-size="15.5" fill="#b69cff" font-weight="700" text-anchor="start">Scheduling policy</text>
+<text x="724" y="378" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">decides when extra</text>
+<text x="724" y="394" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">hypotheses are worth it</text>
+<rect x="819.1" y="326" width="78.9" height="16" rx="8" fill="#0f141b" stroke="#b69cff" stroke-width="1"/>
+<text x="858.55" y="338" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">single shot</text>
+<path d="M700,255 L682,255" fill="none" stroke="#b69cff" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#ahv)"/>
+<rect x="950" y="100" width="220" height="74" rx="10" fill="#141b24" stroke="#e6edf3" stroke-width="2"/>
+<text x="962" y="124" font-size="15.5" fill="#e6edf3" font-weight="700" text-anchor="start">Program out</text>
+<text x="962" y="144" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">a small program in</text>
+<text x="962" y="160" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">REI's typed language</text>
+<rect x="950" y="432" width="220" height="104" rx="10" fill="#10261a" stroke="#4ade80" stroke-width="2"/>
+<text x="962" y="456" font-size="15.5" fill="#4ade80" font-weight="700" text-anchor="start">Check</text>
+<text x="962" y="476" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">the kernel runs each</text>
+<text x="962" y="492" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">candidate on every example;</text>
+<text x="962" y="508" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">only exact fits pass</text>
+<path d="M680,484 L948,484" fill="none" stroke="#a3adb8" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1060,432 L1060,176" fill="none" stroke="#a3adb8" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1072" y="300" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">only a checked</text>
+<text x="1072" y="315" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">program leaves</text>
+<text x="700" y="440" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">A learned helper can reorder</text>
+<text x="700" y="455" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">or skip work, never accept</text>
+<text x="700" y="470" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">an answer.</text>
+<rect x="230" y="600" width="940" height="122" rx="14" fill="none" stroke="#2dd4bf" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="1158" y="619" font-size="13" fill="#2dd4bf" font-weight="700" text-anchor="end">Learning: what is kept between tasks</text>
+<rect x="246" y="636" width="170" height="78" rx="10" fill="#0f2a27" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="258" y="660" font-size="15.5" fill="#2dd4bf" font-weight="700" text-anchor="start">Consolidation</text>
+<text x="258" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">recurring parts</text>
+<text x="258" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">become named entries</text>
+<rect x="344.8" y="628" width="61.2" height="16" rx="8" fill="#0f141b" stroke="#2dd4bf" stroke-width="1"/>
+<text x="375.4" y="640" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">lifelong</text>
+<rect x="426" y="636" width="140" height="78" rx="10" fill="#0f2a27" stroke="#2dd4bf" stroke-width="2"/>
+<text x="438" y="660" font-size="15.5" fill="#2dd4bf" font-weight="700" text-anchor="start">Library</text>
+<text x="438" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">entries call</text>
+<text x="438" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">earlier ones</text>
+<rect x="576" y="636" width="160" height="78" rx="10" fill="#0f2a27" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="588" y="660" font-size="15.5" fill="#2dd4bf" font-weight="700" text-anchor="start">Solution memory</text>
+<text x="588" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">solved programs,</text>
+<text x="588" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">recalled by analogy</text>
+<rect x="664.8" y="628" width="61.2" height="16" rx="8" fill="#0f141b" stroke="#2dd4bf" stroke-width="1"/>
+<text x="695.4" y="640" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">lifelong</text>
+<rect x="746" y="636" width="150" height="78" rx="10" fill="none" stroke="#8b95a1" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="758" y="660" font-size="15.5" fill="#8b95a1" font-weight="700" text-anchor="start">Context memory</text>
+<text x="758" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">programs with all</text>
+<text x="758" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">their dependencies</text>
+<rect x="836.6" y="628" width="49.400000000000006" height="16" rx="8" fill="#0f141b" stroke="#8b95a1" stroke-width="1"/>
+<text x="861.3" y="640" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">opt-in</text>
+<rect x="906" y="636" width="130" height="78" rx="10" fill="#0f2a27" stroke="#2dd4bf" stroke-width="2"/>
+<text x="918" y="660" font-size="15.5" fill="#2dd4bf" font-weight="700" text-anchor="start">Taught store</text>
+<text x="918" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">self-solved</text>
+<text x="918" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">families, gated</text>
+<rect x="1046" y="636" width="114" height="78" rx="10" fill="none" stroke="#8b95a1" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="1058" y="660" font-size="15.5" fill="#8b95a1" font-weight="700" text-anchor="start">Lineage</text>
+<text x="1058" y="680" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">write-once,</text>
+<text x="1058" y="696" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">hash-verified</text>
+<rect x="1100.6" y="628" width="49.400000000000006" height="16" rx="8" fill="#0f141b" stroke="#8b95a1" stroke-width="1"/>
+<text x="1125.3" y="640" font-size="10" fill="#a3adb8" font-weight="400" text-anchor="middle">opt-in</text>
+<path d="M1170,137 L1186,137 L1186,584 L346,584 L346,634" fill="none" stroke="#2dd4bf" stroke-width="1.6" marker-end="url(#aht)"/>
+<text x="1178" y="576" font-size="11.5" fill="#2dd4bf" font-weight="400" text-anchor="end">solved programs are learned (lifelong)</text>
+<path d="M496,636 L496,575" fill="none" stroke="#2dd4bf" stroke-width="1.6" marker-end="url(#aht)"/>
+<path d="M656,636 L656,575" fill="none" stroke="#2dd4bf" stroke-width="1.6" marker-end="url(#aht)"/>
+<rect x="30" y="738" width="380" height="64" rx="10" fill="#1a2230" stroke="#9fb0c4" stroke-width="2"/>
+<text x="42" y="762" font-size="15.5" fill="#9fb0c4" font-weight="700" text-anchor="start">Work meter</text>
+<text x="42" y="782" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">exact, deterministic: Python and Rust charge the same</text>
+<rect x="422" y="738" width="300" height="64" rx="10" fill="#1a2230" stroke="#9fb0c4" stroke-width="2"/>
+<text x="434" y="762" font-size="15.5" fill="#9fb0c4" font-weight="700" text-anchor="start">Rust core</text>
+<text x="434" y="782" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">enumerators and kernel, tested equal to Python</text>
+<rect x="734" y="738" width="436" height="64" rx="10" fill="#1a2230" stroke="#9fb0c4" stroke-width="2"/>
+<text x="746" y="762" font-size="15.5" fill="#9fb0c4" font-weight="700" text-anchor="start">Kernel</text>
+<text x="746" y="782" font-size="12.5" fill="#a3adb8" font-weight="400" text-anchor="start">typed functional language with size, depth and fuel limits</text>
+<text x="30" y="834" font-size="12.5" fill="#a3adb8" font-weight="700" text-anchor="start">Experimental or goals:</text>
+<rect x="190" y="818" width="265.3" height="24" rx="12" fill="none" stroke="#8b95a1" stroke-width="1.4" stroke-dasharray="3 4"/>
+<text x="322.65" y="834" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="middle">search inside the learning loop (off)</text>
+<rect x="467.3" y="818" width="182.5" height="24" rx="12" fill="none" stroke="#7d8792" stroke-width="1.4" stroke-dasharray="1 5"/>
+<text x="558.55" y="834" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="middle" font-style="italic">asking for lessons (goal)</text>
+<rect x="661.8" y="818" width="258.4" height="24" rx="12" fill="none" stroke="#7d8792" stroke-width="1.4" stroke-dasharray="1 5"/>
+<text x="791.0" y="834" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="middle" font-style="italic">a model of its own competence (goal)</text>
+<rect x="932.1999999999999" y="818" width="210.10000000000002" height="24" rx="12" fill="none" stroke="#8b95a1" stroke-width="1.4" stroke-dasharray="3 4"/>
+<text x="1037.25" y="834" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="middle">EDEN world learner (separate)</text>
+<text x="30" y="876" font-size="11.5" fill="#a3adb8" font-weight="700" text-anchor="start">Outline:</text>
+<line x1="88" y1="872" x2="122" y2="872" stroke="#a3adb8" stroke-width="2"/>
+<text x="130" y="876" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">solid, no mark: always on</text>
+<line x1="321.0" y1="872" x2="355.0" y2="872" stroke="#a3adb8" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="363.0" y="876" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">long dash: lifelong learning</text>
+<line x1="573.8" y1="872" x2="607.8" y2="872" stroke="#a3adb8" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="615.8" y="876" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">short dash: opt-in or off</text>
+<line x1="806.8" y1="872" x2="840.8" y2="872" stroke="#a3adb8" stroke-width="2" stroke-dasharray="1 5"/>
+<text x="848.8" y="876" font-size="11.5" fill="#a3adb8" font-weight="400" text-anchor="start">dotted: goal, not built</text>
+</svg>

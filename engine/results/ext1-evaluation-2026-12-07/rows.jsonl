@@ -1,0 +1,800 @@
+{"arm": "TG", "task": "c015", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 16.79, "setup_cpu": 0.03, "memory_size": 111}
+{"arm": "TG", "task": "c157", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 16.87, "setup_cpu": 0.03, "memory_size": 111}
+{"arm": "TG", "task": "c038", "found": ["d_snoc", ["input"], ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 11368, "cpu": 0.5, "setup_cpu": 0.03, "memory_size": 112}
+{"arm": "TG", "task": "c083", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 22983, "cpu": 0.95, "setup_cpu": 0.03, "memory_size": 113}
+{"arm": "TG", "task": "c027", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.7, "setup_cpu": 0.03, "memory_size": 113}
+{"arm": "TG", "task": "c166", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.08, "setup_cpu": 0.03, "memory_size": 113}
+{"arm": "TG", "task": "c172", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.94, "setup_cpu": 0.03, "memory_size": 113}
+{"arm": "TG", "task": "c030", "found": ["d_init", ["d_init", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 11841, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 113}
+{"arm": "TG", "task": "c001", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 22208, "cpu": 0.85, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c032", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.55, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c144", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.45, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c052", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c217", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.82, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c053", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.07, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c250", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.61, "setup_cpu": 0.03, "memory_size": 114}
+{"arm": "TG", "task": "c187", "found": ["concat", ["input"], ["flatten", ["reverse", ["pair", ["input"], ["d_k0", ["input"]]]]]], "hidden_valid": true, "via": "compose", "generated": 30672, "cpu": 1.17, "setup_cpu": 0.03, "memory_size": 115}
+{"arm": "TG", "task": "c116", "found": ["concat", ["reverse", ["input"]], ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 31211, "cpu": 1.81, "setup_cpu": 0.03, "memory_size": 116}
+{"arm": "TG", "task": "c140", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.8, "setup_cpu": 0.03, "memory_size": 116}
+{"arm": "TG", "task": "c014", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": false, "via": "guard", "generated": 12604, "cpu": 0.45, "setup_cpu": 0.03, "memory_size": 116}
+{"arm": "TG", "task": "c234", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.6, "setup_cpu": 0.03, "memory_size": 116}
+{"arm": "TG", "task": "c167", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.03, "setup_cpu": 0.03, "memory_size": 116}
+{"arm": "TG", "task": "c063", "found": ["d_tail", ["d_drop", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 15974, "cpu": 0.6, "setup_cpu": 0.03, "memory_size": 117}
+{"arm": "TG", "task": "c110", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.29, "setup_cpu": 0.03, "memory_size": 117}
+{"arm": "TG", "task": "c240", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.83, "setup_cpu": 0.03, "memory_size": 117}
+{"arm": "TG", "task": "c220", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.69, "setup_cpu": 0.03, "memory_size": 117}
+{"arm": "TG", "task": "c094", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.07, "setup_cpu": 0.03, "memory_size": 117}
+{"arm": "TG", "task": "c061", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13233, "cpu": 0.51, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c035", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.46, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c100", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 12518, "cpu": 0.58, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c139", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c145", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.89, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c029", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12823, "cpu": 0.51, "setup_cpu": 0.03, "memory_size": 118}
+{"arm": "TG", "task": "c011", "found": ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20393, "cpu": 0.56, "setup_cpu": 0.03, "memory_size": 119}
+{"arm": "TG", "task": "c150", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.82, "setup_cpu": 0.03, "memory_size": 119}
+{"arm": "TG", "task": "c046", "found": ["reverse", ["d_snoc", ["reverse", ["input"]], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "recall", "generated": 31860, "cpu": 1.73, "setup_cpu": 0.03, "memory_size": 120}
+{"arm": "TG", "task": "c077", "found": ["d_single", ["length", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13422, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 121}
+{"arm": "TG", "task": "c164", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.49, "setup_cpu": 0.03, "memory_size": 121}
+{"arm": "TG", "task": "c080", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 10599, "cpu": 0.5, "setup_cpu": 0.03, "memory_size": 121}
+{"arm": "TG", "task": "c149", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.25, "setup_cpu": 0.03, "memory_size": 121}
+{"arm": "TG", "task": "c002", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "compose", "generated": 34039, "cpu": 1.21, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c238", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.81, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c196", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.65, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c121", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13419, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c223", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.96, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c204", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.42, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c152", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.97, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c215", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.02, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c222", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.39, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c184", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.69, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c233", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.83, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c191", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.54, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c115", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.25, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c126", "found": ["d_tail", ["input"]], "hidden_valid": true, "via": "guard", "generated": 12585, "cpu": 0.57, "setup_cpu": 0.03, "memory_size": 122}
+{"arm": "TG", "task": "c085", "found": ["d_single", ["d_nth", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 23321, "cpu": 0.8, "setup_cpu": 0.03, "memory_size": 123}
+{"arm": "TG", "task": "c055", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.65, "setup_cpu": 0.03, "memory_size": 123}
+{"arm": "TG", "task": "c123", "found": ["d_single", ["d_last", ["d_take", ["input"], ["d_last", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 41932, "cpu": 2.03, "setup_cpu": 0.03, "memory_size": 124}
+{"arm": "TG", "task": "c245", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.65, "setup_cpu": 0.03, "memory_size": 124}
+{"arm": "TG", "task": "c208", "found": ["reverse", ["d_take", ["reverse", ["input"]], ["d_last", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 190339, "cpu": 8.29, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c045", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 11497, "cpu": 0.49, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c022", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.69, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c192", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.0, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c137", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.03, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c226", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.44, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TG", "task": "c095", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13453, "cpu": 0.58, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TG", "task": "c232", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.12, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TG", "task": "c127", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 13527, "cpu": 0.66, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TG", "task": "c071", "found": ["h_map", ["add", ["input"], ["d_k2", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 24304, "cpu": 0.95, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c099", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.29, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c106", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.54, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c054", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c073", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.64, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c202", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.3, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TG", "task": "c079", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14124, "cpu": 0.38, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TG", "task": "c117", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.77, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TG", "task": "c009", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13215, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TG", "task": "c248", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.43, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TG", "task": "c013", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k7", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 41855, "cpu": 1.85, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TG", "task": "c154", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.11, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TG", "task": "c097", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.25, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TG", "task": "c078", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14368, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 131}
+{"arm": "TG", "task": "c227", "found": ["unique", ["flatten", ["zip", ["input"], ["reverse", ["input"]]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 199865, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 132}
+{"arm": "TG", "task": "c174", "found": ["d_take", ["input"], ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 37132, "cpu": 2.09, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c043", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.02, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c230", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.7, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c195", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c017", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.3, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c224", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c201", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.25, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TG", "task": "c066", "found": ["d_tail", ["d_snoc", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 24097, "cpu": 1.06, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TG", "task": "c155", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.12, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TG", "task": "c129", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.98, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TG", "task": "c130", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 35720, "cpu": 1.8, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c089", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.32, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c205", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c062", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 14734, "cpu": 0.61, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c178", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.33, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c118", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.83, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c207", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.5, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c104", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15146, "cpu": 0.54, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c047", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.41, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c119", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c064", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14772, "cpu": 0.58, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c003", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 18769, "cpu": 0.97, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c056", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.91, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TG", "task": "c050", "found": ["flatten", ["reverse", ["pair", ["input"], ["d_head", ["input"]]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 165912, "cpu": 7.29, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TG", "task": "c125", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.86, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TG", "task": "c159", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.05, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TG", "task": "c091", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.19, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TG", "task": "c042", "found": ["pair", ["d_k5", ["input"]], ["d_k2", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 26161, "cpu": 0.96, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TG", "task": "c138", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.91, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TG", "task": "c189", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.07, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TG", "task": "c008", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15579, "cpu": 0.72, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TG", "task": "c181", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.92, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TG", "task": "c221", "found": ["d_single", ["sum", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 46065, "cpu": 2.44, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c171", "found": ["e_scan0", ["add", ["d_head", ["input"]], ["d_last", ["input"]]], ["input"]], "hidden_valid": true, "via": "recall", "generated": 35029, "cpu": 1.74, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c153", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.02, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c182", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.01, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c026", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.33, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c051", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.63, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TG", "task": "c058", "found": ["d_drop", ["input"], ["d_k7", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 16564, "cpu": 0.88, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TG", "task": "c151", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.34, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TG", "task": "c021", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.11, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TG", "task": "c060", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TG", "task": "c193", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TG", "task": "c120", "found": ["d_single", ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15605, "cpu": 0.63, "setup_cpu": 0.03, "memory_size": 140}
+{"arm": "TG", "task": "c133", "found": ["d_cons", ["d_head", ["input"]], ["d_drop", ["input"], ["d_k5", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 191811, "cpu": 8.73, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TG", "task": "c199", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.13, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TG", "task": "c081", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 19545, "cpu": 0.74, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TG", "task": "c212", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.39, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TG", "task": "c108", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15420, "cpu": 0.44, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TG", "task": "c170", "found": ["pair", ["d_head", ["input"]], ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 31912, "cpu": 1.36, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c044", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.11, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c162", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.03, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c023", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c082", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "recall", "generated": 34626, "cpu": 1.52, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c018", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.0, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c070", "found": ["d_init", ["concat", ["input"], ["d_snoc", ["input"], ["d_head", ["input"]]]]], "hidden_valid": false, "via": "guard", "generated": 34647, "cpu": 1.48, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c180", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.35, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c019", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.84, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c197", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c128", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.41, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c239", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TG", "task": "c237", "found": ["e_scan0", ["add", ["d_head", ["input"]], ["d_last", ["input"]]], ["unique", ["input"]]], "hidden_valid": true, "via": "recall", "generated": 35566, "cpu": 1.9, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TG", "task": "c185", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.3, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TG", "task": "c188", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.95, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TG", "task": "c200", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.26, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TG", "task": "c229", "found": ["d_take", ["reverse", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 39945, "cpu": 2.15, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TG", "task": "c111", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.98, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TG", "task": "c158", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.23, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TG", "task": "c194", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.5, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TG", "task": "c156", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.64, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TG", "task": "c177", "found": ["flatten", ["zip", ["input"], ["reverse", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 26950, "cpu": 1.05, "setup_cpu": 0.03, "memory_size": 145}
+{"arm": "TG", "task": "c216", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.46, "setup_cpu": 0.03, "memory_size": 145}
+{"arm": "TG", "task": "c122", "found": ["d_single", ["d_last", ["d_init", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20058, "cpu": 0.74, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TG", "task": "c033", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TG", "task": "c057", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.96, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TG", "task": "c231", "found": ["sort", ["values", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 28804, "cpu": 1.1, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TG", "task": "c219", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.31, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TG", "task": "c241", "found": ["d_single", ["length", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 45766, "cpu": 2.43, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TG", "task": "c039", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.21, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TG", "task": "c096", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.81, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TG", "task": "c225", "found": ["d_init", ["d_init", ["d_tail", ["d_tail", ["input"]]]]], "hidden_valid": true, "via": "guard", "generated": 36906, "cpu": 1.89, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c068", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.13, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c179", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.26, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c244", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.1, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c031", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.65, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c228", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.87, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c131", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.61, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TG", "task": "c065", "found": ["d_cons", ["d_k9", ["input"]], ["d_snoc", ["input"], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 193783, "cpu": 9.53, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TG", "task": "c036", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.29, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TG", "task": "c148", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.57, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TG", "task": "c074", "found": ["h_filter", ["d_gt", ["input"], ["d_k7", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 45150, "cpu": 2.29, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c093", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.64, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c113", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.47, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c198", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.59, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c210", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.2, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c247", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.5, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c141", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.32, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c010", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 24586, "cpu": 1.05, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c092", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.93, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c102", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 15782, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c209", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.44, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c249", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.24, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c206", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.36, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c087", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.64, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c016", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.94, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TG", "task": "c165", "found": ["reverse", ["h_filter", ["d_even", ["input"]], ["input"]]], "hidden_valid": true, "via": "guard", "generated": 22562, "cpu": 1.07, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TG", "task": "c183", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.8, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TG", "task": "c090", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.11, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TG", "task": "c134", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.66, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TG", "task": "c109", "found": ["d_single", ["d_product", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 16959, "cpu": 0.49, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TG", "task": "c040", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.62, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TG", "task": "c076", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.31, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TG", "task": "c246", "found": ["d_single", ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 19231, "cpu": 0.73, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TG", "task": "c041", "found": ["d_single", ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 18190, "cpu": 0.69, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TG", "task": "c034", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.97, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TG", "task": "c136", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TG", "task": "c069", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.6, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TG", "task": "c075", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.66, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TG", "task": "c218", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.9, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "P", "task": "c015", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 26.19, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c157", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 17.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c038", "found": ["d_snoc", ["input"], ["d_k9", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 574, "cpu": 0.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c083", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4050, "cpu": 0.13, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c027", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.17, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c166", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.35, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c172", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.95, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c030", "found": ["d_init", ["d_init", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 101, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c001", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 3753, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c032", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c144", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.26, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c052", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.89, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c217", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.44, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c053", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.22, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c250", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.15, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c187", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.29, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c116", "found": ["concat", ["reverse", ["input"]], ["d_tail", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 5628, "cpu": 0.21, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c140", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.74, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c014", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": false, "via": "plain", "generated": 409, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c234", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.36, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c167", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.9, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c063", "found": ["d_tail", ["d_drop", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 3854, "cpu": 0.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c110", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.4, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c240", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.5, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c220", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.85, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c094", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.87, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c061", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 401, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c035", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.25, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c100", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "plain", "generated": 26, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c139", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c145", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.03, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c029", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 409, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c011", "found": ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 3898, "cpu": 0.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c150", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.07, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c046", "found": ["flatten", ["reverse", ["pair", ["input"], ["d_k7", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 69378, "cpu": 3.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c077", "found": ["d_single", ["length", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 405, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c164", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c080", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "plain", "generated": 26, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c149", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.24, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c002", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k3", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 65250, "cpu": 2.61, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c238", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.38, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c196", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c121", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 401, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c223", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c204", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.2, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c152", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c215", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.69, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c222", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.77, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c184", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.78, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c233", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.42, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c191", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.15, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c115", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.66, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c126", "found": ["d_tail", ["input"]], "hidden_valid": true, "via": "plain", "generated": 19, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c085", "found": ["d_single", ["d_nth", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 3883, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c055", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.49, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c123", "found": ["d_single", ["d_last", ["d_take", ["input"], ["d_last", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 65279, "cpu": 2.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c245", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c208", "found": ["reverse", ["d_take", ["reverse", ["input"]], ["d_last", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 93723, "cpu": 4.16, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c045", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "plain", "generated": 21, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c022", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.95, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c192", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.98, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c137", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.49, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c226", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.9, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c095", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 102, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c232", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.25, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c127", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "plain", "generated": 4, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c071", "found": ["h_map", ["add", ["input"], ["d_k2", ["input"]]], ["input"]], "hidden_valid": true, "via": "plain", "generated": 10134, "cpu": 0.41, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c099", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.5, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c106", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.81, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c054", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.85, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c073", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.09, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c202", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.99, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c079", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 406, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c117", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.79, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c009", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 588, "cpu": 0.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c248", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.72, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c013", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k7", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 63668, "cpu": 2.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c154", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.84, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c097", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.2, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c078", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 402, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c227", "found": ["unique", ["flatten", ["zip", ["input"], ["reverse", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 104150, "cpu": 4.54, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c174", "found": ["d_take", ["input"], ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 8624, "cpu": 0.34, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c043", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.63, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c230", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.74, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c195", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.13, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c017", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c224", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.27, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c201", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.03, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c066", "found": ["d_tail", ["d_snoc", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4023, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c155", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.92, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c129", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.41, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c130", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 8225, "cpu": 0.31, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c089", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.81, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c205", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.17, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c062", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "plain", "generated": 4, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c178", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.03, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c118", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.06, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c207", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.51, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c104", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 402, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c047", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.14, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c119", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.85, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c064", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 102, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c003", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4172, "cpu": 0.12, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c056", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.08, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c050", "found": ["flatten", ["reverse", ["pair", ["input"], ["d_head", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 68795, "cpu": 2.85, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c125", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.96, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c159", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.83, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c091", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.23, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c042", "found": ["pair", ["d_k5", ["input"]], ["d_k2", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 10152, "cpu": 0.39, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c138", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.77, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c189", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.27, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c008", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 588, "cpu": 0.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c181", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.98, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c221", "found": ["d_single", ["sum", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 70343, "cpu": 3.08, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c171", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c153", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.06, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c182", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.91, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c026", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c051", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.53, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c058", "found": ["d_drop", ["input"], ["d_k7", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 538, "cpu": 0.02, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c151", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.93, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c021", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c060", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.34, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c193", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.28, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c120", "found": ["d_single", ["d_head", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 390, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c133", "found": ["d_cons", ["d_head", ["input"]], ["d_drop", ["input"], ["d_k5", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 94149, "cpu": 4.88, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c199", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.13, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c081", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4056, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c212", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c108", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 406, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c170", "found": ["pair", ["d_head", ["input"]], ["d_last", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 9472, "cpu": 0.43, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c044", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c162", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.31, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c023", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.95, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c082", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k3", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 65164, "cpu": 2.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c018", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.81, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c070", "found": ["d_init", ["concat", ["input"], ["d_snoc", ["input"], ["d_head", ["input"]]]]], "hidden_valid": false, "via": "plain", "generated": 19048, "cpu": 0.81, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c180", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.82, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c019", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.31, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c197", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.32, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c128", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.26, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c239", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.32, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c237", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.26, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c185", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.06, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c188", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.34, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c200", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c229", "found": ["d_take", ["reverse", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 8591, "cpu": 0.33, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c111", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.94, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c158", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.85, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c194", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.53, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c156", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.18, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c177", "found": ["flatten", ["zip", ["input"], ["reverse", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4057, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c216", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.78, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c122", "found": ["d_single", ["d_last", ["d_init", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4068, "cpu": 0.11, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c033", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.89, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c057", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.06, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c231", "found": ["sort", ["values", ["histogram", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 5794, "cpu": 0.19, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c219", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 15.5, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c241", "found": ["d_single", ["length", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 68517, "cpu": 2.29, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c039", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.41, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c096", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.71, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c225", "found": ["d_init", ["d_init", ["d_tail", ["d_tail", ["input"]]]]], "hidden_valid": true, "via": "plain", "generated": 19849, "cpu": 0.83, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c068", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.48, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c179", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.1, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c244", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.09, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c031", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.9, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c228", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.84, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c131", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.72, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c065", "found": ["d_cons", ["d_k9", ["input"]], ["d_snoc", ["input"], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 96044, "cpu": 4.4, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c036", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.45, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c148", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.46, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c074", "found": ["h_filter", ["d_gt", ["input"], ["d_k7", ["input"]]], ["input"]], "hidden_valid": true, "via": "plain", "generated": 10198, "cpu": 0.43, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c093", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.34, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c113", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.29, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c198", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.93, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c210", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.24, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c247", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.49, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c141", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.24, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c010", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 7776, "cpu": 0.28, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c092", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.04, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c102", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "plain", "generated": 21, "cpu": 0.0, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c209", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.13, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c249", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.12, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c206", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.75, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c087", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.22, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c016", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.93, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c165", "found": ["reverse", ["h_filter", ["d_even", ["input"]], ["input"]]], "hidden_valid": true, "via": "plain", "generated": 5787, "cpu": 0.19, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c183", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.78, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c090", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.14, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c134", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.64, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c109", "found": ["d_single", ["d_product", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 422, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c040", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.14, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c076", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.77, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c246", "found": ["d_single", ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "plain", "generated": 4842, "cpu": 0.12, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c041", "found": ["d_single", ["d_k9", ["input"]]], "hidden_valid": true, "via": "plain", "generated": 418, "cpu": 0.01, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c034", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 13.06, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c136", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.49, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c069", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 11.62, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c075", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 12.19, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "P", "task": "c218", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 14.29, "setup_cpu": 0.0, "memory_size": 0}
+{"arm": "DG", "task": "c015", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.44, "setup_cpu": 0.02, "memory_size": 79}
+{"arm": "DG", "task": "c157", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.74, "setup_cpu": 0.02, "memory_size": 79}
+{"arm": "DG", "task": "c038", "found": ["d_snoc", ["input"], ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 8719, "cpu": 0.35, "setup_cpu": 0.02, "memory_size": 80}
+{"arm": "DG", "task": "c083", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20022, "cpu": 0.75, "setup_cpu": 0.02, "memory_size": 81}
+{"arm": "DG", "task": "c027", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.33, "setup_cpu": 0.02, "memory_size": 81}
+{"arm": "DG", "task": "c166", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.6, "setup_cpu": 0.02, "memory_size": 81}
+{"arm": "DG", "task": "c172", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.04, "setup_cpu": 0.02, "memory_size": 81}
+{"arm": "DG", "task": "c030", "found": ["d_init", ["d_init", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 8849, "cpu": 0.37, "setup_cpu": 0.02, "memory_size": 81}
+{"arm": "DG", "task": "c001", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 19249, "cpu": 0.92, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c032", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.29, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c144", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.24, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c052", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.25, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c217", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.84, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c053", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.75, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c250", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.49, "setup_cpu": 0.02, "memory_size": 82}
+{"arm": "DG", "task": "c187", "found": ["concat", ["input"], ["flatten", ["reverse", ["pair", ["input"], ["d_k0", ["input"]]]]]], "hidden_valid": true, "via": "compose", "generated": 28070, "cpu": 1.04, "setup_cpu": 0.02, "memory_size": 83}
+{"arm": "DG", "task": "c116", "found": ["concat", ["reverse", ["input"]], ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 28210, "cpu": 1.66, "setup_cpu": 0.02, "memory_size": 84}
+{"arm": "DG", "task": "c140", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.85, "setup_cpu": 0.02, "memory_size": 84}
+{"arm": "DG", "task": "c014", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": false, "via": "guard", "generated": 9621, "cpu": 0.33, "setup_cpu": 0.02, "memory_size": 84}
+{"arm": "DG", "task": "c234", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.92, "setup_cpu": 0.02, "memory_size": 84}
+{"arm": "DG", "task": "c167", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.36, "setup_cpu": 0.02, "memory_size": 84}
+{"arm": "DG", "task": "c063", "found": ["d_tail", ["d_drop", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 12985, "cpu": 0.45, "setup_cpu": 0.02, "memory_size": 85}
+{"arm": "DG", "task": "c110", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.52, "setup_cpu": 0.02, "memory_size": 85}
+{"arm": "DG", "task": "c240", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.33, "setup_cpu": 0.02, "memory_size": 85}
+{"arm": "DG", "task": "c220", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.35, "setup_cpu": 0.02, "memory_size": 85}
+{"arm": "DG", "task": "c094", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.02, "memory_size": 85}
+{"arm": "DG", "task": "c061", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 10232, "cpu": 0.36, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c035", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.71, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c100", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 9517, "cpu": 0.4, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c139", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.0, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c145", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.79, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c029", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 9837, "cpu": 0.37, "setup_cpu": 0.02, "memory_size": 86}
+{"arm": "DG", "task": "c011", "found": ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 17143, "cpu": 0.46, "setup_cpu": 0.02, "memory_size": 87}
+{"arm": "DG", "task": "c150", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.01, "setup_cpu": 0.02, "memory_size": 87}
+{"arm": "DG", "task": "c046", "found": ["reverse", ["d_snoc", ["reverse", ["input"]], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "recall", "generated": 29036, "cpu": 1.57, "setup_cpu": 0.02, "memory_size": 88}
+{"arm": "DG", "task": "c077", "found": ["d_single", ["length", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 10479, "cpu": 0.33, "setup_cpu": 0.02, "memory_size": 89}
+{"arm": "DG", "task": "c164", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.42, "setup_cpu": 0.02, "memory_size": 89}
+{"arm": "DG", "task": "c080", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 7997, "cpu": 0.35, "setup_cpu": 0.02, "memory_size": 89}
+{"arm": "DG", "task": "c149", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.69, "setup_cpu": 0.02, "memory_size": 89}
+{"arm": "DG", "task": "c002", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "compose", "generated": 31022, "cpu": 1.32, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c238", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c196", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.52, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c121", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 10433, "cpu": 0.38, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c223", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.01, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c204", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.11, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c152", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.55, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c215", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.89, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c222", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.37, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c184", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.3, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c233", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.29, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c191", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.7, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c115", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.31, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c126", "found": ["d_tail", ["input"]], "hidden_valid": true, "via": "guard", "generated": 9712, "cpu": 0.43, "setup_cpu": 0.02, "memory_size": 90}
+{"arm": "DG", "task": "c085", "found": ["d_single", ["d_nth", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20405, "cpu": 0.69, "setup_cpu": 0.02, "memory_size": 91}
+{"arm": "DG", "task": "c055", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.62, "setup_cpu": 0.02, "memory_size": 91}
+{"arm": "DG", "task": "c123", "found": ["d_single", ["d_last", ["d_take", ["input"], ["d_last", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 39047, "cpu": 1.85, "setup_cpu": 0.02, "memory_size": 92}
+{"arm": "DG", "task": "c245", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.64, "setup_cpu": 0.02, "memory_size": 92}
+{"arm": "DG", "task": "c208", "found": ["reverse", ["d_take", ["reverse", ["input"]], ["d_last", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 188863, "cpu": 8.22, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c045", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 8816, "cpu": 0.36, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c022", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.77, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c192", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.0, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c137", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.02, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c226", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.52, "setup_cpu": 0.02, "memory_size": 93}
+{"arm": "DG", "task": "c095", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 10467, "cpu": 0.42, "setup_cpu": 0.02, "memory_size": 94}
+{"arm": "DG", "task": "c232", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.32, "setup_cpu": 0.02, "memory_size": 94}
+{"arm": "DG", "task": "c127", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 10533, "cpu": 0.49, "setup_cpu": 0.02, "memory_size": 94}
+{"arm": "DG", "task": "c071", "found": ["h_map", ["add", ["input"], ["d_k2", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 36069, "cpu": 1.81, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c099", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.22, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c106", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.55, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c054", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c073", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.61, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c202", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.61, "setup_cpu": 0.02, "memory_size": 95}
+{"arm": "DG", "task": "c079", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 11201, "cpu": 0.3, "setup_cpu": 0.02, "memory_size": 96}
+{"arm": "DG", "task": "c117", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.71, "setup_cpu": 0.02, "memory_size": 96}
+{"arm": "DG", "task": "c009", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 10534, "cpu": 0.39, "setup_cpu": 0.02, "memory_size": 97}
+{"arm": "DG", "task": "c248", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.11, "setup_cpu": 0.02, "memory_size": 97}
+{"arm": "DG", "task": "c013", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k7", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 38898, "cpu": 1.75, "setup_cpu": 0.02, "memory_size": 98}
+{"arm": "DG", "task": "c154", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.23, "setup_cpu": 0.02, "memory_size": 98}
+{"arm": "DG", "task": "c097", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.29, "setup_cpu": 0.02, "memory_size": 98}
+{"arm": "DG", "task": "c078", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 11379, "cpu": 0.39, "setup_cpu": 0.02, "memory_size": 99}
+{"arm": "DG", "task": "c227", "found": ["unique", ["flatten", ["zip", ["input"], ["reverse", ["input"]]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 198571, "cpu": 8.18, "setup_cpu": 0.02, "memory_size": 100}
+{"arm": "DG", "task": "c174", "found": ["d_take", ["input"], ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 34168, "cpu": 1.91, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c043", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.21, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c230", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.92, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c195", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.96, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c017", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.47, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c224", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.65, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c201", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.16, "setup_cpu": 0.02, "memory_size": 101}
+{"arm": "DG", "task": "c066", "found": ["d_tail", ["d_snoc", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 21105, "cpu": 0.68, "setup_cpu": 0.02, "memory_size": 102}
+{"arm": "DG", "task": "c155", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.91, "setup_cpu": 0.02, "memory_size": 102}
+{"arm": "DG", "task": "c129", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.94, "setup_cpu": 0.02, "memory_size": 102}
+{"arm": "DG", "task": "c130", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 33005, "cpu": 1.45, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c089", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.41, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c205", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.19, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c062", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 11748, "cpu": 0.46, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c178", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.82, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c118", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.56, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c207", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.49, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c104", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12163, "cpu": 0.42, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c047", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.66, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c119", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.76, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c064", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 11792, "cpu": 0.45, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c003", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 15768, "cpu": 0.58, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c056", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.33, "setup_cpu": 0.02, "memory_size": 103}
+{"arm": "DG", "task": "c050", "found": ["flatten", ["reverse", ["pair", ["input"], ["d_head", ["input"]]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 164455, "cpu": 7.18, "setup_cpu": 0.02, "memory_size": 104}
+{"arm": "DG", "task": "c125", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.79, "setup_cpu": 0.02, "memory_size": 104}
+{"arm": "DG", "task": "c159", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.26, "setup_cpu": 0.02, "memory_size": 104}
+{"arm": "DG", "task": "c091", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.28, "setup_cpu": 0.02, "memory_size": 104}
+{"arm": "DG", "task": "c042", "found": ["pair", ["d_k5", ["input"]], ["d_k2", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 23467, "cpu": 0.84, "setup_cpu": 0.02, "memory_size": 105}
+{"arm": "DG", "task": "c138", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.79, "setup_cpu": 0.02, "memory_size": 105}
+{"arm": "DG", "task": "c189", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.07, "setup_cpu": 0.02, "memory_size": 105}
+{"arm": "DG", "task": "c008", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12578, "cpu": 0.82, "setup_cpu": 0.02, "memory_size": 105}
+{"arm": "DG", "task": "c181", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.81, "setup_cpu": 0.02, "memory_size": 105}
+{"arm": "DG", "task": "c221", "found": ["d_single", ["sum", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 43076, "cpu": 2.22, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c171", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.13, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c153", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.19, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c182", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.76, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c026", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c051", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.52, "setup_cpu": 0.02, "memory_size": 106}
+{"arm": "DG", "task": "c058", "found": ["d_drop", ["input"], ["d_k7", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13563, "cpu": 0.48, "setup_cpu": 0.02, "memory_size": 107}
+{"arm": "DG", "task": "c151", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.56, "setup_cpu": 0.02, "memory_size": 107}
+{"arm": "DG", "task": "c021", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.84, "setup_cpu": 0.02, "memory_size": 107}
+{"arm": "DG", "task": "c060", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.27, "setup_cpu": 0.02, "memory_size": 107}
+{"arm": "DG", "task": "c193", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.36, "setup_cpu": 0.02, "memory_size": 107}
+{"arm": "DG", "task": "c120", "found": ["d_single", ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12627, "cpu": 0.48, "setup_cpu": 0.02, "memory_size": 108}
+{"arm": "DG", "task": "c133", "found": ["d_cons", ["d_head", ["input"]], ["d_drop", ["input"], ["d_k5", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 190316, "cpu": 8.56, "setup_cpu": 0.02, "memory_size": 109}
+{"arm": "DG", "task": "c199", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.02, "memory_size": 109}
+{"arm": "DG", "task": "c081", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 16585, "cpu": 0.57, "setup_cpu": 0.02, "memory_size": 109}
+{"arm": "DG", "task": "c212", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.31, "setup_cpu": 0.02, "memory_size": 109}
+{"arm": "DG", "task": "c108", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12512, "cpu": 0.35, "setup_cpu": 0.02, "memory_size": 109}
+{"arm": "DG", "task": "c170", "found": ["pair", ["d_head", ["input"]], ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 29214, "cpu": 1.46, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c044", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.82, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c162", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.01, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c023", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.27, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c082", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "recall", "generated": 31809, "cpu": 1.4, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c018", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.98, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c070", "found": ["d_init", ["concat", ["input"], ["d_snoc", ["input"], ["d_head", ["input"]]]]], "hidden_valid": false, "via": "guard", "generated": 31646, "cpu": 1.55, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c180", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.89, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c019", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.82, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c197", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.69, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c128", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c239", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.32, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c237", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.44, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c185", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.61, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c188", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.6, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c200", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.02, "memory_size": 110}
+{"arm": "DG", "task": "c229", "found": ["d_take", ["reverse", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 36843, "cpu": 1.96, "setup_cpu": 0.02, "memory_size": 111}
+{"arm": "DG", "task": "c111", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.97, "setup_cpu": 0.02, "memory_size": 111}
+{"arm": "DG", "task": "c158", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.58, "setup_cpu": 0.02, "memory_size": 111}
+{"arm": "DG", "task": "c194", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.34, "setup_cpu": 0.02, "memory_size": 111}
+{"arm": "DG", "task": "c156", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.49, "setup_cpu": 0.02, "memory_size": 111}
+{"arm": "DG", "task": "c177", "found": ["flatten", ["zip", ["input"], ["reverse", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 23820, "cpu": 0.9, "setup_cpu": 0.02, "memory_size": 112}
+{"arm": "DG", "task": "c216", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.71, "setup_cpu": 0.02, "memory_size": 112}
+{"arm": "DG", "task": "c122", "found": ["d_single", ["d_last", ["d_init", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 16970, "cpu": 0.58, "setup_cpu": 0.02, "memory_size": 113}
+{"arm": "DG", "task": "c033", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.02, "memory_size": 113}
+{"arm": "DG", "task": "c057", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.9, "setup_cpu": 0.02, "memory_size": 113}
+{"arm": "DG", "task": "c231", "found": ["sort", ["values", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 26770, "cpu": 0.98, "setup_cpu": 0.02, "memory_size": 114}
+{"arm": "DG", "task": "c219", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.06, "setup_cpu": 0.02, "memory_size": 114}
+{"arm": "DG", "task": "c241", "found": ["d_single", ["length", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 42642, "cpu": 2.29, "setup_cpu": 0.02, "memory_size": 115}
+{"arm": "DG", "task": "c039", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.19, "setup_cpu": 0.02, "memory_size": 115}
+{"arm": "DG", "task": "c096", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.63, "setup_cpu": 0.02, "memory_size": 115}
+{"arm": "DG", "task": "c225", "found": ["d_init", ["d_init", ["d_tail", ["d_tail", ["input"]]]]], "hidden_valid": true, "via": "guard", "generated": 33785, "cpu": 1.73, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c068", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.02, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c179", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.31, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c244", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.21, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c031", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.62, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c228", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.2, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c131", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.3, "setup_cpu": 0.02, "memory_size": 116}
+{"arm": "DG", "task": "c065", "found": ["d_cons", ["d_k9", ["input"]], ["d_snoc", ["input"], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 192306, "cpu": 9.24, "setup_cpu": 0.02, "memory_size": 117}
+{"arm": "DG", "task": "c036", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.16, "setup_cpu": 0.02, "memory_size": 117}
+{"arm": "DG", "task": "c148", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.74, "setup_cpu": 0.02, "memory_size": 117}
+{"arm": "DG", "task": "c074", "found": ["h_filter", ["d_gt", ["input"], ["d_k7", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 41514, "cpu": 2.04, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c093", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.79, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c113", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.64, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c198", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.81, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c210", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.04, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c247", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.6, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c141", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.52, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c010", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 21477, "cpu": 0.86, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c092", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.85, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c102", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 12828, "cpu": 0.39, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c209", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.28, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c249", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.29, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c206", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.24, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c087", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.51, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c016", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.83, "setup_cpu": 0.02, "memory_size": 118}
+{"arm": "DG", "task": "c165", "found": ["reverse", ["h_filter", ["d_even", ["input"]], ["input"]]], "hidden_valid": true, "via": "guard", "generated": 30593, "cpu": 1.32, "setup_cpu": 0.02, "memory_size": 119}
+{"arm": "DG", "task": "c183", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.9, "setup_cpu": 0.02, "memory_size": 119}
+{"arm": "DG", "task": "c090", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.34, "setup_cpu": 0.02, "memory_size": 119}
+{"arm": "DG", "task": "c134", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.51, "setup_cpu": 0.02, "memory_size": 119}
+{"arm": "DG", "task": "c109", "found": ["d_single", ["d_product", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13951, "cpu": 0.4, "setup_cpu": 0.02, "memory_size": 120}
+{"arm": "DG", "task": "c040", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.46, "setup_cpu": 0.02, "memory_size": 120}
+{"arm": "DG", "task": "c076", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.24, "setup_cpu": 0.02, "memory_size": 120}
+{"arm": "DG", "task": "c246", "found": ["d_single", ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 16438, "cpu": 0.59, "setup_cpu": 0.02, "memory_size": 121}
+{"arm": "DG", "task": "c041", "found": ["d_single", ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15069, "cpu": 0.53, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "DG", "task": "c034", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.81, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "DG", "task": "c136", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.64, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "DG", "task": "c069", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.54, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "DG", "task": "c075", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.39, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "DG", "task": "c218", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.93, "setup_cpu": 0.02, "memory_size": 122}
+{"arm": "TIG", "task": "c015", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.24, "setup_cpu": 0.03, "memory_size": 123}
+{"arm": "TIG", "task": "c157", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.3, "setup_cpu": 0.03, "memory_size": 123}
+{"arm": "TIG", "task": "c038", "found": ["d_snoc", ["input"], ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12091, "cpu": 0.45, "setup_cpu": 0.03, "memory_size": 124}
+{"arm": "TIG", "task": "c083", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 23760, "cpu": 0.86, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TIG", "task": "c027", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.86, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TIG", "task": "c166", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.51, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TIG", "task": "c172", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.76, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TIG", "task": "c030", "found": ["d_init", ["d_init", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 12593, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 125}
+{"arm": "TIG", "task": "c001", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 22985, "cpu": 0.8, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c032", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.52, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c144", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.94, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c052", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c217", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.95, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c053", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.68, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c250", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.25, "setup_cpu": 0.03, "memory_size": 126}
+{"arm": "TIG", "task": "c187", "found": ["concat", ["input"], ["flatten", ["reverse", ["pair", ["input"], ["d_k0", ["input"]]]]]], "hidden_valid": true, "via": "compose", "generated": 31417, "cpu": 1.14, "setup_cpu": 0.03, "memory_size": 127}
+{"arm": "TIG", "task": "c116", "found": ["concat", ["reverse", ["input"]], ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 31954, "cpu": 1.73, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TIG", "task": "c140", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.71, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TIG", "task": "c014", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": false, "via": "guard", "generated": 13365, "cpu": 0.43, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TIG", "task": "c234", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.83, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TIG", "task": "c167", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.81, "setup_cpu": 0.03, "memory_size": 128}
+{"arm": "TIG", "task": "c063", "found": ["d_tail", ["d_drop", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 16729, "cpu": 0.55, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TIG", "task": "c110", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.98, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TIG", "task": "c240", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.44, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TIG", "task": "c220", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.72, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TIG", "task": "c094", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.68, "setup_cpu": 0.03, "memory_size": 129}
+{"arm": "TIG", "task": "c061", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13976, "cpu": 0.46, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c035", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c100", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 13261, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c139", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.09, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c145", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.75, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c029", "found": ["d_tail", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13581, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 130}
+{"arm": "TIG", "task": "c011", "found": ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20303, "cpu": 0.78, "setup_cpu": 0.03, "memory_size": 131}
+{"arm": "TIG", "task": "c150", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.31, "setup_cpu": 0.03, "memory_size": 131}
+{"arm": "TIG", "task": "c046", "found": ["reverse", ["d_snoc", ["reverse", ["input"]], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "recall", "generated": 32657, "cpu": 1.62, "setup_cpu": 0.03, "memory_size": 132}
+{"arm": "TIG", "task": "c077", "found": ["d_single", ["length", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14163, "cpu": 0.45, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TIG", "task": "c164", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.63, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TIG", "task": "c080", "found": ["reverse", ["input"]], "hidden_valid": true, "via": "guard", "generated": 11344, "cpu": 0.46, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TIG", "task": "c149", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.84, "setup_cpu": 0.03, "memory_size": 133}
+{"arm": "TIG", "task": "c002", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "compose", "generated": 34688, "cpu": 1.43, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c238", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.02, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c196", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.62, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c121", "found": ["d_single", ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14177, "cpu": 0.47, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c223", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.94, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c204", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.23, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c152", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.99, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c215", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.57, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c222", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.49, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c184", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.32, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c233", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.54, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c191", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.04, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c115", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.15, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c126", "found": ["d_tail", ["input"]], "hidden_valid": true, "via": "guard", "generated": 13353, "cpu": 0.53, "setup_cpu": 0.03, "memory_size": 134}
+{"arm": "TIG", "task": "c085", "found": ["d_single", ["d_nth", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 23738, "cpu": 0.76, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TIG", "task": "c055", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.27, "setup_cpu": 0.03, "memory_size": 135}
+{"arm": "TIG", "task": "c123", "found": ["d_single", ["d_last", ["d_take", ["input"], ["d_last", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 42791, "cpu": 1.93, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TIG", "task": "c245", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.37, "setup_cpu": 0.03, "memory_size": 136}
+{"arm": "TIG", "task": "c208", "found": ["reverse", ["d_take", ["reverse", ["input"]], ["d_last", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 190687, "cpu": 7.85, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c045", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 12245, "cpu": 0.46, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c022", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.85, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c192", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.08, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c137", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.75, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c226", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.55, "setup_cpu": 0.03, "memory_size": 137}
+{"arm": "TIG", "task": "c095", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14211, "cpu": 0.54, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TIG", "task": "c232", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.16, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TIG", "task": "c127", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 14263, "cpu": 0.61, "setup_cpu": 0.03, "memory_size": 138}
+{"arm": "TIG", "task": "c071", "found": ["h_map", ["add", ["input"], ["d_k2", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 39813, "cpu": 1.91, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c099", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.17, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c106", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.66, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c054", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.82, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c073", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.49, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c202", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.5, "setup_cpu": 0.03, "memory_size": 139}
+{"arm": "TIG", "task": "c079", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 14882, "cpu": 0.37, "setup_cpu": 0.03, "memory_size": 140}
+{"arm": "TIG", "task": "c117", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.68, "setup_cpu": 0.03, "memory_size": 140}
+{"arm": "TIG", "task": "c009", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 13887, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TIG", "task": "c248", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.81, "setup_cpu": 0.03, "memory_size": 141}
+{"arm": "TIG", "task": "c013", "found": ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k7", ["input"]]]]], "hidden_valid": true, "via": "compose", "generated": 42425, "cpu": 1.82, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TIG", "task": "c154", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.73, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TIG", "task": "c097", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.29, "setup_cpu": 0.03, "memory_size": 142}
+{"arm": "TIG", "task": "c078", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15123, "cpu": 0.49, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TIG", "task": "c227", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.16, "setup_cpu": 0.03, "memory_size": 143}
+{"arm": "TIG", "task": "c174", "found": ["d_take", ["input"], ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 35712, "cpu": 1.83, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c043", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.89, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c230", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.79, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c195", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.07, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c017", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.14, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c224", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.17, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c201", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.06, "setup_cpu": 0.03, "memory_size": 144}
+{"arm": "TIG", "task": "c066", "found": ["d_tail", ["d_snoc", ["input"], ["d_head", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 23417, "cpu": 0.73, "setup_cpu": 0.03, "memory_size": 145}
+{"arm": "TIG", "task": "c155", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.5, "setup_cpu": 0.03, "memory_size": 145}
+{"arm": "TIG", "task": "c129", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.71, "setup_cpu": 0.03, "memory_size": 145}
+{"arm": "TIG", "task": "c130", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 35626, "cpu": 1.65, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c089", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.67, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c205", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.19, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c062", "found": ["d_init", ["input"]], "hidden_valid": true, "via": "guard", "generated": 15356, "cpu": 0.55, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c178", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.8, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c118", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.23, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c207", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.32, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c104", "found": ["d_single", ["d_max", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15771, "cpu": 0.49, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c047", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.52, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c119", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.49, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c064", "found": ["d_init", ["d_tail", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 15401, "cpu": 0.55, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c003", "found": ["d_single", ["d_nth", ["input"], ["d_k6", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 19376, "cpu": 0.69, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c056", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.28, "setup_cpu": 0.03, "memory_size": 146}
+{"arm": "TIG", "task": "c050", "found": ["flatten", ["reverse", ["pair", ["input"], ["d_head", ["input"]]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 166227, "cpu": 7.25, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TIG", "task": "c125", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.64, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TIG", "task": "c159", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.45, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TIG", "task": "c091", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.69, "setup_cpu": 0.03, "memory_size": 147}
+{"arm": "TIG", "task": "c042", "found": ["pair", ["d_k5", ["input"]], ["d_k2", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 26920, "cpu": 0.92, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TIG", "task": "c138", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.16, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TIG", "task": "c189", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.7, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TIG", "task": "c008", "found": ["d_take", ["input"], ["d_k6", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 16186, "cpu": 0.65, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TIG", "task": "c181", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.21, "setup_cpu": 0.03, "memory_size": 148}
+{"arm": "TIG", "task": "c221", "found": ["d_single", ["sum", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 46651, "cpu": 2.33, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c171", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.72, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c153", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.17, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c182", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.63, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c026", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.44, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c051", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.54, "setup_cpu": 0.03, "memory_size": 149}
+{"arm": "TIG", "task": "c058", "found": ["d_drop", ["input"], ["d_k7", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 17171, "cpu": 0.59, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TIG", "task": "c151", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.29, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TIG", "task": "c021", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.6, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TIG", "task": "c060", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.22, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TIG", "task": "c193", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.87, "setup_cpu": 0.03, "memory_size": 150}
+{"arm": "TIG", "task": "c120", "found": ["d_single", ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 16214, "cpu": 0.56, "setup_cpu": 0.03, "memory_size": 151}
+{"arm": "TIG", "task": "c133", "found": ["d_cons", ["d_head", ["input"]], ["d_drop", ["input"], ["d_k5", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 192111, "cpu": 8.49, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TIG", "task": "c199", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.7, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TIG", "task": "c081", "found": ["d_single", ["d_nth", ["input"], ["d_k2", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20110, "cpu": 0.94, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TIG", "task": "c212", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.73, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TIG", "task": "c108", "found": ["d_single", ["sum", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 16057, "cpu": 0.41, "setup_cpu": 0.03, "memory_size": 152}
+{"arm": "TIG", "task": "c170", "found": ["pair", ["d_head", ["input"]], ["d_last", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 32762, "cpu": 1.25, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c044", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.99, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c162", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.46, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c023", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.85, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c082", "found": ["d_init", ["d_tail", ["d_tail", ["d_take", ["input"], ["d_k4", ["input"]]]]]], "hidden_valid": false, "via": "recall", "generated": 35279, "cpu": 1.44, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c018", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.0, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c070", "found": ["d_init", ["concat", ["input"], ["d_snoc", ["input"], ["d_head", ["input"]]]]], "hidden_valid": false, "via": "guard", "generated": 35254, "cpu": 1.42, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c180", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.21, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c019", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 7.45, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c197", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.01, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c128", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.18, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c239", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.42, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c237", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.87, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c185", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.51, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c188", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.57, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c200", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.97, "setup_cpu": 0.03, "memory_size": 153}
+{"arm": "TIG", "task": "c229", "found": ["d_take", ["reverse", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 40395, "cpu": 1.79, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TIG", "task": "c111", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.29, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TIG", "task": "c158", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TIG", "task": "c194", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TIG", "task": "c156", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.32, "setup_cpu": 0.03, "memory_size": 154}
+{"arm": "TIG", "task": "c177", "found": ["flatten", ["zip", ["input"], ["reverse", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 26369, "cpu": 0.92, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TIG", "task": "c216", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.68, "setup_cpu": 0.03, "memory_size": 155}
+{"arm": "TIG", "task": "c122", "found": ["d_single", ["d_last", ["d_init", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 20500, "cpu": 0.67, "setup_cpu": 0.03, "memory_size": 156}
+{"arm": "TIG", "task": "c033", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.96, "setup_cpu": 0.03, "memory_size": 156}
+{"arm": "TIG", "task": "c057", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.78, "setup_cpu": 0.03, "memory_size": 156}
+{"arm": "TIG", "task": "c231", "found": ["sort", ["values", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 28570, "cpu": 0.98, "setup_cpu": 0.03, "memory_size": 157}
+{"arm": "TIG", "task": "c219", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.91, "setup_cpu": 0.03, "memory_size": 157}
+{"arm": "TIG", "task": "c241", "found": ["d_single", ["length", ["h_filter", ["d_even", ["input"]], ["input"]]]], "hidden_valid": true, "via": "compose", "generated": 46820, "cpu": 2.37, "setup_cpu": 0.03, "memory_size": 158}
+{"arm": "TIG", "task": "c039", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.64, "setup_cpu": 0.03, "memory_size": 158}
+{"arm": "TIG", "task": "c096", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.04, "setup_cpu": 0.03, "memory_size": 158}
+{"arm": "TIG", "task": "c225", "found": ["d_init", ["d_init", ["d_tail", ["d_tail", ["input"]]]]], "hidden_valid": true, "via": "guard", "generated": 37377, "cpu": 1.56, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c068", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.46, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c179", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.39, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c244", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.92, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c031", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.3, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c228", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.58, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c131", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.33, "setup_cpu": 0.03, "memory_size": 159}
+{"arm": "TIG", "task": "c065", "found": ["d_cons", ["d_k9", ["input"]], ["d_snoc", ["input"], ["d_k7", ["input"]]]], "hidden_valid": true, "via": "plain-reserve", "generated": 194048, "cpu": 9.07, "setup_cpu": 0.03, "memory_size": 160}
+{"arm": "TIG", "task": "c036", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.27, "setup_cpu": 0.03, "memory_size": 160}
+{"arm": "TIG", "task": "c148", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.59, "setup_cpu": 0.03, "memory_size": 160}
+{"arm": "TIG", "task": "c074", "found": ["h_filter", ["d_gt", ["input"], ["d_k7", ["input"]]], ["input"]], "hidden_valid": true, "via": "guard", "generated": 45122, "cpu": 1.95, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c093", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.6, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c113", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.83, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c198", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.4, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c210", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.83, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c247", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.2, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c141", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.06, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c010", "found": ["d_take", ["d_tail", ["input"]], ["d_head", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 25086, "cpu": 1.01, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c092", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 10.31, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c102", "found": ["flatten", ["input"]], "hidden_valid": true, "via": "guard", "generated": 16313, "cpu": 0.48, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c209", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.44, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c249", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.05, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c206", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.95, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c087", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.23, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c016", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.69, "setup_cpu": 0.03, "memory_size": 161}
+{"arm": "TIG", "task": "c165", "found": ["reverse", ["h_filter", ["d_even", ["input"]], ["input"]]], "hidden_valid": true, "via": "guard", "generated": 34177, "cpu": 1.7, "setup_cpu": 0.03, "memory_size": 162}
+{"arm": "TIG", "task": "c183", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.42, "setup_cpu": 0.03, "memory_size": 162}
+{"arm": "TIG", "task": "c090", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.77, "setup_cpu": 0.03, "memory_size": 162}
+{"arm": "TIG", "task": "c134", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.25, "setup_cpu": 0.03, "memory_size": 162}
+{"arm": "TIG", "task": "c109", "found": ["d_single", ["d_product", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 17481, "cpu": 0.47, "setup_cpu": 0.03, "memory_size": 163}
+{"arm": "TIG", "task": "c040", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.54, "setup_cpu": 0.03, "memory_size": 163}
+{"arm": "TIG", "task": "c076", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.58, "setup_cpu": 0.03, "memory_size": 163}
+{"arm": "TIG", "task": "c246", "found": ["d_single", ["length", ["histogram", ["input"]]]], "hidden_valid": true, "via": "guard", "generated": 19700, "cpu": 0.66, "setup_cpu": 0.03, "memory_size": 164}
+{"arm": "TIG", "task": "c041", "found": ["d_single", ["d_k9", ["input"]]], "hidden_valid": true, "via": "guard", "generated": 18677, "cpu": 0.62, "setup_cpu": 0.03, "memory_size": 165}
+{"arm": "TIG", "task": "c034", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.79, "setup_cpu": 0.03, "memory_size": 165}
+{"arm": "TIG", "task": "c136", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.6, "setup_cpu": 0.03, "memory_size": 165}
+{"arm": "TIG", "task": "c069", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 9.6, "setup_cpu": 0.03, "memory_size": 165}
+{"arm": "TIG", "task": "c075", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.08, "setup_cpu": 0.03, "memory_size": 165}
+{"arm": "TIG", "task": "c218", "found": null, "hidden_valid": false, "via": null, "generated": 200000, "cpu": 8.92, "setup_cpu": 0.03, "memory_size": 165}

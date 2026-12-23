@@ -1,0 +1,74 @@
+{
+ "part 1": {
+  "suite M": {
+   "last line": [
+    "{\"alive\": \"/tmp/tmpydqitamm/rei\", \"head\": \"0000-e5f182be74ac6f71.json\", \"continued_from\": \"0014-9d40cc196b912900.json\"}"
+   ],
+   "failed in the suite": [
+    "test_repro_pilot1.ReproPilot1.test_experience_best_matches_quiet_rejudge",
+    "test_seqops_native.SeqopsNativeTest.test_layer_native_equals_python_path",
+    "test_specgap.TestScore.test_frozen_rule"
+   ],
+   "passed alone (cleared)": [
+    "test_repro_pilot1.ReproPilot1.test_experience_best_matches_quiet_rejudge",
+    "test_seqops_native.SeqopsNativeTest.test_layer_native_equals_python_path",
+    "test_specgap.TestScore.test_frozen_rule"
+   ],
+   "failed only when run alone (counted)": [],
+   "failing": []
+  },
+  "suite C": {
+   "last line": [
+    "{\"alive\": \"/tmp/tmpwl5qs05n/rei\", \"head\": \"0000-846f38d9dafe2abf.json\", \"continued_from\": \"0014-9d40cc196b912900.json\"}"
+   ],
+   "failed in the suite": [
+    "test_records.Ledger.test_every_result_has_a_row",
+    "test_relative1.Relative1.test_6_learned_kept_and_run_again",
+    "test_repro_pilot1.ReproPilot1.test_experience_best_matches_quiet_rejudge",
+    "test_seqops_native.SeqopsNativeTest.test_layer_native_equals_python_path",
+    "test_specgap.TestScore.test_frozen_rule"
+   ],
+   "passed alone (cleared)": [
+    "test_repro_pilot1.ReproPilot1.test_experience_best_matches_quiet_rejudge",
+    "test_seqops_native.SeqopsNativeTest.test_layer_native_equals_python_path",
+    "test_specgap.TestScore.test_frozen_rule"
+   ],
+   "failed only when run alone (counted)": [],
+   "failing": [
+    "test_records.Ledger.test_every_result_has_a_row",
+    "test_relative1.Relative1.test_6_learned_kept_and_run_again"
+   ]
+  },
+  "regressions (fail in C, not in M)": [
+   "test_records.Ledger.test_every_result_has_a_row",
+   "test_relative1.Relative1.test_6_learned_kept_and_run_again"
+  ],
+  "failures outside the known environment set (each needs a reading)": [
+   "test_records.Ledger.test_every_result_has_a_row",
+   "test_relative1.Relative1.test_6_learned_kept_and_run_again"
+  ]
+ },
+ "part 2": {
+  "switch identity": {
+   "plain rows": 808,
+   "run.py rows": 808,
+   "first differing rows": []
+  },
+  "reported: run.py ONE on C against the frozen ONE arm (not a reference: RELATIVE-1 changed ONE)": "not given",
+  "single shot": {
+   "tasks C": 724,
+   "tasks M": 724,
+   "differing tasks": 0
+  },
+  "checks": {
+   "1 switch identity: plain Rei() on C identical to run.py ONE on C": true,
+   "2 Python identity (smoke)": true,
+   "3 Gate 0 on C": true,
+   "4 single shot: every row of C identical to M": true
+  }
+ },
+ "known environment set": [
+  "test_paper_sources"
+ ],
+ "mechanical result": "FAIL: part 1 regressions"
+}

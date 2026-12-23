@@ -1,0 +1,562 @@
+{
+ "summary": {
+  "B0 @ 1.0x": {
+   "hidden-valid": 3,
+   "visible fit": 3,
+   "via deduce": 1,
+   "contaminated": 0,
+   "of": 12
+  },
+  "B0 @ 4.0x": {
+   "hidden-valid": 4,
+   "visible fit": 4,
+   "via deduce": 2,
+   "contaminated": 0,
+   "of": 12
+  },
+  "I1 @ 1.0x": {
+   "hidden-valid": 8,
+   "visible fit": 8,
+   "via deduce": 7,
+   "contaminated": 0,
+   "of": 12
+  },
+  "I1 @ 4.0x": {
+   "hidden-valid": 9,
+   "visible fit": 9,
+   "via deduce": 8,
+   "contaminated": 0,
+   "of": 12
+  }
+ },
+ "rows": [
+  {
+   "concept": "window: neighbour sum",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000025725624,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: neighbour sum",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000003167244,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: neighbour sum",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 4886090640,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "window: neighbour sum",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 4886090640,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "window: max of neighbours",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000009589584,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: max of neighbours",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000001097268,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: max of neighbours",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000010857838,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: max of neighbours",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000004914968,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: x minus left",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "bidir",
+   "units": 279860744884,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "window: x minus left",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "bidir",
+   "units": 1086322869072,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "window: x minus left",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 7405166800,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "window: x minus left",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 7405166800,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "window: 2x - right",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000040503794,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: 2x - right",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000032103114,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: 2x - right",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000012019528,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "window: 2x - right",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000000630246,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: sum of adjacent",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000011292894,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: sum of adjacent",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000057737110,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: sum of adjacent",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 48097897896,
+   "contaminated": false,
+   "program_size": 10
+  },
+  {
+   "concept": "pairs: sum of adjacent",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 48097897896,
+   "contaminated": false,
+   "program_size": 10
+  },
+  {
+   "concept": "pairs: difference + 3",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000002597212,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: difference + 3",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 229002594170,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "pairs: difference + 3",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000000091576,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: difference + 3",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 219632747580,
+   "contaminated": false,
+   "program_size": 13
+  },
+  {
+   "concept": "pairs: product mod 10",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000007403248,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: product mod 10",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000006916040,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "pairs: product mod 10",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 86029468976,
+   "contaminated": false,
+   "program_size": 16
+  },
+  {
+   "concept": "pairs: product mod 10",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 86029468976,
+   "contaminated": false,
+   "program_size": 16
+  },
+  {
+   "concept": "triples: middle sum",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000014712668,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "triples: middle sum",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000004333616,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "triples: middle sum",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 58798048744,
+   "contaminated": false,
+   "program_size": 6
+  },
+  {
+   "concept": "triples: middle sum",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 58798048744,
+   "contaminated": false,
+   "program_size": 6
+  },
+  {
+   "concept": "map: 3x + 1 mod 7",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000006863760,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: 3x + 1 mod 7",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000032415344,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: 3x + 1 mod 7",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000010208650,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: 3x + 1 mod 7",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000003503340,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: x squared minus x",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 1000006138906,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: x squared minus x",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": false,
+   "hidden_ok": false,
+   "via": null,
+   "units": 4000003549620,
+   "contaminated": false,
+   "program_size": null
+  },
+  {
+   "concept": "map: x squared minus x",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 92583558994,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "map: x squared minus x",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 92583558994,
+   "contaminated": false,
+   "program_size": 7
+  },
+  {
+   "concept": "map: (x + 4) div 3",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 27090807608,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "map: (x + 4) div 3",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 27090807608,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "map: (x + 4) div 3",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 27090807608,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "map: (x + 4) div 3",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "deduce",
+   "units": 27090807608,
+   "contaminated": false,
+   "program_size": 9
+  },
+  {
+   "concept": "map: plain +5 (deduce already)",
+   "arm": "B0",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "recall",
+   "units": 4210076296,
+   "contaminated": false,
+   "program_size": 6
+  },
+  {
+   "concept": "map: plain +5 (deduce already)",
+   "arm": "B0",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "recall",
+   "units": 4210076296,
+   "contaminated": false,
+   "program_size": 6
+  },
+  {
+   "concept": "map: plain +5 (deduce already)",
+   "arm": "I1",
+   "scale": 1.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "recall",
+   "units": 4210076296,
+   "contaminated": false,
+   "program_size": 6
+  },
+  {
+   "concept": "map: plain +5 (deduce already)",
+   "arm": "I1",
+   "scale": 4.0,
+   "fit": true,
+   "hidden_ok": true,
+   "via": "recall",
+   "units": 4210076296,
+   "contaminated": false,
+   "program_size": 6
+  }
+ ]
+}

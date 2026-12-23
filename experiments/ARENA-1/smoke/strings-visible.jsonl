@@ -1,0 +1,5 @@
+{"id": "smoke-strings-0", "set": "strings", "inputs": [["maple"], ["river stone"], ["Lamp"], ["a quiet barn"]], "outputs": ["MAPLE", "RIVER STONE", "LAMP", "A QUIET BARN"]}
+{"id": "smoke-strings-1", "set": "strings", "inputs": [["maple"], ["river stone"], ["Lamp"], ["a quiet barn"]], "outputs": ["ma", "ri", "La", "a "]}
+{"id": "smoke-strings-2", "set": "strings", "inputs": [["maple"], ["river stone"], ["Lamp"], ["a quiet barn"]], "outputs": ["maple!", "river stone!", "Lamp!", "a quiet barn!"]}
+{"id": "smoke-strings-3", "set": "strings", "inputs": [["north", "gate"], ["blue", "heron"], ["salt", "marsh"], ["old", "mill"]], "outputs": ["north gate", "blue heron", "salt marsh", "old mill"]}
+{"id": "smoke-strings-4", "set": "strings", "inputs": [["maple"], ["river stone"], ["Lamp"], ["a quiet barn"]], "outputs": ["qz313", "qz903", "qz86", "qz308"]}

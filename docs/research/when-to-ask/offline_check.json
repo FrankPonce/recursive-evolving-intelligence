@@ -1,0 +1,138 @@
+{
+ "tasks": 409,
+ "opened": 300,
+ "base_rate": 0.7335,
+ "per_family": {
+  "S0": {
+   "tasks": 98,
+   "opened": 58
+  },
+  "S1": {
+   "tasks": 107,
+   "opened": 76
+  },
+  "S2": {
+   "tasks": 105,
+   "opened": 85
+  },
+  "S3": {
+   "tasks": 99,
+   "opened": 81
+  }
+ },
+ "traced": 409,
+ "signals": {
+  "near_miss": {
+   "auroc_pooled": 0.41077981651376144,
+   "auroc_by_family": {
+    "S0": 0.378448275862069,
+    "S1": 0.44036502546689305,
+    "S2": 0.49117647058823527,
+    "S3": 0.5775034293552812
+   },
+   "precision_top50_opened": 0.58,
+   "precision_top50_not_opened": 0.26,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "unusual_repetition": {
+   "auroc_pooled": 0.47148318042813453,
+   "auroc_by_family": {
+    "S0": 0.4956896551724138,
+    "S1": 0.3730899830220713,
+    "S2": 0.5311764705882352,
+    "S3": 0.5130315500685871
+   },
+   "precision_top50_opened": 0.64,
+   "precision_top50_not_opened": 0.21999999999999997,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "compose1_ended_early": {
+   "auroc_pooled": 0.4768501529051988,
+   "auroc_by_family": {
+    "S0": 0.4956896551724138,
+    "S1": 0.4454584040747029,
+    "S2": 0.4852941176470588,
+    "S3": 0.5154320987654321
+   },
+   "precision_top50_opened": 0.76,
+   "precision_top50_not_opened": 0.26,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "depth_reached": {
+   "auroc_pooled": 0.5,
+   "auroc_by_family": {
+    "S0": 0.5,
+    "S1": 0.5,
+    "S2": 0.5,
+    "S3": 0.5
+   },
+   "precision_top50_opened": 0.68,
+   "precision_top50_not_opened": 0.16000000000000003,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "structure": {
+   "auroc_pooled": 0.4191743119266055,
+   "auroc_by_family": {
+    "S0": 0.35323275862068965,
+    "S1": 0.39664685908319186,
+    "S2": 0.4338235294117647,
+    "S3": 0.4331275720164609
+   },
+   "precision_top50_opened": 0.44,
+   "precision_top50_not_opened": 0.16000000000000003,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "own_record_on_signature": {
+   "auroc_pooled": 0.5457645259938838,
+   "auroc_by_family": {
+    "S0": 0.5778017241379311,
+    "S1": 0.45373514431239387,
+    "S2": 0.5579411764705883,
+    "S3": 0.5929355281207133
+   },
+   "precision_top50_opened": 0.88,
+   "precision_top50_not_opened": 0.48,
+   "missing": 9,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "kind_change": {
+   "auroc_pooled": 0.5,
+   "auroc_by_family": {
+    "S0": 0.5,
+    "S1": 0.5,
+    "S2": 0.5,
+    "S3": 0.5
+   },
+   "precision_top50_opened": 0.68,
+   "precision_top50_not_opened": 0.16000000000000003,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  },
+  "combination": {
+   "auroc_pooled": 0.5269418960244648,
+   "auroc_by_family": {
+    "S0": 0.5517241379310345,
+    "S1": 0.516553480475382,
+    "S2": 0.6464705882352941,
+    "S3": 0.6714677640603567
+   },
+   "precision_top50_opened": 0.66,
+   "precision_top50_not_opened": 0.43999999999999995,
+   "missing": 0,
+   "lead_whether": false,
+   "lead_when_not": false
+  }
+ }
+}

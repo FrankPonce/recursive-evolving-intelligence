@@ -1,0 +1,678 @@
+{
+ "schema": {
+  "version": 1,
+  "relations": [
+   {
+    "relation": "enter_code_sets_state",
+    "state": 0,
+    "op": [
+     1,
+     0
+    ]
+   },
+   {
+    "relation": "state_swaps_codes",
+    "state": 0
+   },
+   {
+    "relation": "reach_code_goal"
+   }
+  ]
+ },
+ "A_identified_at": 39,
+ "median_M": {
+  "fresh": 28.0,
+  "knowing": 16.5
+ },
+ "M": {
+  "fresh": {
+   "61": 16,
+   "62": 19,
+   "63": 61,
+   "64": 31,
+   "65": 17,
+   "66": 61,
+   "67": 61,
+   "68": 16,
+   "69": 10,
+   "70": 61,
+   "71": 25,
+   "72": 61
+  },
+  "knowing": {
+   "61": 16,
+   "62": 11,
+   "63": 18,
+   "64": 18,
+   "65": 13,
+   "66": 22,
+   "67": 24,
+   "68": 14,
+   "69": 10,
+   "70": 17,
+   "71": 25,
+   "72": 13
+  }
+ },
+ "median_I": {
+  "fresh": 26.5,
+  "knowing": 27.0
+ },
+ "I": {
+  "fresh": {
+   "61": 27,
+   "62": 25,
+   "63": 28,
+   "64": 31,
+   "65": 23,
+   "66": 31,
+   "67": 18,
+   "68": 26,
+   "69": 21,
+   "70": 27,
+   "71": 36,
+   "72": 25
+  },
+  "knowing": {
+   "61": 27,
+   "62": 27,
+   "63": 28,
+   "64": 31,
+   "65": 23,
+   "66": 31,
+   "67": 24,
+   "68": 26,
+   "69": 21,
+   "70": 27,
+   "71": 36,
+   "72": 25
+  }
+ },
+ "G": {
+  "fresh": 12,
+  "knowing": 12
+ },
+ "T": {
+  "fresh": 12,
+  "knowing": 12
+ },
+ "determinism": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "rule": {
+  "1_median_M_lower": true,
+  "2_M_not_higher_in_8_of_12": true,
+  "3_G_T_not_lower": true,
+  "4_integrity": true,
+  "knowing_better": true
+ },
+ "rows": [
+  {
+   "family": 61,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.8,
+   "steps": 28,
+   "M": 16,
+   "I": 27,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 7,
+   "schema_log": [],
+   "work_units": 3600845942374
+  },
+  {
+   "family": 61,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 7.8,
+   "steps": 28,
+   "M": 16,
+   "I": 27,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 10 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 2967211556568
+  },
+  {
+   "family": 62,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 1.9,
+   "steps": 26,
+   "M": 19,
+   "I": 25,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 5,
+   "schema_log": [],
+   "work_units": 2256573857152
+  },
+  {
+   "family": 62,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 4.8,
+   "steps": 28,
+   "M": 11,
+   "I": 27,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 4,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 8 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 1639503259284
+  },
+  {
+   "family": 63,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.0,
+   "steps": 29,
+   "M": null,
+   "I": 28,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 4,
+   "schema_log": [],
+   "work_units": 1882872750204
+  },
+  {
+   "family": 63,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 6.3,
+   "steps": 29,
+   "M": 18,
+   "I": 28,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 3,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 24 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 11 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 1828847220200
+  },
+  {
+   "family": 64,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 3.7,
+   "steps": 32,
+   "M": 31,
+   "I": 31,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 8,
+   "schema_log": [],
+   "work_units": 4230015641668
+  },
+  {
+   "family": 64,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 23.2,
+   "steps": 32,
+   "M": 18,
+   "I": 31,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 24 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 11 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 4180172616334
+  },
+  {
+   "family": 65,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 5.9,
+   "steps": 24,
+   "M": 17,
+   "I": 23,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [],
+   "work_units": 5386900749518
+  },
+  {
+   "family": 65,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 11.2,
+   "steps": 24,
+   "M": 13,
+   "I": 23,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 4,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 12 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 4509550631428
+  },
+  {
+   "family": 66,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 4.8,
+   "steps": 32,
+   "M": null,
+   "I": 31,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [],
+   "work_units": 2972669476404
+  },
+  {
+   "family": 66,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 7.2,
+   "steps": 32,
+   "M": 22,
+   "I": 31,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 4,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 11 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 2596774605852
+  },
+  {
+   "family": 67,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.6,
+   "steps": 24,
+   "M": null,
+   "I": 18,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [],
+   "work_units": 6342155133306
+  },
+  {
+   "family": 67,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 5.3,
+   "steps": 24,
+   "M": 24,
+   "I": 24,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 5,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 24 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 12 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 6099210615460
+  },
+  {
+   "family": 68,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.4,
+   "steps": 27,
+   "M": 16,
+   "I": 26,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 7,
+   "schema_log": [],
+   "work_units": 3416273918378
+  },
+  {
+   "family": 68,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 7.4,
+   "steps": 27,
+   "M": 14,
+   "I": 26,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 7,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 12 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 3310416456026
+  },
+  {
+   "family": 69,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.5,
+   "steps": 22,
+   "M": 10,
+   "I": 21,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 5,
+   "schema_log": [],
+   "work_units": 3825480322370
+  },
+  {
+   "family": 69,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 3.6,
+   "steps": 22,
+   "M": 10,
+   "I": 21,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 4,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 24 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 12 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 2572240539974
+  },
+  {
+   "family": 70,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 3.0,
+   "steps": 27,
+   "M": null,
+   "I": 27,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 9,
+   "schema_log": [],
+   "work_units": 4124922133276
+  },
+  {
+   "family": 70,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 6.5,
+   "steps": 27,
+   "M": 17,
+   "I": 27,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 7,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 24 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 10 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 3468113209210
+  },
+  {
+   "family": 71,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 4.0,
+   "steps": 37,
+   "M": 25,
+   "I": 36,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 7,
+   "schema_log": [],
+   "work_units": 4242780089890
+  },
+  {
+   "family": 71,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 12.0,
+   "steps": 37,
+   "M": 25,
+   "I": 36,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 5,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 9 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 3789858413586
+  },
+  {
+   "family": 72,
+   "arm": "fresh",
+   "error": null,
+   "wall_s": 2.0,
+   "steps": 26,
+   "M": null,
+   "I": 25,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 6,
+   "schema_log": [],
+   "work_units": 4187074820348
+  },
+  {
+   "family": 72,
+   "arm": "knowing",
+   "error": null,
+   "wall_s": 5.1,
+   "steps": 26,
+   "M": 13,
+   "I": 25,
+   "F": 1.0,
+   "G": true,
+   "T": true,
+   "errors": 5,
+   "schema_log": [
+    [
+     "reused",
+     "schema: 22 consistent instantiations of ['enter_code_sets_state', 'enter_code_sets_state*'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 62 consistent instantiations of ['state_swaps_codes'] from 1 rows"
+    ],
+    [
+     "reused",
+     "schema: 2 consistent instantiations of ['state_swaps_codes'] from 8 rows"
+    ],
+    [
+     "reused",
+     "schema: 5 consistent instantiations of ['reach_code_goal'] from 1 rows"
+    ]
+   ],
+   "work_units": 4027676941772
+  }
+ ]
+}

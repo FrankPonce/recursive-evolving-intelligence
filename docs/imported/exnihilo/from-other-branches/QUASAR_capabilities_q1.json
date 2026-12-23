@@ -1,0 +1,72 @@
+[
+ {
+  "id": "obdd",
+  "source": "examples/quasar_oracle_search.py: class BDD, build_bdd_cnf",
+  "contract": "Reduced ordered BDD over n Boolean variables in a fixed order. Inputs: CNF clauses [(var, falsifying_value)] or cubes [(var, value)]. Operations: and/or apply with memo, clause, cube, exact model count (Python ints), uniform sampling of satisfying assignments, cut widths (distinct non-false subfunctions per prefix).",
+  "cost": "apply O(|A| x |B|) nodes; count and sample linear in diagram size; size can be exponential in n under a bad variable order. Measured: random 3-SAT n=24 in ~0.05 s, banded n=160 in ~0.09 s (pure Python).",
+  "limitations": ["no variable reordering (sifting)", "no complement edges", "node cap (default 2M) raises BDDLimit", "pure Python", "single fixed order supplied by caller"],
+  "status": "prototype; recommended as a classical substrate candidate (QUASAR section 5)",
+  "tests": "runtime assertions: model count equals brute-force enumeration on 45 random/banded CNF instances (n <= 20) and equals MPS counts on all 70 CNF instances; no unittest yet",
+  "evidence": "docs/QUASAR.md section 2 (Q1a); results/quasar_q1/q1a_oracle_search.json"
+ },
+ {
+  "id": "banded_dp_cardinality_qubo",
+  "source": "examples/quasar_generative.py: chain_dp",
+  "contract": "Exact minimum of x^T S x / kappa^2 over x in {0,1}^N with |x| = kappa, when S[i][j] = 0 for |i - j| > W (CHAIN_W, default 2). Returns the optimal cost.",
+  "cost": "O(N x kappa x 2^W) states; ~2 ms at N = 40, kappa = 20, W = 2 (pure Python)",
+  "limitations": ["band structure must hold in the given variable order", "returns cost only, not the argmin", "single cardinality constraint"],
+  "status": "tested; dominates the Born machine and SA on the chain family",
+  "tests": "matches exhaustive search on 5 instances (N = 14, kappa = 7); exact reference for 6 chain instances at N = 40",
+  "evidence": "docs/QUASAR.md section 3 (Q1b); results/quasar_q1/q1b_generative_chain.json (dp_seconds)"
+ },
+ {
+  "id": "conditioned_product_sampler",
+  "source": "examples/quasar_generative.py: Born.from_marginals + Born.sample (chi = 1)",
+  "contract": "Exact sampling from a product Bernoulli distribution p_i conditioned on sum(x) = kappa, via charge-resolved right environments; used as the UMDA (estimation of distribution) baseline.",
+  "cost": "O(N x kappa) to build environments, O(N) per sample",
+  "limitations": ["product model only", "single cardinality constraint"],
+  "status": "tested; strong cheap baseline (UMDA regret 0.005 vs SA 0.002 on portfolio N = 40)",
+  "tests": "sampler total variation 0.0099 vs exact distribution over 40k draws (N = 8, kappa = 4); every sample feasible",
+  "evidence": "results/quasar_q1/diagnostics/samplecheck.py; docs/QUASAR.md section 3"
+ },
+ {
+  "id": "swap_sa_cardinality",
+  "source": "examples/quasar_generative.py: run_sa",
+  "contract": "Simulated annealing over |x| = kappa subsets with swap moves and O(N) incremental cost for quadratic-plus-linear objectives; budget by evaluations or wall clock (restarts).",
+  "cost": "O(1) per proposal plus O(N) per accepted move; ~45M proposals in ~250 s (pure Python)",
+  "limitations": ["quadratic objectives only (incremental delta)", "geometric schedule fixed (T0 from 30 sampled deltas, to T0 x 1e-3)"],
+  "status": "tested; strongest arm in Q1b at equal evaluations and at equal time",
+  "tests": "reached the exact optimum in 94% (N = 20) of runs at 300 evaluations; always optimal at equal time",
+  "evidence": "docs/QUASAR.md section 3; results/quasar_q1/q1b_generative.json"
+ },
+ {
+  "id": "mps_boolean_image",
+  "source": "examples/quasar_oracle_search.py: build_mps_cnf, apply_clause, compress, mps_count, mps_samples, mps_add",
+  "contract": "QiGA-style MPS of a 0/1 function: apply CNF clauses as (1 - projector) to the all-ones MPS, compress losslessly (two rank-revealing QR sweeps, relative tolerance 1e-9); exact-in-exact-arithmetic count and uniform sampling.",
+  "cost": "O(n x chi^3) per compression per clause; 30-30,129x slower than the OBDD per instance on random 3-SAT n = 16-24; ~40x on banded",
+  "limitations": ["floating point: n = 70 multiplexer lost 6 of 64 directions (count off 2x), no runtime check in run_mux", "pure Python, no SVD", "fixed variable order"],
+  "status": "reproduction only; not recommended as a substrate (negative under this protocol)",
+  "tests": "counts match OBDD on all 70 CNF instances; all samples valid; rank <= OBDD cut width at every cut",
+  "evidence": "docs/QUASAR.md section 2; results/quasar_q1/q1a_oracle_search.json"
+ },
+ {
+  "id": "projected_mps_born_machine",
+  "source": "examples/quasar_generative.py: class Born, run_model(kind='tn')",
+  "contract": "MPS Born machine p(x) = psi(x)^2 [|x| = kappa] / Z_kappa: Adam training on projected negative log-likelihood, exact feasible sampling via charge-resolved environments; GEO loop (fit on top 25%, sample 25 unseen, evaluate).",
+  "cost": "O(N kappa chi^3) per step for environments plus O(D N chi^2) for data; 180-280 s per 1000-evaluation run at N = 40, chi = 4 (pure Python)",
+  "limitations": ["hyperparameters fixed and untuned", "no held-out likelihood or regularization", "fixed-length bitstrings only"],
+  "status": "reproduction only; negative under this protocol (chi = 4 lost to SA, UMDA and chi = 1 at equal evaluations)",
+  "tests": "normalization equals brute force; gradient signs match finite differences 84/84; sampler TV 0.0117 vs exact",
+  "evidence": "docs/QUASAR.md section 3; results/quasar_q1/diagnostics/; results/quasar_q1/q1b_generative*.json"
+ },
+ {
+  "id": "dpll_toy",
+  "source": "examples/quasar_oracle_search.py: dpll",
+  "contract": "DPLL with unit propagation and most-frequent-variable branching; find one model or count models (#DPLL, no caching).",
+  "cost": "~1 ms to find a model on random 3-SAT n <= 24; 19 s on banded n = 160 (UNSAT refutation)",
+  "limitations": ["no clause learning, no restarts, no watched literals", "counting without component caching"],
+  "status": "baseline only; replace with a real CDCL solver before any substrate experiment (install needs Frank's OK)",
+  "tests": "agrees with brute force on satisfiability for n <= 20",
+  "evidence": "docs/QUASAR.md section 2"
+ }
+]

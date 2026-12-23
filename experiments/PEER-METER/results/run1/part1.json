@@ -1,0 +1,29 @@
+{
+ "totals": {
+  "OFF": [
+   243,
+   9
+  ],
+  "A": [
+   245,
+   9
+  ],
+  "B": [
+   246,
+   9
+  ],
+  "C": [
+   245,
+   9
+  ]
+ },
+ "pass": {
+  "A": false,
+  "B": true,
+  "C": false
+ },
+ "forced": false,
+ "lifelong": [
+  "B"
+ ]
+}

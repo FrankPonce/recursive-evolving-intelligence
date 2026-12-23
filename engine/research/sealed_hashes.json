@@ -1,0 +1,32 @@
+{
+ "deep-sealed-v1": {
+  "sha256": "2a22d0205fb4be6a2f8ededc4e0fd264b5b9957061477522f3b52ba89527c264",
+  "n_tasks": 12,
+  "authored": "20261201-014347-1ba40e",
+  "author": "codex (read-only, spec v1)"
+ },
+ "h28-sealed-v1": {
+  "sha256": "13ac363da2bb688d798da5633ef8e53b9265f283cf442d3c88aa958b005a760a",
+  "n_tasks": 30,
+  "authored": "20261201-033143-9e3cfc",
+  "author": "codex (read-only, task_spec_h28.md, isolated: no seeds/results visible)"
+ },
+ "ca2-sealed-v1": {
+  "sha256": "cba2464cdcecccf72bc1baaf53a4af473574ff8c339e7f700acf636a2f32905e",
+  "n_tasks": 198,
+  "authored": "20261201-074033-452247",
+  "author": "codex (read-only, task_spec_ca2.md, isolated: no seeds/results visible)"
+ },
+ "rs1_worlds": {
+  "sha256": "c6a90963a924801a4fd88dec3f1526a28ffc40e664d3a646772b844ed7c0e543",
+  "bytes": 25493,
+  "authored": "20261201-200246-fad4ac",
+  "author": "codex (read-only, isolated folder with only world_spec.md)"
+ },
+ "prop1a-ext-sealed-v1": {
+  "sha256": "eaa6849d3c7b8c38793d617723fa56e02d997feac13cdf5677ea5b023163df56",
+  "n_tasks": 168,
+  "authored": "20261202-141758-a983a4",
+  "author": "codex (read-only, task_spec_prop1a_ext.md, isolated: no seeds/results visible)"
+ }
+}

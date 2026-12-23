@@ -1,0 +1,231 @@
+{
+ "note": "custodian counts from existing rows and traces only (no new run); neutral numbers H01-H12 in groups.json order",
+ "acquired_H": [
+  "H03",
+  "H08",
+  "H09",
+  "H12"
+ ],
+ "value_of_go": {
+  "D_solved_300": {
+   "need_no_H12": 43,
+   "all_H12_among_acquired_incl_none": 100,
+   "need_H12_and_all_acquired": 57,
+   "greedy_curve": [
+    [
+     "acquired 4",
+     100
+    ],
+    [
+     "H01",
+     123
+    ],
+    [
+     "H02",
+     147
+    ],
+    [
+     "H10",
+     170
+    ],
+    [
+     "H11",
+     202
+    ],
+    [
+     "H05",
+     224
+    ],
+    [
+     "H04",
+     249
+    ],
+    [
+     "H06",
+     270
+    ],
+    [
+     "H07",
+     300
+    ]
+   ]
+  },
+  "all_409_failures": {
+   "need_no_H12": 89,
+   "of_which_no_resolvable_concepts": 37,
+   "all_H12_among_acquired_incl_none": 153,
+   "need_H12_and_all_acquired": 64,
+   "greedy_curve": [
+    [
+     "acquired 4",
+     153
+    ],
+    [
+     "H05",
+     182
+    ],
+    [
+     "H04",
+     217
+    ],
+    [
+     "H01",
+     244
+    ],
+    [
+     "H02",
+     283
+    ],
+    [
+     "H06",
+     309
+    ],
+    [
+     "H07",
+     346
+    ],
+    [
+     "H10",
+     372
+    ],
+    [
+     "H11",
+     409
+    ]
+   ]
+  }
+ },
+ "memory_peer_overrun_H12": {
+  "macfac-v1": {
+   "by_budget": {
+    "10": [
+     267,
+     72
+    ],
+    "60": [
+     1779,
+     377
+    ],
+    "180": [
+     5376,
+     1000
+    ],
+    "600": [
+     16816,
+     2992
+    ]
+   },
+   "by_n_ratio": {
+    "8": 2.73,
+    "16": 4.79,
+    "32": 8.29
+   },
+   "total_spent_s": 24238,
+   "total_allotted_s": 4441,
+   "finds": 0
+  },
+  "conceptgraph-v1": {
+   "by_budget": {
+    "10": [
+     217,
+     72
+    ],
+    "60": [
+     1148,
+     367
+    ],
+    "180": [
+     2625,
+     742
+    ],
+    "600": [
+     7611,
+     1964
+    ]
+   },
+   "by_n_ratio": {
+    "8": 4.19,
+    "16": 3.74,
+    "32": 1.49
+   },
+   "total_spent_s": 11602,
+   "total_allotted_s": 3145,
+   "finds": 7
+  },
+  "units": "[spent, allotted] reference s, summed over H12 traced solves (corrected keying)"
+ },
+ "H12_spent_by_strategy_s": {
+  "macfac-v1": 24238,
+  "deduce": 14550,
+  "bidir": 13829,
+  "conceptgraph-v1": 11602,
+  "compose1": 5349,
+  "mh2-alternatives": 2703,
+  "decompose-v1": 1055,
+  "const1": 13
+ },
+ "acquired_who_and_size": {
+  "H03": {
+   "hidden_exact_solves": 9,
+   "via": {
+    "deduce": 7,
+    "conceptgraph-v1": 1,
+    "neuro_c2": 1
+   },
+   "found_sizes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "witness_size": 6
+  },
+  "H08": {
+   "hidden_exact_solves": 9,
+   "via": {
+    "deduce": 8,
+    "conceptgraph-v1": 1
+   },
+   "found_sizes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "witness_size": 6
+  },
+  "H09": {
+   "hidden_exact_solves": 3,
+   "via": {
+    "compose1": 3
+   },
+   "found_sizes": [
+    15,
+    15
+   ],
+   "witness_size": 22
+  },
+  "H12": {
+   "hidden_exact_solves": 8,
+   "via": {
+    "bidir": 8
+   },
+   "found_sizes": [
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "witness_size": 10
+  },
+  "note": "sizes of the selected programs whose recorded text was not truncated; a literal constant counts as one node"
+ }
+}

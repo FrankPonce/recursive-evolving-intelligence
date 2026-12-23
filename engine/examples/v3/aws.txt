@@ -1,0 +1,1 @@
+customers are charged based on S3 storage costs and optional format conversion charges

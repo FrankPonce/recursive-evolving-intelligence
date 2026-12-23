@@ -1,0 +1,326 @@
+{
+ "identity_learning_run": {
+  "off": 592,
+  "on": 592,
+  "compared": 592,
+  "differing": 0
+ },
+ "1_claim_vs_random": {
+  "empty": {
+   "claim 1 random 1": 5
+  },
+  "complete": {
+   "claim 1 random 1": 42
+  },
+  "partial": {
+   "claim 1 random 0": 25,
+   "claim 1 random 1": 20,
+   "claim 0 random 0": 8
+  },
+  "partial, random set differs from the claim": {
+   "claim 1 random 0": 25,
+   "claim 0 random 0": 4,
+   "claim 1 random 1": 1
+  },
+  "partial, random set equals the claim": 23,
+  "partial by (claimed, concepts)": {
+   "(1, 2)": {
+    "n": 24,
+    "claim": 22,
+    "random": 12
+   },
+   "(1, 3)": {
+    "n": 10,
+    "claim": 8,
+    "random": 3
+   },
+   "(2, 3)": {
+    "n": 17,
+    "claim": 13,
+    "random": 4
+   },
+   "(2, 4)": {
+    "n": 2,
+    "claim": 2,
+    "random": 1
+   }
+  },
+  "tasks whose claim did not open, with a wrong own entry": [
+   8,
+   6
+  ]
+ },
+ "2_built_when_asked": {
+  "single_shot": {
+   "tasks": 102,
+   "stages": {
+    "deduce": 56,
+    "multihyp:compose1": 29,
+    "compose1": 14,
+    "multihyp:deduce": 3
+   },
+   "by_level": {
+    "2": 50,
+    "3": 43,
+    "1": 9
+   },
+   "first_missed_is_a": {
+    "concept": 102
+   },
+   "number_of_steps": {
+    "3": 46,
+    "2": 40,
+    "4": 12,
+    "5": 4
+   },
+   "one_step_tasks": 0,
+   "other_steps_not_produced": {
+    "1": 43,
+    "2": 40,
+    "3": 9,
+    "0": 7,
+    "4": 3
+   },
+   "only_missing_step": 7,
+   "only_missing_and_last": 7,
+   "only_missing_stages": {
+    "deduce": 3,
+    "compose1": 2,
+    "multihyp:compose1": 1,
+    "multihyp:deduce": 1
+   },
+   "open_with_all_concepts": 85,
+   "only_missing_open_with_all_concepts": 7,
+   "levels_done_in_solve": {
+    "2": 102
+   }
+  },
+  "learning": {
+   "tasks": 34,
+   "stages": {
+    "deduce": 26,
+    "compose1": 4,
+    "neuro_c2": 3,
+    "multihyp:compose1": 1
+   },
+   "by_level": {
+    "3": 13,
+    "2": 11,
+    "1": 10
+   },
+   "first_missed_is_a": {
+    "concept": 34
+   },
+   "number_of_steps": {
+    "2": 17,
+    "3": 11,
+    "4": 4,
+    "5": 2
+   },
+   "one_step_tasks": 0,
+   "other_steps_not_produced": {
+    "1": 19,
+    "2": 10,
+    "3": 3,
+    "0": 2
+   },
+   "only_missing_step": 2,
+   "only_missing_and_last": 2,
+   "only_missing_stages": {
+    "deduce": 2
+   },
+   "open_with_all_concepts": 29,
+   "only_missing_open_with_all_concepts": 2,
+   "levels_done_in_solve": {
+    "2": 34
+   }
+  }
+ },
+ "3_learning_run": {
+  "failed_L2_L3": 299,
+  "every_needed_concept_right_before": 28,
+  "gate_tasks_by_earliest_break": {
+   "right, not kept as an entry": 23,
+   "an entry, not offered": 4,
+   "offered, not used": 1
+  },
+  "gate_tasks_open_with_exact_concepts": 21,
+  "gate_tasks_solved_single_shot": 0,
+  "earliest_break_not_offered": {
+   "tasks": 4,
+   "because": {
+    "demoted": 4
+   },
+   "open_with_exact_concepts": 3,
+   "solved_single_shot": 0,
+   "every_hidden_entry_step_produced_anyway": 0
+  },
+  "tasks_with_a_needed_entry_not_offered": {
+   "tasks": 125,
+   "open_with_exact_concepts": 91,
+   "also_a_concept_never_solved_alone": 105
+  },
+  "tasks_with_a_needed_entry_demoted": {
+   "tasks": 119,
+   "also_a_concept_never_solved_alone": 100,
+   "all_demoted_steps_produced_anyway": 41,
+   "solved_single_shot": 0
+  },
+  "right_not_an_entry_concepts_by_what_happened_to_the_earlier_answer": {
+   "already an entry": 63,
+   "already an entry+unknown operator": 61,
+   "unknown operator": 36,
+   "already an entry+stored+unknown operator": 30,
+   "already an entry+stored": 7
+  },
+  "concepts_solved_alone": 12,
+  "needed_concepts_distinct": 24,
+  "solved_ss_lost_learning": {
+   "tasks": 3,
+   "levels": {
+    "control": 2,
+    "1": 1
+   },
+   "needed_entry_demoted": 0
+  },
+  "gained": {
+   "tasks": 9,
+   "levels": {
+    "2": 9
+   }
+  }
+ },
+ "2_followup": {
+  "other unproduced steps are all concepts solved alone somewhere in the learning run": 15,
+  "of those, open with all concepts": 14,
+  "other unproduced steps include a concept never solved alone": 62,
+  "drawn for the kill test": 27,
+  "drawn: concepts claimed (she could not build them from step values)": {
+   "1": 15,
+   "2": 7,
+   "0": 5
+  },
+  "all 100 drawn, claimed nothing": 5
+ },
+ "3_followup": {
+  "single_concept_tasks_by_level_and_steps": {
+   "(1, 2)": 84,
+   "(1, 1)": 12
+  },
+  "of those right": {
+   "(1, 2)": 29,
+   "(1, 1)": 5
+  },
+  "step kinds of the two-step single-concept tasks": {
+   "concept+join": 84
+  },
+  "gate, strict: every needed concept itself the whole answer of an earlier right task": 12,
+  "gate, strict or already an equal entry": 14,
+  "gate, strict or already an equal entry, open with exact concepts": 13,
+  "the 28 gate tasks: concepts per task": {
+   "2": 18,
+   "3": 9,
+   "4": 1
+  },
+  "the 28: families": {
+   "S0": 11,
+   "S3": 9,
+   "S1": 5,
+   "S2": 3
+  },
+  "the 28: distinct concepts": 12,
+  "concepts right alone in a one-step task": 5,
+  "right answers by step count and record": {
+   "(2, 'already an entry')": 18,
+   "(2, 'unknown operator')": 6,
+   "(2, 'stored')": 5,
+   "(1, 'already an entry')": 2,
+   "(1, 'unknown operator')": 2,
+   "(1, 'stored')": 1
+  },
+  "every needed concept an entry": 5,
+  "every needed concept an entry, open with exact concepts": 4,
+  "needed entry not offered, no concept never solved alone": 20,
+  "of those open with exact concepts": 17,
+  "right_before true but the entry flag comes from elsewhere": 7
+ },
+ "coverage": {
+  "single_shot": {
+   "failures_by_level": {
+    "3": 160,
+    "2": 150,
+    "1": 61,
+    "control": 37
+   },
+   "causes_by_level": {
+    "1": {
+     "?": 50,
+     "b": 9,
+     "e": 1,
+     "f": 1
+    },
+    "2": {
+     "?": 94,
+     "b": 51,
+     "d": 3,
+     "e": 2
+    },
+    "3": {
+     "?": 97,
+     "b": 51,
+     "d": 12
+    },
+    "control": {
+     "?": 37
+    }
+   },
+   "control_reasons": {
+    "not built when asked (form or depth)": 37
+   },
+   "tool_errors": {
+    "ValueError": 1
+   },
+   "no_steps": {}
+  },
+  "learning": {
+   "failures_by_level": {
+    "3": 160,
+    "2": 141,
+    "1": 62,
+    "control": 39
+   },
+   "causes_by_level": {
+    "1": {
+     "?": 50,
+     "b": 10,
+     "e": 1,
+     "f": 1
+    },
+    "2": {
+     "?": 111,
+     "b": 15,
+     "d": 13,
+     "e": 2
+    },
+    "3": {
+     "?": 112,
+     "b": 26,
+     "d": 16,
+     "e": 6
+    },
+    "control": {
+     "?": 38,
+     "f": 1
+    }
+   },
+   "control_reasons": {
+    "not built when asked (form or depth)": 38,
+    "a wrong program was returned": 1
+   },
+   "tool_errors": {
+    "ValueError": 2
+   },
+   "no_steps": {}
+  }
+ }
+}

@@ -1,0 +1,89 @@
+
+=== 2026-12-21T15:58:06Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T15:58:06Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T16:00:18Z [2 min] 2 work 10 s: new default vs current default on dev592, dev83, SM55 (arm order rotated)
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 185, "hidden_valid": 183, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T16:04:48Z [6 min] 3 wall 10 s on dev83, three independent runs, both arms rotated
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMETA1": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T16:11:54Z [13 min] 4 summary (frozen rule: five conditions)
+  ],
+  "current": [
+   243,
+   9,
+   574890432707074
+  ]
+ },
+ "wall_dev83 (3 runs, arms rotated)": {
+  "new": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     31,
+     11,
+     456.503
+    ],
+    [
+     31,
+     11,
+     456.823
+    ],
+    [
+     31,
+     11,
+     457.299
+    ]
+   ],
+   "median total wall s": 456.823,
+   "median hidden-valid": 31
+  },
+  "current": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     30,
+     11,
+     470.74
+    ],
+    [
+     30,
+     11,
+     471.013
+    ],
+    [
+     30,
+     11,
+     471.837
+    ]
+   ],
+   "median total wall s": 471.013,
+   "median hidden-valid": 30
+  }
+ },
+ "rule": {
+  "1 total work units not higher": true,
+  "2 hidden-valid not lower on any set": true,
+  "3 total wrong fits not higher": true,
+  "4 median total wall not higher": true,
+  "5 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP META1V2 IN THE DEFAULT"
+}
+META-1 DEFAULT CONFIRM DONE in 13 min

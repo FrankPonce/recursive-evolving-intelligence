@@ -1,0 +1,89 @@
+{
+ "arm": "BASE",
+ "tasks": 592,
+ "fit": 138,
+ "hidden_valid": 130,
+ "wrong_fit": 8,
+ "by_group": {
+  "S0": {
+   "tasks": 148,
+   "hidden_valid": 38,
+   "wrong_fit": 3
+  },
+  "S1": {
+   "tasks": 148,
+   "hidden_valid": 27,
+   "wrong_fit": 2
+  },
+  "S2": {
+   "tasks": 148,
+   "hidden_valid": 34,
+   "wrong_fit": 2
+  },
+  "S3": {
+   "tasks": 148,
+   "hidden_valid": 31,
+   "wrong_fit": 1
+  }
+ },
+ "errors": 0,
+ "streams": [
+  {
+   "session": "S0A",
+   "ok": true,
+   "library": 20,
+   "solutions": 23
+  },
+  {
+   "session": "S0B",
+   "ok": true,
+   "library": 23,
+   "solutions": 18
+  },
+  {
+   "session": "S1A",
+   "ok": true,
+   "library": 18,
+   "solutions": 16
+  },
+  {
+   "session": "S1B",
+   "ok": true,
+   "library": 16,
+   "solutions": 13
+  },
+  {
+   "session": "S2A",
+   "ok": true,
+   "library": 21,
+   "solutions": 21
+  },
+  {
+   "session": "S2B",
+   "ok": true,
+   "library": 18,
+   "solutions": 15
+  },
+  {
+   "session": "S3A",
+   "ok": true,
+   "library": 17,
+   "solutions": 18
+  },
+  {
+   "session": "S3B",
+   "ok": true,
+   "library": 17,
+   "solutions": 14
+  }
+ ],
+ "wall_s": 122.9,
+ "config": {
+  "io_dir": "data/dev",
+  "secs": 10.0,
+  "backend": "native3",
+  "taught": null,
+  "limit": null,
+  "arm": "BASE"
+ }
+}

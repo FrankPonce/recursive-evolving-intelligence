@@ -1,0 +1,11 @@
+
+=== 2026-12-23T03:00:31Z [0 min] 1 native build and unit gate
+OK
+workers: 8
+
+=== 2026-12-23T03:01:20Z [0 min] 2a one real target step first; the job stops if it holds no measurement
+first target measured: {"class": "found, rejected by the gate", "direct": {"original8": {"exact": false, "found": true, "gate40": false, "n": 8, "spent": 0.81}, "pool16": {"exact": false, "found": false, "gate40": false, "n": 16, "spent": 8.31}, "pool8": {"exact": false, "found": false, "gate40": false, "n": 8, "spent": 7
+
+=== 2026-12-23T03:01:24Z [0 min] 2 measure the 23 steps again (diag5)
+{"targets": 23, "errors": {}, "decision": {"n": 22, "reachable": 8, "reachable_and_outside": 8, "decision": "MIXED"}, "reach_any_exact": 0, "reach_smallest_exact": 0, "reach_fitting": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 3], "direct": {"original8": {"found": 22, "gate40": 0, "exact": 0}, "pool8": {"found": 20, "gate40": 5, "exact": 6}, "pool16": {"found": 15, "gate40": 5, "exact": 5}}, "direct_skipped": {}, "sound_cases": 0, "sound_failing_outside_envelope": 0, "sound_failing_total": 0, "visible_outside_envelope_steps": 0, "gate_outside_envelope_steps": 22, "pool_sizes": [178, 187, 193, 197, 198, 198, 198, 199, 252, 330, 1062, 1066, 1240, 1457, 1458, 1502, 1532, 1567, 1583, 1617, 1656, 1657], "store": [{"type_error": "TypeErr: Int is not Seq[Int]", "old_label": "not kept (procedure: TypeErr)", "new_label": "procedure"}]}
+done in 1 min

@@ -1,0 +1,57 @@
+{
+ "tasks": {
+  "S0A:S0-A-L2-11": {
+   "reproduces": true,
+   "readings": [
+    "b"
+   ],
+   "returned_program": false,
+   "exhausted": "WorkExhausted",
+   "exhausted_at": "visits_logical",
+   "stage_at_end": null,
+   "guard_would_refuse": false,
+   "stages_with_full_fit": [
+    {
+     "stage": "conceptgraph-v1",
+     "stop": "exhausted",
+     "found": false,
+     "partial_full": 1,
+     "enumerators": 2
+    }
+   ],
+   "stage_count": 6,
+   "python_fitting_keys": []
+  },
+  "S1B:S1-B-L1-12": {
+   "reproduces": true,
+   "readings": [
+    "b"
+   ],
+   "returned_program": false,
+   "exhausted": "WorkExhausted",
+   "exhausted_at": "visits_logical",
+   "stage_at_end": null,
+   "guard_would_refuse": false,
+   "stages_with_full_fit": [
+    {
+     "stage": "conceptgraph-v1",
+     "stop": "exhausted",
+     "found": false,
+     "partial_full": 1,
+     "enumerators": 2
+    }
+   ],
+   "stage_count": 6,
+   "python_fitting_keys": []
+  }
+ },
+ "missing": [],
+ "verdict": {
+  "S0A:S0-A-L2-11": [
+   "b"
+  ],
+  "S1B:S1-B-L1-12": [
+   "b"
+  ]
+ }
+}

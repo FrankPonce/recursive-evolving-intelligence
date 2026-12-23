@@ -1,0 +1,6 @@
+(a) equivalence 0 mismatches: True; work-10 s rows identical (4 pairs): True -> pass
+(b) short inputs, adaptive / off at 4 threads: x1.013 (>= 0.97) -> pass
+(c) long inputs, adaptive / off at 4 threads: x1.848 (>= 1.5) -> pass
+(d) wall legacy-256: hidden-valid off 1 adaptive 1; wrong fits off 3 adaptive 3 -> pass
+(d) wall seq-8192: hidden-valid off 1 adaptive 1; wrong fits off 3 adaptive 3 -> pass
+VERDICT: MAKE ADAPTIVE THE DEFAULT (rule met)

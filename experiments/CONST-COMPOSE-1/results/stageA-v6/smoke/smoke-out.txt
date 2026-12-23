@@ -1,0 +1,2 @@
+identity 0 differing of 15
+{'B0': (15, 3), 'K-SABC': (15, 3), 'OFF': (15, 3), 'P-S': (15, 4)}

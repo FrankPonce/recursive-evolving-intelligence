@@ -1,0 +1,153 @@
+{
+ "verdict": "COMPLETE",
+ "abilities": {
+  "T1": {
+   "pairs": 4,
+   "tests_right": 4,
+   "controls_right": 4,
+   "wrong": 0,
+   "gaps": 0,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T2": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 4,
+   "wrong": 0,
+   "gaps": 4,
+   "too_slow": 3,
+   "reversed": 0
+  },
+  "T3": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 0,
+   "wrong": 0,
+   "gaps": 0,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T4": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 0,
+   "wrong": 0,
+   "gaps": 0,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T5": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 2,
+   "wrong": 1,
+   "gaps": 2,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T6": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 4,
+   "wrong": 0,
+   "gaps": 4,
+   "too_slow": 2,
+   "reversed": 0
+  },
+  "T7": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 4,
+   "wrong": 2,
+   "gaps": 4,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T8": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 0,
+   "wrong": 1,
+   "gaps": 0,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T9": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 3,
+   "wrong": 0,
+   "gaps": 3,
+   "too_slow": 0,
+   "reversed": 0
+  },
+  "T10": {
+   "pairs": 4,
+   "tests_right": 1,
+   "controls_right": 0,
+   "wrong": 0,
+   "gaps": 0,
+   "too_slow": 0,
+   "reversed": 1
+  },
+  "T11": {
+   "pairs": 4,
+   "tests_right": 0,
+   "controls_right": 4,
+   "wrong": 0,
+   "gaps": 4,
+   "too_slow": 0,
+   "reversed": 0
+  }
+ },
+ "constants_handed_in": {
+  "extra_right": 8,
+  "extra_wrong": 0,
+  "score": 8
+ },
+ "groups": {
+  "constants": {
+   "pairs": 12,
+   "controls_right": 4,
+   "gaps": 4,
+   "too_slow": 3,
+   "reversed": 0,
+   "net": 1,
+   "result": "NOT MEASURED"
+  },
+  "bodies": {
+   "pairs": 8,
+   "controls_right": 5,
+   "gaps": 5,
+   "too_slow": 0,
+   "reversed": 0,
+   "net": 5,
+   "result": "NO BUILD PROPOSAL (gap too small)"
+  },
+  "conditions": {
+   "pairs": 8,
+   "controls_right": 4,
+   "gaps": 4,
+   "too_slow": 0,
+   "reversed": 0,
+   "net": 4,
+   "result": "NO BUILD PROPOSAL (gap too small)"
+  }
+ },
+ "justified": [],
+ "first": [],
+ "as_expected": {
+  "T1": true,
+  "T2": true,
+  "T3": false,
+  "T4": false,
+  "T5": false,
+  "T6": null,
+  "T7": null,
+  "T8": null,
+  "T9": true,
+  "T10": false,
+  "T11": false
+ }
+}

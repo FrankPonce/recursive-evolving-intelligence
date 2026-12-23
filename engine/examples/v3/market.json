@@ -1,0 +1,27 @@
+{
+  "hosts": [
+    "www.mongodb.com",
+    "clickhouse.com",
+    "aws.amazon.com"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mongodb.com/docs/v8.0/core/timeseries/timeseries-compression/",
+      "kind": "technical",
+      "snapshot": "mongodb.txt",
+      "quote": "Delta Encoding takes advantage of the data in your time series collection having time-series characteristics."
+    },
+    {
+      "url": "https://clickhouse.com/resources/engineering/database-compression",
+      "kind": "technical",
+      "snapshot": "clickhouse.txt",
+      "quote": "Compression backfires when the CPU cost of the codec outpaces the I/O it saves."
+    },
+    {
+      "url": "https://aws.amazon.com/cloudwatch/pricing/",
+      "kind": "price",
+      "snapshot": "aws.txt",
+      "quote": "customers are charged based on S3 storage costs and optional format conversion charges"
+    }
+  ]
+}

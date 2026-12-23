@@ -1,0 +1,165 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54118)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 1, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5256}, "vision_cpu_s": 0.016, "life_cpu_s": 0.0, "wall_s": 52.3, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", true, "sound"], ["test", false, "silence"], ["covered", true, "sound"], ["covered", false, "silence"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57913)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 2, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5288}, "vision_cpu_s": 0.094, "life_cpu_s": 0.0, "wall_s": 66.0, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, "silence"], ["test", true, "sound"], ["covered", false, "silence"], ["covered", false, "silence"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 65329)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 3, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5226}, "vision_cpu_s": 0.0, "life_cpu_s": 0.0, "wall_s": 49.8, "choices": [["teach", true, "sound"], ["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", true, "sound"], ["test", true, "sound"], ["covered", true, "sound"], ["covered", true, "sound"]]}
+{"seed": 4, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5257}, "vision_cpu_s": 0.0, "life_cpu_s": 0.0, "wall_s": 47.2, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, "silence"], ["test", false, "silence"], ["covered", true, "sound"], ["covered", true, "sound"]]}
+{"seed": 5, "train_side": "right", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5276}, "vision_cpu_s": 0.031, "life_cpu_s": 0.0, "wall_s": 46.5, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, "silence"], ["test", true, "sound"], ["covered", true, "sound"], ["covered", true, "sound"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56919)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 6, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.523}, "vision_cpu_s": 0.062, "life_cpu_s": 0.0, "wall_s": 46.7, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, "silence"], ["test", true, "sound"], ["covered", true, "sound"], ["covered", true, "sound"]]}
+{"seed": 7, "train_side": "right", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5244}, "vision_cpu_s": 0.0, "life_cpu_s": 0.0, "wall_s": 47.9, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", true, "sound"], ["test", true, "sound"], ["covered", false, "silence"], ["covered", false, "silence"]]}
+{"seed": 8, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 23, "timeouts": 119, "latency_median_s": 0.5098}, "vision_cpu_s": 0.031, "life_cpu_s": 0.0, "wall_s": 2467.2, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, null], ["test", false, null], ["covered", false, null], ["covered", false, null]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49917)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 9, "train_side": "right", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5628}, "vision_cpu_s": 0.203, "life_cpu_s": 0.0, "wall_s": 76.6, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", false, "silence"], ["test", true, "sound"], ["covered", true, "sound"], ["covered", false, "silence"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59360)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 10, "train_side": "left", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.549}, "vision_cpu_s": 0.125, "life_cpu_s": 0.0, "wall_s": 69.8, "choices": [["teach", true, "silence"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", false, "silence"], ["test", false, "silence"], ["test", false, "silence"], ["covered", true, "sound"], ["covered", false, "silence"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54940)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 11, "train_side": "right", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5553}, "vision_cpu_s": 0.078, "life_cpu_s": 0.0, "wall_s": 75.3, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", true, "sound"], ["test", false, "silence"], ["covered", true, "sound"], ["covered", false, "silence"]]}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64923)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"seed": 12, "train_side": "right", "vision_persisted_in_checkpoint": true, "eye": {"frames": 42, "timeouts": 0, "latency_median_s": 0.5619}, "vision_cpu_s": 0.078, "life_cpu_s": 0.0, "wall_s": 76.5, "choices": [["teach", true, "sound"], ["teach", false, "silence"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["teach", true, "sound"], ["test", true, "sound"], ["test", true, "sound"], ["covered", true, "sound"], ["covered", true, "sound"]]}
+{"test": [12, 24], "covered": [14, 24], "teach": [59, 72], "errors": [], "persisted": true}

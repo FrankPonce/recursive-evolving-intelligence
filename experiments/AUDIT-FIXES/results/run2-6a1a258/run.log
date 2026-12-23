@@ -1,0 +1,94 @@
+
+=== 2026-12-22T06:39:17Z [0 min] 0 data and code
+/root/base/rei/solver.py: OK
+commit: 6a1a258d0e4022bcc17154460a8213fc2a9484c9
+Model name:                              AMD EPYC 7B12 64-Core Processor
+BIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz
+16
+Mem:              62           0          59           0           2          61
+Python 3.12.3
+
+=== 2026-12-22T06:39:17Z [0 min] 1 without a build: one loud line, native tests skip with a reason
+already built (after the smoke): step skipped
+
+=== 2026-12-22T06:39:17Z [0 min] 2 native builds and unit gate
+native: OK (skipped=1)
+exam: OK
+rest: OK
+slots (one worker process each): 16
+
+=== 2026-12-22T06:43:07Z [3 min] 3 all runs side by side, work 10 s
+gate tasks: 724
+[9 min] board_before_dev592: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 185, "hidden_valid": 183, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+[14 min] board_after_dev592: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+[15 min] board_before_dev83: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+[16 min] board_after_dev83: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+[17 min] board_before_sm55: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+[18 min] board_after_sm55: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+[23 min] life_w1_h0.jsonl: 640/640 rows, 0 process errors, 1203 s
+[24 min] life_w1_h1.jsonl: 640/640 rows, 0 process errors, 1245 s
+[24 min] ss_w8_h0: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[31 min] ss_rev_h0: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[37 min] before_w8: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 259, "hidden_valid": 245, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[40 min] ss_w1_h0: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[41 min] life_w8_h0.jsonl: 640/640 rows, 0 process errors, 192 s
+[41 min] ss_w1_h1: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[43 min] before_w1: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 260, "hidden_valid": 246, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[44 min] life_w8_h1.jsonl: 640/640 rows, 0 process errors, 191 s
+[47 min] life_cut.jsonl: 640/640 rows, 0 process errors, 245 s
+[51 min] ss_w8_h1: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+[51 min] ss_cut_first: {"NEW+ALL+M2r+W2": {"tasks": 362, "visible_fit": 110, "hidden_valid": 108, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+[54 min] ss_cut_second: {"NEW+ALL+M2r+W2": {"tasks": 362, "visible_fit": 147, "hidden_valid": 135, "wrong_fit": 7, "compiled_disagree": 0, "errors": 0}}
+[59 min] ss_w4_h0: {"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 257, "hidden_valid": 243, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T07:39:15Z [59 min] 4 verdict
+# Audit fixes: Gate 0 on the defaults, and the scoreboard before and after
+
+**GATE 0: PASSED**
+
+
+## Independence and Gate 0: single-shot default (Rei(mode='single-shot'), seq-8192), dev592 + dev83 + SM55
+
+| run | rows | differing rows | of them dev592 | fields |
+|---|---|---|---|---|
+| ss_w8_h0 (reference) | 724 | | | |
+| ss_w4_h0 | 724 | 0 | 0 |  |
+| ss_rev_h0 | 724 | 0 | 0 |  |
+| ss_w1_h0 | 724 | 0 | 0 |  |
+| ss_w8_h1 | 724 | 0 | 0 |  |
+| ss_w1_h1 | 724 | 0 | 0 |  |
+| ss_cut | 724 | 0 | 0 |  |
+| board_after | 724 | 0 | 0 |  |
+
+## Gate 0: lifelong default (contexts, LIB-BOUND, TEACH, learning; seq-8192)
+
+| run | rows | differing rows | of them dev592 | fields |
+|---|---|---|---|---|
+| life_w8_h0 (reference) | 640 | | | |
+| life_w1_h0 | 640 | 0 | 0 |  |
+| life_w8_h1 | 640 | 0 | 0 |  |
+| life_w1_h1 | 640 | 0 | 0 |  |
+| life_cut | 640 | 0 | 0 |  |
+
+**Control, before the fix (af68c25), 8 workers against 1:** 717 rows differ, 693 of them in units or outcome.
+
+## Scoreboard, work 10 s, 8 workers: main af68c25 and this commit (information, not a gate)
+
+| set | tasks | before: valid / wrong | after: valid / wrong | gained | lost | other outcome changes | rows with other units |
+|---|---|---|---|---|---|---|---|
+| dev592 | 592 | 183 / 2 | 182 / 2 | 0 | 1 | 0 | 528 |
+| dev83 | 77 | 25 / 6 | 25 / 6 | 0 | 0 | 0 | 19 |
+| sm55 | 55 | 36 / 1 | 36 / 1 | 0 | 0 | 0 | 24 |
+| all | | 244 / 9 | 243 / 9 | | | | |
+
+### Tasks with another outcome (1; also changed_tasks.json)
+
+| set | task | before | after | fields | bonus before |
+|---|---|---|---|---|---|
+| dev592 | S1A:S1-A-L1-12 | valid | unsolved | found, fit, hidden_kernel, via, program | 0.133003 |
+
+## Provenance (new commit)
+
+- commit recorded: "6a1a258d0e4022bcc17154460a8213fc2a9484c9"; native build from this tree and native3 in every worker: yes
+- fallbacks: none
+AUDIT-FIXES DONE in 59 min, exit 0

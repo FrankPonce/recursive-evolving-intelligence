@@ -1,0 +1,240 @@
+{
+ "primary (8 visible cases)": {
+  "verdict": {
+   "ACT adopted for new forks": false,
+   "rules": {
+    "1 returning (ACT - LOCAL)": {
+     "blocks": 0,
+     "sum": 0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "families": 0,
+     "families with positive mean": 0,
+     "pass": false
+    },
+    "2 new contexts": {
+     "blocks": 4,
+     "sum": 0,
+     "threshold": -1.0,
+     "pass": true
+    },
+    "3 controls": {
+     "mean over streams": 0.0,
+     "pass": true
+    },
+    "4 manipulation (ACT vs RAND-hist)": {
+     "eligible": 58,
+     "differing among eligible": 21,
+     "fraction differing": 0.3621,
+     "pass": false,
+     "only first arm activated": 0,
+     "only second arm activated": 0,
+     "neither activated": 2,
+     "mean activated per task (first, second)": [
+      3.283,
+      3.283
+     ],
+     "comparable opportunity (means within 10 %)": true
+    },
+    "5 integrity": {
+     "integrity failures": {
+      "exam state changes": 0,
+      "restore fingerprint mismatches": 0,
+      "task errors": 0,
+      "trajectory inconsistencies": 0,
+      "lockstep violations": 0,
+      "over-allowance accepts (v7)": 0,
+      "overshoot beyond one candidate charge (v7)": 0,
+      "missing dependencies (store rejections)": 0,
+      "determinism: missing pairs": 0,
+      "determinism: differing pairs": 0
+     },
+     "pass": true
+    }
+   },
+   "relevance attribution (ACT - RAND-pool, rule 1 criteria, conditioned on the RAND-pool manipulation check)": {
+    "contrast": {
+     "blocks": 0,
+     "sum": 0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "families": 0,
+     "families with positive mean": 0,
+     "pass": false
+    },
+    "manipulation check (ACT vs RAND-pool)": {
+     "eligible": 25,
+     "differing among eligible": 19,
+     "fraction differing": 0.76,
+     "pass": true,
+     "only first arm activated": 0,
+     "only second arm activated": 0,
+     "neither activated": 2,
+     "mean activated per task (first, second)": [
+      3.283,
+      3.283
+     ],
+     "comparable opportunity (means within 10 %)": true,
+     "pool size distribution": {
+      "0": 2,
+      "1": 2,
+      "2": 10,
+      "3": 9,
+      "4": 12,
+      "5": 25
+     },
+     "share of tasks with |pool| <= r": 0.5833
+    },
+    "credited to relevance": false
+   },
+   "ACT - RAND-hist on rule 1 criteria (CTX-1b replication)": {
+    "blocks": 0,
+    "sum": 0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 0,
+    "families": 0,
+    "families with positive mean": 0,
+    "pass": false
+   },
+   "RAND-pool and RAND-hist agree on rule 1": true
+  },
+  "descriptive": {
+   "bootstrap of the primary sum (ACT - LOCAL returning)": null,
+   "sign test over families (ACT - LOCAL returning)": {
+    "positive families": 0,
+    "negative families": 0,
+    "zero (dropped)": 0,
+    "p (one-sided)": 1.0
+   },
+   "other contrasts (returning, rule 1 criteria)": {
+    "LOCAL+MEM+ACT - LOCAL+MEM": {
+     "blocks": 0,
+     "sum": 0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "families": 0,
+     "families with positive mean": 0,
+     "pass": false
+    },
+    "LOCAL+MEM+ACT - FRESH": {
+     "blocks": 0,
+     "sum": 0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "families": 0,
+     "families with positive mean": 0,
+     "pass": false
+    },
+    "LOCAL - FRESH": {
+     "blocks": 0,
+     "sum": 0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "families": 0,
+     "families with positive mean": 0,
+     "pass": false
+    }
+   }
+  },
+  "per arm": {
+   "FRESH": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   },
+   "LOCAL": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   },
+   "LOCAL+MEM": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   },
+   "LOCAL+MEM+ACT": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   },
+   "LOCAL+MEM+RAND": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   },
+   "LOCAL+MEM+RAND-pool": {
+    "L1-L3 returning blocks": 0,
+    "L1-L3 new-context blocks": 0,
+    "controls": 6,
+    "cold starts": 0,
+    "library candidate rejections (descriptive)": {
+     "ValueError: type mismatch": 36,
+     "infers as number": 12
+    }
+   }
+  },
+  "wrong generalization": {
+   "FRESH": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   },
+   "LOCAL": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   },
+   "LOCAL+MEM": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   },
+   "LOCAL+MEM+ACT": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   },
+   "LOCAL+MEM+RAND": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   },
+   "LOCAL+MEM+RAND-pool": {
+    "L1-L3 fits": 2,
+    "visible fit, hidden fail": 2,
+    "rate": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "verdict": "PICK6: CONFIRMED. Score +17, p = 0.0000, PLACEBO -15. Candidate for the default; the sm55 note from TEXTBOOK-1 no longer blocks it",
+ "word": "CONFIRMED",
+ "sm55_block_lifted": true,
+ "checks": {
+  "BASE: a row for every task, no error": true,
+  "PICK6: a row for every task, no error": true,
+  "PLACEBO: a row for every task, no error": true,
+  "PICK6 repeated on a quarter of the tasks, reverse order, another hash seed: every row equal": true,
+  "BASE offered nothing, the other arms did": true
+ },
+ "arms": {
+  "BASE": {
+   "right": 312,
+   "wrong": 16,
+   "score": 0,
+   "families": {
+    "F0": 0,
+    "F1": 0,
+    "F2": 0,
+    "F3": 0,
+    "F4": 0,
+    "F5": 0,
+    "F6": 0,
+    "F7": 0
+   },
+   "positive_families": 0,
+   "family_p": 1.0,
+   "gained": 0,
+   "lost": 0,
+   "more_wrong": 0,
+   "p": 1.0,
+   "right_with_function": 0,
+   "wall_s": 1315.0,
+   "median_wall_s": 1.134
+  },
+  "PICK6": {
+   "right": 355,
+   "wrong": 29,
+   "score": 17,
+   "families": {
+    "F0": 5,
+    "F1": 1,
+    "F2": 1,
+    "F3": -1,
+    "F4": 1,
+    "F5": 10,
+    "F6": 2,
+    "F7": -2
+   },
+   "positive_families": 6,
+   "family_p": 0.09765625,
+   "gained": 51,
+   "lost": 8,
+   "more_wrong": 13,
+   "p": 4.5261955832626155e-09,
+   "right_with_function": 184,
+   "wall_s": 3338.1,
+   "median_wall_s": 2.994
+  },
+  "PLACEBO": {
+   "right": 317,
+   "wrong": 26,
+   "score": -15,
+   "families": {
+    "F0": -2,
+    "F1": -5,
+    "F2": -1,
+    "F3": -3,
+    "F4": 1,
+    "F5": 3,
+    "F6": -4,
+    "F7": -4
+   },
+   "positive_families": 2,
+   "family_p": 0.96484375,
+   "gained": 19,
+   "lost": 14,
+   "more_wrong": 10,
+   "p": 0.24342512083239853,
+   "right_with_function": 76,
+   "wall_s": 3039.8,
+   "median_wall_s": 2.692
+  }
+ },
+ "halves": [
+  6,
+  11
+ ],
+ "outside_dev592": {
+  "dev83": [
+   5,
+   2,
+   1,
+   0.9375
+  ],
+  "sm55": [
+   0,
+   1,
+   -1,
+   0.5
+  ],
+  "F0-F7": [
+   51,
+   8,
+   17,
+   0.9999999993205041
+  ],
+  "together": [
+   56,
+   11,
+   17,
+   0.9999999979789478
+  ]
+ }
+}

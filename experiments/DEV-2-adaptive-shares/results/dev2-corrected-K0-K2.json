@@ -1,0 +1,9311 @@
+{
+ "secs": 10.0,
+ "workers": 4,
+ "families": {
+  "K0": {
+   "source sha256": "fe8dcb8b79fcc5ef2703efaf97ce96b35b905546efed0708711ed4f7f85e7388",
+   "solved": {
+    "rei:none": {
+     "0": 10,
+     "1": 8,
+     "2": 5,
+     "3": 1,
+     "control": 3
+    },
+    "rei:recursive": {
+     "0": 10,
+     "1": 8,
+     "2": 6,
+     "3": 1,
+     "control": 4
+    },
+    "rei:libshare": {
+     "0": 10,
+     "1": 8,
+     "2": 6,
+     "3": 1,
+     "control": 4
+    },
+    "rei:adaptive": {
+     "0": 10,
+     "1": 8,
+     "2": 6,
+     "3": 1,
+     "control": 4
+    }
+   }
+  },
+  "K1": {
+   "source sha256": "fcc854468fd30bd45cb3ece404640c2278afc1f9dc26be9189c0be6151f60ed6",
+   "solved": {
+    "rei:none": {
+     "0": 11,
+     "1": 7,
+     "2": 3,
+     "3": 1,
+     "control": 9
+    },
+    "rei:recursive": {
+     "0": 11,
+     "1": 7,
+     "2": 6,
+     "3": 2,
+     "control": 9
+    },
+    "rei:libshare": {
+     "0": 11,
+     "1": 7,
+     "2": 6,
+     "3": 2,
+     "control": 7
+    },
+    "rei:adaptive": {
+     "0": 11,
+     "1": 7,
+     "2": 6,
+     "3": 1,
+     "control": 7
+    }
+   }
+  },
+  "K2": {
+   "source sha256": "851adf01a44c23eb2c4c6e08f275b4a4303d14116f542814ac34bbe106bc361d",
+   "solved": {
+    "rei:none": {
+     "0": 11,
+     "1": 6,
+     "2": 1,
+     "3": 0,
+     "control": 7
+    },
+    "rei:recursive": {
+     "0": 11,
+     "1": 6,
+     "2": 7,
+     "3": 0,
+     "control": 7
+    },
+    "rei:libshare": {
+     "0": 11,
+     "1": 6,
+     "2": 7,
+     "3": 0,
+     "control": 6
+    },
+    "rei:adaptive": {
+     "0": 11,
+     "1": 6,
+     "2": 6,
+     "3": 0,
+     "control": 6
+    }
+   }
+  }
+ },
+ "total": {
+  "rei:none": {
+   "0": 32,
+   "1": 21,
+   "2": 9,
+   "3": 2,
+   "control": 19
+  },
+  "rei:recursive": {
+   "0": 32,
+   "1": 21,
+   "2": 19,
+   "3": 3,
+   "control": 20
+  },
+  "rei:libshare": {
+   "0": 32,
+   "1": 21,
+   "2": 19,
+   "3": 3,
+   "control": 17
+  },
+  "rei:adaptive": {
+   "0": 32,
+   "1": 21,
+   "2": 18,
+   "3": 2,
+   "control": 17
+  }
+ },
+ "paired": {
+  "rei:recursive - rei:none (levels 2,3)": {
+   "diff": 11,
+   "n": 120,
+   "wins": 11,
+   "losses": 0,
+   "boot95": [
+    5,
+    18
+   ],
+   "per family": {
+    "K0": 1,
+    "K1": 4,
+    "K2": 6
+   }
+  },
+  "rei:adaptive - rei:recursive (levels 1,2,3)": {
+   "diff": -2,
+   "n": 156,
+   "wins": 0,
+   "losses": 2,
+   "boot95": [
+    -5,
+    0
+   ],
+   "per family": {
+    "K0": 0,
+    "K1": -1,
+    "K2": -1
+   }
+  },
+  "rei:libshare - rei:recursive (levels 1,2,3)": {
+   "diff": 0,
+   "n": 156,
+   "wins": 0,
+   "losses": 0,
+   "boot95": [
+    0,
+    0
+   ],
+   "per family": {
+    "K0": 0,
+    "K1": 0,
+    "K2": 0
+   }
+  },
+  "rei:adaptive - rei:none (levels 2,3)": {
+   "diff": 9,
+   "n": 120,
+   "wins": 10,
+   "losses": 1,
+   "boot95": [
+    3,
+    16
+   ],
+   "per family": {
+    "K0": 1,
+    "K1": 3,
+    "K2": 5
+   }
+  },
+  "rei:libshare - rei:none (levels 2,3)": {
+   "diff": 11,
+   "n": 120,
+   "wins": 11,
+   "losses": 0,
+   "boot95": [
+    5,
+    18
+   ],
+   "per family": {
+    "K0": 1,
+    "K1": 4,
+    "K2": 6
+   }
+  },
+  "rei:adaptive - rei:libshare (levels 1,2,3)": {
+   "diff": -2,
+   "n": 156,
+   "wins": 0,
+   "losses": 2,
+   "boot95": [
+    -5,
+    0
+   ],
+   "per family": {
+    "K0": 0,
+    "K1": -1,
+    "K2": -1
+   }
+  }
+ },
+ "solved via": {
+  "rei:none": {
+   "deduce": 56,
+   "bidir": 11,
+   "macfac-v1": 2,
+   "conceptgraph-v1": 12,
+   "decompose-v1": 2
+  },
+  "rei:recursive": {
+   "deduce": 54,
+   "bidir": 31,
+   "macfac-v1": 3,
+   "conceptgraph-v1": 5,
+   "decompose-v1": 2
+  },
+  "rei:libshare": {
+   "deduce": 55,
+   "bidir": 30,
+   "macfac-v1": 2,
+   "conceptgraph-v1": 5
+  },
+  "rei:adaptive": {
+   "deduce": 57,
+   "bidir": 26,
+   "macfac-v1": 2,
+   "conceptgraph-v1": 5
+  }
+ },
+ "library": {
+  "K0/rei:recursive": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 5,
+     "built on earlier": 0
+    },
+    {
+     "added": 10,
+     "built on earlier": 3
+    },
+    {
+     "added": 12,
+     "built on earlier": 12
+    }
+   ]
+  },
+  "K0/rei:libshare": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 5,
+     "built on earlier": 0
+    },
+    {
+     "added": 10,
+     "built on earlier": 3
+    },
+    {
+     "added": 12,
+     "built on earlier": 12
+    }
+   ]
+  },
+  "K0/rei:adaptive": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 5,
+     "built on earlier": 0
+    },
+    {
+     "added": 10,
+     "built on earlier": 3
+    },
+    {
+     "added": 12,
+     "built on earlier": 12
+    },
+    {
+     "final shares": {
+      "deduce": 0.431,
+      "bidir": 0.324
+     }
+    }
+   ]
+  },
+  "K1/rei:recursive": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 9,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 9
+    }
+   ]
+  },
+  "K1/rei:libshare": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 9,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 7
+    }
+   ]
+  },
+  "K1/rei:adaptive": {
+   "size": 27,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 9,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 7
+    },
+    {
+     "final shares": {
+      "deduce": 0.585,
+      "bidir": 0.253
+     }
+    }
+   ]
+  },
+  "K2/rei:recursive": {
+   "size": 30,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 3
+    },
+    {
+     "added": 12,
+     "built on earlier": 9
+    }
+   ]
+  },
+  "K2/rei:libshare": {
+   "size": 30,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 2
+    },
+    {
+     "added": 12,
+     "built on earlier": 9
+    }
+   ]
+  },
+  "K2/rei:adaptive": {
+   "size": 30,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 3
+    },
+    {
+     "added": 12,
+     "built on earlier": 10
+    },
+    {
+     "final shares": {
+      "deduce": 0.535,
+      "bidir": 0.299
+     }
+    }
+   ]
+  }
+ },
+ "total s": 1646.5,
+ "rows": [
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.14
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.45
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.83
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.69
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-01",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-02",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.17
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.7
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.97
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.03
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-07",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.77
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.44
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.6
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-01",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.62
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.63
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-06",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.27
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.14
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.12
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.16
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-02",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.57
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.49
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-08",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.11
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.61
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-02",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.96
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-05",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K0",
+   "arm": "rei:recursive",
+   "task": "K0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.15
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.41
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.95
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.66
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-01",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.07
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-02",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.07
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.99
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.94
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.99
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-07",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.74
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.38
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-09",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.45
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.62
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-01",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.19
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-06",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.62
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.15
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.08
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-11",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.11
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.49
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.4
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-02",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.55
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-08",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.12
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.29
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.29
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.6
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.09
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-05",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.61
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.27
+  },
+  {
+   "family": "K0",
+   "arm": "rei:none",
+   "task": "K0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.14
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.44
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.79
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.68
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-01",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-02",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.17
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.61
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.31
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.4
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-07",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.69
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.78
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.56
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 12.04
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.54
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.32
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-01",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.52
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.54
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.67
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.82
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-06",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.63
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.56
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.57
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.47
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.36
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.62
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.76
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.69
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.61
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.48
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.87
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-02",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 12.07
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.88
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.02
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.72
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.66
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-08",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.11
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.76
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.7
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.87
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.8
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.05
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.94
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.95
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.06
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.79
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.6
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.13
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-02",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.89
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.54
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-05",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.91
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.81
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.95
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.87
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.85
+  },
+  {
+   "family": "K0",
+   "arm": "rei:libshare",
+   "task": "K0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.77
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.19
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.41
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.91
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.67
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-01",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.18
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-02",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.16
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.45
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.05
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.43
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.58
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-07",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.82
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.55
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.08
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.54
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.73
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.13
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-01",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.56
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.48
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.54
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.65
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-06",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.27
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.52
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.61
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.51
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.64
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.2
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.59
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.52
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.43
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.98
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.95
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.67
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.55
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.4
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-02",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.58
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.32
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.57
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.32
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.22
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-08",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.1
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.5
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.3
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.28
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.39
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.5
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.52
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.75
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.75
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.35
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.34
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.56
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-02",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.36
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.33
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-05",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.41
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.67
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.38
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.6
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.53
+  },
+  {
+   "family": "K0",
+   "arm": "rei:adaptive",
+   "task": "K0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.56
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.08
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.1
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.83
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.8
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.25
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.12
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.7
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.47
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.88
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-11",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L1-12",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.16
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.09
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.76
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.61
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.48
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-15",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-16",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.33
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.77
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.75
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.52
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-08",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.98
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.77
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.46
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.58
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.54
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-05",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-09",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:none",
+   "task": "K1-C-10",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.3
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.22
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.91
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.92
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.25
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.34
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-07",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.81
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.65
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.93
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.25
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-11",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L1-12",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-09",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.61
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.2
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-15",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.78
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-19",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.68
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.79
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.64
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.52
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-04",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.74
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.64
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.76
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-08",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.94
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.78
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.86
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.65
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.54
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.84
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.63
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.74
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.62
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-03",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.16
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-05",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-09",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.83
+  },
+  {
+   "family": "K1",
+   "arm": "rei:recursive",
+   "task": "K1-C-10",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.52
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.09
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.11
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.81
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.81
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.57
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.39
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.28
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.14
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.35
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.32
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-07",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.68
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.69
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.9
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-11",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L1-12",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.14
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.88
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.46
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.57
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.38
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.72
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.03
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-09",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.59
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.65
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.75
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.77
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.83
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.86
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-15",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.34
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.98
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-19",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.56
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.9
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.99
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-04",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.61
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.13
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.99
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.37
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-08",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.98
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.11
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.47
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.93
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.07
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.15
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.98
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.93
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.11
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.98
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.07
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.03
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.12
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-05",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.14
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-09",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.88
+  },
+  {
+   "family": "K1",
+   "arm": "rei:libshare",
+   "task": "K1-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.07
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.12
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.82
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.83
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.4
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.44
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.29
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.29
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.13
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.46
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.41
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.49
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-08",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 11.83
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.91
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.52
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-11",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L1-12",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.19
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.47
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.44
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.55
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.82
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.1
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-07",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 5.41
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.88
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-09",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.75
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.68
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.87
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.33
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.1
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.91
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-15",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.28
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.71
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.53
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.33
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-19",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.42
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.23
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.06
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.19
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-04",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.36
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.39
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.24
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.46
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.28
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.56
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.48
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.23
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.24
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.34
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.19
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.51
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.37
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.34
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.13
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.24
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.34
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-05",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.16
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-09",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.58
+  },
+  {
+   "family": "K1",
+   "arm": "rei:adaptive",
+   "task": "K1-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.67
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.4
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.7
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.59
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.24
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.87
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-06",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.73
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.1
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.29
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.82
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-10",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.04
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.41
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.22
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-04",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.69
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.54
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.27
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-07",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-08",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.89
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.62
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.51
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L2-20",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.66
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.68
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.49
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.49
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.82
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.61
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.54
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.7
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.47
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.41
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.76
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-L3-20",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 2.69
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.28
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.51
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.88
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.88
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-05",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.38
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-07",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.73
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:recursive",
+   "task": "K2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.32
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.25
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.75
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.62
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.21
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.52
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.84
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.33
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.72
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.1
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.25
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.88
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-10",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.8
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.38
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.46
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.48
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.22
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.2
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.25
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.27
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.29
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L2-20",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.41
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.48
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.5
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.8
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.75
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-05",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-07",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.47
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:none",
+   "task": "K2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.24
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.58
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.05
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.66
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-06",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.64
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.1
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.19
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.84
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-10",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 4.07
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.79
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.7
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.67
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.56
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-04",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.57
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.06
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.78
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-07",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.57
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-08",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.79
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.15
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 7.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.99
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.94
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.76
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.55
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L2-20",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.41
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.17
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.89
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.92
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.89
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.94
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.92
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.2
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.79
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.94
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.61
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.89
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.54
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.76
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.74
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.59
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.92
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-L3-20",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 3.6
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.53
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.93
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.88
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.96
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-07",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.58
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.79
+  },
+  {
+   "family": "K2",
+   "arm": "rei:libshare",
+   "task": "K2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.71
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.63
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.67
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.22
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.54
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.29
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-06",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.16
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.1
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.2
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-09",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.93
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-10",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.96
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.81
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.85
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.81
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-04",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.2
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.09
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-07",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.62
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-08",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.61
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.27
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.27
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.08
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.1
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.89
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.07
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-16",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.36
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.34
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.22
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L2-20",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.42
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.61
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.26
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.28
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.14
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.03
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.24
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.23
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.95
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.07
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.99
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.11
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.13
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.0
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.15
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.03
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.18
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.41
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.45
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.38
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.16
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 11.35
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-07",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.93
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-08",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.97
+  },
+  {
+   "family": "K2",
+   "arm": "rei:adaptive",
+   "task": "K2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.9
+  }
+ ]
+}

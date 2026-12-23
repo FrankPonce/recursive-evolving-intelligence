@@ -1,0 +1,12 @@
+{
+ "part": "unit-last",
+ "checks": {
+  "last: every module passes, or fails in today's main as well": true
+ },
+ "modules": 222,
+ "tests": 1434,
+ "failing": [],
+ "failing_in_main_too": [
+  "tests/test_component2.py"
+ ]
+}

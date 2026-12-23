@@ -1,0 +1,201 @@
+{
+ "machine": {
+  "cpus": 16,
+  "cpus_physical": 8,
+  "ram_gb": 62.8
+ },
+ "rows": [
+  {
+   "delivery": 2,
+   "threads": false,
+   "size": 256,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 1,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 180.0,
+   "wall_s": 17.4,
+   "latency_ms_p50": 288.4,
+   "latency_ms_p90": 313.8,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 288.1,
+   "renderer_apply_ms_p50": 4,
+   "renderer_draw_ms_p50": 176,
+   "renderer_post_ms_p50": 0,
+   "transfers_ms_p50": 109.2,
+   "rei_ms": {
+    "object_px": [
+     15,
+     29
+    ],
+    "encode_sampled": 0.864,
+    "encode_full": 0.427,
+    "predict_and_novelty": 0.548,
+    "learning_update": 6.516
+   },
+   "renderer_cpu_s": 34.19,
+   "renderer_peak_rss_mb": 544.3
+  },
+  {
+   "delivery": 2,
+   "threads": false,
+   "size": 512,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 0,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 3.6,
+   "wall_s": 17.8,
+   "latency_ms_p50": 291.8,
+   "latency_ms_p90": 328.8,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 291.6,
+   "renderer_apply_ms_p50": 4,
+   "renderer_draw_ms_p50": 183,
+   "renderer_post_ms_p50": 1,
+   "transfers_ms_p50": 107.7,
+   "rei_ms": {
+    "object_px": [
+     29,
+     59
+    ],
+    "encode_sampled": 0.941,
+    "encode_full": 0.565,
+    "predict_and_novelty": 0.548,
+    "learning_update": 6.406
+   },
+   "renderer_cpu_s": 49.25,
+   "renderer_peak_rss_mb": 463.6
+  },
+  {
+   "delivery": 2,
+   "threads": false,
+   "size": 768,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 0,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 4.3,
+   "wall_s": 18.7,
+   "latency_ms_p50": 327.5,
+   "latency_ms_p90": 352.6,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 327.3,
+   "renderer_apply_ms_p50": 3,
+   "renderer_draw_ms_p50": 214,
+   "renderer_post_ms_p50": 2,
+   "transfers_ms_p50": 107.0,
+   "rei_ms": {
+    "object_px": [
+     44,
+     88
+    ],
+    "encode_sampled": 1.737,
+    "encode_full": 0.843,
+    "predict_and_novelty": 0.55,
+    "learning_update": 6.292
+   },
+   "renderer_cpu_s": 67.5,
+   "renderer_peak_rss_mb": 482.3
+  },
+  {
+   "delivery": 2,
+   "threads": true,
+   "size": 256,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 0,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 3.4,
+   "wall_s": 13.9,
+   "latency_ms_p50": 202.7,
+   "latency_ms_p90": 233.2,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 202.5,
+   "renderer_apply_ms_p50": 3,
+   "renderer_draw_ms_p50": 153,
+   "renderer_post_ms_p50": 0,
+   "transfers_ms_p50": 41.5,
+   "rei_ms": {
+    "object_px": [
+     15,
+     29
+    ],
+    "encode_sampled": 0.981,
+    "encode_full": 0.397,
+    "predict_and_novelty": 0.552,
+    "learning_update": 6.305
+   },
+   "renderer_cpu_s": 37.87,
+   "renderer_peak_rss_mb": 453.3
+  },
+  {
+   "delivery": 2,
+   "threads": true,
+   "size": 512,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 0,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 3.3,
+   "wall_s": 14.4,
+   "latency_ms_p50": 220.8,
+   "latency_ms_p90": 261.3,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 220.6,
+   "renderer_apply_ms_p50": 3,
+   "renderer_draw_ms_p50": 171,
+   "renderer_post_ms_p50": 1,
+   "transfers_ms_p50": 41.0,
+   "rei_ms": {
+    "object_px": [
+     29,
+     59
+    ],
+    "encode_sampled": 0.935,
+    "encode_full": 0.559,
+    "predict_and_novelty": 0.547,
+    "learning_update": 6.371
+   },
+   "renderer_cpu_s": 51.68,
+   "renderer_peak_rss_mb": 462.8
+  },
+  {
+   "delivery": 2,
+   "threads": true,
+   "size": 768,
+   "frames": 40,
+   "ok": 40,
+   "timeouts": 0,
+   "restarts": 0,
+   "blank": 0,
+   "warmup_s": 3.4,
+   "wall_s": 15.2,
+   "latency_ms_p50": 237.1,
+   "latency_ms_p90": 259.8,
+   "to_handed_ms_p50": 0.1,
+   "to_frame_ms_p50": 237.0,
+   "renderer_apply_ms_p50": 3,
+   "renderer_draw_ms_p50": 191,
+   "renderer_post_ms_p50": 2,
+   "transfers_ms_p50": 41.0,
+   "rei_ms": {
+    "object_px": [
+     44,
+     88
+    ],
+    "encode_sampled": 1.728,
+    "encode_full": 0.834,
+    "predict_and_novelty": 0.552,
+    "learning_update": 6.644
+   },
+   "renderer_cpu_s": 68.53,
+   "renderer_peak_rss_mb": 485.1
+  }
+ ]
+}

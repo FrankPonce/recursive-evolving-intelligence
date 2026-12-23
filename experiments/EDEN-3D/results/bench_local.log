@@ -1,0 +1,63 @@
+{"size": 64, "mode": "event", "acts": 150, "frames": 18, "timeouts": 0, "latency_median_s": 0.5517, "latency_p90_s": 0.6444, "renderer_cpu_s": 11.38, "renderer_peak_rss_mb": 285.4, "host_cpu_s": 15.67, "vision_cpu_s": 0.062, "wall_s": 25.9, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.6322}
+{"size": 64, "mode": "every", "acts": 150, "frames": 148, "timeouts": 0, "latency_median_s": 0.5941, "latency_p90_s": 0.6259, "renderer_cpu_s": 50.41, "renderer_peak_rss_mb": 285.7, "host_cpu_s": 19.17, "vision_cpu_s": 0.078, "wall_s": 104.2, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.3406}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64437)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"size": 128, "mode": "event", "acts": 150, "frames": 18, "timeouts": 0, "latency_median_s": 0.5781, "latency_p90_s": 0.6207, "renderer_cpu_s": 10.33, "renderer_peak_rss_mb": 296.0, "host_cpu_s": 14.0, "vision_cpu_s": 0.062, "wall_s": 24.4, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.5739}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57297)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"size": 128, "mode": "every", "acts": 150, "frames": 148, "timeouts": 0, "latency_median_s": 0.6182, "latency_p90_s": 0.6288, "renderer_cpu_s": 41.42, "renderer_peak_rss_mb": 285.6, "host_cpu_s": 15.36, "vision_cpu_s": 0.047, "wall_s": 103.8, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.2799}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51985)
+Traceback (most recent call last):
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+{"size": 256, "mode": "event", "acts": 150, "frames": 18, "timeouts": 0, "latency_median_s": 0.5825, "latency_p90_s": 0.6465, "renderer_cpu_s": 8.34, "renderer_peak_rss_mb": 287.5, "host_cpu_s": 13.11, "vision_cpu_s": 0.062, "wall_s": 24.1, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.4633}
+{"size": 256, "mode": "every", "acts": 150, "frames": 148, "timeouts": 0, "latency_median_s": 0.5989, "latency_p90_s": 0.6283, "renderer_cpu_s": 47.03, "renderer_peak_rss_mb": 291.2, "host_cpu_s": 19.53, "vision_cpu_s": 0.078, "wall_s": 104.3, "renderer": "see eye log", "spectators": 0, "renderer_cpu_per_frame_s": 0.3178}

@@ -1,0 +1,90 @@
+
+=== 2026-12-21T15:05:26Z [0 min] 0 environment
+repo_commit: archive
+Model name:                              AMD EPYC 7C13 64-Core Processor
+BIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz
+Python 3.12.3
+32
+numpy 1.26.4 torch 2.16.0+cpu
+
+=== 2026-12-21T15:05:29Z [0 min] 1 unit gate
+OK
+
+=== 2026-12-21T15:05:32Z [0 min] 2 data (--kin-train 800 --kin-val 120 --kin-test 240 --planet-train 6 --planet-test 3 --planet-acts 300, 16 workers)
+train {'streams': 806, 'sequences': 18353, 'events': 0, 'by_source': {'kinematic': 800, 'planet': 6}}
+val {'streams': 120, 'sequences': 2651, 'events': 11702, 'by_source': {'kinematic': 120, 'planet': 0}}
+test {'streams': 243, 'sequences': 6377, 'events': 51936, 'by_source': {'kinematic': 240, 'planet': 3}}
+
+=== 2026-12-21T15:10:39Z [5 min] 3 train + evaluate (--epochs 12)
+baseline geometric {'n': 51936, 'median_mm': 1775.3, 'p90_mm': 36383.5}
+baseline constvel {'n': 51936, 'median_mm': 2050.9, 'p90_mm': 42590.0}
+baseline last_seen {'n': 51936, 'median_mm': 4083.0, 'p90_mm': 14746.0}
+cfc-32 5858 {'n': 51936, 'median_mm': 3433.4, 'p90_mm': 9352.7} train 5914.3 s
+cfc-64 21954 {'n': 51936, 'median_mm': 3641.8, 'p90_mm': 9730.9} train 6683.5 s
+cfc-128 84866 {'n': 51936, 'median_mm': 3841.1, 'p90_mm': 9983.9} train 8445.1 s
+gru 22101 {'n': 51936, 'median_mm': 2412.8, 'p90_mm': 8214.1} train 4838.7 s
+lstm 21712 {'n': 51936, 'median_mm': 2573.7, 'p90_mm': 8975.7} train 5013.1 s
+written results/liquid1/models/metrics.json
+
+=== 2026-12-21T15:53:48Z [48 min] 4 summary (frozen rule)
+  },
+  "last_seen": {
+   "all": 4083.0,
+   "kinematic": 4222.1,
+   "planet": 1203.8,
+   "moving": 4885.5,
+   "static_kin": 3902.0,
+   "long": 8811.0,
+   "span60": 9543.3,
+   "span20": 5360.6,
+   "span5": 2292.7,
+   "natural": 4435.0,
+   "irregular": 5046.5,
+   "regular": 2627.6,
+   "walked_far": 9049.2,
+   "turned_much": 8626.0
+  }
+ },
+ "params": {
+  "cfc-32": 5858,
+  "cfc-64": 21954,
+  "cfc-128": 84866,
+  "gru": 22101,
+  "lstm": 21712
+ },
+ "train_cpu_s": {
+  "cfc-32": 5914.3,
+  "cfc-64": 6683.5,
+  "cfc-128": 8445.1,
+  "gru": 4838.7,
+  "lstm": 5013.1
+ },
+ "runtime": {
+  "cfc-32": {
+   "max_abs_diff": 3.1063886807292107e-07,
+   "ms_per_step_batch1": 0.0376,
+   "ms_per_step_batch32": 0.192,
+   "ms_per_object_step_batch32": 0.006,
+   "params": 5858,
+   "param_bytes": 46864
+  },
+  "cfc-64": {
+   "max_abs_diff": 4.256628509669014e-07,
+   "ms_per_step_batch1": 0.0527,
+   "ms_per_step_batch32": 0.5922,
+   "ms_per_object_step_batch32": 0.0185,
+   "params": 21954,
+   "param_bytes": 175632
+  },
+  "cfc-128": {
+   "max_abs_diff": 2.7001006563942553e-07,
+   "ms_per_step_batch1": 0.1093,
+   "ms_per_step_batch32": 2.2868,
+   "ms_per_object_step_batch32": 0.0715,
+   "params": 84866,
+   "param_bytes": 678928
+  }
+ }
+}
+LIQUID-1 P1 VERDICT: DO NOT ADVANCE
+LIQUID-1 DONE in 48 min

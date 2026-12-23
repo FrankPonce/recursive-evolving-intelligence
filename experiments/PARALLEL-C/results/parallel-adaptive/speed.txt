@@ -1,0 +1,28 @@
+speed-short.txt:
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+speed: 6 deep tasks x factorial / contextual / typed, 40000 candidates per search, batch 256; elements per input 2.2-4.5 (adaptive threshold 16)
+  factorial    off 774,386/s, 2 thr 674,685/s (x0.87), 4 thr 574,934/s (x0.74), 8 thr 684,681/s (x0.88)
+  contextual   off 494,508/s, 2 thr 344,333/s (x0.70), 4 thr 600,844/s (x1.22), 8 thr 586,502/s (x1.19)
+  typed        off 135,727/s, 2 thr 126,195/s (x0.93), 4 thr 142,131/s (x1.05), 8 thr 149,206/s (x1.10)
+SPEED threads 2: 243,693 candidates/s vs 280,865 off (x0.87)
+SPEED threads 4: 287,373 candidates/s vs 280,865 off (x1.02)
+SPEED threads 8: 304,022 candidates/s vs 280,865 off (x1.08)
+SPEED-AUTO threads 2: 279,237 candidates/s vs 280,865 off (x0.994)
+SPEED-AUTO threads 4: 280,212 candidates/s vs 280,865 off (x0.998)
+SPEED-AUTO threads 8: 280,660 candidates/s vs 280,865 off (x0.999)
+speed runs mismatching: 0
+speed-long.txt:
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+speed: 6 deep tasks x factorial / contextual / typed, 20000 candidates per search, batch 256; elements per input 110.0-230.0 (adaptive threshold 16)
+  factorial    off 35,675/s, 2 thr 53,132/s (x1.49), 4 thr 91,136/s (x2.55), 8 thr 122,460/s (x3.43)
+  contextual   off 15,205/s, 2 thr 22,590/s (x1.49), 4 thr 34,058/s (x2.24), 8 thr 45,863/s (x3.02)
+  typed        off 29,278/s, 2 thr 43,763/s (x1.49), 4 thr 65,494/s (x2.24), 8 thr 82,256/s (x2.81)
+SPEED threads 2: 34,908 candidates/s vs 23,446 off (x1.49)
+SPEED threads 4: 53,954 candidates/s vs 23,446 off (x2.30)
+SPEED threads 8: 71,213 candidates/s vs 23,446 off (x3.04)
+SPEED-AUTO threads 2: 35,173 candidates/s vs 23,446 off (x1.500)
+SPEED-AUTO threads 4: 53,618 candidates/s vs 23,446 off (x2.287)
+SPEED-AUTO threads 8: 71,347 candidates/s vs 23,446 off (x3.043)
+speed runs mismatching: 0

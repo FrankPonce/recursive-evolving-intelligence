@@ -1,0 +1,128 @@
+{
+ "disc_unseen_items": 738,
+ "acc": {
+  "M2": 0.4444,
+  "M3": 0.5081,
+  "M4": 0.603
+ },
+ "pairs": {
+  "pairs": 369,
+  "M4_better": 102,
+  "M3_better": 36,
+  "tie": 231,
+  "p_one_sided": 0.0,
+  "both_right": {
+   "M2": 0,
+   "M3": 56,
+   "M4": 128
+  },
+  "one_right": {
+   "M2": 328,
+   "M3": 263,
+   "M4": 189
+  },
+  "none_right": {
+   "M2": 41,
+   "M3": 50,
+   "M4": 52
+  }
+ },
+ "functions": {
+  "hidden_functions": 19,
+  "favor_M4": 11,
+  "favor_M3": 5,
+  "tie": 3,
+  "p_one_sided": 0.105057,
+  "items_per_function": [
+   2,
+   3,
+   3,
+   4,
+   4,
+   5,
+   8,
+   15,
+   29,
+   39,
+   51,
+   52,
+   57,
+   59,
+   65,
+   68,
+   75,
+   87,
+   112
+  ],
+  "largest_function_share": 0.1518,
+  "without_largest_3": {
+   "items": 464,
+   "M3": 0.431,
+   "M4": 0.5431,
+   "M4_only": 96,
+   "M3_only": 44
+  }
+ },
+ "leak_hunt": {
+  "pool size": {
+   "features": 1,
+   "M4_without": 0.603,
+   "vs_M3_without": [
+    127,
+    57,
+    0.0
+   ],
+   "M3_plus_only_this": 0.5081
+  },
+  "near misses": {
+   "features": 2,
+   "M4_without": 0.5108,
+   "vs_M3_without": [
+    69,
+    67,
+    0.465854
+   ],
+   "M3_plus_only_this": 0.5678
+  },
+  "specgap counts": {
+   "features": 10,
+   "M4_without": 0.5515,
+   "vs_M3_without": [
+    90,
+    58,
+    0.005291
+   ],
+   "M3_plus_only_this": 0.5176
+  },
+  "kinds used by near misses": {
+   "features": 5,
+   "M4_without": 0.5949,
+   "vs_M3_without": [
+    123,
+    59,
+    1e-06
+   ],
+   "M3_plus_only_this": 0.5054
+  },
+  "generic specs": {
+   "features": 6,
+   "M4_without": 0.6057,
+   "vs_M3_without": [
+    124,
+    52,
+    0.0
+   ],
+   "M3_plus_only_this": 0.4986
+  },
+  "solve outcome": {
+   "features": 7,
+   "M4_without": 0.603,
+   "vs_M3_without": [
+    128,
+    58,
+    0.0
+   ],
+   "M3_plus_only_this": 0.4959
+  }
+ }
+}

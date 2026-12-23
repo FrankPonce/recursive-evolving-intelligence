@@ -1,0 +1,1087 @@
+{
+ "accounting": [
+  "v6"
+ ],
+ "rates": [
+  "rome-7b12-2"
+ ],
+ "tasks_per_arm": {
+  "B0": 592,
+  "B1": 592,
+  "OFF": 592,
+  "K-A": 592,
+  "K-S": 592,
+  "K-SA": 592,
+  "K-SB": 592,
+  "K-SC": 592,
+  "K-SABC": 592,
+  "P-S": 592,
+  "P-noidx": 592,
+  "P-concat": 592,
+  "P-zipn": 592,
+  "P-wit": 592,
+  "P-pair": 592,
+  "P-typed": 592,
+  "B1+K-SABC": 592,
+  "B1+P-S": 592
+ },
+ "H_WF": {
+  "B0": [
+   114,
+   7
+  ],
+  "B1": [
+   126,
+   7
+  ],
+  "B1+K-SABC": [
+   138,
+   2
+  ],
+  "B1+P-S": [
+   137,
+   7
+  ],
+  "K-A": [
+   118,
+   7
+  ],
+  "K-S": [
+   115,
+   10
+  ],
+  "K-SA": [
+   118,
+   10
+  ],
+  "K-SABC": [
+   130,
+   2
+  ],
+  "K-SB": [
+   117,
+   11
+  ],
+  "K-SC": [
+   126,
+   2
+  ],
+  "OFF": [
+   114,
+   7
+  ],
+  "P-S": [
+   128,
+   7
+  ],
+  "P-concat": [
+   120,
+   7
+  ],
+  "P-noidx": [
+   129,
+   7
+  ],
+  "P-pair": [
+   136,
+   7
+  ],
+  "P-typed": [
+   128,
+   7
+  ],
+  "P-wit": [
+   131,
+   7
+  ],
+  "P-zipn": [
+   124,
+   7
+  ]
+ },
+ "H_by_stream": {
+  "B0": {
+   "S0": 32,
+   "S1": 26,
+   "S2": 29,
+   "S3": 27
+  },
+  "B1": {
+   "S0": 36,
+   "S1": 29,
+   "S2": 31,
+   "S3": 30
+  },
+  "B1+K-SABC": {
+   "S0": 38,
+   "S1": 33,
+   "S2": 35,
+   "S3": 32
+  },
+  "B1+P-S": {
+   "S0": 39,
+   "S1": 31,
+   "S2": 33,
+   "S3": 34
+  },
+  "K-A": {
+   "S0": 34,
+   "S1": 27,
+   "S2": 29,
+   "S3": 28
+  },
+  "K-S": {
+   "S0": 33,
+   "S1": 29,
+   "S2": 28,
+   "S3": 25
+  },
+  "K-SA": {
+   "S0": 35,
+   "S1": 29,
+   "S2": 28,
+   "S3": 26
+  },
+  "K-SABC": {
+   "S0": 36,
+   "S1": 31,
+   "S2": 33,
+   "S3": 30
+  },
+  "K-SB": {
+   "S0": 33,
+   "S1": 28,
+   "S2": 29,
+   "S3": 27
+  },
+  "K-SC": {
+   "S0": 34,
+   "S1": 30,
+   "S2": 33,
+   "S3": 29
+  },
+  "OFF": {
+   "S0": 32,
+   "S1": 26,
+   "S2": 29,
+   "S3": 27
+  },
+  "P-S": {
+   "S0": 36,
+   "S1": 30,
+   "S2": 31,
+   "S3": 31
+  },
+  "P-concat": {
+   "S0": 33,
+   "S1": 28,
+   "S2": 29,
+   "S3": 30
+  },
+  "P-noidx": {
+   "S0": 36,
+   "S1": 30,
+   "S2": 31,
+   "S3": 32
+  },
+  "P-pair": {
+   "S0": 39,
+   "S1": 32,
+   "S2": 31,
+   "S3": 34
+  },
+  "P-typed": {
+   "S0": 36,
+   "S1": 30,
+   "S2": 31,
+   "S3": 31
+  },
+  "P-wit": {
+   "S0": 36,
+   "S1": 31,
+   "S2": 31,
+   "S3": 33
+  },
+  "P-zipn": {
+   "S0": 35,
+   "S1": 29,
+   "S2": 31,
+   "S3": 29
+  }
+ },
+ "integrity": {
+  "identity B0 vs OFF": {
+   "value": [
+    592,
+    0
+   ],
+   "ok": true
+  },
+  "exam fingerprints unchanged (all arms)": {
+   "value": 0,
+   "ok": true
+  },
+  "overshoot bound max(2 x B0 max, B0 max + 1e9)": {
+   "value": {
+    "bound": 1056289476,
+    "arm_max": 85943174,
+    "worst_arm": "B1+P-S"
+   },
+   "ok": true
+  },
+  "completion >= 500 of 592 in every arm": {
+   "value": 592,
+   "ok": true
+  },
+  "determinism replicate": {
+   "value": {
+    "K-SABC": [
+     148,
+     0
+    ],
+    "P-S": [
+     148,
+     0
+    ]
+   },
+   "ok": true
+  }
+ },
+ "integrity_pass": true,
+ "CONST-1": {
+  "S (K-S vs B0), reported only": {
+   "contrast": {
+    "common": 592,
+    "gains": 6,
+    "losses": 5,
+    "net": 1,
+    "H_a": 115,
+    "H_b": 114,
+    "WF_delta": 3,
+    "net_by_stream": {
+     "S0": 1,
+     "S1": 3,
+     "S2": -1,
+     "S3": -2
+    },
+    "units_ratio_med_both_solved": 1.3725687807524476,
+    "gain_tasks": [
+     [
+      "S0A",
+      "S0-A-L0-03"
+     ],
+     [
+      "S1B",
+      "S1-B-L0-05"
+     ],
+     [
+      "S1B",
+      "S1-B-L0-10"
+     ],
+     [
+      "S1B",
+      "S1-B-L0-11"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-04"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-12"
+     ]
+    ],
+    "loss_tasks": [
+     [
+      "S2A",
+      "S2-A-L0-06"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-07"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-08"
+     ],
+     [
+      "S3A",
+      "S3-A-L0-05"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-07"
+     ]
+    ]
+   }
+  },
+  "A": {
+   "pass": true,
+   "no_regression": {
+    "K-SA vs K-S": true,
+    "K-A vs B0": true
+   },
+   "net": {
+    "K-SA vs K-S": 3,
+    "K-A vs B0": 4
+   },
+   "units_ratio_const>=10": {
+    "K-SA vs K-S": [
+     0.5493733924362716,
+     15
+    ],
+    "K-A vs B0": [
+     0.49726974397483836,
+     11
+    ]
+   },
+   "contrasts": {
+    "K-SA vs K-S": {
+     "common": 592,
+     "gains": 3,
+     "losses": 0,
+     "net": 3,
+     "H_a": 118,
+     "H_b": 115,
+     "WF_delta": 0,
+     "net_by_stream": {
+      "S0": 2,
+      "S3": 1
+     },
+     "units_ratio_med_both_solved": 0.9551349653600973,
+     "gain_tasks": [
+      [
+       "S0B",
+       "S0-B-L1-07"
+      ],
+      [
+       "S0B",
+       "S0-B-L1-08"
+      ],
+      [
+       "S3A",
+       "S3-A-L1-08"
+      ]
+     ],
+     "loss_tasks": []
+    },
+    "K-A vs B0": {
+     "common": 592,
+     "gains": 4,
+     "losses": 0,
+     "net": 4,
+     "H_a": 118,
+     "H_b": 114,
+     "WF_delta": 0,
+     "net_by_stream": {
+      "S0": 2,
+      "S1": 1,
+      "S3": 1
+     },
+     "units_ratio_med_both_solved": 0.9554550848655365,
+     "gain_tasks": [
+      [
+       "S0B",
+       "S0-B-L1-07"
+      ],
+      [
+       "S0B",
+       "S0-B-L1-08"
+      ],
+      [
+       "S1B",
+       "S1-B-L0-05"
+      ],
+      [
+       "S3A",
+       "S3-A-L1-08"
+      ]
+     ],
+     "loss_tasks": []
+    }
+   }
+  },
+  "B": {
+   "pass": true,
+   "no_regression": true,
+   "net": 2,
+   "contrast": {
+    "common": 592,
+    "gains": 5,
+    "losses": 3,
+    "net": 2,
+    "H_a": 117,
+    "H_b": 115,
+    "WF_delta": 1,
+    "net_by_stream": {
+     "S0": 0,
+     "S1": -1,
+     "S2": 1,
+     "S3": 2
+    },
+    "units_ratio_med_both_solved": 1.0323805447529,
+    "gain_tasks": [
+     [
+      "S0B",
+      "S0-B-L0-10"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-11"
+     ],
+     [
+      "S2B",
+      "S2-B-L0-11"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-04"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-10"
+     ]
+    ],
+    "loss_tasks": [
+     [
+      "S0A",
+      "S0-A-L0-03"
+     ],
+     [
+      "S1B",
+      "S1-B-L0-11"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-04"
+     ]
+    ]
+   }
+  },
+  "C": {
+   "pass": true,
+   "no_regression": true,
+   "net": 11,
+   "contrast": {
+    "common": 592,
+    "gains": 12,
+    "losses": 1,
+    "net": 11,
+    "H_a": 126,
+    "H_b": 115,
+    "WF_delta": -8,
+    "net_by_stream": {
+     "S0": 1,
+     "S1": 1,
+     "S2": 5,
+     "S3": 4
+    },
+    "units_ratio_med_both_solved": 0.7329753581814125,
+    "gain_tasks": [
+     [
+      "S0B",
+      "S0-B-L0-10"
+     ],
+     [
+      "S1A",
+      "S1-A-L0-02"
+     ],
+     [
+      "S1B",
+      "S1-B-L0-02"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-06"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-07"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-08"
+     ],
+     [
+      "S2A",
+      "S2-A-L0-11"
+     ],
+     [
+      "S2B",
+      "S2-B-L0-11"
+     ],
+     [
+      "S3A",
+      "S3-A-L0-05"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-04"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-07"
+     ],
+     [
+      "S3B",
+      "S3-B-L0-10"
+     ]
+    ],
+    "loss_tasks": [
+     [
+      "S1B",
+      "S1-B-L0-05"
+     ]
+    ]
+   },
+   "reported_hypotheses_median": {
+    "K-S": 1175.0,
+    "K-SC": 0.0
+   },
+   "reported_stage_exhausted": {
+    "K-S": 12,
+    "K-SC": 0
+   }
+  },
+  "combined (K-SABC)": {
+   "pass": true,
+   "checks": {
+    "H - max(H_B0, H_B1) >= 3": {
+     "value": 4,
+     "ok": true
+    },
+    "positive in >= 2 of 4 streams (vs best baseline)": {
+     "value": {
+      "S0": 0,
+      "S1": 2,
+      "S2": 2,
+      "S3": 0
+     },
+     "ok": true
+    },
+    "no stream negative by more than 1 (vs best baseline)": {
+     "value": {
+      "S0": 0,
+      "S1": 2,
+      "S2": 2,
+      "S3": 0
+     },
+     "ok": true
+    },
+    "WF delta vs B0 <= +2": {
+     "value": -5,
+     "ok": true
+    },
+    "losses vs B0 <= max(1, 5% of H_B0)": {
+     "value": [
+      0,
+      5.7
+     ],
+     "ok": true
+    }
+   },
+   "best_baseline": "B1",
+   "per_stream_vs_stricter_of_B0_B1": {
+    "S0": 0,
+    "S1": 2,
+    "S2": 2,
+    "S3": 0
+   }
+  },
+  "reported: B1+K-SABC vs B1": {
+   "common": 592,
+   "gains": 12,
+   "losses": 0,
+   "net": 12,
+   "H_a": 138,
+   "H_b": 126,
+   "WF_delta": -5,
+   "net_by_stream": {
+    "S0": 2,
+    "S1": 4,
+    "S2": 4,
+    "S3": 2
+   },
+   "units_ratio_med_both_solved": 1.0077428312426209,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-L0-03"
+    ],
+    [
+     "S0B",
+     "S0-B-L0-10"
+    ],
+    [
+     "S1A",
+     "S1-A-L0-02"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-02"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-10"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-11"
+    ],
+    [
+     "S2A",
+     "S2-A-L0-04"
+    ],
+    [
+     "S2A",
+     "S2-A-L0-11"
+    ],
+    [
+     "S2A",
+     "S2-A-L0-12"
+    ],
+    [
+     "S2B",
+     "S2-B-L0-11"
+    ],
+    [
+     "S3B",
+     "S3-B-L0-04"
+    ],
+    [
+     "S3B",
+     "S3-B-L0-10"
+    ]
+   ],
+   "loss_tasks": []
+  }
+ },
+ "COMPOSE-1": {
+  "mechanism (P-S)": {
+   "pass": false,
+   "checks": {
+    "H - max(H_B0, H_B1) >= 3": {
+     "value": 2,
+     "ok": false
+    },
+    "positive in >= 2 of 4 streams (vs best baseline)": {
+     "value": {
+      "S0": 0,
+      "S1": 1,
+      "S2": 0,
+      "S3": 1
+     },
+     "ok": true
+    },
+    "no stream negative by more than 1 (vs best baseline)": {
+     "value": {
+      "S0": 0,
+      "S1": 1,
+      "S2": 0,
+      "S3": 1
+     },
+     "ok": true
+    },
+    "WF delta vs B0 <= +2": {
+     "value": 0,
+     "ok": true
+    },
+    "losses vs B0 <= max(1, 5% of H_B0)": {
+     "value": [
+      0,
+      5.7
+     ],
+     "ok": true
+    }
+   },
+   "best_baseline": "B1",
+   "per_stream_vs_stricter_of_B0_B1": {
+    "S0": 0,
+    "S1": 1,
+    "S2": 0,
+    "S3": 1
+   }
+  },
+  "indexing pays (P-S vs P-noidx)": {
+   "pass": false,
+   "median_units_both_solved": [
+    55049999741.0,
+    56192898439.0,
+    128
+   ],
+   "H": [
+    128,
+    129
+   ],
+   "contrast": {
+    "common": 592,
+    "gains": 0,
+    "losses": 1,
+    "net": -1,
+    "H_a": 128,
+    "H_b": 129,
+    "WF_delta": 0,
+    "net_by_stream": {
+     "S3": -1
+    },
+    "units_ratio_med_both_solved": 0.9985109303523627,
+    "gain_tasks": [],
+    "loss_tasks": [
+     [
+      "S3B",
+      "S3-B-L1-08"
+     ]
+    ]
+   },
+   "visited_median": [
+    233.0,
+    232.0
+   ]
+  },
+  "witnesses (P-wit vs P-S)": {
+   "pass": true,
+   "net": 3,
+   "no_regression": true,
+   "contrast": {
+    "common": 592,
+    "gains": 3,
+    "losses": 0,
+    "net": 3,
+    "H_a": 131,
+    "H_b": 128,
+    "WF_delta": 0,
+    "net_by_stream": {
+     "S1": 1,
+     "S3": 2
+    },
+    "units_ratio_med_both_solved": 1.0,
+    "gain_tasks": [
+     [
+      "S1B",
+      "S1-B-L1-07"
+     ],
+     [
+      "S3B",
+      "S3-B-L1-01"
+     ],
+     [
+      "S3B",
+      "S3-B-L1-08"
+     ]
+    ],
+    "loss_tasks": []
+   }
+  },
+  "pairing (P-pair vs P-S), reported only": {
+   "common": 592,
+   "gains": 8,
+   "losses": 0,
+   "net": 8,
+   "H_a": 136,
+   "H_b": 128,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 3,
+    "S1": 2,
+    "S3": 3
+   },
+   "units_ratio_med_both_solved": 1.0,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-C-08"
+    ],
+    [
+     "S0B",
+     "S0-B-C-08"
+    ],
+    [
+     "S0B",
+     "S0-B-L2-14"
+    ],
+    [
+     "S1A",
+     "S1-A-C-08"
+    ],
+    [
+     "S1B",
+     "S1-B-C-08"
+    ],
+    [
+     "S3A",
+     "S3-A-C-07"
+    ],
+    [
+     "S3B",
+     "S3-B-C-04"
+    ],
+    [
+     "S3B",
+     "S3-B-L1-08"
+    ]
+   ],
+   "loss_tasks": []
+  },
+  "memory guard (P-S median peak <= 2 x B0)": {
+   "pass": true,
+   "median_peak_bytes": {
+    "B0": 10892908.5,
+    "P-S": 9772013.5,
+    "B1": 8192575.0
+   },
+   "max_peak_bytes": {
+    "B0": 29221692,
+    "B1": 24782351,
+    "P-S": 24781479
+   }
+  },
+  "reported: P-concat vs B0": {
+   "common": 592,
+   "gains": 6,
+   "losses": 0,
+   "net": 6,
+   "H_a": 120,
+   "H_b": 114,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 1,
+    "S1": 2,
+    "S3": 3
+   },
+   "units_ratio_med_both_solved": 1.6421613867224045,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-L2-12"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-07"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-05"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-01"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-02"
+    ],
+    [
+     "S3B",
+     "S3-B-L1-08"
+    ]
+   ],
+   "loss_tasks": []
+  },
+  "reported: P-zipn vs B0": {
+   "common": 592,
+   "gains": 10,
+   "losses": 0,
+   "net": 10,
+   "H_a": 124,
+   "H_b": 114,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 3,
+    "S1": 3,
+    "S2": 2,
+    "S3": 2
+   },
+   "units_ratio_med_both_solved": 1.6550110439314354,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-L1-06"
+    ],
+    [
+     "S0B",
+     "S0-B-L0-07"
+    ],
+    [
+     "S0B",
+     "S0-B-L1-01"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-06"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-05"
+    ],
+    [
+     "S1B",
+     "S1-B-L1-05"
+    ],
+    [
+     "S2B",
+     "S2-B-C-08"
+    ],
+    [
+     "S2B",
+     "S2-B-L0-06"
+    ],
+    [
+     "S3B",
+     "S3-B-C-09"
+    ],
+    [
+     "S3B",
+     "S3-B-L0-06"
+    ]
+   ],
+   "loss_tasks": []
+  },
+  "reported: P-typed vs B0": {
+   "common": 592,
+   "gains": 14,
+   "losses": 0,
+   "net": 14,
+   "H_a": 128,
+   "H_b": 114,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 4,
+    "S1": 4,
+    "S2": 2,
+    "S3": 4
+   },
+   "units_ratio_med_both_solved": 1.6610800950521294,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-L1-06"
+    ],
+    [
+     "S0A",
+     "S0-A-L2-12"
+    ],
+    [
+     "S0B",
+     "S0-B-L0-07"
+    ],
+    [
+     "S0B",
+     "S0-B-L1-01"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-06"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-07"
+    ],
+    [
+     "S1B",
+     "S1-B-L0-05"
+    ],
+    [
+     "S1B",
+     "S1-B-L1-05"
+    ],
+    [
+     "S2B",
+     "S2-B-C-08"
+    ],
+    [
+     "S2B",
+     "S2-B-L0-06"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-01"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-02"
+    ],
+    [
+     "S3B",
+     "S3-B-C-09"
+    ],
+    [
+     "S3B",
+     "S3-B-L0-06"
+    ]
+   ],
+   "loss_tasks": []
+  },
+  "reported: B1+P-S vs B1": {
+   "common": 592,
+   "gains": 12,
+   "losses": 1,
+   "net": 11,
+   "H_a": 137,
+   "H_b": 126,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 3,
+    "S1": 2,
+    "S2": 2,
+    "S3": 4
+   },
+   "units_ratio_med_both_solved": 1.1323848219643307,
+   "gain_tasks": [
+    [
+     "S0A",
+     "S0-A-L1-06"
+    ],
+    [
+     "S0A",
+     "S0-A-L2-12"
+    ],
+    [
+     "S0B",
+     "S0-B-L0-07"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-06"
+    ],
+    [
+     "S1A",
+     "S1-A-L1-07"
+    ],
+    [
+     "S1B",
+     "S1-B-L1-05"
+    ],
+    [
+     "S2B",
+     "S2-B-C-08"
+    ],
+    [
+     "S2B",
+     "S2-B-L0-06"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-01"
+    ],
+    [
+     "S3A",
+     "S3-A-L1-02"
+    ],
+    [
+     "S3B",
+     "S3-B-C-09"
+    ],
+    [
+     "S3B",
+     "S3-B-L0-06"
+    ]
+   ],
+   "loss_tasks": [
+    [
+     "S1B",
+     "S1-B-L0-08"
+    ]
+   ]
+  }
+ }
+}

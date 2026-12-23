@@ -1,0 +1,17 @@
+{
+ "secs": 10.0,
+ "arms": [
+  "B0",
+  "B1",
+  "P-S"
+ ],
+ "tasks": 148,
+ "stride": 4,
+ "sessions": "S0A,S0B,S1A,S1B,S2A,S2B,S3A,S3B",
+ "levels": "0,1,2,3,control",
+ "shard": "0/1",
+ "tracemalloc": true,
+ "commit": "",
+ "workers": 64,
+ "backend": "python"
+}

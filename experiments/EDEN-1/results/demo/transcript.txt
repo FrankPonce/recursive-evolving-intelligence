@@ -1,0 +1,48 @@
+21000 [scripted] owner places novel_torus at the pond edge
+21008 [agent] learned self-motion: 256.0 turn steps per full turn
+21024 [agent] chooses to investigate o5bce167d0a (value 0.982)
+21136 [agent] push rule learned: 1 consistent hypotheses from 1 rows -> moves = 0
+21136 [taught push, agent's experiment] column r150 h2400: moved=0 (0 mm)
+21140 [agent] chooses to investigate o3ebe84bf86 (value 0.712)
+21352 [agent] push rule eliminated: 1 of 1 hypotheses contradicted by a new observation -> moves = shape
+21352 [agent] push rule revision: 1 consistent hypotheses from 2 rows -> moves = shape
+21352 [taught push, agent's experiment] cube r300 h500: moved=1 (50 mm)
+21356 [agent] chooses to investigate oa07722ae2a (value 1.634)
+21540 [agent] push rule eliminated: 1 of 1 hypotheses contradicted by a new observation -> moves = (shape % 5)
+21540 [agent] push rule revision: 1 consistent hypotheses from 3 rows -> moves = (shape % 5)
+21540 [taught push, agent's experiment] sphere r150 h300: moved=1 (1537 mm)
+21544 [agent] chooses to investigate o311eb984e9 (value 0.932)
+21688 [agent] push rule eliminated: 1 of 1 hypotheses contradicted by a new observation -> moves = (0 if (height > 500) else 1)
+21688 [agent] push rule revision: 2 consistent hypotheses from 4 rows -> moves = (0 if (height > 500) else 1)
+21688 [taught push, agent's experiment] lectern r400 h1200: moved=0 (1 mm)
+21692 [agent] chooses to investigate of7acfd8505 (value 1.714)
+21696 [agent] notices an unfamiliar object o877cc47b72: {'shape': 'torus', 'colour': [180, 90, 210], 'radius': 250, 'height': 350} at [28852, 4705] mm (fwd, right)
+21724 [agent] loses o877cc47b72: occluded by o57c8bb7101 (column); belief [26946, 4694]
+21784 [agent] finds o877cc47b72 again after 64 ticks: predicted [23306, 4690], seen [23217, 4683], error 90 mm
+21852 [agent] push rule eliminated: 1 of 2 hypotheses contradicted by a new observation -> moves = (0 if (height > 500) else 1)
+21852 [taught push, agent's experiment] wall r75 h2300: moved=0 (0 mm)
+21856 [agent] chooses to investigate o877cc47b72 (value 1.092)
+21856 [agent] loses o877cc47b72: occluded by of7acfd8505 (wall); belief [22678, -239]
+21864 [agent] finds o877cc47b72 again after 12 ticks: predicted [22472, -238], seen [22378, -292], error 109 mm
+21872 [agent] loses o877cc47b72: occluded by o57c8bb7101 (column); belief [22124, -521]
+21900 [agent] finds o877cc47b72 again after 32 ticks: predicted [20596, -947], seen [20363, -1045], error 252 mm
+21980 [agent] loses o877cc47b72: occluded by o1f97033a57 (column); belief [14705, -1388]
+22032 [agent] finds o877cc47b72 again after 56 ticks: predicted [11223, -1524], seen [10939, -1536], error 285 mm
+22236 [taught push, agent's experiment] torus r250 h350: moved=1 (183 mm)
+22240 [agent] chooses to investigate o019e21ce03 (value 0.735)
+22580 [taught push, agent's experiment] gate r900 h2500: moved=0 (1 mm)
+22584 [agent] chooses to investigate o8316690c3f (value 1.819)
+22700 [taught push, agent's experiment] lantern r250 h2000: moved=0 (1 mm)
+22704 [agent] chooses to investigate o281241c15f (value 1.823)
+22824 [taught push, agent's experiment] lever r200 h1000: moved=0 (1 mm)
+22828 [agent] chooses to investigate oba13804a86 (value 1.884)
+22940 [agent] push rule learned: 1 consistent hypotheses from 10 rows -> moves = (0 if (height > 500) else 1)
+22940 [taught push, agent's experiment] tablet r400 h1200: moved=0 (0 mm)
+22944 [agent] chooses to investigate o24f2bdb9be (value 1.872)
+23044 [taught push, agent's experiment] drum r300 h600: moved=0 (1 mm)
+23048 [agent] chooses to investigate oe5597486c5 (value 0.684)
+23048 [agent] finds o877cc47b72 again after 796 ticks: predicted [-8435, 22817], seen [22690, 8458], error 34278 mm
+23232 [taught push, agent's experiment] cube r500 h800: moved=0 (0 mm)
+23236 [agent] chooses to investigate o95448018a7 (value 0.438)
+final push rule: moves = (0 if (height > 500) else 1)  (REI's shape codes {'column': 0, 'cube': 1, 'wall': 2, 'lectern': 3, 'gate': 4, 'cone': 5, 'sphere': 6, 'torus': 7, 'lantern': 8, 'drum': 9, 'lever': 10, 'tablet': 11})
+stats: {'acts': 600, 'refound': 350, 'lost': 296, 'pushes': 12}

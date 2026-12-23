@@ -1,0 +1,19 @@
+REPRODUCTION {"totals": [91, 96, 94, 95, 95], "mean": 94.2, "published": 95.4, "accept": [92.4, 98.4]} PASS
+PRIMARY 127 tasks, 30 s, visible examples {"verdict": "REI BEHIND", "tasks": 127, "rei_runs": [61, 61, 61], "other_runs": [92, 94, 93], "rei_median": 61, "other_median": 93, "only_rei": 7, "only_other": 39, "both": 54, "p": 1.831543272601266e-06, "most_lost_in_a_run": 0}
+  WHERE 1 input(s) {"both": 43, "only_rei": 5, "only_other": 27, "neither": 13}
+  WHERE 2 input(s) {"both": 9, "only_rei": 2, "only_other": 9, "neither": 13}
+  WHERE 3 input(s) {"both": 2, "only_rei": 0, "only_other": 3, "neither": 1}
+  WHERE set new {"both": 12, "only_rei": 0, "only_other": 19, "neither": 7}
+  WHERE set sygus {"both": 42, "only_rei": 7, "only_other": 20, "neither": 20}
+REI run 0 at 30 s {"solved": 61, "by_set": {"new": 12, "sygus": 49}, "with_new_hidden": 12, "hidden_pass": 10, "wrong_fits": 2, "no_program": 66, "late": 0, "program_misfits_visible": 0, "strict_solved": 61, "median_solve_s": 13.6087, "wall_h": 0.703, "cpu_h": 0.703, "rss_peak_mb": 608.2, "gpu_peak_mb": 0, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+REI run 1 at 30 s {"solved": 61, "by_set": {"new": 12, "sygus": 49}, "with_new_hidden": 12, "hidden_pass": 10, "wrong_fits": 2, "no_program": 66, "late": 0, "program_misfits_visible": 0, "strict_solved": 61, "median_solve_s": 13.7049, "wall_h": 0.706, "cpu_h": 0.706, "rss_peak_mb": 615.7, "gpu_peak_mb": 0, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+REI run 2 at 30 s {"solved": 61, "by_set": {"new": 12, "sygus": 49}, "with_new_hidden": 12, "hidden_pass": 10, "wrong_fits": 2, "no_program": 66, "late": 0, "program_misfits_visible": 0, "strict_solved": 61, "median_solve_s": 13.7374, "wall_h": 0.704, "cpu_h": 0.704, "rss_peak_mb": 580.1, "gpu_peak_mb": 0, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+REI new set, passes hidden cases (majority of runs) 10 of 38
+CrossBeam GPU run 0 at 30 s {"solved": 92, "by_set": {"new": 29, "sygus": 63}, "with_new_hidden": 29, "hidden_pass": 26, "wrong_fits": 3, "no_program": 31, "late": 4, "program_misfits_visible": 0, "strict_solved": 92, "median_solve_s": 0.6897, "wall_h": 0.646, "cpu_h": 0.646, "rss_peak_mb": 5288.9, "gpu_peak_mb": 172.4, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+CrossBeam GPU run 1 at 30 s {"solved": 94, "by_set": {"new": 29, "sygus": 65}, "with_new_hidden": 29, "hidden_pass": 18, "wrong_fits": 11, "no_program": 29, "late": 4, "program_misfits_visible": 0, "strict_solved": 94, "median_solve_s": 0.6765, "wall_h": 0.606, "cpu_h": 0.606, "rss_peak_mb": 5290.8, "gpu_peak_mb": 168.3, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+CrossBeam GPU run 2 at 30 s {"solved": 93, "by_set": {"new": 30, "sygus": 63}, "with_new_hidden": 30, "hidden_pass": 24, "wrong_fits": 6, "no_program": 30, "late": 4, "program_misfits_visible": 0, "strict_solved": 93, "median_solve_s": 0.7593, "wall_h": 0.621, "cpu_h": 0.621, "rss_peak_mb": 5292.1, "gpu_peak_mb": 170.6, "unrepresentable": 0, "lost": 0, "checks_disagree": 0}
+CrossBeam GPU new set, passes hidden cases (majority of runs) 26 of 38
+CURVE solved within (1, 3, 10, 30, 60)
+  REI (one run per limit; median of 3 at 30) [4, 38, 60, 61, 60]
+  CrossBeam GPU (median of 3 runs) [54, 76, 86, 93, 97]
+  CrossBeam CPU, one core (one run) [30, 46, 63, 72, 78]

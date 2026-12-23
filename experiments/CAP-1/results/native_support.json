@@ -1,0 +1,2921 @@
+{
+ "environments": [
+  {
+   "tag": "rei-own",
+   "strict": false,
+   "kernel": true
+  },
+  {
+   "tag": "macfac-v1",
+   "strict": true,
+   "kernel": true
+  },
+  {
+   "tag": "conceptgraph-v1",
+   "strict": true,
+   "kernel": true
+  },
+  {
+   "tag": "decompose-v1",
+   "strict": true,
+   "kernel": true
+  },
+  {
+   "tag": "decompose-v2",
+   "strict": true,
+   "kernel": true
+  },
+  {
+   "tag": "decompose-v2-nd",
+   "strict": true,
+   "kernel": true
+  }
+ ],
+ "operators": [
+  {
+   "op": "abs",
+   "kind": "first",
+   "sig": "(number) -> number",
+   "module": "builtins",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "add",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "adjacent",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "chars",
+   "kind": "first",
+   "sig": "(text) -> list",
+   "module": "builtins",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "columns",
+   "kind": "first",
+   "sig": "(list) -> record",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "concat",
+   "kind": "first",
+   "sig": "(list, list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "d_cons",
+   "kind": "first",
+   "sig": "(number, list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "d_div",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "exnihilo.numeric",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "python (strict)",
+    "conceptgraph-v1": "python (strict)",
+    "decompose-v1": "python (strict)",
+    "decompose-v2": "python (strict)",
+    "decompose-v2-nd": "python (strict)"
+   },
+   "bidir": "-",
+   "search": "python",
+   "deduce": "-",
+   "reach_chain_checks": "python (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_drop",
+   "kind": "first",
+   "sig": "(list, number) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_even",
+   "kind": "first",
+   "sig": "(number) -> bool",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_every2",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "rei.solver",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_fdiv",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "rei.solver",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_floor",
+   "kind": "first",
+   "sig": "(number) -> number",
+   "module": "exnihilo.numeric",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "python (strict)",
+    "conceptgraph-v1": "python (strict)",
+    "decompose-v1": "python (strict)",
+    "decompose-v2": "python (strict)",
+    "decompose-v2-nd": "python (strict)"
+   },
+   "bidir": "-",
+   "search": "python",
+   "deduce": "-",
+   "reach_chain_checks": "python (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_gt",
+   "kind": "first",
+   "sig": "(number, number) -> bool",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_head",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_ifl",
+   "kind": "first",
+   "sig": "(bool, list, list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_ifn",
+   "kind": "first",
+   "sig": "(bool, number, number) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_init",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k0",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k1",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k2",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k3",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k4",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k5",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k6",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k7",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k8",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_k9",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_last",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_max",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_min",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_mod",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_mul",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "d_nsort",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_nth",
+   "kind": "first",
+   "sig": "(list, number) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_product",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "d_scan",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "rei.solver",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_single",
+   "kind": "first",
+   "sig": "(number) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_snoc",
+   "kind": "first",
+   "sig": "(list, number) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "d_tail",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "d_take",
+   "kind": "first",
+   "sig": "(list, number) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "delta",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "e_filter",
+   "kind": "higher",
+   "sig": "body list -> bool; (list) -> list",
+   "module": "exnihilo.typed",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_filteri",
+   "kind": "higher",
+   "sig": "body list -> bool; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_filterw",
+   "kind": "higher",
+   "sig": "body list -> bool; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_fix",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_fold0",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> number",
+   "module": "exnihilo.folds",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_fold2",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.numeric",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_fold2h",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.numeric",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_map",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.typed",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_mapi",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_mapn",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> list",
+   "module": "exnihilo.typed",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_mapw",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_reduce",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> number",
+   "module": "exnihilo.folds",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_scan0",
+   "kind": "higher",
+   "sig": "body list -> number; (list) -> list",
+   "module": "exnihilo.folds",
+   "present_in": [
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "-",
+   "search": "native",
+   "deduce": "-",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_scan2",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "e_scan2h",
+   "kind": "higher",
+   "sig": "body list -> list; (list) -> list",
+   "module": "exnihilo.positional",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "equal",
+   "kind": "first",
+   "sig": "(*, *) -> bool",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "flatten",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "graph",
+   "kind": "first",
+   "sig": "(list) -> record",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "h_filter",
+   "kind": "higher",
+   "sig": "body number -> bool; (list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "h_map",
+   "kind": "higher",
+   "sig": "body number -> number; (list) -> list",
+   "module": "exnihilo.substrates",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": true,
+   "native_higher_ext": true,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "body visits per element count against the same fuel (xdepth per nesting)"
+   ]
+  },
+  {
+   "op": "histogram",
+   "kind": "first",
+   "sig": "(list) -> record",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "intersect",
+   "kind": "first",
+   "sig": "(list, list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "items",
+   "kind": "first",
+   "sig": "(record) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "keys",
+   "kind": "first",
+   "sig": "(record) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "length",
+   "kind": "first",
+   "sig": "(*) -> number",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "lines",
+   "kind": "first",
+   "sig": "(text) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "python",
+    "macfac-v1": "python (strict)",
+    "conceptgraph-v1": "python (strict)",
+    "decompose-v1": "python (strict)",
+    "decompose-v2": "python (strict)",
+    "decompose-v2-nd": "python (strict)"
+   },
+   "bidir": "python",
+   "search": "python",
+   "deduce": "python",
+   "reach_chain_checks": "python (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "lower",
+   "kind": "first",
+   "sig": "(text) -> text",
+   "module": "?",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "python",
+    "macfac-v1": "python (strict)",
+    "conceptgraph-v1": "python (strict)",
+    "decompose-v1": "python (strict)",
+    "decompose-v2": "python (strict)",
+    "decompose-v2-nd": "python (strict)"
+   },
+   "bidir": "python",
+   "search": "python",
+   "deduce": "python",
+   "reach_chain_checks": "python (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "pair",
+   "kind": "first",
+   "sig": "(*, *) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "render",
+   "kind": "first",
+   "sig": "(*) -> text",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "reverse",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "rows",
+   "kind": "first",
+   "sig": "(record) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "sort",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "subtract",
+   "kind": "first",
+   "sig": "(number, number) -> number",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "resource",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output",
+    "strict-v1 resource bound (MAX_ITEMS / 1e12) checked before the call"
+   ]
+  },
+  {
+   "op": "sum",
+   "kind": "first",
+   "sig": "(list) -> number",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "unique",
+   "kind": "first",
+   "sig": "(list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "values",
+   "kind": "first",
+   "sig": "(record) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "words",
+   "kind": "first",
+   "sig": "(text) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "python",
+    "macfac-v1": "python (strict)",
+    "conceptgraph-v1": "python (strict)",
+    "decompose-v1": "python (strict)",
+    "decompose-v2": "python (strict)",
+    "decompose-v2-nd": "python (strict)"
+   },
+   "bidir": "python",
+   "search": "python",
+   "deduce": "python",
+   "reach_chain_checks": "python (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": false,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  },
+  {
+   "op": "zip",
+   "kind": "first",
+   "sig": "(list, list) -> list",
+   "module": "exnihilo.cosmos",
+   "present_in": [
+    "rei-own",
+    "macfac-v1",
+    "conceptgraph-v1",
+    "decompose-v1",
+    "decompose-v2",
+    "decompose-v2-nd"
+   ],
+   "kernel": {
+    "rei-own": "native",
+    "macfac-v1": "native (strict)",
+    "conceptgraph-v1": "native (strict)",
+    "decompose-v1": "native (strict)",
+    "decompose-v2": "native (strict)",
+    "decompose-v2-nd": "native (strict)"
+   },
+   "bidir": "native",
+   "search": "native",
+   "deduce": "native",
+   "reach_chain_checks": "native (strict)",
+   "strict_rule": "kinds",
+   "native_first_impl": true,
+   "native_higher_base": false,
+   "native_higher_ext": false,
+   "caps": [
+    "size",
+    "depth",
+    "fuel (1 visit per node)",
+    "value bounds on the output"
+   ]
+  }
+ ]
+}

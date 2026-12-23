@@ -1,0 +1,9081 @@
+{
+ "secs": 10.0,
+ "workers": 4,
+ "families": {
+  "J0": {
+   "source sha256": "c698b95df2a7d12d046cfa4bb590c50d33f36540f9dad5282a7c378de0274f98",
+   "solved": {
+    "reibest": {
+     "0": 9,
+     "1": 5,
+     "2": 3,
+     "3": 0,
+     "control": 1
+    },
+    "rei:none": {
+     "0": 11,
+     "1": 9,
+     "2": 7,
+     "3": 0,
+     "control": 4
+    },
+    "rei:recursive": {
+     "0": 11,
+     "1": 10,
+     "2": 8,
+     "3": 0,
+     "control": 4
+    }
+   }
+  },
+  "J1": {
+   "source sha256": "561e45715a328fc0aacf9536b6108b03b15c2b043f92449502a8b40281da0277",
+   "solved": {
+    "reibest": {
+     "0": 9,
+     "1": 8,
+     "2": 6,
+     "3": 2,
+     "control": 4
+    },
+    "rei:none": {
+     "0": 11,
+     "1": 10,
+     "2": 11,
+     "3": 7,
+     "control": 5
+    },
+    "rei:recursive": {
+     "0": 11,
+     "1": 10,
+     "2": 11,
+     "3": 5,
+     "control": 5
+    }
+   }
+  },
+  "J2": {
+   "source sha256": "06b054a427b059c36503009e7cb6b7492d7b466bac5bd0cafa3ffe8032c1e21d",
+   "solved": {
+    "reibest": {
+     "0": 8,
+     "1": 1,
+     "2": 1,
+     "3": 0,
+     "control": 4
+    },
+    "rei:none": {
+     "0": 8,
+     "1": 3,
+     "2": 2,
+     "3": 0,
+     "control": 6
+    },
+    "rei:recursive": {
+     "0": 8,
+     "1": 3,
+     "2": 2,
+     "3": 0,
+     "control": 6
+    }
+   }
+  },
+  "G0": {
+   "source sha256": "c484f61ec60ddccc22e8737ff3c0920b8b1d14af5fe47e392f803fc620a72653",
+   "solved": {
+    "reibest": {
+     "0": 10,
+     "1": 8,
+     "2": 3,
+     "3": 1,
+     "control": 2
+    },
+    "rei:none": {
+     "0": 11,
+     "1": 12,
+     "2": 5,
+     "3": 2,
+     "control": 4
+    },
+    "rei:recursive": {
+     "0": 11,
+     "1": 12,
+     "2": 9,
+     "3": 4,
+     "control": 4
+    }
+   }
+  }
+ },
+ "total": {
+  "reibest": {
+   "0": 36,
+   "1": 22,
+   "2": 13,
+   "3": 3,
+   "control": 11
+  },
+  "rei:none": {
+   "0": 41,
+   "1": 34,
+   "2": 25,
+   "3": 9,
+   "control": 19
+  },
+  "rei:recursive": {
+   "0": 41,
+   "1": 35,
+   "2": 30,
+   "3": 9,
+   "control": 19
+  }
+ },
+ "paired": {
+  "rei:recursive - rei:none (levels 2,3)": {
+   "diff": 5,
+   "n": 158,
+   "wins": 8,
+   "losses": 3,
+   "boot95": [
+    -1,
+    12
+   ],
+   "per family": {
+    "G0": 6,
+    "J0": 1,
+    "J1": -2,
+    "J2": 0
+   }
+  },
+  "rei:none - reibest (levels 1,2,3)": {
+   "diff": 30,
+   "n": 206,
+   "wins": 32,
+   "losses": 2,
+   "boot95": [
+    20,
+    41
+   ],
+   "per family": {
+    "G0": 7,
+    "J0": 8,
+    "J1": 12,
+    "J2": 3
+   }
+  }
+ },
+ "solved via": {
+  "reibest": {
+   "macfac-v1": 60,
+   "conceptgraph-v1": 18,
+   "decompose-v1": 7
+  },
+  "rei:none": {
+   "deduce": 59,
+   "bidir": 27,
+   "conceptgraph-v1": 34,
+   "decompose-v1": 4,
+   "macfac-v1": 4
+  },
+  "rei:recursive": {
+   "deduce": 58,
+   "bidir": 53,
+   "conceptgraph-v1": 15,
+   "decompose-v1": 4,
+   "macfac-v1": 4
+  }
+ },
+ "library": {
+  "J0/rei:recursive": {
+   "size": 28,
+   "growth": [
+    {
+     "added": 5,
+     "built on earlier": 0
+    },
+    {
+     "added": 11,
+     "built on earlier": 6
+    },
+    {
+     "added": 12,
+     "built on earlier": 10
+    }
+   ]
+  },
+  "J1/rei:recursive": {
+   "size": 30,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 5
+    },
+    {
+     "added": 12,
+     "built on earlier": 8
+    }
+   ]
+  },
+  "J2/rei:recursive": {
+   "size": 28,
+   "growth": [
+    {
+     "added": 4,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 4
+    }
+   ]
+  },
+  "G0/rei:recursive": {
+   "size": 30,
+   "growth": [
+    {
+     "added": 6,
+     "built on earlier": 0
+    },
+    {
+     "added": 12,
+     "built on earlier": 5
+    },
+    {
+     "added": 12,
+     "built on earlier": 12
+    }
+   ]
+  }
+ },
+ "total s": 1474.1,
+ "rows": [
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-01",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.26
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-02",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.1
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-03",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-04",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-05",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.06
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-06",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-07",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.17
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-08",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-09",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.01
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-10",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-11",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.16
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-01",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.47
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-02",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.96
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-03",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.12
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-04",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.67
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.92
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.82
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-07",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.99
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.08
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-09",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.11
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.25
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-11",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.06
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L1-12",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.46
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-01",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.49
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-02",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.68
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.98
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.13
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.02
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.08
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.2
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.07
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.04
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.07
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-11",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.56
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.2
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.92
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-14",
+   "level": 2,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.06
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.76
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-16",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.6
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.04
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.86
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-19",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.73
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.57
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.6
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.73
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.85
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.74
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-09",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.19
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.51
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.71
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.9
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-13",
+   "level": 3,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.4
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.71
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.64
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.7
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.65
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.71
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-01",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.16
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.86
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-03",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-04",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.54
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.69
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-08",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.51
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.81
+  },
+  {
+   "family": "J1",
+   "arm": "reibest",
+   "task": "J1-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.13
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.25
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.74
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.26
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-02",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.96
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.95
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.99
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-05",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.82
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 12.18
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-08",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.78
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.06
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.51
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-01",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.71
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-03",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-04",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.6
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.77
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-10",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.69
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.6
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.77
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.73
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-14",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.29
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-15",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.83
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.68
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.58
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.59
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.63
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.46
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.46
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.61
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.79
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.52
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.55
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.76
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-01",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.51
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-03",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.24
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.95
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.7
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.63
+  },
+  {
+   "family": "J0",
+   "arm": "rei:recursive",
+   "task": "J0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.61
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-01",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.29
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-02",
+   "level": 0,
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 7.35
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-03",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.06
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-04",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-05",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-06",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-07",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-08",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-09",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.24
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-10",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-11",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L0-12",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-01",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.23
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-02",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.89
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-04",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-05",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.34
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.51
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-07",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.51
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.94
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-09",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.69
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.93
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.77
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-04",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.58
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.05
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.88
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-10",
+   "level": 2,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.67
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.21
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.1
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.48
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.04
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.82
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.19
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.66
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.49
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.64
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.58
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.59
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.02
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.77
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.64
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.79
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.57
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.69
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.8
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.9
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.1
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.86
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.68
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.63
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-01",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-03",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.69
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.1
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.59
+  },
+  {
+   "family": "J0",
+   "arm": "reibest",
+   "task": "J0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.97
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.05
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.14
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.33
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.86
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.24
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-02",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.82
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-03",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.97
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-04",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.92
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-05",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 12.16
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.14
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.14
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-01",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.92
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-02",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.12
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.41
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-04",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.75
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.41
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.46
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.79
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.42
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-10",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.23
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.59
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.57
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-14",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.22
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-15",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.91
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-17",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.81
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.3
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.26
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.42
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.57
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-01",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.59
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-03",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.91
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.78
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-07",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "J0",
+   "arm": "rei:none",
+   "task": "J0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.71
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.67
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-07",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.96
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.19
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.83
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.81
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-02",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.73
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-03",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.62
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.68
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-05",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.62
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-06",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.1
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.11
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-10",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.79
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L1-12",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.8
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-01",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.35
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-02",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.97
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-03",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-04",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.38
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-08",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.21
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-09",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.95
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.79
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.74
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-13",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-14",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.12
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.86
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-17",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.68
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.55
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-19",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.02
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-01",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.75
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-04",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 5.19
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-06",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.73
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-07",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 2.62
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.58
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-09",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.12
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.58
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-12",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 10.18
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-13",
+   "level": 3,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.95
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.52
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.75
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-17",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 5.59
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-18",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.06
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.56
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.81
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.62
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.19
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.9
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-08",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.36
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.59
+  },
+  {
+   "family": "J1",
+   "arm": "rei:recursive",
+   "task": "J1-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.71
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.71
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-07",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.19
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.78
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L0-12",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-02",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.93
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-03",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-04",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.64
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-05",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.51
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.12
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-07",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.1
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-08",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.11
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.66
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-10",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.6
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L1-12",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-01",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.77
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-03",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.57
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-04",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.7
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.29
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.54
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-08",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.45
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-09",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.97
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-10",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.74
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-11",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.57
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.45
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-13",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.9
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-14",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.21
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.44
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-16",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.71
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-17",
+   "level": 2,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 1.69
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.72
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-19",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.82
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.92
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-01",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.21
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-02",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.8
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.25
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-06",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.15
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-07",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.18
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-09",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.84
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.48
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-12",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 9.96
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-13",
+   "level": 3,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.7
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.73
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.59
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.48
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-18",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 10.25
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.44
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.65
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-01",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.01
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-03",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-04",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.69
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.61
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-08",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.3
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.47
+  },
+  {
+   "family": "J1",
+   "arm": "rei:none",
+   "task": "J1-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-01",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.96
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-02",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.93
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-03",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.06
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-04",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-05",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-06",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-07",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-08",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-09",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-10",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-11",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-03",
+   "level": 1,
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.4
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-04",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-07",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-09",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.21
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.19
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-11",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.86
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.42
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.58
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.53
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.57
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-05",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 4.82
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.51
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.86
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.58
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.62
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.69
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.48
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.04
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.59
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.57
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.66
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.55
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.53
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.68
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.96
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.64
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.6
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.59
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.7
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.56
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.56
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.49
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.49
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.73
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.91
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.8
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.61
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.77
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.31
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-02",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.58
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.56
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.72
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-06",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.26
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-09",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.26
+  },
+  {
+   "family": "J2",
+   "arm": "reibest",
+   "task": "J2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.73
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.12
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-09",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.12
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.13
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-11",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-04",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-05",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.76
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.09
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-07",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-09",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.71
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.83
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.82
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.01
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.96
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.08
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-05",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.93
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.88
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.94
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.86
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.1
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.28
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.49
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.1
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.88
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.04
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.82
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.95
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.9
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.05
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.17
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.98
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.93
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.43
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.08
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.16
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.96
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.95
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.95
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.06
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.67
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.79
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.94
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.99
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-06",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.03
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-08",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.78
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-09",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:none",
+   "task": "J2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-01",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.94
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-02",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.08
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-03",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-04",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-05",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-06",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.93
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-07",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-08",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-09",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-10",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-11",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.03
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L0-12",
+   "level": 0,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.14
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-01",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.07
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-02",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.56
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-03",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.3
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-04",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.38
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-05",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.87
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-06",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.74
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-07",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-08",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.32
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-09",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.73
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.82
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-11",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 4.95
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L1-12",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.27
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.65
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.88
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.66
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-05",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.72
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.61
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.58
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.67
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.63
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-10",
+   "level": 2,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.55
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.64
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.82
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.66
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-14",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 4.89
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.49
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.81
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.76
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.52
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-19",
+   "level": 2,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.51
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.62
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.55
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.66
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.68
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.73
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.74
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.82
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.76
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.67
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.65
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.47
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.75
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-14",
+   "level": 3,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.66
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 7.02
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.9
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.78
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.83
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.41
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-02",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-04",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.24
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.65
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-06",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.79
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "reibest",
+   "task": "G0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 6.89
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.81
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.19
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-09",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.13
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.1
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-11",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L0-12",
+   "level": 0,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-01",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-02",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-03",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-04",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-05",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.81
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-06",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.17
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-07",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-08",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-09",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.8
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-10",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.8
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.84
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L1-12",
+   "level": 1,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.03
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.17
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.08
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.94
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-05",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.45
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-06",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.05
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.08
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-10",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.14
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.84
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.12
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-14",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-15",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.97
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.14
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.94
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-01",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.1
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.03
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.23
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.86
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.1
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.97
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-10",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.89
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.89
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.83
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.83
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-14",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.02
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.77
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.91
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-17",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.99
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.84
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-19",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.98
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.95
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.39
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-02",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.11
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-03",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.83
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-04",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.83
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-06",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.42
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-08",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.92
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-09",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "J2",
+   "arm": "rei:recursive",
+   "task": "J2-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.2
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.36
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.77
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L0-12",
+   "level": 0,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.1
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-02",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.67
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-03",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.63
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-04",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.49
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.08
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-06",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.12
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-07",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-08",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.87
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-10",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.93
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.76
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L1-12",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.7
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.67
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-02",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.2
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.22
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-04",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.13
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-05",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.52
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-06",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.72
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.54
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.39
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-10",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.65
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-11",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-14",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.2
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-15",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.65
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.39
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.24
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-18",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.36
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-01",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 1.24
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-04",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.3
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.33
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.21
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.09
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.14
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-13",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-14",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.15
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 8.98
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.1
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-17",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.38
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-18",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-19",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.14
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.16
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.53
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-02",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.81
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-04",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.66
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.05
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.32
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:none",
+   "task": "G0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.16
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-01",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.04
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-02",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-03",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-04",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-05",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.29
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-06",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-07",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 1.44
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-08",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.82
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-09",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-10",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.01
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-11",
+   "level": 0,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.02
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L0-12",
+   "level": 0,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 3.08
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-01",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-02",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.85
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-03",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.66
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-04",
+   "level": 1,
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.69
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-05",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.08
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-06",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.14
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-07",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.61
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-08",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-09",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.88
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-10",
+   "level": 1,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.99
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-11",
+   "level": 1,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L1-12",
+   "level": 1,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.64
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-01",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.69
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-02",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.35
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-03",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.4
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-04",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.77
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-05",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.72
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-06",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.89
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-07",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-08",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-09",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.29
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-10",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.26
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-11",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.69
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-12",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.5
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-13",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.38
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-14",
+   "level": 2,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.54
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-15",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.81
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-16",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.43
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-17",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.48
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-18",
+   "level": 2,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 5.15
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-19",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.76
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L2-20",
+   "level": 2,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-01",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 1.26
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-02",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.34
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-03",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.15
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-04",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.73
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-05",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.37
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-06",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.59
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-07",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.31
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-08",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.53
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-09",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.48
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-11",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.28
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-12",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.18
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-13",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 2.62
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-14",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.45
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-15",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.2
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-16",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.33
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-17",
+   "level": 3,
+   "via": "conceptgraph-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 9.8
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-18",
+   "level": 3,
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.94
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-19",
+   "level": 3,
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": false,
+   "wall": 0.15
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-L3-20",
+   "level": 3,
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.51
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-01",
+   "level": "control",
+   "via": "macfac-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 6.66
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-02",
+   "level": "control",
+   "via": "bidir",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 2.94
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-03",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-04",
+   "level": "control",
+   "via": "decompose-v1",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 8.8
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-05",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.14
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-06",
+   "level": "control",
+   "via": "deduce",
+   "fit": true,
+   "hidden_ok": true,
+   "wall": 0.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-07",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-08",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.35
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-09",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 10.0
+  },
+  {
+   "family": "G0",
+   "arm": "rei:recursive",
+   "task": "G0-C-10",
+   "level": "control",
+   "via": null,
+   "fit": false,
+   "hidden_ok": false,
+   "wall": 9.17
+  }
+ ]
+}

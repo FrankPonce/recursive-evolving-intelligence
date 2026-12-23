@@ -1,0 +1,33 @@
+{
+ "control_lost_fit": true,
+ "readings": [
+  "a"
+ ],
+ "line": {
+  "task": "control",
+  "returned_program": false,
+  "exhausted": "WorkExhausted",
+  "exhausted_at": "candidate",
+  "stage_at_end": "control-bidir",
+  "guard_would_refuse": false,
+  "stages_with_full_fit": [
+   {
+    "stage": "control-bidir",
+    "partial_full": 1
+   }
+  ],
+  "stage_count": 1,
+  "python_fitting_keys": [
+   {
+    "stage": "control-bidir",
+    "class": "Enumerator",
+    "armed": false,
+    "kept_before_crossing": true,
+    "units_over_limit": 0.980392,
+    "fits_plain": true,
+    "fits_installed": true,
+    "installed_via": "reasoning.fits"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "budget": [
+  "work",
+  1.0
+ ],
+ "backend": "native3",
+ "arms": [
+  "NEW+ALL+M2r+W2+META1V2"
+ ],
+ "tasks": 6,
+ "library": null,
+ "relevance": false,
+ "topk": null,
+ "taught": null,
+ "taught_memories": false,
+ "compile": true,
+ "workers": 8,
+ "affinity": "physical",
+ "features": {
+  "induce": true,
+  "induce_sm": true,
+  "compose1": true,
+  "const1": true,
+  "translate": true,
+  "native_backward": true,
+  "STORE_TRANSLATE": true
+ },
+ "cores_per_worker": 1,
+ "parallel_batch": "0",
+ "parallel_threads": "0",
+ "parallel_min_elements": "default",
+ "lib_bound": "",
+ "portfolio": "auto",
+ "specialists": "",
+ "cpu_model": "AMD EPYC 9655 96-Core Processor",
+ "logical_cpus": 16,
+ "started": 1797865970.2223828,
+ "arm_order": "rotate",
+ "pool": {
+  "ledger": {
+   "S0A:S0-A-L0-01": 0.95004953958,
+   "S0A:S0-A-L0-02": 0.45322396308,
+   "S0A:S0-A-L0-03": 0.9500613929,
+   "S0A:S0-A-L0-04": 0.40188152554,
+   "S0A:S0-A-L0-05": 0.95003471002,
+   "S0A:S0-A-L0-06": 0.4192224896
+  },
+  "cap": 0.1,
+  "source": "results/meta1-c2-smoke/work_fixed_dev592"
+ }
+}

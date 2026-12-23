@@ -1,0 +1,550 @@
+{
+ "planet_radius_m": 200,
+ "home": [
+  0,
+  0
+ ],
+ "convention": "as PLACES_CORE.json; sizes metres",
+ "source": "art pass, tools/eden_planet_art_places.py",
+ "places": [
+  {
+   "name": "art.tree1",
+   "kind": "tree",
+   "lat": 5.0,
+   "lon": 17.0,
+   "size": {
+    "radius": 1.2,
+    "height": 14.0
+   },
+   "behaviour": "the great tree: a landmark seen from the whole first region"
+  },
+  {
+   "name": "art.column1",
+   "kind": "column",
+   "lat": -9.0,
+   "lon": -21.0,
+   "size": {
+    "radius": 1.6,
+    "height": 18.0
+   },
+   "behaviour": "the tall tower: a pale landmark; climbable later, solid now"
+  },
+  {
+   "name": "art.rock_high1",
+   "kind": "rock_high",
+   "lat": 24.0,
+   "lon": -0.255,
+   "size": {
+    "radius": 1.8,
+    "height": 7.0
+   },
+   "behaviour": "cliff arch pillar; the planet draws the stone span above head height (scenery)"
+  },
+  {
+   "name": "art.rock_high2",
+   "kind": "rock_high",
+   "lat": 24.0,
+   "lon": -1.745,
+   "size": {
+    "radius": 1.8,
+    "height": 7.0
+   },
+   "behaviour": "cliff arch pillar; the planet draws the stone span above head height (scenery)"
+  },
+  {
+   "name": "art.tree2",
+   "kind": "tree",
+   "lat": -17.0,
+   "lon": 14.0,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree3",
+   "kind": "tree",
+   "lat": -15.923,
+   "lon": 13.608,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree4",
+   "kind": "tree",
+   "lat": -14.846,
+   "lon": 13.216,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree5",
+   "kind": "tree",
+   "lat": -16.608,
+   "lon": 15.077,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree6",
+   "kind": "tree",
+   "lat": -15.531,
+   "lon": 14.685,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree7",
+   "kind": "tree",
+   "lat": -14.454,
+   "lon": 14.293,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree8",
+   "kind": "tree",
+   "lat": -16.216,
+   "lon": 16.154,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree9",
+   "kind": "tree",
+   "lat": -15.139,
+   "lon": 15.762,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree10",
+   "kind": "tree",
+   "lat": -14.062,
+   "lon": 15.37,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree11",
+   "kind": "tree",
+   "lat": -15.824,
+   "lon": 17.23,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree12",
+   "kind": "tree",
+   "lat": -14.747,
+   "lon": 16.838,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree13",
+   "kind": "tree",
+   "lat": -13.67,
+   "lon": 16.446,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard west: fruit tree in rows"
+  },
+  {
+   "name": "art.tree14",
+   "kind": "tree",
+   "lat": 9.5,
+   "lon": -30.0,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree15",
+   "kind": "tree",
+   "lat": 9.892,
+   "lon": -31.077,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree16",
+   "kind": "tree",
+   "lat": 10.284,
+   "lon": -32.154,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree17",
+   "kind": "tree",
+   "lat": 10.577,
+   "lon": -29.608,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree18",
+   "kind": "tree",
+   "lat": 10.969,
+   "lon": -30.685,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree19",
+   "kind": "tree",
+   "lat": 11.361,
+   "lon": -31.762,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree20",
+   "kind": "tree",
+   "lat": 11.654,
+   "lon": -29.216,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree21",
+   "kind": "tree",
+   "lat": 12.046,
+   "lon": -30.293,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree22",
+   "kind": "tree",
+   "lat": 12.438,
+   "lon": -31.37,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree23",
+   "kind": "tree",
+   "lat": 12.73,
+   "lon": -28.824,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree24",
+   "kind": "tree",
+   "lat": 13.122,
+   "lon": -29.901,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.tree25",
+   "kind": "tree",
+   "lat": 13.514,
+   "lon": -30.978,
+   "size": {
+    "radius": 0.35,
+    "height": 4.2
+   },
+   "behaviour": "orchard south: fruit tree in rows"
+  },
+  {
+   "name": "art.rock_high3",
+   "kind": "rock_high",
+   "lat": -22.0,
+   "lon": -12.0,
+   "size": {
+    "radius": 1.4,
+    "height": 2.6
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high4",
+   "kind": "rock_high",
+   "lat": -21.521,
+   "lon": -11.429,
+   "size": {
+    "radius": 1.15,
+    "height": 2.2
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high5",
+   "kind": "rock_high",
+   "lat": -22.235,
+   "lon": -12.646,
+   "size": {
+    "radius": 0.8999999999999999,
+    "height": 1.8
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high6",
+   "kind": "rock_high",
+   "lat": -22.794,
+   "lon": -11.542,
+   "size": {
+    "radius": 0.6499999999999999,
+    "height": 1.4
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high7",
+   "kind": "rock_high",
+   "lat": 24.0,
+   "lon": 6.0,
+   "size": {
+    "radius": 1.4,
+    "height": 2.6
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high8",
+   "kind": "rock_high",
+   "lat": 24.479,
+   "lon": 6.571,
+   "size": {
+    "radius": 1.15,
+    "height": 2.2
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high9",
+   "kind": "rock_high",
+   "lat": 23.765,
+   "lon": 5.354,
+   "size": {
+    "radius": 0.8999999999999999,
+    "height": 1.8
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high10",
+   "kind": "rock_high",
+   "lat": 23.206,
+   "lon": 6.458,
+   "size": {
+    "radius": 0.6499999999999999,
+    "height": 1.4
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high11",
+   "kind": "rock_high",
+   "lat": 2.0,
+   "lon": 24.0,
+   "size": {
+    "radius": 1.4,
+    "height": 2.6
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high12",
+   "kind": "rock_high",
+   "lat": 2.479,
+   "lon": 24.571,
+   "size": {
+    "radius": 1.15,
+    "height": 2.2
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high13",
+   "kind": "rock_high",
+   "lat": 1.765,
+   "lon": 23.354,
+   "size": {
+    "radius": 0.8999999999999999,
+    "height": 1.8
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high14",
+   "kind": "rock_high",
+   "lat": 1.206,
+   "lon": 24.458,
+   "size": {
+    "radius": 0.6499999999999999,
+    "height": 1.4
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high15",
+   "kind": "rock_high",
+   "lat": -3.0,
+   "lon": -26.0,
+   "size": {
+    "radius": 1.4,
+    "height": 2.6
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high16",
+   "kind": "rock_high",
+   "lat": -2.521,
+   "lon": -25.429,
+   "size": {
+    "radius": 1.15,
+    "height": 2.2
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high17",
+   "kind": "rock_high",
+   "lat": -3.235,
+   "lon": -26.646,
+   "size": {
+    "radius": 0.8999999999999999,
+    "height": 1.8
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.rock_high18",
+   "kind": "rock_high",
+   "lat": -3.794,
+   "lon": -25.542,
+   "size": {
+    "radius": 0.6499999999999999,
+    "height": 1.4
+   },
+   "behaviour": "rock outcrop"
+  },
+  {
+   "name": "art.hill1",
+   "kind": "hill",
+   "lat": -2.0,
+   "lon": 23.0,
+   "size": {
+    "radius": 22.0,
+    "top": 1.3
+   },
+   "behaviour": "terrace step 1 of 3 (concentric hills make level steps)"
+  },
+  {
+   "name": "art.hill2",
+   "kind": "hill",
+   "lat": -2.0,
+   "lon": 23.0,
+   "size": {
+    "radius": 15.0,
+    "top": 1.3
+   },
+   "behaviour": "terrace step 2 of 3 (concentric hills make level steps)"
+  },
+  {
+   "name": "art.hill3",
+   "kind": "hill",
+   "lat": -2.0,
+   "lon": 23.0,
+   "size": {
+    "radius": 8.0,
+    "top": 1.3
+   },
+   "behaviour": "terrace step 3 of 3 (concentric hills make level steps)"
+  },
+  {
+   "name": "art.hill4",
+   "kind": "hill",
+   "lat": -26.0,
+   "lon": 4.0,
+   "size": {
+    "radius": 16.0,
+    "top": 6.0
+   },
+   "behaviour": "framing hill west of the Astrarium view"
+  },
+  {
+   "name": "art.hill5",
+   "kind": "hill",
+   "lat": -8.0,
+   "lon": 30.0,
+   "size": {
+    "radius": 14.0,
+    "top": 5.0
+   },
+   "behaviour": "framing hill east of the Astrarium view"
+  }
+ ]
+}

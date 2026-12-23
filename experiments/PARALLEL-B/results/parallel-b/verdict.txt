@@ -1,0 +1,8 @@
+wall dev83: hidden-valid serial 30 portfolio 32; wrong fits serial 12 portfolio 12
+wall dev592: hidden-valid serial 193 portfolio 201; wrong fits serial 5 portfolio 8
+(i) hidden-valid higher in total, not lower on any set: True
+(ii) wrong fits not higher on any set: False
+(iii) work rows (1 core per worker) identical to main on 4 runs: True
+(iv) unit gate passed: True
+portfolio determinism under the work budget (fork vs seq; requirement, not part of the rule): tasks 77 vs 77: ROWS IDENTICAL
+VERDICT: KEEP OPT-IN, DEFAULT OFF (rule not met)

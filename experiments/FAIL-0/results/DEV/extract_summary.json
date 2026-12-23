@@ -1,0 +1,23 @@
+{
+ "diagnostic": "FAIL-0 extraction (Q1-Q4; LABELLED DIAGNOSTIC; development)",
+ "failed captured tasks": 278,
+ "Q1 failed tasks with >= 1 fragment": 126,
+ "Q1 fragments by type": {
+  "CP": 167,
+  "NM": 3,
+  "PF": 10
+ },
+ "Q1 near-miss residuals": {
+  "offset": 3
+ },
+ "Q2 distinct fragment signatures": 28,
+ "Q2 recurring signatures (>= 2 failed tasks)": 15,
+ "Q2 failed tasks containing a recurring fragment": 116,
+ "Q3 recurring fragments found later inside REI solutions": 0,
+ "Q3 non-recurring fragments found later inside REI solutions": 0,
+ "Q4 extraction units per failed task (median, max; 1e11 = 1 reference s)": [
+  71357399552,
+  77711140608
+ ],
+ "Q4 store size (distinct fragments)": 28
+}

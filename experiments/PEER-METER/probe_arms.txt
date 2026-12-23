@@ -1,0 +1,56 @@
+#### arm A
+== sm tasks 14 secs 10.0
+macfac-v1 {'n': 13, 'cap': 3.81, 'spent': 3.82, 'gen_cap': 45744, 'found': 0, 'cut': 0} ratio 1.0
+     encode {'s': 0.0, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 0, 'executions': 0} us/generated 0.0 visits/executed 0.0 exec share 0.0
+     activate {'s': 0.091, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 14396, 'executions': 1480} us/generated 90573.9 visits/executed 14396.0 exec share 0.0
+     slice {'s': 3.712, 'calls': 26, 'generated': 14280, 'executed': 13841, 'visits_logical': 858226, 'executions': 0} us/generated 259.9 visits/executed 62.0 exec share 0.97
+     plain (incl. its slice) {'s': 1.914, 'calls': 13, 'generated': 7799, 'executed': 7508, 'visits_logical': 434304, 'executions': 248} us/generated 245.4 visits/executed 57.8 exec share 0.96
+conceptgraph-v1 {'n': 13, 'cap': 3.81, 'spent': 3.82, 'gen_cap': 45746, 'found': 0, 'cut': 0} ratio 1.0
+     graph: operators {'s': 0.559, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 32136, 'executions': 16068} us/generated 558560.0 visits/executed 32136.0 exec share 0.0
+     graph: memories {'s': 1.761, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 237520, 'executions': 33966} us/generated 1760943.0 visits/executed 237520.0 exec share 0.0
+     slice {'s': 0.292, 'calls': 6, 'generated': 1433, 'executed': 1414, 'visits_logical': 62176, 'executions': 0} us/generated 203.7 visits/executed 44.0 exec share 0.99
+     plain (incl. its slice) {'s': 0.147, 'calls': 3, 'generated': 878, 'executed': 860, 'visits_logical': 28456, 'executions': 56} us/generated 167.5 visits/executed 33.1 exec share 0.98
+decompose-v1 {'n': 13, 'cap': 25.03, 'spent': 10.82, 'gen_cap': 300387, 'found': 1, 'cut': 0} ratio 0.43
+     slice {'s': 7.514, 'calls': 13, 'generated': 23758, 'executed': 23758, 'visits_logical': 1807712, 'executions': 0} us/generated 316.3 visits/executed 76.1 exec share 1.0
+#### arm B
+== sm tasks 14 secs 10.0
+macfac-v1 {'n': 13, 'cap': 3.81, 'spent': 3.82, 'gen_cap': 45744, 'found': 0, 'cut': 0} ratio 1.0
+     encode {'s': 0.0, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 0, 'executions': 0} us/generated 0.0 visits/executed 0.0 exec share 0.0
+     activate {'s': 0.091, 'calls': 13, 'generated': 0, 'executed': 0, 'visits_logical': 14396, 'executions': 1480} us/generated 90573.9 visits/executed 14396.0 exec share 0.0
+     slice {'s': 3.712, 'calls': 26, 'generated': 14280, 'executed': 13841, 'visits_logical': 858226, 'executions': 0} us/generated 259.9 visits/executed 62.0 exec share 0.97
+     plain (incl. its slice) {'s': 1.914, 'calls': 13, 'generated': 7799, 'executed': 7508, 'visits_logical': 434304, 'executions': 248} us/generated 245.4 visits/executed 57.8 exec share 0.96
+conceptgraph-v1 {'n': 13, 'cap': 3.81, 'spent': 3.82, 'gen_cap': 45746, 'found': 0, 'cut': 0} ratio 1.0
+     graph: operators {'s': 0.043, 'calls': 1, 'generated': 0, 'executed': 0, 'visits_logical': 2472, 'executions': 1236} us/generated 42966.2 visits/executed 2472.0 exec share 0.0
+     graph: memories {'s': 0.292, 'calls': 1, 'generated': 0, 'executed': 0, 'visits_logical': 39040, 'executions': 5661} us/generated 291620.2 visits/executed 39040.0 exec share 0.0
+     slice {'s': 1.929, 'calls': 10, 'generated': 6635, 'executed': 6436, 'visits_logical': 458478, 'executions': 0} us/generated 290.8 visits/executed 71.2 exec share 0.97
+     plain (incl. its slice) {'s': 0.965, 'calls': 5, 'generated': 4280, 'executed': 4108, 'visits_logical': 214048, 'executions': 104} us/generated 225.6 visits/executed 52.1 exec share 0.96
+decompose-v1 {'n': 13, 'cap': 25.04, 'spent': 10.83, 'gen_cap': 300453, 'found': 1, 'cut': 0} ratio 0.43
+     slice {'s': 7.516, 'calls': 13, 'generated': 23767, 'executed': 23767, 'visits_logical': 1808168, 'executions': 0} us/generated 316.3 visits/executed 76.1 exec share 1.0
+#### arm A
+== 32 tasks 5 secs 10.0
+macfac-v1 {'n': 4, 'cap': 2.52, 'spent': 2.53, 'gen_cap': 30261, 'found': 0, 'cut': 0} ratio 1.0
+     encode {'s': 0.0, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 0, 'executions': 0} us/generated 0.0 visits/executed 0.0 exec share 0.0
+     activate {'s': 0.045, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 6864, 'executions': 768} us/generated 44926.0 visits/executed 6864.0 exec share 0.0
+     slice {'s': 2.474, 'calls': 8, 'generated': 6051, 'executed': 5930, 'visits_logical': 625920, 'executions': 0} us/generated 408.8 visits/executed 105.6 exec share 0.98
+     plain (incl. its slice) {'s': 1.264, 'calls': 4, 'generated': 3297, 'executed': 3227, 'visits_logical': 315709, 'executions': 128} us/generated 383.5 visits/executed 97.8 exec share 0.98
+conceptgraph-v1 {'n': 4, 'cap': 2.52, 'spent': 2.53, 'gen_cap': 30261, 'found': 0, 'cut': 0} ratio 1.0
+     graph: operators {'s': 0.182, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 11237, 'executions': 5148} us/generated 182175.5 visits/executed 11237.0 exec share 0.0
+     graph: memories {'s': 1.166, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 156160, 'executions': 22644} us/generated 1166480.8 visits/executed 156160.0 exec share 0.0
+     slice {'s': 0.082, 'calls': 4, 'generated': 229, 'executed': 227, 'visits_logical': 20128, 'executions': 0} us/generated 356.2 visits/executed 88.7 exec share 0.99
+     plain (incl. its slice) {'s': 0.042, 'calls': 2, 'generated': 135, 'executed': 134, 'visits_logical': 9664, 'executions': 64} us/generated 313.7 visits/executed 72.1 exec share 0.99
+decompose-v1 {'n': 4, 'cap': 16.56, 'spent': 7.18, 'gen_cap': 198761, 'found': 0, 'cut': 0} ratio 0.43
+     slice {'s': 4.97, 'calls': 4, 'generated': 9491, 'executed': 9491, 'visits_logical': 1297495, 'executions': 0} us/generated 523.7 visits/executed 136.7 exec share 1.0
+#### arm B
+== 32 tasks 5 secs 10.0
+macfac-v1 {'n': 4, 'cap': 2.52, 'spent': 2.53, 'gen_cap': 30261, 'found': 0, 'cut': 0} ratio 1.0
+     encode {'s': 0.0, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 0, 'executions': 0} us/generated 0.0 visits/executed 0.0 exec share 0.0
+     activate {'s': 0.045, 'calls': 4, 'generated': 0, 'executed': 0, 'visits_logical': 6864, 'executions': 768} us/generated 44926.0 visits/executed 6864.0 exec share 0.0
+     slice {'s': 2.474, 'calls': 8, 'generated': 6051, 'executed': 5930, 'visits_logical': 625920, 'executions': 0} us/generated 408.8 visits/executed 105.6 exec share 0.98
+     plain (incl. its slice) {'s': 1.264, 'calls': 4, 'generated': 3297, 'executed': 3227, 'visits_logical': 315709, 'executions': 128} us/generated 383.5 visits/executed 97.8 exec share 0.98
+conceptgraph-v1 {'n': 4, 'cap': 2.52, 'spent': 2.53, 'gen_cap': 30261, 'found': 0, 'cut': 0} ratio 1.0
+     graph: operators {'s': 0.096, 'calls': 2, 'generated': 0, 'executed': 0, 'visits_logical': 6293, 'executions': 2676} us/generated 96243.2 visits/executed 6293.0 exec share 0.0
+     graph: memories {'s': 0.583, 'calls': 2, 'generated': 0, 'executed': 0, 'visits_logical': 78080, 'executions': 11322} us/generated 583240.4 visits/executed 78080.0 exec share 0.0
+     slice {'s': 1.346, 'calls': 8, 'generated': 2853, 'executed': 2800, 'visits_logical': 347577, 'executions': 0} us/generated 471.8 visits/executed 124.1 exec share 0.98
+     plain (incl. its slice) {'s': 0.671, 'calls': 4, 'generated': 1905, 'executed': 1864, 'visits_logical': 164630, 'executions': 128} us/generated 352.3 visits/executed 88.3 exec share 0.98
+decompose-v1 {'n': 4, 'cap': 16.56, 'spent': 7.17, 'gen_cap': 198740, 'found': 0, 'cut': 0} ratio 0.43
+     slice {'s': 4.969, 'calls': 4, 'generated': 9489, 'executed': 9489, 'visits_logical': 1297239, 'executions': 0} us/generated 523.7 visits/executed 136.7 exec share 1.0

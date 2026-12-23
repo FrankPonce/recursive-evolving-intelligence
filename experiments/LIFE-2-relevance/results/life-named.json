@@ -1,0 +1,107 @@
+[
+ {
+  "family": "G0",
+  "hidden-valid (operator only)": {
+   "0": 11,
+   "1": 12,
+   "2": 11,
+   "3": 10,
+   "control": 3
+  },
+  "library": 30,
+  "active": 30,
+  "soft errors": {},
+  "checkpoint": "0001-d86d7b93c5f669b7.json",
+  "seconds": 493.2
+ },
+ {
+  "family": "J0",
+  "hidden-valid (operator only)": {
+   "0": 11,
+   "1": 10,
+   "2": 11,
+   "3": 2,
+   "control": 3
+  },
+  "library": 66,
+  "active": 66,
+  "soft errors": {},
+  "checkpoint": "0002-ae2e12da5c61d7a4.json",
+  "seconds": 602.4
+ },
+ {
+  "family": "J1",
+  "hidden-valid (operator only)": {
+   "0": 11,
+   "1": 6,
+   "2": 2,
+   "3": 2,
+   "control": 4
+  },
+  "library": 102,
+  "active": 102,
+  "soft errors": {},
+  "checkpoint": "0003-66c2f0cf11ab5425.json",
+  "seconds": 783.2
+ },
+ {
+  "family": "J2",
+  "hidden-valid (operator only)": {
+   "0": 8,
+   "1": 2,
+   "2": 2,
+   "3": 0,
+   "control": 4
+  },
+  "library": 126,
+  "active": 126,
+  "soft errors": {},
+  "checkpoint": "0004-383a4d39ea4fda26.json",
+  "seconds": 1023.4
+ },
+ {
+  "family": "K0",
+  "hidden-valid (operator only)": {
+   "0": 9,
+   "1": 0,
+   "2": 1,
+   "3": 0,
+   "control": 3
+  },
+  "library": 131,
+  "active": 131,
+  "soft errors": {},
+  "checkpoint": "0005-ae2df127685904b5.json",
+  "seconds": 958.3
+ },
+ {
+  "family": "K1",
+  "hidden-valid (operator only)": {
+   "0": 10,
+   "1": 4,
+   "2": 1,
+   "3": 0,
+   "control": 8
+  },
+  "library": 142,
+  "active": 142,
+  "soft errors": {},
+  "checkpoint": "0006-2cbf73136fafa178.json",
+  "seconds": 861.2
+ },
+ {
+  "family": "K2",
+  "hidden-valid (operator only)": {
+   "0": 11,
+   "1": 5,
+   "2": 2,
+   "3": 0,
+   "control": 5
+  },
+  "library": 157,
+  "active": 157,
+  "soft errors": {},
+  "checkpoint": "0007-d6dbb7fbbdc775e4.json",
+  "seconds": 794.7
+ }
+]

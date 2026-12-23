@@ -1,0 +1,172 @@
+{
+ "rows": {
+  "EXPERIENCE": {
+   "procedure": [
+    [
+     "antiunify"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "reset"
+    ],
+    [
+     "residual"
+    ]
+   ],
+   "reproduced": {
+    "coverage": 0.92,
+    "held_out": 1794,
+    "candidates": 18,
+    "cpu": 29.59
+   },
+   "reference": {
+    "proc": [
+     [
+      "antiunify"
+     ],
+     [
+      "residual"
+     ],
+     [
+      "rescore"
+     ],
+     [
+      "search",
+      16,
+      5
+     ],
+     [
+      "reset"
+     ],
+     [
+      "residual"
+     ]
+    ],
+    "coverage": 0.92,
+    "held_out": 1794,
+    "candidates": 18,
+    "cpu": 6.27
+   },
+   "match": true
+  },
+  "EVOLUTION": {
+   "procedure": [
+    [
+     "residual"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "reset"
+    ],
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "reproduced": {
+    "coverage": 0.91,
+    "held_out": 1786,
+    "candidates": 18,
+    "cpu": 37.05
+   },
+   "reference": {
+    "proc": [
+     [
+      "residual"
+     ],
+     [
+      "residual"
+     ],
+     [
+      "reset"
+     ],
+     [
+      "search",
+      16,
+      5
+     ],
+     [
+      "rescore"
+     ],
+     [
+      "antiunify"
+     ]
+    ],
+    "coverage": 0.91,
+    "held_out": 1786,
+    "candidates": 18,
+    "cpu": 8.22
+   },
+   "match": true
+  },
+  "FIXED": {
+   "procedure": [
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     16,
+     120
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "keep",
+     0.05
+    ]
+   ],
+   "reproduced": {
+    "coverage": 0.91,
+    "held_out": 1786,
+    "candidates": 19,
+    "cpu": 1350.89
+   },
+   "reference": {
+    "proc": [
+     [
+      "antiunify"
+     ],
+     [
+      "search",
+      16,
+      120
+     ],
+     [
+      "rescore"
+     ],
+     [
+      "keep",
+      0.05
+     ]
+    ],
+    "coverage": 0.91,
+    "held_out": 1781,
+    "candidates": 8,
+    "cpu": 148.94
+   },
+   "match": false
+  }
+ },
+ "all_match": false
+}

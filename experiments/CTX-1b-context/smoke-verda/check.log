@@ -1,0 +1,17 @@
+ok   complete: 160 sessions expected, 0 missing
+ok   0 state changes in 1120 exam tasks: {'witness statistics': 0, 'other engine state': 0, 'procedural store': 0, 'vocabulary / library': 0, 'other solver state': 0}
+ok   every restore matched its saved fingerprint
+ok   trajectories consistent
+ok   lockstep: no wave overlapped the previous one
+ok   task errors 0
+ok   shard-0-of-2: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-0-of-2: arms balanced in the shard {'FRESH': 2, 'LOCAL': 2, 'LOCAL+MEM': 2, 'LOCAL+MEM+ACT': 2, 'LOCAL+MEM+RAND': 2}
+     shard-0-of-2: worker utilization under lockstep 85% (4 workers, 80 sessions, 372 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 16%
+ok   shard-1-of-2: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-1-of-2: arms balanced in the shard {'FRESH': 2, 'LOCAL': 2, 'LOCAL+MEM': 2, 'LOCAL+MEM+ACT': 2, 'LOCAL+MEM+RAND': 2}
+     shard-1-of-2: worker utilization under lockstep 85% (4 workers, 80 sessions, 370 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 16%
+flags: {'probe threshold': "this shard's own probe median (no --calib-thr given)", 'sessions (current)': 160, 'flagged (current)': 160, 'flagged fraction (current)': 1.0, 'flagged (all runs)': 160, 'superseded session runs (kept)': 0, 'flagged by arm (current)': {'FRESH': 32, 'LOCAL': 32, 'LOCAL+MEM': 32, 'LOCAL+MEM+ACT': 32, 'LOCAL+MEM+RAND': 32}, 'reasons (current)': {'cpu/wall': 157, 'probe_after': 40, 'probe_before': 23}}
+manipulation ACT vs RAND: [328, 412]
+per arm L1-L3 (mean): {'FRESH': 0.0, 'LOCAL': 0.0, 'LOCAL+MEM': 0.0, 'LOCAL+MEM+ACT': 0.0, 'LOCAL+MEM+RAND': 0.0}
+compute: {'FRESH': {'sessions': 32, 'task CPU s': 150.3, 'candidates tried': 379036, 'backward operations': 1532424, 'probe throughput (median)': 10609}, 'LOCAL': {'sessions': 32, 'task CPU s': 149.8, 'candidates tried': 379176, 'backward operations': 1532424, 'probe throughput (median)': 10579}, 'LOCAL+MEM': {'sessions': 32, 'task CPU s': 153.8, 'candidates tried': 376272, 'backward operations': 1532424, 'probe throughput (median)': 10626}, 'LOCAL+MEM+ACT': {'sessions': 32, 'task CPU s': 294.2, 'candidates tried': 379316, 'backward operations': 1343134, 'probe throughput (median)': 10647}, 'LOCAL+MEM+RAND': {'sessions': 32, 'task CPU s': 320.3, 'candidates tried': 379376, 'backward operations': 1345682, 'probe throughput (median)': 10612}}
+CHECK: passed

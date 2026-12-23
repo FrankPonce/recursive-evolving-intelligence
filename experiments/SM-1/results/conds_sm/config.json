@@ -1,0 +1,15 @@
+{
+ "secs": 10.0,
+ "arms": [
+  "B1+M2r+Cs"
+ ],
+ "tasks": 55,
+ "jobs": 55,
+ "commit": "aaaace7fdd36b4d4aecdfd4f113ac429367f7156",
+ "io_sha256_16": "1d4168b36fa868d8",
+ "glob": "SM0-*-io.json",
+ "workers": 1,
+ "native": false,
+ "backend": "python",
+ "shard": "0/1"
+}

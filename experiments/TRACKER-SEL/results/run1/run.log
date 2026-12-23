@@ -1,0 +1,33 @@
+
+=== 2026-12-22T01:52:17Z [0 min] 0 environment and staged LIQUID-1 files
+repo_commit: archive
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+Python 3.12.3
+16
+9fb5d7de925439008405146aaf2f317d6cf75050064fee82edb855cee5ec6d79  lq1/data/test.pkl
+a08cf837691c7f1acf4f77009bc1a71ab0554bb3427ed2d346396557fc6b6c6c  lq1/data/val.pkl
+6458dc237c7e96e2e8f80eeb9c0e0dc8008fc47bb90cb0e1ad68e21d983f4ca6  lq1/models/cfc-32.pt
+e5f8847dbcd142b855103836f0e7dc0d64e2a360e307b118ca46aa230fb44f04  lq1/models/gru.pt
+a5af1354ef46940104f9478a6dca505b7e893e42b1a0a02d8ccec2af10d64e34  lq1/models/lstm.pt
+72da1837de2ff3de1d78aeacc1a1264438ce52a21ecb5acb1ee487a17433f2b0  lq1/models/metrics.json
+numpy 1.26.4 torch 2.16.0+cpu
+
+=== 2026-12-22T01:52:19Z [0 min] 1 unit gate
+OK
+
+=== 2026-12-22T01:52:20Z [0 min] 2 headroom (and selector if rule 1 passes)
+val 11702 events
+test 51936 events
+{
+ "rule1": {
+  "H": 0.2699,
+  "A_mm": 479.1,
+  "best_single": "geometric",
+  "real_headroom": true
+ },
+ "verdict": "REAL HEADROOM; selector DOES NOT CAPTURE IT"
+}
+{'all': (0.2699, 479.1), 'kinematic': (0.3102, 646.7), 'moving': (0.2028, 678.6), 'natural_10_29': (0.201, 262.1), 'natural_ge30': (0.0753, 388.0), 'natural_lt10': (0.0979, 35.6), 'planet': (0.0, 0.0), 'span20': (0.148, 95.8), 'span5': (0.0544, 13.9), 'span60': (0.2011, 244.0), 'static_kin': (0.2149, 220.3)}
+TRACKER-SEL VERDICT: REAL HEADROOM; selector DOES NOT CAPTURE IT
+TRACKER-SEL DONE in 1 min

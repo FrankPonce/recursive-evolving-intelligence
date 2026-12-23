@@ -1,0 +1,126 @@
+{
+ "verdict": "KEEP OFF",
+ "rule": {
+  "1_not_lower_on_any_set": true,
+  "2_higher_in_total": false,
+  "3_wrong_not_higher_in_total": true,
+  "4_gate": true
+ },
+ "total_hidden_wrong": {
+  "NEW+ALL+M2r+W2": [
+   268,
+   14
+  ],
+  "NEW+ALL+M2r+W2+POOLSIGN": [
+   268,
+   14
+  ]
+ },
+ "sets": {
+  "dev592": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 592,
+    "hidden": 183,
+    "wrong": 2,
+    "errors": 0,
+    "units": 484779167143334,
+    "compiled_disagree": 0
+   },
+   "NEW+ALL+M2r+W2+POOLSIGN": {
+    "tasks": 592,
+    "hidden": 183,
+    "wrong": 2,
+    "errors": 0,
+    "units": 484615693678006,
+    "compiled_disagree": 0
+   },
+   "wins": [],
+   "losses": [],
+   "new_wrong": []
+  },
+  "dev83": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 77,
+    "hidden": 25,
+    "wrong": 6,
+    "errors": 0,
+    "units": 52662796038812,
+    "compiled_disagree": 0
+   },
+   "NEW+ALL+M2r+W2+POOLSIGN": {
+    "tasks": 77,
+    "hidden": 25,
+    "wrong": 6,
+    "errors": 0,
+    "units": 52636212577224,
+    "compiled_disagree": 0
+   },
+   "wins": [],
+   "losses": [],
+   "new_wrong": []
+  },
+  "sm55": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 55,
+    "hidden": 37,
+    "wrong": 1,
+    "errors": 0,
+    "units": 34759451644988,
+    "compiled_disagree": 0
+   },
+   "NEW+ALL+M2r+W2+POOLSIGN": {
+    "tasks": 55,
+    "hidden": 37,
+    "wrong": 1,
+    "errors": 0,
+    "units": 34729747669048,
+    "compiled_disagree": 0
+   },
+   "wins": [],
+   "losses": [],
+   "new_wrong": []
+  },
+  "strings": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 30,
+    "hidden": 23,
+    "wrong": 5,
+    "errors": 0,
+    "units": 11445320650770,
+    "compiled_disagree": 0
+   },
+   "NEW+ALL+M2r+W2+POOLSIGN": {
+    "tasks": 30,
+    "hidden": 23,
+    "wrong": 5,
+    "errors": 0,
+    "units": 11427871336528,
+    "compiled_disagree": 0
+   },
+   "wins": [],
+   "losses": [],
+   "new_wrong": []
+  }
+ },
+ "signed_descriptive_only": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 12,
+   "hidden": 9,
+   "wrong": 1,
+   "errors": 0,
+   "units": 8429586869692,
+   "compiled_disagree": 0
+  },
+  "NEW+ALL+M2r+W2+POOLSIGN": {
+   "tasks": 12,
+   "hidden": 9,
+   "wrong": 1,
+   "errors": 0,
+   "units": 7635701236978,
+   "compiled_disagree": 0
+  },
+  "wins": [],
+  "losses": [],
+  "new_wrong": []
+ }
+}

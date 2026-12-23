@@ -1,0 +1,90 @@
+{
+ "tasks": {
+  "train": 38,
+  "heldout": 20
+ },
+ "budgets_found": [
+  10.0,
+  12.0
+ ],
+ "fixed policy at 10 s (hidden-valid, wrong, units)": {
+  "train": [
+   15,
+   4,
+   26811115394452
+  ],
+  "heldout": [
+   10,
+   0,
+   15372553526048
+  ]
+ },
+ "default budget curve (train: hidden-valid, units)": {
+  "10": [
+   15,
+   26811115394452
+  ],
+  "12": [
+   15,
+   31704623237622
+  ]
+ },
+ "lambda (hidden-valid per work unit, train curve 10 -> 12 s)": 0.0,
+ "stage A (train)": {
+  "mh2": {
+   "applicable at 10 s": 19,
+   "gains": 0,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.2481,
+   "work on zero-increment runs share": 0.2481,
+   "oracle matched budget": 12.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    23882640751324
+   ],
+   "headroom (hv vs fixed)": 0
+  },
+  "nc2": {
+   "applicable at 10 s": 19,
+   "gains": 0,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.0566,
+   "work on zero-increment runs share": 0.0566,
+   "oracle matched budget": 10.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    25293491386178
+   ],
+   "headroom (hv vs fixed)": 0
+  },
+  "spec": {
+   "applicable at 10 s": 4,
+   "gains": 4,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.0,
+   "work on zero-increment runs share": 0.0,
+   "oracle matched budget": 10.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    26811115394452
+   ],
+   "headroom (hv vs fixed)": 0
+  }
+ },
+ "stage A verdict": "NO DECISION WITH RECOVERABLE HEADROOM (>= 2 on train at matched work): stop, report"
+}

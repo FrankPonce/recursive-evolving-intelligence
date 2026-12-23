@@ -1,0 +1,226 @@
+{
+ "sets": {
+  "ss_dev592": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 6,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_dev83": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 6,
+    "hidden_valid": 1,
+    "wrong_fit": 3,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_sm55": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 6,
+    "hidden_valid": 3,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 6,
+    "hidden_valid": 3,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 6,
+    "hidden_valid": 3,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 6,
+    "hidden_valid": 2,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  }
+ },
+ "missing_sets": [],
+ "unit_gate": true,
+ "totals": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COND": {
+   "tasks": 18,
+   "hidden_valid": 10,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+CONDs": {
+   "tasks": 18,
+   "hidden_valid": 10,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+CV": {
+   "tasks": 18,
+   "hidden_valid": 10,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER+M": {
+   "tasks": 18,
+   "hidden_valid": 9,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+COND": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": true
+  },
+  "NEW+ALL+M2r+W2+CONDs": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": true
+  },
+  "NEW+ALL+M2r+W2+COVER": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": false,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+CV": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": true
+  },
+  "NEW+ALL+M2r+W2+COVER+M": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": false,
+   "3_wrong_fits_not_higher": true,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  }
+ },
+ "verdict": "adopt NEW+ALL+M2r+W2+COND into the single-shot default (10 hidden-valid / 3 wrong fits vs NEW+ALL+M2r+W2 9 / 3)",
+ "adopt": "NEW+ALL+M2r+W2+COND"
+}

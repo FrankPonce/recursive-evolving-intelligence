@@ -1,0 +1,48 @@
+{
+ "status": "development pilot (explore/multihole)",
+ "arms": {
+  "unary": {},
+  "bin-affordance": {
+   "max_holes": 2,
+   "binary_select": "affordance"
+  },
+  "bin-compression": {
+   "max_holes": 2,
+   "binary_select": "compression"
+  },
+  "bin-random": {
+   "max_holes": 2,
+   "binary_select": "random"
+  },
+  "hand": {},
+  "random6": {}
+ },
+ "seeds": [
+  9900,
+  9901,
+  9902,
+  9903,
+  9904,
+  9905,
+  9906,
+  9907,
+  9908,
+  9909,
+  9910,
+  9911,
+  9912,
+  9913,
+  9914,
+  9915,
+  9916,
+  9917,
+  9918,
+  9919
+ ],
+ "trials": 3000,
+ "hand_primitives": [
+  "d_shared",
+  "d_size_gap",
+  "d_sum_gap"
+ ]
+}

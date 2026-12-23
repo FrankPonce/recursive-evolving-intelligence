@@ -1,0 +1,68 @@
+wall 437.9 cpu 394.7
+total tottime 436.7
+
+== self time by file ==
+ 34.7%  engine/exnihilo/cosmos.py
+ 20.2%  <builtin>
+ 13.0%  encoder.py
+ 12.1%  engine/exnihilo/pulsar.py
+  6.3%  engine/exnihilo/strict.py
+  5.1%  __init__.py
+  2.7%  engine/exnihilo/backward.py
+  1.9%  engine/exnihilo/search.py
+  1.2%  engine/exnihilo/macfac.py
+  1.0%  engine/exnihilo/substrates.py
+  0.5%  rei/solver.py
+  0.3%  engine/exnihilo/guidance.py
+  0.2%  engine/exnihilo/schedule.py
+  0.1%  engine/exnihilo/semantic_memory.py
+  0.1%  rei/deduce.py
+  0.1%  copy.py
+  0.1%  engine/exnihilo/positional.py
+  0.0%  engine/exnihilo/construction.py
+  0.0%  engine/exnihilo/numeric.py
+  0.0%  rei/context.py
+  0.0%  decoder.py
+  0.0%  engine/exnihilo/witnesses.py
+
+== top functions by self time ==
+  7.7%  calls   17342208  engine/exnihilo/cosmos.py:27 bounded
+  7.4%  calls    9973301  <home>/AppData/Local/Programs/Python/Python312/Lib/json/encoder.py:205 iterencode
+  7.1%  calls    2811732  engine/exnihilo/cosmos.py:93 size
+  5.2%  calls    6948594  engine/exnihilo/cosmos.py:121 infer
+  5.1%  calls    9510538  <home>/AppData/Local/Programs/Python/Python312/Lib/json/__init__.py:183 dumps
+  4.5%  calls   10097275  <home>/AppData/Local/Programs/Python/Python312/Lib/json/encoder.py:183 encode
+  4.4%  calls     413723  engine/exnihilo/pulsar.py:161 evaluate_dumps
+  4.3%  calls    8146681  engine/exnihilo/cosmos.py:149 ev
+  4.0%  calls    5592209  engine/exnihilo/strict.py:81 run
+  3.8%  calls   25310287  engine/exnihilo/cosmos.py:19 kind
+  3.7%  calls   84276300  ~:0 <built-in method builtins.isinstance>
+  3.5%  calls   15244478  ~:0 <method 'extend' of 'list' objects>
+  3.3%  calls    5517784  engine/exnihilo/pulsar.py:131 _root
+  2.5%  calls    5045049  engine/exnihilo/pulsar.py:68 bounded_dump
+  2.0%  calls   39794921  ~:0 <built-in method builtins.len>
+  1.8%  calls    9509934  engine/exnihilo/cosmos.py:17 dump
+  1.6%  calls    5976282  engine/exnihilo/pulsar.py:106 _ev
+  1.4%  calls   19081186  ~:0 <method 'get' of 'dict' objects>
+  1.4%  calls     424632  engine/exnihilo/search.py:164 _try_fast
+  1.3%  calls   22651936  ~:0 <method 'append' of 'list' objects>
+  1.3%  calls   24769782  engine/exnihilo/cosmos.py:101 <genexpr>
+  1.2%  calls   11376493  ~:0 <method 'join' of 'str' objects>
+  1.1%  calls    6073504  engine/exnihilo/backward.py:83 <lambda>
+  1.1%  calls    9510538  <home>/AppData/Local/Programs/Python/Python312/Lib/json/encoder.py:105 __init__
+  1.0%  calls   15256779  ~:0 <method 'pop' of 'list' objects>
+  1.0%  calls   21748476  ~:0 <built-in method builtins.abs>
+  1.0%  calls    5592209  engine/exnihilo/strict.py:67 _pre
+  0.8%  calls    1128498  ~:0 <built-in method builtins.sum>
+  0.8%  calls   13280263  ~:0 <built-in method math.isfinite>
+  0.7%  calls    9015664  engine/exnihilo/strict.py:39 _num
+  0.7%  calls    7084814  ~:0 <method 'encode' of 'str' objects>
+  0.7%  calls     666103  engine/exnihilo/cosmos.py:145 execute
+  0.7%  calls     424745  engine/exnihilo/cosmos.py:452 redundant
+  0.6%  calls    6364851  engine/exnihilo/macfac.py:83 <genexpr>
+  0.5%  calls    8995962  ~:0 <method 'get' of '_contextvars.ContextVar' objects>
+  0.5%  calls     286238  engine/exnihilo/backward.py:216 _try_entry
+  0.5%  calls    1990517  engine/exnihilo/cosmos.py:77 <lambda>
+  0.4%  calls    6260713  ~:0 <built-in method builtins.id>
+  0.4%  calls    1389514  ~:0 <built-in method builtins.all>
+  0.3%  calls    2973916  engine/exnihilo/strict.py:42 _need_num

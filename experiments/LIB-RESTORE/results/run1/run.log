@@ -1,0 +1,31 @@
+
+=== 2026-12-23T04:29:42Z [0 min] 0 data and code
+commit: 68f5a4832dbdd44da8d6a6f57fc249f399576c96
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+1
+Python 3.12.3
+
+=== 2026-12-23T04:29:42Z [0 min] 1 native build
+
+=== 2026-12-23T04:29:45Z [0 min] 2 unit suite alone (stops on failure), then tests/test_context in both settings
+unit gate passed
+test_context: default ok=1, REI_LIB_RESTORE=0 ok=1
+
+=== 2026-12-23T05:00:55Z [31 min] 3 single shot, the 724 at work 10 s, off and default
+workers: 8
+gate tasks: 724
+{"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 274, "hidden_valid": 259, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 724, "visible_fit": 274, "hidden_valid": 259, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"rows_off": 724, "rows_on": 724, "differing": 593, "differing_ids": ["S0A:S0-A-C-01", "S0A:S0-A-C-02", "S0A:S0-A-C-03", "S0A:S0-A-C-04", "S0A:S0-A-C-05", "S0A:S0-A-C-06", "S0A:S0-A-C-07", "S0A:S0-A-C-08", "S0A:S0-A-C-09", "S0A:S0-A-C-10", "S0A:S0-A-L0-01", "S0A:S0-A-L0-02", "S0A:S0-A-L0-03", "S0A:S0-A-L0-04", "S0A:S0-A-L0-05", "S0A:S0-A-L0-06", "S0A:S0-A-L0-07", "S0A:S0-A-L0-08", "S0A:S0-A-L0-09", "S0A:S0-A-L0-10", "S0A:S0-A-L0-11", "S0A:S0-A-L0-12", "S0A:S0-A-L1-01", "S0A:S0-A-L1-02", "S0A:S0-A-L1-03", "S0A:S0-A-L1-04", "S0A:S0-A-L1-05", "S0A:S0-A-L1-06", "S0A:S0-A-L1-07", "S0A:S0-A-L1-08", "S0A:S0-A-L1-09", "S0A:S0-A-L1-10", "S0A:S0-A-L1-11", "S0A:S0-A-L1-12", "S0A:S0-A-L2-01", "S0A:S0-A-L2-02", "S0A:S0-A-L2-03", "S0A:S0-A-L2-04", "S0A:S0-A-L2-05", "S0A:S0-A-L2-06", "S0A:S0-A-L2-07", "S0A:S0-A-L2-08", "S0A:S0-A-L2-09", "S0A:S0-A-L2-10", "S0A:S0-A-L2-11", "S0A:S0-A-L2-12", "S0A:S0-A-L2-13", "S0A:S0-A-L2-14", "S0A:S0-A-L2-15", "S0A:S0-A-L2-16"], "identical": false}
+
+=== 2026-12-23T05:02:23Z [32 min] 4 lifelong ONE, 8 streams (default, restore log on) and the identity stream with REI_LIB_RESTORE=0
+started one (pid 11345)
+started gate (pid 11346)
+[45 min] one done
+[45 min] gate done
+
+=== 2026-12-23T05:14:44Z [45 min] 5 comparisons
+{"stream": "S0-S3:XYZW", "rows_ref": 808, "rows_new": 808, "differing": 0, "first_differing_row": null, "identical": true}
+{"solve_rows": 6400, "changed_rows": 0, "tasks": 592, "wins": 0, "losses": 0, "extra_wrong_tasks": 0, "net": 0, "installs_with_restore_entries": 0, "restore_entries_installed": 0}
+done in 45 min

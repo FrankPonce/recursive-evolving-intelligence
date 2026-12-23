@@ -1,0 +1,498 @@
+{
+ "BASE": {
+  "tasks": 12,
+  "wall_s": 8.33,
+  "cpu_s": 8.05,
+  "charged_reference_s": 52.9,
+  "exclusive_s": {
+   "py": 3.527,
+   "native:WitnessScanner": 1.526,
+   "native:Enumerator": 1.379,
+   "native:Kernel": 0.819,
+   "native:Search": 0.717,
+   "native:concept_reach": 0.317,
+   "native:WitnessScanner.new": 0.036,
+   "native:Search.new": 0.006
+  },
+  "counts": {
+   "generated": 205978,
+   "executed": 194665,
+   "executions": 304664,
+   "visits_logical": 9030463,
+   "exec_native": 234567,
+   "exec_python": 274
+  },
+  "bodies_by_stage_s_n": {},
+  "bodies_by_procedure_s_n_visits": {},
+  "body_calls": 0,
+  "distinct_body_calls": 0
+ },
+ "TAUGHT": {
+  "tasks": 12,
+  "wall_s": 68.34,
+  "cpu_s": 66.03,
+  "charged_reference_s": 102.2,
+  "exclusive_s": {
+   "body": 63.294,
+   "py": 1.97,
+   "native:Search": 0.994,
+   "native:Enumerator": 0.621,
+   "py:compose": 0.512,
+   "native:Kernel": 0.511,
+   "native:WitnessScanner": 0.221,
+   "native:concept_reach": 0.208,
+   "native:Kernel.new": 0.005
+  },
+  "counts": {
+   "generated": 130711,
+   "executed": 111288,
+   "executions": 364656,
+   "visits_logical": 24793312,
+   "exec_native": 214377,
+   "exec_python": 171462
+  },
+  "bodies_by_stage_s_n": {
+   "compose": [
+    20.74,
+    18969
+   ],
+   "plan": [
+    42.63,
+    54884
+   ]
+  },
+  "bodies_by_procedure_s_n_visits": {
+   "frequency-table": [
+    36.89,
+    8239,
+    10744778
+   ],
+   "best-block": [
+    13.25,
+    24485,
+    3856645
+   ],
+   "max-with-position": [
+    4.0,
+    7741,
+    1232841
+   ],
+   "running-totals": [
+    3.94,
+    8428,
+    1102368
+   ],
+   "middle-and-mean": [
+    3.42,
+    12708,
+    799515
+   ],
+   "insert-sorted": [
+    0.77,
+    880,
+    222880
+   ],
+   "window-totals": [
+    0.48,
+    880,
+    120430
+   ],
+   "remove-duplicates": [
+    0.41,
+    8792,
+    17584
+   ],
+   "merge-sorted": [
+    0.11,
+    1480,
+    4440
+   ],
+   "binary-search": [
+    0.08,
+    110,
+    25960
+   ],
+   "count-value": [
+    0.03,
+    110,
+    8020
+   ]
+  },
+  "body_calls": 73853,
+  "distinct_body_calls": 37953
+ },
+ "TAUGHT_stage_only": {
+  "tasks": 12,
+  "wall_s": 37.71,
+  "cpu_s": 33.27,
+  "charged_reference_s": 75.0,
+  "exclusive_s": {
+   "body": 30.771,
+   "py": 2.527,
+   "native:WitnessScanner": 1.123,
+   "native:Enumerator": 1.065,
+   "py:compose": 0.758,
+   "native:Kernel": 0.614,
+   "native:Search": 0.544,
+   "native:concept_reach": 0.277,
+   "native:WitnessScanner.new": 0.032
+  },
+  "counts": {
+   "generated": 220690,
+   "executed": 194665,
+   "executions": 365227,
+   "visits_logical": 14987205,
+   "exec_native": 233767,
+   "exec_python": 61637
+  },
+  "bodies_by_stage_s_n": {
+   "compose": [
+    30.79,
+    18969
+   ],
+   "plan": [
+    0.01,
+    8
+   ]
+  },
+  "bodies_by_procedure_s_n_visits": {
+   "frequency-table": [
+    22.04,
+    3291,
+    4451216
+   ],
+   "running-totals": [
+    4.79,
+    4393,
+    593144
+   ],
+   "insert-sorted": [
+    0.92,
+    880,
+    222880
+   ],
+   "max-with-position": [
+    0.91,
+    1366,
+    234670
+   ],
+   "middle-and-mean": [
+    0.58,
+    1471,
+    108854
+   ],
+   "window-totals": [
+    0.58,
+    880,
+    120430
+   ],
+   "best-block": [
+    0.41,
+    624,
+    95584
+   ],
+   "remove-duplicates": [
+    0.3,
+    4372,
+    8744
+   ],
+   "merge-sorted": [
+    0.13,
+    1480,
+    4440
+   ],
+   "binary-search": [
+    0.11,
+    110,
+    25960
+   ],
+   "count-value": [
+    0.04,
+    110,
+    8020
+   ]
+  },
+  "body_calls": 18977,
+  "distinct_body_calls": 15113
+ },
+ "TAUGHT_widening_only": {
+  "tasks": 12,
+  "wall_s": 66.74,
+  "cpu_s": 62.47,
+  "charged_reference_s": 80.7,
+  "exclusive_s": {
+   "body": 60.571,
+   "py": 2.546,
+   "native:Search": 1.301,
+   "native:Enumerator": 1.071,
+   "native:Kernel": 0.615,
+   "native:WitnessScanner": 0.322,
+   "native:concept_reach": 0.29,
+   "py:compose": 0.007,
+   "native:WitnessScanner.new": 0.006,
+   "native:Search.new": 0.005
+  },
+  "counts": {
+   "generated": 116131,
+   "executed": 111288,
+   "executions": 311193,
+   "visits_logical": 18951784,
+   "exec_native": 215189,
+   "exec_python": 110099
+  },
+  "bodies_by_stage_s_n": {
+   "plan": [
+    60.67,
+    54876
+   ]
+  },
+  "bodies_by_procedure_s_n_visits": {
+   "frequency-table": [
+    31.78,
+    4948,
+    6293562
+   ],
+   "best-block": [
+    17.21,
+    23861,
+    3761061
+   ],
+   "max-with-position": [
+    4.43,
+    6375,
+    998171
+   ],
+   "middle-and-mean": [
+    4.24,
+    11237,
+    690661
+   ],
+   "running-totals": [
+    2.7,
+    4035,
+    509224
+   ],
+   "remove-duplicates": [
+    0.3,
+    4420,
+    8840
+   ]
+  },
+  "body_calls": 54876,
+  "distinct_body_calls": 27416
+ },
+ "single_shot": {
+  "tasks": 12,
+  "wall_s": 30.33,
+  "cpu_s": 29.77,
+  "charged_reference_s": 89.1,
+  "exclusive_s": {
+   "py": 25.98,
+   "native:Kernel": 2.099,
+   "native:WitnessScanner": 0.897,
+   "native:Enumerator": 0.782,
+   "native:Search": 0.348,
+   "native:concept_reach": 0.184,
+   "native:WitnessScanner.new": 0.025,
+   "native:Kernel.new": 0.009
+  },
+  "counts": {
+   "generated": 327008,
+   "executed": 303150,
+   "executions": 687880,
+   "visits_logical": 14462460,
+   "exec_native": 617775,
+   "exec_python": 274
+  },
+  "bodies_by_stage_s_n": {},
+  "bodies_by_procedure_s_n_visits": {},
+  "body_calls": 0,
+  "distinct_body_calls": 0
+ },
+ "relevance_stage": {
+  "tasks": 12,
+  "wall_s": 41.12,
+  "cpu_s": 39.61,
+  "charged_reference_s": 92.3,
+  "exclusive_s": {
+   "py": 30.622,
+   "body": 5.223,
+   "native:Kernel": 2.482,
+   "native:WitnessScanner": 1.098,
+   "native:Enumerator": 0.837,
+   "native:Search": 0.395,
+   "native:concept_reach": 0.186,
+   "py:relevant": 0.15,
+   "py:compose": 0.079,
+   "native:WitnessScanner.new": 0.027,
+   "native:Kernel.new": 0.013
+  },
+  "counts": {
+   "generated": 319803,
+   "executed": 294262,
+   "executions": 696648,
+   "visits_logical": 15494379,
+   "exec_native": 615253,
+   "exec_python": 11562
+  },
+  "bodies_by_stage_s_n": {
+   "relevant": [
+    1.99,
+    1976
+   ],
+   "compose": [
+    3.24,
+    2255
+   ]
+  },
+  "bodies_by_procedure_s_n_visits": {
+   "frequency-table": [
+    3.25,
+    424,
+    807431
+   ],
+   "running-totals": [
+    0.51,
+    792,
+    122738
+   ],
+   "binary-search": [
+    0.33,
+    368,
+    87550
+   ],
+   "window-totals": [
+    0.28,
+    328,
+    70984
+   ],
+   "insert-sorted": [
+    0.27,
+    328,
+    83120
+   ],
+   "max-with-position": [
+    0.16,
+    239,
+    49387
+   ],
+   "count-value": [
+    0.15,
+    392,
+    43498
+   ],
+   "best-block": [
+    0.13,
+    169,
+    34579
+   ],
+   "middle-and-mean": [
+    0.09,
+    239,
+    17686
+   ],
+   "remove-duplicates": [
+    0.04,
+    792,
+    1584
+   ],
+   "merge-sorted": [
+    0.01,
+    160,
+    480
+   ]
+  },
+  "body_calls": 4231,
+  "distinct_body_calls": 3564
+ },
+ "default_dev592": {
+  "tasks": 50,
+  "wall_s": 147.08,
+  "cpu_s": 136.83,
+  "charged_reference_s": 394.5,
+  "exclusive_s": {
+   "py": 120.08,
+   "native:Kernel": 12.376,
+   "native:WitnessScanner": 5.112,
+   "native:Enumerator": 5.091,
+   "native:Search": 3.43,
+   "native:concept_reach": 0.778,
+   "native:WitnessScanner.new": 0.08,
+   "native:Search.new": 0.069,
+   "native:Kernel.new": 0.052,
+   "native:Enumerator.new": 0.014
+  },
+  "counts": {
+   "generated": 1498260,
+   "executed": 1406394,
+   "executions": 2208801,
+   "visits_logical": 70383714,
+   "exec_native": 2230995,
+   "exec_python": 10300
+  },
+  "bodies_by_stage_s_n": {},
+  "bodies_by_procedure_s_n_visits": {},
+  "body_calls": 0,
+  "distinct_body_calls": 0
+ },
+ "default_dev592_loaded_laptop": {
+  "tasks": 50,
+  "wall_s": 278.9,
+  "cpu_s": 203.5,
+  "charged_reference_s": 394.5,
+  "exclusive_s": {
+   "py": 229.224,
+   "native:Kernel": 23.093,
+   "native:WitnessScanner": 9.817,
+   "native:Enumerator": 8.963,
+   "native:Search": 6.009,
+   "native:concept_reach": 1.327,
+   "native:Kernel.new": 0.178,
+   "native:WitnessScanner.new": 0.137,
+   "native:Search.new": 0.132,
+   "native:Enumerator.new": 0.021
+  },
+  "counts": {
+   "generated": 1498260,
+   "executed": 1406394,
+   "executions": 2208801,
+   "visits_logical": 70383714,
+   "exec_native": 2230995,
+   "exec_python": 10300
+  },
+  "bodies_by_stage_s_n": {},
+  "bodies_by_procedure_s_n_visits": {},
+  "body_calls": 0,
+  "distinct_body_calls": 0
+ },
+ "default_text": {
+  "tasks": 30,
+  "wall_s": 48.52,
+  "cpu_s": 45.69,
+  "charged_reference_s": 122.2,
+  "exclusive_s": {
+   "py": 42.116,
+   "native:Kernel": 3.145,
+   "native:Enumerator": 1.138,
+   "native:Search": 0.793,
+   "native:WitnessScanner": 0.781,
+   "native:concept_reach": 0.335,
+   "native:Search.new": 0.088,
+   "native:Kernel.new": 0.078,
+   "native:Enumerator.new": 0.043,
+   "native:WitnessScanner.new": 0.008
+  },
+  "counts": {
+   "generated": 661169,
+   "executed": 636669,
+   "executions": 699584,
+   "visits_logical": 17137212,
+   "exec_native": 694349,
+   "exec_python": 5060
+  },
+  "bodies_by_stage_s_n": {},
+  "bodies_by_procedure_s_n_visits": {},
+  "body_calls": 0,
+  "distinct_body_calls": 0
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 77,
+   "visible_fit": 34,
+   "hidden_valid": 22,
+   "wrong_fit": 7,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 46.5,
+   "cpu_s": 46.5,
+   "units": 42565093327680,
+   "by_src": {
+    "dev_native_all.jsonl": 22
+   },
+   "via": {
+    "bidir": 2,
+    "compose1": 12,
+    "const1": 0,
+    "decompose-v1": 1,
+    "deduce": 2,
+    "macfac-v1": 0,
+    "multihyp:decompose-v1": 0,
+    "multihyp:deduce": 5
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 87.8,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 81.9,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 31.6,
+ "energy_j": "not exposed"
+}

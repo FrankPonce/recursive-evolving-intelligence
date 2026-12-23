@@ -1,0 +1,2 @@
+tasks 30, candidates 3000 each: 0 with any mismatch; solved 14; operator applications native 228614, Python fallback 0 (0.00 %)
+speed, probe task, 5000 candidates: Python accelerated 0.116 s (43168/s), native 0.009 s (527159/s), x12.2; trials identical: True; arena 921

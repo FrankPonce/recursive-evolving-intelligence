@@ -1,0 +1,148 @@
+{
+ "invented": {
+  "lessons": 11,
+  "learned_by_steps": 11,
+  "same": {
+   "stored_wrong": 3,
+   "wrong_exposed_by_first_question": 1,
+   "wrong_exposed_within_the_questions": 2,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 8,
+   "right_asked_needlessly": 4,
+   "needless_questions": 16
+  },
+  "wider": {
+   "stored_wrong": 3,
+   "wrong_exposed_by_first_question": 1,
+   "wrong_exposed_within_the_questions": 3,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 8,
+   "right_asked_needlessly": 8,
+   "needless_questions": 33
+  },
+  "deeper": {
+   "stored_wrong": 3,
+   "wrong_exposed_by_first_question": 1,
+   "wrong_exposed_within_the_questions": 3,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 8,
+   "right_asked_needlessly": 6,
+   "needless_questions": 26
+  }
+ },
+ "lessons": {
+  "lessons": 16,
+  "learned_by_steps": 10,
+  "same": {
+   "stored_wrong": 5,
+   "wrong_exposed_by_first_question": 2,
+   "wrong_exposed_within_the_questions": 3,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 4,
+   "needless_questions": 10
+  },
+  "wider": {
+   "stored_wrong": 5,
+   "wrong_exposed_by_first_question": 1,
+   "wrong_exposed_within_the_questions": 3,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 5,
+   "needless_questions": 13
+  },
+  "deeper": {
+   "stored_wrong": 5,
+   "wrong_exposed_by_first_question": 1,
+   "wrong_exposed_within_the_questions": 2,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 2,
+   "needless_questions": 6
+  }
+ },
+ "placebo": {
+  "lessons": 16,
+  "learned_by_steps": 11,
+  "same": {
+   "stored_wrong": 6,
+   "wrong_exposed_by_first_question": 3,
+   "wrong_exposed_within_the_questions": 6,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 2,
+   "needless_questions": 6
+  },
+  "wider": {
+   "stored_wrong": 6,
+   "wrong_exposed_by_first_question": 2,
+   "wrong_exposed_within_the_questions": 6,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 2,
+   "needless_questions": 8
+  },
+  "deeper": {
+   "stored_wrong": 6,
+   "wrong_exposed_by_first_question": 2,
+   "wrong_exposed_within_the_questions": 6,
+   "wrong_with_a_right_rival": 0,
+   "wrong_repaired": 0,
+   "stored_right": 5,
+   "right_asked_needlessly": 1,
+   "needless_questions": 3
+  }
+ },
+ "all": {
+  "same": {
+   "stored_wrong": 14,
+   "wrong_exposed_by_first_question": 6,
+   "wrong_exposed_within_the_questions": 11,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 18,
+   "right_asked_needlessly": 10,
+   "needless_questions": 32,
+   "extra_reference_s": 865,
+   "questions_on_wrong": 38
+  },
+  "wider": {
+   "stored_wrong": 14,
+   "wrong_exposed_by_first_question": 4,
+   "wrong_exposed_within_the_questions": 12,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 18,
+   "right_asked_needlessly": 15,
+   "needless_questions": 54,
+   "extra_reference_s": 5536,
+   "questions_on_wrong": 46
+  },
+  "deeper": {
+   "stored_wrong": 14,
+   "wrong_exposed_by_first_question": 4,
+   "wrong_exposed_within_the_questions": 11,
+   "wrong_with_a_right_rival": 1,
+   "wrong_repaired": 1,
+   "stored_right": 18,
+   "right_asked_needlessly": 9,
+   "needless_questions": 35,
+   "extra_reference_s": 6965,
+   "questions_on_wrong": 40
+  }
+ },
+ "random inputs, expected number of the 14 wrong rules exposed (computed afterwards)": {
+  "1": 7.9,
+  "3": 10.9,
+  "5": 11.6,
+  "20": 13.1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "candidates": 2244,
+ "dev_match": 19,
+ "dev_visible_tasks": 724,
+ "duplicate": 290,
+ "kept": 1500,
+ "level": "L3",
+ "rejected": {
+  "cases": 31,
+  "constant": 200,
+  "exec_error": 2,
+  "identity": 2,
+  "near_constant": 200
+ },
+ "skills": {
+  "bool": 0,
+  "list": 815,
+  "number": 0
+ }
+}

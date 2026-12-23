@@ -1,0 +1,189 @@
+{
+ "acts": [],
+ "event_counts": {
+  "moved": 12
+ },
+ "format": 1,
+ "journal_events": 12,
+ "moves": [
+  {
+   "i": 0,
+   "line": 1,
+   "period": 0,
+   "provenance": "taught",
+   "step": 2,
+   "to": "p2"
+  },
+  {
+   "i": 1,
+   "line": 2,
+   "period": 0,
+   "provenance": "taught",
+   "step": 5,
+   "to": "m2"
+  },
+  {
+   "i": 2,
+   "line": 3,
+   "period": 0,
+   "provenance": "taught",
+   "step": 9,
+   "to": "p5"
+  },
+  {
+   "i": 3,
+   "line": 4,
+   "period": 0,
+   "provenance": "taught",
+   "step": 12,
+   "to": "home"
+  },
+  {
+   "i": 4,
+   "line": 5,
+   "period": 0,
+   "provenance": "taught",
+   "step": 13,
+   "to": "m0"
+  },
+  {
+   "i": 5,
+   "line": 6,
+   "period": 0,
+   "provenance": "taught",
+   "step": 18,
+   "to": "p3"
+  },
+  {
+   "i": 6,
+   "line": 7,
+   "period": 1,
+   "provenance": "taught",
+   "step": 21,
+   "to": "m3"
+  },
+  {
+   "i": 7,
+   "line": 8,
+   "period": 1,
+   "provenance": "taught",
+   "step": 26,
+   "to": "home"
+  },
+  {
+   "i": 8,
+   "line": 9,
+   "period": 1,
+   "provenance": "taught",
+   "step": 27,
+   "to": "p1"
+  },
+  {
+   "i": 9,
+   "line": 10,
+   "period": 1,
+   "provenance": "taught",
+   "step": 30,
+   "to": "p0"
+  },
+  {
+   "i": 10,
+   "line": 11,
+   "period": 1,
+   "provenance": "taught",
+   "step": 33,
+   "to": "p2"
+  },
+  {
+   "i": 11,
+   "line": 12,
+   "period": 1,
+   "provenance": "taught",
+   "step": 36,
+   "to": "home"
+  }
+ ],
+ "places": [
+  {
+   "id": "home",
+   "kind": "path",
+   "label": "home",
+   "lat": 0.0,
+   "lon": 0.0
+  },
+  {
+   "id": "p2",
+   "kind": "panel",
+   "label": "p2",
+   "lat": 0.0,
+   "lon": 6.0
+  },
+  {
+   "id": "m2",
+   "kind": "mechanism",
+   "label": "m2",
+   "lat": 3.527,
+   "lon": 4.854
+  },
+  {
+   "id": "p5",
+   "kind": "panel",
+   "label": "p5",
+   "lat": 5.706,
+   "lon": 1.854
+  },
+  {
+   "id": "m1",
+   "kind": "mechanism",
+   "label": "m1",
+   "lat": 5.706,
+   "lon": -1.854
+  },
+  {
+   "id": "p4",
+   "kind": "panel",
+   "label": "p4",
+   "lat": 3.527,
+   "lon": -4.854
+  },
+  {
+   "id": "m0",
+   "kind": "mechanism",
+   "label": "m0",
+   "lat": 0.0,
+   "lon": -6.0
+  },
+  {
+   "id": "p3",
+   "kind": "panel",
+   "label": "p3",
+   "lat": -3.527,
+   "lon": -4.854
+  },
+  {
+   "id": "m3",
+   "kind": "mechanism",
+   "label": "m3",
+   "lat": -5.706,
+   "lon": -1.854
+  },
+  {
+   "id": "p1",
+   "kind": "panel",
+   "label": "p1",
+   "lat": -5.706,
+   "lon": 1.854
+  },
+  {
+   "id": "p0",
+   "kind": "panel",
+   "label": "p0",
+   "lat": -3.527,
+   "lon": 4.854
+  }
+ ],
+ "source": "run_synthetic",
+ "start": "home",
+ "synthetic": true,
+ "warnings": []
+}

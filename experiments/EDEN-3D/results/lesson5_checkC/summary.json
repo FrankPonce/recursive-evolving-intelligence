@@ -1,0 +1,27 @@
+{
+ "seeds": 8,
+ "trials_per_distance": 32,
+ "ring_chosen": {
+  "never": {
+   "far": 32,
+   "near": 32
+  }
+ },
+ "acts": {
+  "never": 1834
+ },
+ "undecided": 0,
+ "teach_sounds_silences": [
+  32,
+  32
+ ],
+ "timeouts": 0,
+ "restarts": 0,
+ "latency_ms_p50_p90": [
+  167,
+  180
+ ],
+ "memories_in_every_checkpoint": true,
+ "errors": [],
+ "usable": false
+}

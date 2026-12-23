@@ -1,0 +1,1 @@
+{"arm": "NEW+ALL+M2r+W2", "id": "mbppplus/463", "src": "dev_native_all.jsonl", "level": null, "worker": 1, "limits": "legacy-256", "accounting": "v7", "units": 100004802732, "exhausted": true, "wall_s": 1.048, "cpu_s": 1.048, "par_batches": 0, "par_searches": [5, 0], "rss_peak_mb": 73.9, "found": false, "via": null}

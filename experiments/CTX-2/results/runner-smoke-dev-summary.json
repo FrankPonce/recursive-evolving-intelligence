@@ -1,0 +1,762 @@
+{
+ "arms": [
+  "FRESH",
+  "LOCAL",
+  "LOCAL+MEM",
+  "LOCAL+MEM+ACT",
+  "LOCAL+MEM+RAND",
+  "LOCAL+MEM+RAND-pool"
+ ],
+ "streams": [
+  "S0-S3:XYZW",
+  "S0-S3:ZWXY"
+ ],
+ "replicates": 1,
+ "sessions per stream": 3,
+ "measure": "L1-L3 hidden-valid solves, learning + evaluation phases (CTX-1 / CARRY-1); cold start separate",
+ "per arm": {
+  "FRESH": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM+ACT": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM+RAND": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM+RAND-pool": {
+   "L1-L3 sessions 2-3 (per stream: replicates)": {
+    "S0-S3:XYZW": [
+     0
+    ],
+    "S0-S3:ZWXY": [
+     0
+    ]
+   },
+   "total (mean over stream x rep)": 0.0,
+   "sd over stream x rep": 0.0,
+   "cold starts (total)": 0,
+   "controls (total)": 9,
+   "per session (stream -> rep -> [s1..sn])": {
+    "S0-S3:XYZW": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    },
+    "S0-S3:ZWXY": {
+     "0": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "paired block analysis": {
+  "P - LOCAL": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  },
+  "P - RAND": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  },
+  "P - (LOCAL+MEM)": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  },
+  "P - FRESH": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  },
+  "LOCAL - FRESH": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  },
+  "P - RAND-pool": {
+   "returning blocks": {
+    "blocks": 0
+   },
+   "new-context blocks": {
+    "blocks": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 4,
+    "family means": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "families positive": 0,
+    "families": 4,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "S0-S3:XYZW": 0.0,
+     "S0-S3:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   }
+  }
+ },
+ "realized computation": {
+  "FRESH": {
+   "sessions": 9,
+   "task CPU s": 3.2,
+   "task wall s": 3.3,
+   "session wall s": 3.7,
+   "candidates tried": 13867,
+   "backward operations": 227206,
+   "recall executions": 1392,
+   "retrieval s": 0.18,
+   "probe throughput (median)": 40265,
+   "session CPU/wall (median)": 0.977,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  },
+  "LOCAL": {
+   "sessions": 9,
+   "task CPU s": 4.2,
+   "task wall s": 4.2,
+   "session wall s": 4.6,
+   "candidates tried": 13947,
+   "backward operations": 227206,
+   "recall executions": 984,
+   "retrieval s": 0.12,
+   "probe throughput (median)": 38723,
+   "session CPU/wall (median)": 0.99,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  },
+  "LOCAL+MEM": {
+   "sessions": 9,
+   "task CPU s": 4.5,
+   "task wall s": 4.6,
+   "session wall s": 4.9,
+   "candidates tried": 13628,
+   "backward operations": 227086,
+   "recall executions": 2744,
+   "retrieval s": 0.34,
+   "probe throughput (median)": 39224,
+   "session CPU/wall (median)": 0.983,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  },
+  "LOCAL+MEM+ACT": {
+   "sessions": 9,
+   "task CPU s": 9.6,
+   "task wall s": 9.8,
+   "session wall s": 10.1,
+   "candidates tried": 13775,
+   "backward operations": 230103,
+   "recall executions": 2744,
+   "retrieval s": 0.34,
+   "probe throughput (median)": 38668,
+   "session CPU/wall (median)": 0.986,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  },
+  "LOCAL+MEM+RAND": {
+   "sessions": 9,
+   "task CPU s": 9.6,
+   "task wall s": 9.7,
+   "session wall s": 10.1,
+   "candidates tried": 13933,
+   "backward operations": 227274,
+   "recall executions": 2744,
+   "retrieval s": 0.34,
+   "probe throughput (median)": 39655,
+   "session CPU/wall (median)": 0.988,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  },
+  "LOCAL+MEM+RAND-pool": {
+   "sessions": 9,
+   "task CPU s": 8.9,
+   "task wall s": 9.0,
+   "session wall s": 9.4,
+   "candidates tried": 13831,
+   "backward operations": 223886,
+   "recall executions": 2744,
+   "retrieval s": 0.34,
+   "probe throughput (median)": 40052,
+   "session CPU/wall (median)": 0.997,
+   "cores used (cpus: sessions)": {
+    "None": 9
+   }
+  }
+ },
+ "mechanism": {
+  "FRESH": {
+   "recalled (tasks)": 0,
+   "mean W_search": 1.8,
+   "mean W_exec": 1.8,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 2.3333333333333335,
+   "library at end of last session (mean)": 2.3333333333333335,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  },
+  "LOCAL": {
+   "recalled (tasks)": 0,
+   "mean W_search": 1.8,
+   "mean W_exec": 1.8,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 5.0,
+   "library at end of last session (mean)": 5.0,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  },
+  "LOCAL+MEM": {
+   "recalled (tasks)": 6,
+   "mean W_search": 1.8,
+   "mean W_exec": 1.8,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 5.0,
+   "library at end of last session (mean)": 5.0,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  },
+  "LOCAL+MEM+ACT": {
+   "recalled (tasks)": 6,
+   "mean W_search": 5.13,
+   "mean W_exec": 5.13,
+   "mean activated per task": 3.33,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 5.0,
+   "library at end of last session (mean)": 5.0,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  },
+  "LOCAL+MEM+RAND": {
+   "recalled (tasks)": 6,
+   "mean W_search": 5.13,
+   "mean W_exec": 5.13,
+   "mean activated per task": 3.33,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 5.0,
+   "library at end of last session (mean)": 5.0,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  },
+  "LOCAL+MEM+RAND-pool": {
+   "recalled (tasks)": 6,
+   "mean W_search": 5.13,
+   "mean W_exec": 5.13,
+   "mean activated per task": 3.33,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 5.0,
+   "library at end of last session (mean)": 5.0,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0,
+   "library candidate rejections (descriptive)": {
+    "ValueError: type mismatch": 54,
+    "infers as number": 21
+   }
+  }
+ },
+ "manipulation: ACT vs RAND activated sets differ (tasks)": [
+  21,
+  58
+ ],
+ "manipulation (frozen rule 4)": {
+  "eligible paired tasks (both arms activated >= 1)": 58,
+  "differing among eligible": 21,
+  "fraction differing (eligible)": 0.3621,
+  "only ACT activated": 0,
+  "only RAND activated": 0,
+  "neither activated": 2,
+  "mean activated per task (ACT, RAND)": [
+   3.283,
+   3.283
+  ],
+  "comparable opportunity (activation-cardinality means within 10 %)": true
+ },
+ "manipulation: ACT vs RAND-pool (CTX-2, conditions the relevance attribution)": {
+  "eligible paired tasks (both activated >= 1 and |pool| > r)": 25,
+  "differing among eligible": 19,
+  "fraction differing (eligible)": 0.76,
+  "only ACT activated": 0,
+  "only RAND-pool activated": 0,
+  "neither activated": 2,
+  "pool size distribution (RAND-pool arm)": {
+   "0": 2,
+   "1": 2,
+   "2": 10,
+   "3": 9,
+   "4": 12,
+   "5": 25
+  },
+  "share of tasks with |pool| <= r": 0.5833
+ },
+ "integrity": {
+  "exam tasks (current trajectory)": 216,
+  "state changed during an exam, by component (current trajectory; must be 0)": {
+   "witness statistics": 0,
+   "other engine state": 0,
+   "procedural store": 0,
+   "vocabulary / library": 0,
+   "other solver state": 0
+  },
+  "state changed during an exam (all runs incl. superseded)": 0,
+  "restore fingerprint mismatches (all runs)": 0,
+  "task errors": 0,
+  "soft errors (sessions with any)": 0,
+  "trajectory inconsistencies (restored state is not the current previous session)": [],
+  "lockstep violations (a wave started before the previous wave ended)": [],
+  "determinism replicate": {
+   "stream": "S0-S3:XYZW",
+   "expected pairs": 18,
+   "pairs present": 18,
+   "differing": 0,
+   "differing (arm, session)": []
+  },
+  "integrity failures": {
+   "exam state changes": 0,
+   "restore fingerprint mismatches": 0,
+   "task errors": 0,
+   "trajectory inconsistencies": 0,
+   "lockstep violations": 0,
+   "over-allowance accepts (v7)": 0,
+   "overshoot beyond one candidate charge (v7)": 0,
+   "missing dependencies (store rejections)": 0,
+   "determinism: missing pairs": 0,
+   "determinism: differing pairs": 0
+  },
+  "validity flags": {
+   "probe threshold": "this shard's own probe median (no --calib-thr given)",
+   "sessions (current)": 54,
+   "flagged (current)": 19,
+   "flagged fraction (current)": 0.352,
+   "flagged (all runs)": 19,
+   "superseded session runs (kept)": 0,
+   "flagged by arm (current)": {
+    "FRESH": 3,
+    "LOCAL": 5,
+    "LOCAL+MEM": 3,
+    "LOCAL+MEM+ACT": 3,
+    "LOCAL+MEM+RAND": 3,
+    "LOCAL+MEM+RAND-pool": 2
+   },
+   "reasons (current)": {
+    "probe_after": 6,
+    "probe_before": 14,
+    "cpu/wall": 3
+   }
+  }
+ },
+ "FROZEN rule evaluation (frozen 2026-12-19)": {
+  "status": "FROZEN 2026-12-19",
+  "1 returning (P - LOCAL)": null,
+  "2 no harm on new contexts": true,
+  "2 detail": {
+   "blocks": 4,
+   "sum": 0,
+   "allowed minimum": -1.0
+  },
+  "3 no control degradation": true,
+  "4 manipulation check": false,
+  "integrity (all must be 0)": {
+   "exam state changes": 0,
+   "restore fingerprint mismatches": 0,
+   "task errors": 0,
+   "trajectory inconsistencies": 0,
+   "lockstep violations": 0,
+   "over-allowance accepts (v7)": 0,
+   "overshoot beyond one candidate charge (v7)": 0,
+   "missing dependencies (store rejections)": 0,
+   "determinism: missing pairs": 0,
+   "determinism: differing pairs": 0
+  },
+  "integrity passed": true,
+  "speed flags (informational under deterministic work budgets)": 0.352,
+  "attribution: relevance (P - RAND, rule 1 criteria)": null
+ },
+ "FROZEN_RULE": {
+  "status": "FROZEN 2026-12-19",
+  "returning_min_positive_families": 8,
+  "new_context_allowance_per_block": 0.25,
+  "control_margin_per_stream": 2.0,
+  "manipulation_min_fraction": 0.5,
+  "task_spend_bound": 0.05
+ },
+ "shards": [
+  {
+   "shard": [
+    0,
+    1
+   ],
+   "jobs": 18,
+   "record": {
+    "topology": {
+     "platform": "Windows-11-10.0.26300-SP0",
+     "python": "3.12.1",
+     "logical_cpus": 20,
+     "cpu_model": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+     "cpus": null,
+     "physical_cores": null,
+     "lscpu": null,
+     "hypervisor": null,
+     "affinity_supported": false
+    },
+    "utc": "2026-12-20T06:24:38Z",
+    "experiment": "CTX-1b",
+    "workers": 2
+   },
+   "probe threshold": 39515.98191098549,
+   "threshold source": "this shard's own probe median (no --calib-thr given)"
+  }
+ ],
+ "completeness": {
+  "shards present": [
+   0
+  ],
+  "shards expected": 1,
+  "sessions expected": 54,
+  "sessions missing": 0,
+  "missing (first 20)": []
+ }
+}

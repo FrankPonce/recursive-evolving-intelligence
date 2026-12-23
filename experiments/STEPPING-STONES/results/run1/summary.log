@@ -1,0 +1,310 @@
+{
+ "all": {
+  "A": {
+   "acquired": 2,
+   "concepts": 16,
+   "transfer_right": 5,
+   "transfer_wrong": 1,
+   "transfer_score": 3,
+   "transfer_as_shown_exact": 6,
+   "transfer_wide_exact": 5,
+   "transfer_exact_except_empty": 6,
+   "targets_exact_except_empty": 2,
+   "acquired_as_shown_only": 0,
+   "chain_score": 3,
+   "nonchain_score": 0,
+   "stones_found": 0,
+   "stones_kept": 0,
+   "stones_kept_wrong": 0,
+   "stones": 0,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 0,
+   "teacher_answers": 340,
+   "stores": {},
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 2,
+     "transfer_score": 3
+    }
+   }
+  },
+  "B": {
+   "acquired": 4,
+   "concepts": 16,
+   "transfer_right": 6,
+   "transfer_wrong": 1,
+   "transfer_score": 4,
+   "transfer_as_shown_exact": 7,
+   "transfer_wide_exact": 6,
+   "transfer_exact_except_empty": 7,
+   "targets_exact_except_empty": 4,
+   "acquired_as_shown_only": 0,
+   "chain_score": 4,
+   "nonchain_score": 0,
+   "stones_found": 23,
+   "stones_kept": 20,
+   "stones_kept_wrong": 0,
+   "stones": 43,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 8,
+   "teacher_answers": 1360,
+   "stores": {
+    "procedure": 12,
+    "none": 23,
+    "library": 8
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 4,
+     "transfer_score": 4
+    }
+   }
+  },
+  "C": {
+   "acquired": 4,
+   "concepts": 16,
+   "transfer_right": 6,
+   "transfer_wrong": 1,
+   "transfer_score": 4,
+   "transfer_as_shown_exact": 7,
+   "transfer_wide_exact": 6,
+   "transfer_exact_except_empty": 7,
+   "targets_exact_except_empty": 4,
+   "acquired_as_shown_only": 0,
+   "chain_score": 4,
+   "nonchain_score": 0,
+   "stones_found": 23,
+   "stones_kept": 20,
+   "stones_kept_wrong": 0,
+   "stones": 43,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 8,
+   "teacher_answers": 1360,
+   "stores": {
+    "none": 23,
+    "procedure": 12,
+    "library": 8
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 4,
+     "transfer_score": 4
+    }
+   }
+  },
+  "D": {
+   "acquired": 2,
+   "concepts": 16,
+   "transfer_right": 5,
+   "transfer_wrong": 1,
+   "transfer_score": 3,
+   "transfer_as_shown_exact": 6,
+   "transfer_wide_exact": 5,
+   "transfer_exact_except_empty": 6,
+   "targets_exact_except_empty": 2,
+   "acquired_as_shown_only": 0,
+   "chain_score": 3,
+   "nonchain_score": 0,
+   "stones_found": 31,
+   "stones_kept": 30,
+   "stones_kept_wrong": 0,
+   "stones": 43,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 4,
+   "teacher_answers": 1280,
+   "stores": {
+    "procedure": 17,
+    "library": 13,
+    "none": 13
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 2,
+     "transfer_score": 3
+    }
+   }
+  }
+ },
+ "without_S05_S07": {
+  "A": {
+   "acquired": 2,
+   "concepts": 14,
+   "transfer_right": 4,
+   "transfer_wrong": 1,
+   "transfer_score": 2,
+   "transfer_as_shown_exact": 5,
+   "transfer_wide_exact": 4,
+   "transfer_exact_except_empty": 5,
+   "targets_exact_except_empty": 2,
+   "acquired_as_shown_only": 0,
+   "chain_score": 3,
+   "nonchain_score": -1,
+   "stones_found": 0,
+   "stones_kept": 0,
+   "stones_kept_wrong": 0,
+   "stones": 0,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 0,
+   "teacher_answers": 300,
+   "stores": {},
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 2,
+     "transfer_score": 2
+    }
+   }
+  },
+  "B": {
+   "acquired": 3,
+   "concepts": 14,
+   "transfer_right": 5,
+   "transfer_wrong": 1,
+   "transfer_score": 3,
+   "transfer_as_shown_exact": 6,
+   "transfer_wide_exact": 5,
+   "transfer_exact_except_empty": 6,
+   "targets_exact_except_empty": 3,
+   "acquired_as_shown_only": 0,
+   "chain_score": 4,
+   "nonchain_score": -1,
+   "stones_found": 18,
+   "stones_kept": 16,
+   "stones_kept_wrong": 0,
+   "stones": 37,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 5,
+   "teacher_answers": 1140,
+   "stores": {
+    "procedure": 9,
+    "none": 21,
+    "library": 7
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 3,
+     "transfer_score": 3
+    }
+   }
+  },
+  "C": {
+   "acquired": 3,
+   "concepts": 14,
+   "transfer_right": 5,
+   "transfer_wrong": 1,
+   "transfer_score": 3,
+   "transfer_as_shown_exact": 6,
+   "transfer_wide_exact": 5,
+   "transfer_exact_except_empty": 6,
+   "targets_exact_except_empty": 3,
+   "acquired_as_shown_only": 0,
+   "chain_score": 4,
+   "nonchain_score": -1,
+   "stones_found": 18,
+   "stones_kept": 16,
+   "stones_kept_wrong": 0,
+   "stones": 37,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 5,
+   "teacher_answers": 1140,
+   "stores": {
+    "none": 21,
+    "procedure": 9,
+    "library": 7
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 3,
+     "transfer_score": 3
+    }
+   }
+  },
+  "D": {
+   "acquired": 2,
+   "concepts": 14,
+   "transfer_right": 4,
+   "transfer_wrong": 1,
+   "transfer_score": 2,
+   "transfer_as_shown_exact": 5,
+   "transfer_wide_exact": 4,
+   "transfer_exact_except_empty": 5,
+   "targets_exact_except_empty": 2,
+   "acquired_as_shown_only": 0,
+   "chain_score": 3,
+   "nonchain_score": -1,
+   "stones_found": 25,
+   "stones_kept": 25,
+   "stones_kept_wrong": 0,
+   "stones": 37,
+   "stones_right_rejected": 0,
+   "targets_kept_wrong": 0,
+   "targets_right_rejected": 0,
+   "relearned": 2,
+   "teacher_answers": 1080,
+   "stores": {
+    "procedure": 13,
+    "library": 12,
+    "none": 12
+   },
+   "cap_binds_in": 0,
+   "by_group": {
+    "long": {
+     "acquired": 0,
+     "transfer_score": 0
+    },
+    "short": {
+     "acquired": 2,
+     "transfer_score": 2
+    }
+   }
+  }
+ }
+}

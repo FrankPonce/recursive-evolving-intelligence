@@ -1,0 +1,91 @@
+{
+ "learn": {
+  "rows": 109,
+  "distinct tasks": 24,
+  "by knowledge (rows, distinct tasks)": {
+   "library entry": [
+    4,
+    4
+   ],
+   "stored memory": [
+    105,
+    23
+   ]
+  }
+ },
+ "all": {
+  "rows": 218,
+  "distinct tasks": 36,
+  "by knowledge (rows, distinct tasks)": {
+   "library entry": [
+    6,
+    6
+   ],
+   "neither": [
+    3,
+    1
+   ],
+   "stored memory": [
+    209,
+    34
+   ]
+  }
+ },
+ "L3": {
+  "rows": 38,
+  "distinct tasks": 9,
+  "by knowledge (rows, distinct tasks)": {
+   "library entry": [
+    2,
+    2
+   ],
+   "stored memory": [
+    36,
+    9
+   ]
+  }
+ },
+ "cold": {
+  "rows": 58,
+  "distinct tasks": 11,
+  "by knowledge (rows, distinct tasks)": {
+   "stored memory": [
+    58,
+    11
+   ]
+  }
+ },
+ "control": {
+  "rows": 13,
+  "distinct tasks": 3,
+  "by knowledge (rows, distinct tasks)": {
+   "neither": [
+    3,
+    1
+   ],
+   "stored memory": [
+    10,
+    2
+   ]
+  }
+ },
+ "L3 detail (rows)": {
+  "LL route": {
+   "bidir": 33,
+   "conceptgraph-v1": 2,
+   "decompose-v1": 3
+  },
+  "LL LIB-BOUND phase": {
+   "bounded": 24,
+   "reserve": 14
+  },
+  "ONE": {
+   "none": 35,
+   "wrong": 3
+  },
+  "ONE-OFF": {
+   "none": 35,
+   "wrong": 3
+  }
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "weighted-places",
+ "title": "Item times its place (from 0), with the place",
+ "types": {
+  "in": "Seq[Int]",
+  "out": "Seq[Tup[Int,Int]]"
+ },
+ "args": [
+  "xs"
+ ],
+ "requires": [],
+ "reference_python": "def solve(xs):\n    return [[i, x * i] for i, x in enumerate(xs)]",
+ "cases": [
+  {
+   "input": [],
+   "edge": true,
+   "output": []
+  },
+  {
+   "input": [
+    4
+   ],
+   "edge": true,
+   "output": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "input": [
+    3,
+    -1,
+    5,
+    2
+   ],
+   "output": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     6
+    ]
+   ]
+  },
+  {
+   "input": [
+    7,
+    0,
+    1
+   ],
+   "output": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "input": [
+    2,
+    2,
+    2,
+    2,
+    9
+   ],
+   "output": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     36
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "name": "products",
+   "pattern": "each",
+   "reads": [
+    "xs"
+   ],
+   "type": "Seq[Int]",
+   "over": "xs",
+   "python": "item * index"
+  },
+  {
+   "name": "listed",
+   "pattern": "each",
+   "reads": [
+    "products"
+   ],
+   "type": "Seq[Tup[Int,Int]]",
+   "over": "products",
+   "python": "[index, item]"
+  }
+ ],
+ "trace_cases": [
+  2,
+  4
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "products": {
+     "rows": [
+      {
+       "index": 0,
+       "item": 3,
+       "gives": 0
+      },
+      {
+       "index": 1,
+       "item": -1,
+       "gives": -1
+      },
+      {
+       "index": 2,
+       "item": 5,
+       "gives": 10
+      },
+      {
+       "index": 3,
+       "item": 2,
+       "gives": 6
+      }
+     ],
+     "value": [
+      0,
+      -1,
+      10,
+      6
+     ]
+    },
+    "listed": {
+     "rows": [
+      {
+       "index": 0,
+       "item": 0,
+       "gives": [
+        0,
+        0
+       ]
+      },
+      {
+       "index": 1,
+       "item": -1,
+       "gives": [
+        1,
+        -1
+       ]
+      },
+      {
+       "index": 2,
+       "item": 10,
+       "gives": [
+        2,
+        10
+       ]
+      },
+      {
+       "index": 3,
+       "item": 6,
+       "gives": [
+        3,
+        6
+       ]
+      }
+     ],
+     "value": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       3,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "case": 4,
+   "steps": {
+    "products": {
+     "rows": [
+      {
+       "index": 0,
+       "item": 2,
+       "gives": 0
+      },
+      {
+       "index": 1,
+       "item": 2,
+       "gives": 2
+      },
+      {
+       "index": 2,
+       "item": 2,
+       "gives": 4
+      },
+      {
+       "index": 3,
+       "item": 2,
+       "gives": 6
+      },
+      {
+       "index": 4,
+       "item": 9,
+       "gives": 36
+      }
+     ],
+     "value": [
+      0,
+      2,
+      4,
+      6,
+      36
+     ]
+    },
+    "listed": {
+     "rows": [
+      {
+       "index": 0,
+       "item": 0,
+       "gives": [
+        0,
+        0
+       ]
+      },
+      {
+       "index": 1,
+       "item": 2,
+       "gives": [
+        1,
+        2
+       ]
+      },
+      {
+       "index": 2,
+       "item": 4,
+       "gives": [
+        2,
+        4
+       ]
+      },
+      {
+       "index": 3,
+       "item": 6,
+       "gives": [
+        3,
+        6
+       ]
+      },
+      {
+       "index": 4,
+       "item": 36,
+       "gives": [
+        4,
+        36
+       ]
+      }
+     ],
+     "value": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       36
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

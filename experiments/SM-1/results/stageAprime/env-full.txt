@@ -1,0 +1,4 @@
+Python 3.12.3
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+archive-no-git

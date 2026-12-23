@@ -1,0 +1,25 @@
+{
+ "tasks": 533,
+ "fit": 163,
+ "learned_hidden_valid": 151,
+ "learned_hidden_invalid": 12,
+ "consolidations": 49,
+ "by_part": {
+  "families": [
+   444,
+   119
+  ],
+  "list_functions_train": [
+   89,
+   44
+  ]
+ },
+ "library": 92,
+ "solutions": 163,
+ "wall_s": 488.5,
+ "units": 359125865442120,
+ "arm": "NEW",
+ "secs": 10.0,
+ "backend": "native3",
+ "curriculum_sha256": "d70de7471beef9a93999f18e49ce7dbd0d3e03cf71737013497b1b2be09c0734"
+}

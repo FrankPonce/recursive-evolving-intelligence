@@ -1,0 +1,23 @@
+{
+ "tasks_off": 64,
+ "tasks_detailed": 64,
+ "rows_differing": 0,
+ "fields_differing": {
+  "found": 0,
+  "via": 0,
+  "program": 0,
+  "units": 0,
+  "exhausted": 0,
+  "fit": 0,
+  "hidden_kernel": 0,
+  "mh_oracle": 0,
+  "error": 0
+ },
+ "identical": true,
+ "wall_s_off": 201.713,
+ "wall_s_detailed": 222.3,
+ "wall_ratio_detailed_over_off": 1.1021,
+ "trace_bytes": 755219,
+ "trace_bytes_per_task": 11800.3,
+ "note": "overhead: one wall run per arm on one machine, descriptive only"
+}

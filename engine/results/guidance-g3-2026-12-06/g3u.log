@@ -1,0 +1,77 @@
+{
+ "tasks": 170,
+ "by_group": {
+  "in-distribution": {
+   "tasks": 90,
+   "solvable_by_some_option": 80,
+   "single_option_solves": {
+    "CA2": 79,
+    "NUM": 66,
+    "LIST2": 70,
+    "COND": 61,
+    "uniform": 75
+   },
+   "oracle_best_option": 80,
+   "selection_accuracy_on_solvable": 0.988,
+   "confident_wrong_picks": 0,
+   "examples": []
+  },
+  "HO (withheld)": {
+   "tasks": 30,
+   "solvable_by_some_option": 24,
+   "single_option_solves": {
+    "CA2": 24,
+    "NUM": 24,
+    "LIST2": 24,
+    "COND": 24,
+    "uniform": 24
+   },
+   "oracle_best_option": 24,
+   "selection_accuracy_on_solvable": 1.0,
+   "confident_wrong_picks": 0,
+   "examples": []
+  },
+  "RULE (diagnostic)": {
+   "tasks": 50,
+   "solvable_by_some_option": 18,
+   "single_option_solves": {
+    "CA2": 15,
+    "NUM": 15,
+    "LIST2": 15,
+    "COND": 13,
+    "uniform": 16
+   },
+   "oracle_best_option": 18,
+   "selection_accuracy_on_solvable": 0.778,
+   "confident_wrong_picks": 3,
+   "examples": [
+    {
+     "task": "RULE:c004",
+     "pick": "LIST2",
+     "agreement": 4,
+     "solved_by": [
+      "uniform"
+     ]
+    },
+    {
+     "task": "RULE:c084",
+     "pick": "LIST2",
+     "agreement": 5,
+     "solved_by": [
+      "uniform"
+     ]
+    },
+    {
+     "task": "RULE:c114",
+     "pick": "LIST2",
+     "agreement": 4,
+     "solved_by": [
+      "CA2",
+      "NUM",
+      "uniform"
+     ]
+    }
+   ]
+  }
+ }
+}

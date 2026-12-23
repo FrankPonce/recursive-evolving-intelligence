@@ -1,0 +1,1183 @@
+{
+ "config": {
+  "family": 1,
+  "layout": 1,
+  "transfer": 2,
+  "level": "E2",
+  "budget": 80,
+  "mode": "active",
+  "seed": 0
+ },
+ "explore_steps": 40,
+ "identified_at_step": 35,
+ "identification_after_explore": 1.0,
+ "pairs": 224,
+ "goal_A": true,
+ "goal_A_steps": 1,
+ "transfer_identification_B": 1.0,
+ "transfer_goal_B": true,
+ "transfer_B_steps": 4,
+ "prediction_errors": 8,
+ "errors": [
+  {
+   "step": 7,
+   "action": 2,
+   "predicted": [
+    2,
+    1
+   ],
+   "actual": [
+    1,
+    1
+   ],
+   "predicted_scalars": [
+    0
+   ],
+   "actual_scalars": [
+    0
+   ]
+  },
+  {
+   "step": 17,
+   "action": 2,
+   "predicted": [
+    5,
+    4
+   ],
+   "actual": [
+    5,
+    4
+   ],
+   "predicted_scalars": [
+    0
+   ],
+   "actual_scalars": [
+    1
+   ]
+  },
+  {
+   "step": 18,
+   "action": 1,
+   "predicted": [
+    5,
+    3
+   ],
+   "actual": [
+    5,
+    3
+   ],
+   "predicted_scalars": [
+    -1
+   ],
+   "actual_scalars": [
+    1
+   ]
+  },
+  {
+   "step": 19,
+   "action": 0,
+   "predicted": [
+    5,
+    3
+   ],
+   "actual": [
+    4,
+    3
+   ],
+   "predicted_scalars": [
+    1
+   ],
+   "actual_scalars": [
+    1
+   ]
+  },
+  {
+   "step": 20,
+   "action": 0,
+   "predicted": [
+    3,
+    3
+   ],
+   "actual": [
+    3,
+    3
+   ],
+   "predicted_scalars": [
+    0
+   ],
+   "actual_scalars": [
+    1
+   ]
+  },
+  {
+   "step": 27,
+   "action": 3,
+   "predicted": [
+    5,
+    4
+   ],
+   "actual": [
+    5,
+    4
+   ],
+   "predicted_scalars": [
+    1
+   ],
+   "actual_scalars": [
+    0
+   ]
+  },
+  {
+   "step": 31,
+   "action": 2,
+   "predicted": [
+    5,
+    4
+   ],
+   "actual": [
+    5,
+    4
+   ],
+   "predicted_scalars": [
+    -1
+   ],
+   "actual_scalars": [
+    1
+   ]
+  },
+  {
+   "step": 34,
+   "action": 2,
+   "predicted": [
+    5,
+    4
+   ],
+   "actual": [
+    5,
+    4
+   ],
+   "predicted_scalars": [
+    1
+   ],
+   "actual_scalars": [
+    0
+   ]
+  }
+ ],
+ "rules_after_explore": {
+  "disp_x": {
+   "program": "[\"subtract\",[\"d_k1\",[\"input\"]],[\"abs\",[\"subtract\",[\"d_head\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]",
+   "competitors": 2,
+   "rows": 30,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 2 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 4 rows"
+    ]
+   ]
+  },
+  "disp_y": {
+   "program": "[\"subtract\",[\"abs\",[\"add\",[\"d_head\",[\"input\"]],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_k1\",[\"input\"]]]]],[\"d_k1\",[\"input\"]]]",
+   "competitors": 2,
+   "rows": 30,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 3 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 4 rows"
+    ]
+   ]
+  },
+  "gate": {
+   "program": "[\"d_ifn\",[\"d_gt\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"abs\",[\"d_fdiv\",[\"subtract\",[\"d_head\",[\"input\"]],[\"d_k3\",[\"input\"]]],[\"d_k2\",[\"input\"]]]],[\"add\",[\"d_head\",[\"input\"]],[\"d_k1\",[\"input\"]]]]",
+   "competitors": 2,
+   "rows": 40,
+   "log": [
+    [
+     "revision",
+     "2 consistent hypotheses from 18 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 20 rows"
+    ]
+   ]
+  },
+  "scalar_0": {
+   "program": "[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_fdiv\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k2\",[\"input\"]]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]],[\"d_head\",[\"input\"]]]]]",
+   "competitors": 1,
+   "rows": 40,
+   "log": [
+    [
+     "eliminated",
+     "2 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 32 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 35 rows"
+    ]
+   ]
+  },
+  "cell": {
+   "program": "[\"d_ifn\",[\"d_gt\",[\"d_head\",[\"input\"]],[\"d_k2\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k5\",[\"input\"]]],[\"d_k3\",[\"input\"]],[\"d_head\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k4\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_k5\",[\"input\"]]]],[\"d_head\",[\"input\"]]]",
+   "competitors": 1,
+   "rows": 12,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 8 rows"
+    ],
+    [
+     "eliminated",
+     "2 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 12 rows"
+    ]
+   ]
+  },
+  "goal": {
+   "program": "[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"d_k1\",[\"input\"]],[\"d_k0\",[\"input\"]]]",
+   "competitors": 3,
+   "rows": 40,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 19 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "learned",
+     "3 consistent hypotheses from 25 rows"
+    ]
+   ]
+  }
+ },
+ "rules_final": {
+  "disp_x": {
+   "program": "[\"subtract\",[\"d_k1\",[\"input\"]],[\"abs\",[\"subtract\",[\"d_head\",[\"input\"]],[\"d_k2\",[\"input\"]]]]]",
+   "competitors": 2,
+   "rows": 35,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 2 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 4 rows"
+    ]
+   ]
+  },
+  "disp_y": {
+   "program": "[\"subtract\",[\"abs\",[\"add\",[\"d_head\",[\"input\"]],[\"subtract\",[\"d_k0\",[\"input\"]],[\"d_k1\",[\"input\"]]]]],[\"d_k1\",[\"input\"]]]",
+   "competitors": 2,
+   "rows": 35,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 3 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 4 rows"
+    ]
+   ]
+  },
+  "gate": {
+   "program": "[\"d_ifn\",[\"d_gt\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"abs\",[\"d_fdiv\",[\"subtract\",[\"d_head\",[\"input\"]],[\"d_k3\",[\"input\"]]],[\"d_k2\",[\"input\"]]]],[\"add\",[\"d_head\",[\"input\"]],[\"d_k1\",[\"input\"]]]]",
+   "competitors": 2,
+   "rows": 45,
+   "log": [
+    [
+     "revision",
+     "2 consistent hypotheses from 18 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 20 rows"
+    ]
+   ]
+  },
+  "scalar_0": {
+   "program": "[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_fdiv\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k2\",[\"input\"]]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k2\",[\"input\"]]],[\"d_k0\",[\"input\"]],[\"d_head\",[\"input\"]]]]]",
+   "competitors": 1,
+   "rows": 45,
+   "log": [
+    [
+     "revision",
+     "1 consistent hypotheses from 32 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 35 rows"
+    ],
+    [
+     "learned",
+     "1 consistent hypotheses from 41 rows"
+    ]
+   ]
+  },
+  "cell": {
+   "program": "[\"d_ifn\",[\"d_gt\",[\"d_head\",[\"input\"]],[\"d_k2\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_nth\",[\"input\"],[\"d_k1\",[\"input\"]]],[\"d_k0\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k5\",[\"input\"]]],[\"d_k3\",[\"input\"]],[\"d_head\",[\"input\"]]],[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k4\",[\"input\"]]],[\"d_head\",[\"input\"]],[\"d_k5\",[\"input\"]]]],[\"d_head\",[\"input\"]]]",
+   "competitors": 1,
+   "rows": 12,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 8 rows"
+    ],
+    [
+     "eliminated",
+     "2 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "1 consistent hypotheses from 12 rows"
+    ]
+   ]
+  },
+  "goal": {
+   "program": "[\"d_ifn\",[\"equal\",[\"d_head\",[\"input\"]],[\"d_k0\",[\"input\"]]],[\"d_k1\",[\"input\"]],[\"d_k0\",[\"input\"]]]",
+   "competitors": 3,
+   "rows": 45,
+   "log": [
+    [
+     "eliminated",
+     "1 of 1 hypotheses contradicted by a new observation"
+    ],
+    [
+     "revision",
+     "2 consistent hypotheses from 19 rows"
+    ],
+    [
+     "eliminated",
+     "1 of 2 hypotheses contradicted by a new observation"
+    ],
+    [
+     "learned",
+     "3 consistent hypotheses from 25 rows"
+    ]
+   ]
+  }
+ },
+ "work_units": 6272659084190,
+ "log": [
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 0,
+   "action": 0,
+   "score": 3.0,
+   "agent": [
+    0,
+    1
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 1,
+   "action": 1,
+   "score": 3.0,
+   "agent": [
+    0,
+    0
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 2,
+   "action": 0,
+   "score": 4.0,
+   "agent": [
+    0,
+    0
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 3,
+   "action": 2,
+   "score": 4.0,
+   "agent": [
+    1,
+    0
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 4,
+   "action": 0,
+   "score": 4.0,
+   "agent": [
+    0,
+    0
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 5,
+   "action": 3,
+   "score": 1.0,
+   "agent": [
+    0,
+    1
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 6,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    1,
+    1
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 7,
+   "action": 2,
+   "score": 3.0,
+   "agent": [
+    1,
+    1
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 8,
+   "action": 3,
+   "score": 0.0,
+   "agent": [
+    1,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 9,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    2,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 10,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    3,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 11,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    4,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 12,
+   "action": 2,
+   "score": 3.0,
+   "agent": [
+    4,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 13,
+   "action": 0,
+   "score": 0.0,
+   "agent": [
+    3,
+    2
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 14,
+   "action": 3,
+   "score": 0.0,
+   "agent": [
+    3,
+    3
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 15,
+   "action": 3,
+   "score": 0.0,
+   "agent": [
+    3,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 16,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    4,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 17,
+   "action": 2,
+   "score": 4.0,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 18,
+   "action": 1,
+   "score": 4.0,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 19,
+   "action": 0,
+   "score": 2.5,
+   "agent": [
+    4,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 20,
+   "action": 0,
+   "score": 1.4182958340544896,
+   "agent": [
+    3,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 21,
+   "action": 0,
+   "score": 0.0,
+   "agent": [
+    2,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 22,
+   "action": 0,
+   "score": 0.5,
+   "agent": [
+    2,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 23,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    3,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 24,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    4,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 25,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 26,
+   "action": 2,
+   "score": 0.5,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 27,
+   "action": 3,
+   "score": 0.5,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 28,
+   "action": 1,
+   "score": 0.5,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 29,
+   "action": 0,
+   "score": 0.5,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 30,
+   "action": 3,
+   "score": 0.0,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 31,
+   "action": 2,
+   "score": 0.5,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 32,
+   "action": 0,
+   "score": 0.0,
+   "agent": [
+    4,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 33,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 34,
+   "action": 2,
+   "score": 0.5,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": true
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 35,
+   "action": 0,
+   "score": 0.0,
+   "agent": [
+    4,
+    4
+   ],
+   "scalars": [
+    0
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 36,
+   "action": 2,
+   "score": 0.0,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 37,
+   "action": 1,
+   "score": 0.0,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 38,
+   "action": 1,
+   "score": 0.0,
+   "agent": [
+    5,
+    2
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "step",
+   "step": 39,
+   "action": 2,
+   "score": 0.5,
+   "agent": [
+    5,
+    2
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "explore",
+   "event": "done",
+   "reason": "no informative action reachable",
+   "step": 40
+  },
+  {
+   "phase": "goal_A",
+   "event": "plan",
+   "actions": [
+    3
+   ]
+  },
+  {
+   "phase": "goal_A",
+   "event": "step",
+   "action": 3,
+   "agent": [
+    5,
+    3
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": false
+  },
+  {
+   "phase": "transfer_B",
+   "event": "plan",
+   "actions": [
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "phase": "transfer_B",
+   "event": "step",
+   "action": 0,
+   "agent": [
+    3,
+    5
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "transfer_B",
+   "event": "step",
+   "action": 1,
+   "agent": [
+    3,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "transfer_B",
+   "event": "step",
+   "action": 2,
+   "agent": [
+    4,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 0,
+   "surprise": false
+  },
+  {
+   "phase": "transfer_B",
+   "event": "step",
+   "action": 2,
+   "agent": [
+    5,
+    4
+   ],
+   "scalars": [
+    1
+   ],
+   "goal": 1,
+   "surprise": false
+  }
+ ]
+}

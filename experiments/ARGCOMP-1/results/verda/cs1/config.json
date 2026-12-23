@@ -1,0 +1,10 @@
+{
+ "out": "results/argcomp/cs1",
+ "tasks": "experiments/CS-1/tasks/eval.jsonl",
+ "secs": 10.0,
+ "workers": 8,
+ "arms": "BASE,FIXED,TAUGHT,BASE+AC,FIXED+AC,TAUGHT+AC",
+ "limit": 0,
+ "lesson_secs": 10.0,
+ "n_tasks": 15
+}

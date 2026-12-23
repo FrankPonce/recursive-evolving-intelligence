@@ -1,0 +1,102 @@
+
+=== 2026-12-21T13:10:06Z [0 min] 0 data (dev VISIBLE cases for the exclusion filter only)
+
+=== 2026-12-21T13:10:06Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T13:11:53Z [1 min] 2 generated tasks (TEACH seed 1, NC2-style programs, SM-0 random machines; dev-visible exclusion)
+{"dev_visible_tasks": 724, "teach": {"generated": 217, "kept": 151, "excluded_dev_match": 66}, "nc2gen": {"generated": 262, "kept": 220, "excluded_dev_match": 28, "degenerate": 14}, "sm": {"machines": 32, "skipped_dev_machine": 0}, "rows": 511, "train": 341, "heldout": 170, "sha256": "033b381c8b55a1058f851fc469138c80969557422a5bdde00c9f3f00d1e6e087"}
+{
+ "dev_visible_tasks": 724,
+ "teach": {
+  "generated": 217,
+  "kept": 151,
+  "excluded_dev_match": 66
+ },
+ "nc2gen": {
+  "generated": 262,
+  "kept": 220,
+  "excluded_dev_match": 28,
+  "degenerate": 14
+ },
+ "sm": {
+  "machines": 32,
+  "skipped_dev_machine": 0
+ },
+ "rows": 511,
+ "train": 341,
+ "heldout": 170,
+ "sha256": "033b381c8b55a1058f851fc469138c80969557422a5bdde00c9f3f00d1e6e087"
+}
+=== 2026-12-21T13:12:02Z [1 min] 3 paired outcomes: every arm at every work budget (10 10.5 11 11.5 12 13)
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 306, "hidden_valid": 269, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 307, "hidden_valid": 269, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 304, "hidden_valid": 267, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 313, "hidden_valid": 276, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 314, "hidden_valid": 276, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 311, "hidden_valid": 274, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 313, "hidden_valid": 276, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 314, "hidden_valid": 276, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 311, "hidden_valid": 274, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 313, "hidden_valid": 276, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 314, "hidden_valid": 276, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 311, "hidden_valid": 274, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 313, "hidden_valid": 276, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 314, "hidden_valid": 276, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 311, "hidden_valid": 274, "wrong_fit": 37, "compiled_disagree": 0, "errors": 0}
+{"NEW+ALL+M2r+W2": {"tasks": 511, "visible_fit": 314, "hidden_valid": 276, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 511, "visible_fit": 315, "hidden_valid": 276, "wrong_fit": 39, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 511, "visible_fit": 312, "hidden_valid": 274, "wrong_fit": 38, "compiled_disagree": 0, "errors": 0}
+
+=== 2026-12-21T13:41:51Z [31 min] 4 Stage A (headroom, decision) and Stage B (predictor, offline gate): frozen rule
+    1e-09,
+    0.43361494352825664,
+    0.4148670084221966,
+    0.17093266574191632,
+    0.050396667774672964,
+    0.21796722085148754,
+    0.45985984287594184,
+    0.29878285899650286,
+    0.4946095179471093,
+    0.4400613991325642,
+    0.2721075549680833,
+    0.11459576084250886,
+    0.47070962442798464,
+    0.08092293563197378,
+    0.26235657430657794,
+    0.47418689068742187,
+    0.35931265438901505,
+    0.4832184958794156,
+    0.30711867206768284,
+    0.07631138587148449,
+    0.05004156213046328,
+    0.1250871102288172,
+    1e-09,
+    1e-09,
+    0.07068034380762714
+   ],
+   "w": [
+    12374951278.061348,
+    0.0,
+    73304315793.6067,
+    -64783883928.70861,
+    -28719791911.87145,
+    -8787593930.550343,
+    32203771195.6503,
+    -18691856091.063995,
+    -18229859450.271255,
+    595330701.5607703,
+    -45342709483.85497,
+    -8853719955.165049,
+    13169862541.515417,
+    -133743221081.63235,
+    -21998563925.548733,
+    99530417873.10634,
+    29602209495.650196,
+    -5870178971.429125,
+    -20030834498.79955,
+    1725599828.9577937,
+    -12396577165.69006,
+    -2329962722.955199,
+    4423323544.519557,
+    0.0,
+    0.0,
+    -32104402321.872383,
+    386305981906.171
+   ]
+  },
+  "lambda": 1.653088351758645e-13,
+  "n_train": 1195
+ }
+}
+META-1 STAGE A/B DONE in 31 min

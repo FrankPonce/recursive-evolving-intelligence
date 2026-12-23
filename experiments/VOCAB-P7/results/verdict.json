@@ -1,0 +1,174 @@
+{
+ "single_shot": {
+  "dev592_S0": {
+   "BASE": {
+    "hv": 49,
+    "wrong": 2,
+    "tasks": 148
+   },
+   "P6": {
+    "hv": 52,
+    "wrong": 2,
+    "tasks": 148
+   },
+   "P7": {
+    "hv": 52,
+    "wrong": 2,
+    "tasks": 148
+   }
+  },
+  "dev592_S1": {
+   "BASE": {
+    "hv": 40,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P6": {
+    "hv": 37,
+    "wrong": 3,
+    "tasks": 148
+   },
+   "P7": {
+    "hv": 39,
+    "wrong": 1,
+    "tasks": 148
+   }
+  },
+  "dev592_S2": {
+   "BASE": {
+    "hv": 43,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P6": {
+    "hv": 40,
+    "wrong": 4,
+    "tasks": 148
+   },
+   "P7": {
+    "hv": 46,
+    "wrong": 2,
+    "tasks": 148
+   }
+  },
+  "dev592_S3": {
+   "BASE": {
+    "hv": 49,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P6": {
+    "hv": 52,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P7": {
+    "hv": 49,
+    "wrong": 0,
+    "tasks": 148
+   }
+  },
+  "dev83": {
+   "BASE": {
+    "hv": 24,
+    "wrong": 6,
+    "tasks": 77
+   },
+   "P6": {
+    "hv": 25,
+    "wrong": 6,
+    "tasks": 77
+   },
+   "P7": {
+    "hv": 25,
+    "wrong": 6,
+    "tasks": 77
+   }
+  },
+  "sm55": {
+   "BASE": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55
+   },
+   "P6": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55
+   },
+   "P7": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55
+   }
+  },
+  "wall_dev83": {
+   "BASE": {
+    "hv": 30,
+    "wrong": 11,
+    "tasks": 77
+   },
+   "P6": {
+    "hv": 30,
+    "wrong": 11,
+    "tasks": 77
+   },
+   "P7": {
+    "hv": 31,
+    "wrong": 12,
+    "tasks": 77
+   }
+  }
+ },
+ "lifelong": {
+  "BASE": {
+   "hv": 1240,
+   "wrong": 86,
+   "library": 364,
+   "families": {
+    "S0": 388,
+    "S1": 250,
+    "S2": 299,
+    "S3": 303
+   },
+   "streams": 8
+  },
+  "P6": {
+   "hv": 1294,
+   "wrong": 88,
+   "library": 906,
+   "families": {
+    "S0": 399,
+    "S1": 256,
+    "S2": 307,
+    "S3": 332
+   },
+   "streams": 8
+  },
+  "P7": {
+   "hv": 1299,
+   "wrong": 81,
+   "library": 532,
+   "families": {
+    "S0": 381,
+    "S1": 253,
+    "S2": 321,
+    "S3": 344
+   },
+   "streams": 8
+  }
+ },
+ "checks": {
+  "no set or family group lower": false,
+  "total higher": true,
+  "single-shot wrong fits not higher": false,
+  "lifelong wrong fits not higher": true,
+  "unit gate": true
+ },
+ "totals": {
+  "BASE": 1511,
+  "P6": 1566,
+  "P7": 1577
+ },
+ "verdict": "KEEP OFF"
+}

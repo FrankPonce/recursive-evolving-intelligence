@@ -1,0 +1,190 @@
+{
+ "sets": {
+  "dev592": {
+   "B": {
+    "tasks": 6,
+    "H": 6,
+    "WF": 0
+   },
+   "MH2": {
+    "tasks": 6,
+    "H": 6,
+    "WF": 0,
+    "solves with record": 6,
+    "selection changes": 0,
+    "candidates mean": 5.33,
+    "distinct syntax mean": 2,
+    "distinct behaviours mean": 1,
+    "contested (>1 behaviour)": 0,
+    "kept groups mean": 1,
+    "source yields (candidates)": {
+     "backward": 3,
+     "decompose": 7,
+     "conditional": 8,
+     "composition": 6,
+     "constants": 2
+    },
+    "oracle: tasks with a hidden-valid candidate": 4,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   },
+   "MH2V": {
+    "tasks": 6,
+    "H": 6,
+    "WF": 0,
+    "solves with record": 6,
+    "selection changes": 0,
+    "candidates mean": 5.33,
+    "distinct syntax mean": 2,
+    "distinct behaviours mean": 1,
+    "contested (>1 behaviour)": 0,
+    "kept groups mean": 1,
+    "source yields (candidates)": {
+     "backward": 3,
+     "decompose": 7,
+     "conditional": 8,
+     "composition": 6,
+     "constants": 2
+    },
+    "oracle: tasks with a hidden-valid candidate": 4,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   }
+  },
+  "dev83": {
+   "B": {
+    "tasks": 6,
+    "H": 1,
+    "WF": 3
+   },
+   "MH2": {
+    "tasks": 6,
+    "H": 1,
+    "WF": 3,
+    "solves with record": 4,
+    "selection changes": 1,
+    "candidates mean": 2.5,
+    "distinct syntax mean": 2,
+    "distinct behaviours mean": 1.5,
+    "contested (>1 behaviour)": 1,
+    "kept groups mean": 1.5,
+    "source yields (candidates)": {
+     "backward": 2,
+     "decompose": 1,
+     "conditional": 0,
+     "composition": 2,
+     "constants": 1
+    },
+    "oracle: tasks with a hidden-valid candidate": 1,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   },
+   "MH2V": {
+    "tasks": 6,
+    "H": 1,
+    "WF": 3,
+    "solves with record": 4,
+    "selection changes": 0,
+    "candidates mean": 2.5,
+    "distinct syntax mean": 2,
+    "distinct behaviours mean": 1.5,
+    "contested (>1 behaviour)": 1,
+    "kept groups mean": 1.5,
+    "source yields (candidates)": {
+     "backward": 2,
+     "decompose": 1,
+     "conditional": 0,
+     "composition": 2,
+     "constants": 1
+    },
+    "oracle: tasks with a hidden-valid candidate": 1,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   }
+  },
+  "sm55": {
+   "B": {
+    "tasks": 6,
+    "H": 2,
+    "WF": 0
+   },
+   "MH2": {
+    "tasks": 6,
+    "H": 2,
+    "WF": 0,
+    "solves with record": 2,
+    "selection changes": 0,
+    "candidates mean": 1,
+    "distinct syntax mean": null,
+    "distinct behaviours mean": null,
+    "contested (>1 behaviour)": 0,
+    "kept groups mean": null,
+    "source yields (candidates)": {},
+    "oracle: tasks with a hidden-valid candidate": 0,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   },
+   "MH2V": {
+    "tasks": 6,
+    "H": 2,
+    "WF": 0,
+    "solves with record": 2,
+    "selection changes": 0,
+    "candidates mean": 1,
+    "distinct syntax mean": null,
+    "distinct behaviours mean": null,
+    "contested (>1 behaviour)": 0,
+    "kept groups mean": null,
+    "source yields (candidates)": {},
+    "oracle: tasks with a hidden-valid candidate": 0,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 2
+   }
+  }
+ },
+ "total": {
+  "B": {
+   "H": 9,
+   "WF": 3
+  },
+  "MH2": {
+   "H": 9,
+   "WF": 3
+  },
+  "MH2V": {
+   "H": 9,
+   "WF": 3
+  }
+ },
+ "verdict": {
+  "MH2": {
+   "not lower on any set": true,
+   "higher in total": false,
+   "wrong fits not higher": true,
+   "adopt": false
+  },
+  "MH2V": {
+   "not lower on any set": true,
+   "higher in total": false,
+   "wrong fits not higher": true,
+   "adopt": false
+  }
+ },
+ "adopted": "none (KEEP OFF)",
+ "rule": "PREREG2: MH2V primary; others reported only",
+ "losses vs B (per task)": [],
+ "no room": {
+  "dev592": {
+   "MH2": 0,
+   "MH2V": 0
+  },
+  "dev83": {
+   "MH2": 0,
+   "MH2V": 0
+  },
+  "sm55": {
+   "MH2": 0,
+   "MH2V": 0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "1": {
+  "visible_cases": {
+   "T": [
+    8
+   ],
+   "P": [
+    8
+   ],
+   "O": [
+    8
+   ],
+   "C1": [
+    8
+   ],
+   "C2": [
+    8
+   ]
+  },
+  "hidden_repeating_visible": 5,
+  "hidden_internal_dups": 3,
+  "hidden_sizes": [
+   4,
+   12
+  ]
+ },
+ "2": {
+  "visible_cases": {
+   "T": [
+    8
+   ],
+   "P": [
+    24
+   ],
+   "O": [
+    24
+   ],
+   "C1": [
+    8
+   ],
+   "C2": [
+    8
+   ]
+  },
+  "hidden_repeating_visible": 0,
+  "hidden_internal_dups": 0,
+  "hidden_sizes": [
+   4,
+   12
+  ]
+ },
+ "v1_within_caps": {
+  "T": 8,
+  "P": 7,
+  "O": 4,
+  "C1": 8,
+  "C2": 4
+ },
+ "v2_within_caps": {
+  "T": 8,
+  "P": 7,
+  "O": 4,
+  "C1": 8,
+  "C2": 4
+ },
+ "v1_ident": {
+  "P": {
+   "first_gen": 5,
+   "all_gen": 4,
+   "undetermined": 1
+  },
+  "O": {
+   "first_gen": 8,
+   "all_gen": 4,
+   "undetermined": 3
+  }
+ },
+ "v1_synth_I1_hidden_ok": {
+  "T": 5,
+  "C1": 9
+ },
+ "v2_ident": {
+  "P": {
+   "first_gen": 11,
+   "all_gen": 11,
+   "undetermined": 2
+  },
+  "O": {
+   "first_gen": 8,
+   "all_gen": 7,
+   "undetermined": 3
+  }
+ },
+ "v2_synth_I1_hidden_ok": {
+  "T": 5,
+  "C1": 9
+ }
+}

@@ -1,0 +1,17 @@
+{"candidates": 55873, "exact": true, "found": true, "grammar_ok": true, "group": "unreached_element_rows", "id": "M04", "inside": true, "kept_children": 1, "level_done": 4, "size": 4, "step": 3, "work": 4.735}
+{"candidates": 21044, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M14", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 10, "work": 2.112}
+{"candidates": 18587, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M24", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 13, "work": 2.289}
+{"candidates": 56734, "exact": false, "found": false, "grammar_ok": true, "group": "not_found", "id": "M30", "inside": false, "kept_children": 1, "level_done": 3, "size": 4, "step": 11, "work": 5.0}
+{"candidates": 45024, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M32", "inside": true, "kept_children": 1, "level_done": 4, "size": 4, "step": 7, "work": 3.808}
+{"candidates": 57608, "exact": false, "found": false, "grammar_ok": true, "group": "not_found", "id": "M35", "inside": false, "kept_children": 1, "level_done": 3, "size": 4, "step": 7, "work": 5.0}
+{"candidates": 18665, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M36", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 7, "work": 1.806}
+{"candidates": 3451, "exact": false, "found": true, "grammar_ok": true, "group": "unreached_element_rows", "id": "M48", "inside": true, "kept_children": 1, "level_done": 3, "size": 3, "step": 2, "work": 0.294}
+{"candidates": 6836, "exact": true, "found": true, "grammar_ok": true, "group": "unreached_element_rows", "id": "M50", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 4, "work": 0.645}
+{"candidates": 20999, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M51", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 9, "work": 2.035}
+{"candidates": 18103, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M52", "inside": true, "kept_children": 1, "level_done": 3, "size": 3, "step": 6, "work": 1.565}
+{"candidates": 3302, "exact": false, "found": true, "grammar_ok": true, "group": "unreached_element_rows", "id": "M59", "inside": false, "kept_children": 1, "level_done": 3, "size": 4, "step": 3, "work": 0.285}
+{"candidates": 20484, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M60", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 8, "work": 2.035}
+{"candidates": 19648, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M61", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 5, "work": 1.822}
+{"candidates": 2227, "exact": true, "found": true, "grammar_ok": true, "group": "unreached_element_rows", "id": "M70", "inside": true, "kept_children": 2, "level_done": 3, "size": 3, "step": 4, "work": 0.196}
+{"candidates": 57503, "exact": false, "found": false, "grammar_ok": false, "group": "not_found", "id": "M75", "inside": false, "kept_children": 1, "level_done": 3, "size": null, "step": 5, "work": 5.0}
+{"candidates": 19318, "exact": true, "found": true, "grammar_ok": true, "group": "not_found", "id": "M77", "inside": true, "kept_children": 1, "level_done": 3, "size": 3, "step": 7, "work": 1.681}

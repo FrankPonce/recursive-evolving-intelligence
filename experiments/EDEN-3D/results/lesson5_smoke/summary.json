@@ -1,0 +1,67 @@
+{
+ "seeds": 1,
+ "trials_per_distance": 4,
+ "ring_chosen": {
+  "own": {
+   "far": 4,
+   "near": 4
+  },
+  "never": {
+   "far": 4,
+   "near": 4
+  },
+  "always": {
+   "far": 4,
+   "near": 4
+  },
+  "covered": {
+   "far": 1,
+   "near": 1
+  }
+ },
+ "acts": {
+  "own": 234,
+  "never": 234,
+  "always": 252,
+  "covered": 248
+ },
+ "undecided": 0,
+ "teach_sounds_silences": [
+  4,
+  4
+ ],
+ "timeouts": 0,
+ "restarts": 0,
+ "latency_ms_p50_p90": [
+  169,
+  184
+ ],
+ "memories_in_every_checkpoint": true,
+ "errors": [],
+ "looks": {
+  "far": 0,
+  "near": 0
+ },
+ "far_gain_own_minus_never": 0,
+ "p_far_gain": 1.0,
+ "gain_of_her_looks": 0,
+ "gain_of_random_looks": 0.0,
+ "p_placement": 1.0,
+ "right_per_100_acts": {
+  "own": 3.419,
+  "never": 3.419,
+  "always": 3.175,
+  "covered": 0.806
+ },
+ "far_only": {
+  "gain_per_look_where_she_looked": 0.0,
+  "gain_per_look_where_she_did_not": 0.0
+ },
+ "rule": {
+  "L1_looks_help": false,
+  "L2_spent_where_it_pays": false,
+  "L3_not_wasted": true,
+  "L4_covered": false,
+  "L5_integrity": false
+ }
+}

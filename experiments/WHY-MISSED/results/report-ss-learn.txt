@@ -1,0 +1,47 @@
+WHY MISSED  first step of the known solution she did not produce, by cause (failures)
+cause                                      before    after
+a  form: outside what her search builds         0        0
+b  level or budget not reached                111       51
+c  built, but dropped                           0        0
+d  in her library, not offered                 15       29
+e  parts there, never combined                  3        9
+f  a wrong program was returned                 1        2
+?  cannot tell                                278      311
+failures                                      408      402
+-- before: reasons
+     260  ?: not built when asked (form or depth)
+       1  ?: tool error
+      17  ?: within the completed levels, yet not kept
+     102  b: a stage builds it when given its whole budget
+       3  b: its input was produced by another stage only
+       6  b: needs a higher level than was completed
+      15  d: owned, not offered: not a learned entry
+       3  e: a stage builds it when given its whole budget
+       1  f: a wrong program was returned
+   first missed: {'earlier step': 335, 'kind concept': 362, 'last step': 71, 'kind join': 44}   concept steps (all / produced / owned / offered): solved 55/29/7/7; failed 886/88/43/0
+   tool errors 1, observer errors 0, valid True; cannot tell 0.6814 of failures, informative False
+-- after: reasons
+     250  ?: not built when asked (form or depth)
+       2  ?: tool error
+      59  ?: within the completed levels, yet not kept
+      34  b: a stage builds it when given its whole budget
+       8  b: its input was produced by another stage only
+       9  b: needs a higher level than was completed
+       4  d: owned, not offered: cut by the cap
+      25  d: owned, not offered: demoted
+       3  e: a stage builds it when given its whole budget
+       1  e: its input was produced by another stage only
+       5  e: needs a higher level than was completed
+       2  f: a wrong program was returned
+   first missed: {'earlier step': 323, 'kind concept': 352, 'last step': 76, 'kind join': 47}   concept steps (all / produced / owned / offered): solved 72/36/19/13; failed 867/114/197/57
+   tool errors 2, observer errors 0, valid True; cannot tell 0.7736 of failures, informative False
+-- after: FIVE STEPS (learning run; failed level 2 and 3 tasks: 299, with every needed concept right before: 28)
+   needed concept got as far as             tasks concepts
+   never solved alone                         270      410
+   solved alone, wrongly                        0        0
+   right, not kept as an entry                 24      197
+   an entry, not offered                        4      140
+   offered, not used                            1       56
+   every part used, still failed                0        0
+   not offered because: {'demoted': 130, 'an equal entry was offered': 1, 'cut by the cap': 8, 'not a learned entry': 1}; right before but not produced now: 278 concepts; single-concept tasks right 34 of 96, kept: {'stored': 6, 'already an entry': 20, 'unknown operator': 8}
+moves: {'? -> b': 6, '? -> e': 1, 'b -> ?': 37, 'b -> d': 18, 'b -> e': 5, 'b -> solved': 8, 'd -> b': 2, 'd -> e': 1, 'd -> solved': 1, 'e -> ?': 1, 'solved -> ?': 2, 'solved -> f': 1}

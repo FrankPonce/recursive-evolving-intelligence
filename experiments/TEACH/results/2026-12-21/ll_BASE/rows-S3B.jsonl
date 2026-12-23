@@ -1,0 +1,74 @@
+{"session": "S3B", "id": "S3-B-L0-01", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 6240325804, "wall_s": 0.05}
+{"session": "S3B", "id": "S3-B-L0-02", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 652342394, "wall_s": 0.01}
+{"session": "S3B", "id": "S3-B-L0-03", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 256936318, "wall_s": 0.0}
+{"session": "S3B", "id": "S3-B-L0-04", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": false, "units": 577412814, "wall_s": 0.01}
+{"session": "S3B", "id": "S3-B-L0-05", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 1008645456, "wall_s": 0.0}
+{"session": "S3B", "id": "S3-B-L0-06", "level": 0, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000052527924, "wall_s": 3.29}
+{"session": "S3B", "id": "S3-B-L0-07", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "bidir", "hidden_kernel": true, "units": 140322534630, "wall_s": 0.04}
+{"session": "S3B", "id": "S3-B-L0-08", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "bidir", "hidden_kernel": true, "units": 140796123472, "wall_s": 0.04}
+{"session": "S3B", "id": "S3-B-L0-09", "level": 0, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 727459734484, "wall_s": 0.65}
+{"session": "S3B", "id": "S3-B-L0-10", "level": 0, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000009882300, "wall_s": 1.44}
+{"session": "S3B", "id": "S3-B-L0-11", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 745290142, "wall_s": 0.01}
+{"session": "S3B", "id": "S3-B-L0-12", "level": 0, "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 80794467238, "wall_s": 0.22}
+{"session": "S3B", "id": "S3-B-L1-01", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000001309210, "wall_s": 3.19}
+{"session": "S3B", "id": "S3-B-L1-02", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000001785920, "wall_s": 1.42}
+{"session": "S3B", "id": "S3-B-L1-03", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 771175773456, "wall_s": 0.79}
+{"session": "S3B", "id": "S3-B-L1-04", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 821960337858, "wall_s": 0.87}
+{"session": "S3B", "id": "S3-B-L1-05", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000004633222, "wall_s": 1.37}
+{"session": "S3B", "id": "S3-B-L1-06", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 821740666498, "wall_s": 1.06}
+{"session": "S3B", "id": "S3-B-L1-07", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000021902760, "wall_s": 1.06}
+{"session": "S3B", "id": "S3-B-L1-08", "level": 1, "arm": "BASE", "found": true, "fit": true, "via": "decompose-v1", "hidden_kernel": true, "units": 899821536004, "wall_s": 1.02}
+{"session": "S3B", "id": "S3-B-L1-09", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000007277334, "wall_s": 1.91}
+{"session": "S3B", "id": "S3-B-L1-10", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000019641742, "wall_s": 1.85}
+{"session": "S3B", "id": "S3-B-L1-11", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 808570019582, "wall_s": 1.79}
+{"session": "S3B", "id": "S3-B-L1-12", "level": 1, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 897039009754, "wall_s": 0.89}
+{"session": "S3B", "id": "S3-B-L2-01", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 823217201274, "wall_s": 0.89}
+{"session": "S3B", "id": "S3-B-L2-02", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 813692071362, "wall_s": 0.88}
+{"session": "S3B", "id": "S3-B-L2-03", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 904261247560, "wall_s": 1.18}
+{"session": "S3B", "id": "S3-B-L2-04", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 855880558162, "wall_s": 0.96}
+{"session": "S3B", "id": "S3-B-L2-05", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000025679642, "wall_s": 1.85}
+{"session": "S3B", "id": "S3-B-L2-06", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000031851042, "wall_s": 1.47}
+{"session": "S3B", "id": "S3-B-L2-07", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 854193347900, "wall_s": 1.06}
+{"session": "S3B", "id": "S3-B-L2-08", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 817589709684, "wall_s": 0.92}
+{"session": "S3B", "id": "S3-B-L2-09", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 855227103126, "wall_s": 1.07}
+{"session": "S3B", "id": "S3-B-L2-10", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000021671460, "wall_s": 1.52}
+{"session": "S3B", "id": "S3-B-L2-11", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 907802296752, "wall_s": 1.02}
+{"session": "S3B", "id": "S3-B-L2-12", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 910767616380, "wall_s": 1.21}
+{"session": "S3B", "id": "S3-B-L2-13", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 866678090702, "wall_s": 0.99}
+{"session": "S3B", "id": "S3-B-L2-14", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 879159430572, "wall_s": 0.99}
+{"session": "S3B", "id": "S3-B-L2-15", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 870876739240, "wall_s": 1.41}
+{"session": "S3B", "id": "S3-B-L2-16", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 863953121864, "wall_s": 0.95}
+{"session": "S3B", "id": "S3-B-L2-17", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 843901470380, "wall_s": 1.06}
+{"session": "S3B", "id": "S3-B-L2-18", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 910325468090, "wall_s": 1.16}
+{"session": "S3B", "id": "S3-B-L2-19", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 888534803864, "wall_s": 1.45}
+{"session": "S3B", "id": "S3-B-L2-20", "level": 2, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 858682643720, "wall_s": 0.98}
+{"session": "S3B", "id": "S3-B-L3-01", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 805125860506, "wall_s": 0.86}
+{"session": "S3B", "id": "S3-B-L3-02", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 793716622980, "wall_s": 0.84}
+{"session": "S3B", "id": "S3-B-L3-03", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 863892913054, "wall_s": 0.99}
+{"session": "S3B", "id": "S3-B-L3-04", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 835918616812, "wall_s": 0.96}
+{"session": "S3B", "id": "S3-B-L3-05", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000015989468, "wall_s": 1.71}
+{"session": "S3B", "id": "S3-B-L3-06", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 869960933088, "wall_s": 1.05}
+{"session": "S3B", "id": "S3-B-L3-07", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 835955166196, "wall_s": 0.93}
+{"session": "S3B", "id": "S3-B-L3-08", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 840208368974, "wall_s": 0.97}
+{"session": "S3B", "id": "S3-B-L3-09", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 836009537174, "wall_s": 0.98}
+{"session": "S3B", "id": "S3-B-L3-10", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 811767962212, "wall_s": 0.88}
+{"session": "S3B", "id": "S3-B-L3-11", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 829113869248, "wall_s": 0.92}
+{"session": "S3B", "id": "S3-B-L3-12", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000004139322, "wall_s": 1.84}
+{"session": "S3B", "id": "S3-B-L3-13", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000002637734, "wall_s": 1.61}
+{"session": "S3B", "id": "S3-B-L3-14", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 839744384510, "wall_s": 0.99}
+{"session": "S3B", "id": "S3-B-L3-15", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 835645892050, "wall_s": 0.93}
+{"session": "S3B", "id": "S3-B-L3-16", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 902452299384, "wall_s": 1.13}
+{"session": "S3B", "id": "S3-B-L3-17", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 842919567280, "wall_s": 0.92}
+{"session": "S3B", "id": "S3-B-L3-18", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 815406564676, "wall_s": 0.92}
+{"session": "S3B", "id": "S3-B-L3-19", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000004539284, "wall_s": 1.59}
+{"session": "S3B", "id": "S3-B-L3-20", "level": 3, "arm": "BASE", "found": false, "fit": false, "via": null, "units": 821817965984, "wall_s": 0.9}
+{"session": "S3B", "id": "S3-B-C-01", "level": "control", "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 50802223472, "wall_s": 0.1}
+{"session": "S3B", "id": "S3-B-C-02", "level": "control", "arm": "BASE", "found": true, "fit": true, "via": "deduce", "hidden_kernel": true, "units": 408167692, "wall_s": 0.01}
+{"session": "S3B", "id": "S3-B-C-03", "level": "control", "arm": "BASE", "found": true, "fit": true, "via": "bidir", "hidden_kernel": true, "units": 153539820174, "wall_s": 0.4}
+{"session": "S3B", "id": "S3-B-C-04", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000033295792, "wall_s": 2.5}
+{"session": "S3B", "id": "S3-B-C-05", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 817147876862, "wall_s": 0.88}
+{"session": "S3B", "id": "S3-B-C-06", "level": "control", "arm": "BASE", "found": true, "fit": true, "via": "decompose-v1", "hidden_kernel": true, "units": 853436150918, "wall_s": 1.12}
+{"session": "S3B", "id": "S3-B-C-07", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 817418700950, "wall_s": 1.16}
+{"session": "S3B", "id": "S3-B-C-08", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 895559817324, "wall_s": 1.07}
+{"session": "S3B", "id": "S3-B-C-09", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000079418498, "wall_s": 1.56}
+{"session": "S3B", "id": "S3-B-C-10", "level": "control", "arm": "BASE", "found": false, "fit": false, "via": null, "units": 1000003106822, "wall_s": 1.57}

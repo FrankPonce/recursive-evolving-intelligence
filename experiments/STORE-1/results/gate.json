@@ -1,0 +1,22 @@
+{
+ "streams": [
+  "S0-S3_WXYZ",
+  "S0-S3_XYZW",
+  "S0-S3_YZWX",
+  "S0-S3_ZWXY"
+ ],
+ "translated stores": 4,
+ "exam diff S - B0 per stream": {
+  "S0-S3_WXYZ": 1,
+  "S0-S3_XYZW": 1,
+  "S0-S3_YZWX": 1,
+  "S0-S3_ZWXY": 1
+ },
+ "exam diff total": 4,
+ "later hidden-valid solves reusing translated memories": 23,
+ "learning hidden-valid": {
+  "B0": 400,
+  "S": 406
+ },
+ "verdict": "improvement (integrity checked separately)"
+}

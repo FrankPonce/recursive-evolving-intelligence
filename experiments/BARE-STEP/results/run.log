@@ -1,0 +1,103 @@
+
+=== 2026-12-22T16:56:40Z [0 min] 0 data (hash and counts only)
+c0ff47eacc3064e26152f77e1be41ec2b711f2cbcc795be2eec26d0b77955166  data/bare-step/tasks.jsonl
+tasks: 414
+
+=== 2026-12-22T16:56:40Z [0 min] 1 native build
+repo_commit: archive
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+Python 3.12.3
+workers 8
+
+=== 2026-12-22T16:56:42Z [0 min] 2 solve, work 10 s, today's default single shot
+
+=== 2026-12-22T16:57:48Z [1 min] 3 score (totals only)
+{
+ "verdict": "INVALID",
+ "concepts": 23,
+ "acquired_or_solved_on_half_or_more": {
+  "B": 9,
+  "S": 9,
+  "A": 2,
+  "SI": 11,
+  "SN": 9
+ },
+ "differences": {
+  "bare_minus_wrapped": 7,
+  "not_solved": 0,
+  "solved_without_the_part": 7,
+  "length": -2,
+  "hiding": 2
+ },
+ "sum_of_shares": {
+  "B": 9.33,
+  "S": 8.27,
+  "A": 3.93,
+  "SI": 8.33,
+  "SN": 8.22
+ },
+ "paired_bare_above_equal_below_wrapped_alone": [
+  9,
+  14,
+  0
+ ],
+ "per_arm_and_group": {
+  "B/E12": {
+   "tasks": 36,
+   "right": 34,
+   "wrong": 2,
+   "alone": 28,
+   "no_answer": 0
+  },
+  "B/H12": {
+   "tasks": 33,
+   "right": 0,
+   "wrong": 0,
+   "alone": 0,
+   "no_answer": 33
+  },
+  "I/E12": {
+   "tasks": 72,
+   "right": 50,
+   "wrong": 4,
+   "alone": 23,
+   "no_answer": 18
+  },
+  "I/H12": {
+   "tasks": 66,
+   "right": 0,
+   "wrong": 0,
+   "alone": 0,
+   "no_answer": 66
+  },
+  "N/E12": {
+   "tasks": 108,
+   "right": 71,
+   "wrong": 7,
+   "alone": 36,
+   "no_answer": 30
+  },
+  "N/H12": {
+   "tasks": 99,
+   "right": 3,
+   "wrong": 0,
+   "alone": 0,
+   "no_answer": 96
+  }
+ },
+ "by_bare_size": {
+  "median_nodes": 6.0,
+  "wrapped_share_right_at_or_below": 0.644,
+  "wrapped_share_right_above": 0.55,
+  "median_extra_nodes_when_wrapped": 1.0
+ },
+ "integrity": {
+  "missing_rows": 0,
+  "concepts_with_cut_task_lists": 0,
+  "row_errors": 0,
+  "programs_rechecked": 171,
+  "recheck_disagrees": 36
+ }
+}
+BARE-STEP DONE in 1 min

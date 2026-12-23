@@ -1,0 +1,41 @@
+{
+ "args": {
+  "out": "results/liquid1/data",
+  "kin_train": 800,
+  "kin_val": 120,
+  "kin_test": 240,
+  "planet_train": 6,
+  "planet_test": 3,
+  "planet_acts": 300,
+  "workers": 16
+ },
+ "splits": {
+  "train": {
+   "streams": 806,
+   "sequences": 18353,
+   "events": 0,
+   "by_source": {
+    "kinematic": 800,
+    "planet": 6
+   }
+  },
+  "val": {
+   "streams": 120,
+   "sequences": 2651,
+   "events": 11702,
+   "by_source": {
+    "kinematic": 120,
+    "planet": 0
+   }
+  },
+  "test": {
+   "streams": 243,
+   "sequences": 6377,
+   "events": 51936,
+   "by_source": {
+    "kinematic": 240,
+    "planet": 3
+   }
+  }
+ }
+}

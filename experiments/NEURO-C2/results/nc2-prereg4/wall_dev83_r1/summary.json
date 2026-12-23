@@ -1,0 +1,120 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 77,
+   "visible_fit": 46,
+   "hidden_valid": 30,
+   "wrong_fit": 11,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 413.7,
+   "cpu_s": 413.7,
+   "units": 0,
+   "by_src": {
+    "dev_native_all.jsonl": 30
+   },
+   "via": {
+    "bidir": 6,
+    "compose1": 19,
+    "const1": 0,
+    "deduce": 1,
+    "multihyp:bidir": 0,
+    "multihyp:compose1": 0,
+    "multihyp:deduce": 4
+   }
+  },
+  "NEW+ALL+M2r+W2+NC2": {
+   "tasks": 77,
+   "visible_fit": 47,
+   "hidden_valid": 31,
+   "wrong_fit": 11,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 461.7,
+   "cpu_s": 461.7,
+   "units": 0,
+   "by_src": {
+    "dev_native_all.jsonl": 31
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 23,
+    "const1": 0,
+    "deduce": 1,
+    "multihyp:bidir": 0,
+    "multihyp:compose1": 0,
+    "multihyp:deduce": 4
+   }
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "tasks": 77,
+   "visible_fit": 47,
+   "hidden_valid": 31,
+   "wrong_fit": 11,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 461.9,
+   "cpu_s": 461.8,
+   "units": 0,
+   "by_src": {
+    "dev_native_all.jsonl": 31
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 23,
+    "const1": 0,
+    "deduce": 1,
+    "multihyp:bidir": 0,
+    "multihyp:compose1": 0,
+    "multihyp:deduce": 4
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 469.6,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 483.1,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 498.4,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 294.5,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 8725.1,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 460.7,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 293.6,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 292.4,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 202.2,
+ "energy_j": "not exposed"
+}

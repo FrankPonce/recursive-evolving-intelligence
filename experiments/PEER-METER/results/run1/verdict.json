@@ -1,0 +1,143 @@
+{
+ "single": {
+  "OFF": [
+   243,
+   9
+  ],
+  "A": [
+   245,
+   9
+  ],
+  "B": [
+   246,
+   9
+  ],
+  "C": [
+   245,
+   9
+  ]
+ },
+ "pass1": {
+  "A": false,
+  "B": true,
+  "C": false
+ },
+ "lifelong": {
+  "OFF": {
+   "streams": {
+    "S0-S3_WXYZ": [
+     175,
+     9
+    ],
+    "S0-S3_WZYX": [
+     167,
+     10
+    ],
+    "S0-S3_XWZY": [
+     166,
+     15
+    ],
+    "S0-S3_XYZW": [
+     164,
+     8
+    ],
+    "S0-S3_YXWZ": [
+     164,
+     8
+    ],
+    "S0-S3_YZWX": [
+     166,
+     9
+    ],
+    "S0-S3_ZWXY": [
+     168,
+     9
+    ],
+    "S0-S3_ZYXW": [
+     160,
+     9
+    ]
+   },
+   "sessions": {
+    "S0-S3_WXYZ": 8,
+    "S0-S3_WZYX": 8,
+    "S0-S3_XWZY": 8,
+    "S0-S3_XYZW": 8,
+    "S0-S3_YXWZ": 8,
+    "S0-S3_YZWX": 8,
+    "S0-S3_ZWXY": 8,
+    "S0-S3_ZYXW": 8
+   },
+   "total": [
+    1330,
+    77
+   ]
+  },
+  "B": {
+   "streams": {
+    "S0-S3_WXYZ": [
+     181,
+     13
+    ],
+    "S0-S3_WZYX": [
+     167,
+     11
+    ],
+    "S0-S3_XWZY": [
+     167,
+     18
+    ],
+    "S0-S3_XYZW": [
+     174,
+     8
+    ],
+    "S0-S3_YXWZ": [
+     168,
+     10
+    ],
+    "S0-S3_YZWX": [
+     175,
+     9
+    ],
+    "S0-S3_ZWXY": [
+     173,
+     11
+    ],
+    "S0-S3_ZYXW": [
+     161,
+     9
+    ]
+   },
+   "sessions": {
+    "S0-S3_WXYZ": 8,
+    "S0-S3_WZYX": 8,
+    "S0-S3_XWZY": 8,
+    "S0-S3_XYZW": 8,
+    "S0-S3_YXWZ": 8,
+    "S0-S3_YZWX": 8,
+    "S0-S3_ZWXY": 8,
+    "S0-S3_ZYXW": 8
+   },
+   "total": [
+    1366,
+    89
+   ]
+  }
+ },
+ "pass2": {
+  "B": false
+ },
+ "gates": {
+  "unit tests": true,
+  "every task has a row, no error rows": true,
+  "rows carry the right accounting label": true,
+  "OFF = a1f43ba, single shot": true,
+  "OFF: 8 workers = 5 workers reversed": true,
+  "A: 8 workers = 5 workers reversed": true,
+  "B: 8 workers = 5 workers reversed": true,
+  "C: 8 workers = 5 workers reversed": true,
+  "all lifelong streams complete": true,
+  "OFF = a1f43ba, one lifelong stream": true
+ },
+ "verdict": "ADOPT B in the single-shot profile only"
+}

@@ -1,0 +1,828 @@
+{
+  "fields": [
+    "latency",
+    "memory",
+    "throughput"
+  ],
+  "synthetic": true,
+  "train": [
+    {
+      "id": "train-0",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 15,
+            "throughput": 90
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 25,
+            "throughput": 72
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 11,
+            "memory": 60,
+            "throughput": 62
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 47,
+            "throughput": 77
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 9,
+            "memory": 86,
+            "throughput": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-1",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 8,
+            "memory": 43,
+            "throughput": 66
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 15,
+            "memory": 44,
+            "throughput": 93
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 8,
+            "memory": 51,
+            "throughput": 97
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 14,
+            "memory": 12,
+            "throughput": 76
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 24,
+            "memory": 35,
+            "throughput": 96
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-2",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 7,
+            "memory": 35,
+            "throughput": 47
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 22,
+            "memory": 68,
+            "throughput": 64
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 28,
+            "memory": 19,
+            "throughput": 91
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 8,
+            "memory": 63,
+            "throughput": 41
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 8,
+            "memory": 84,
+            "throughput": 86
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-3",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 18,
+            "memory": 60,
+            "throughput": 68
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 48,
+            "throughput": 76
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 30,
+            "throughput": 90
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 25,
+            "memory": 62,
+            "throughput": 54
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 29,
+            "memory": 79,
+            "throughput": 76
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-4",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 28,
+            "memory": 23,
+            "throughput": 91
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 11,
+            "memory": 59,
+            "throughput": 52
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 9,
+            "memory": 27,
+            "throughput": 80
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 20,
+            "memory": 23,
+            "throughput": 75
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 27,
+            "memory": 68,
+            "throughput": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-5",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 71,
+            "throughput": 78
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 8,
+            "memory": 76,
+            "throughput": 70
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 73,
+            "throughput": 63
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 18,
+            "memory": 79,
+            "throughput": 95
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 10,
+            "memory": 10,
+            "throughput": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-6",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 7,
+            "memory": 13,
+            "throughput": 69
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 17,
+            "memory": 67,
+            "throughput": 47
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 100,
+            "throughput": 81
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 13,
+            "memory": 26,
+            "throughput": 70
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 14,
+            "memory": 67,
+            "throughput": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "train-7",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 14,
+            "memory": 31,
+            "throughput": 69
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 48,
+            "throughput": 59
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 15,
+            "throughput": 44
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 11,
+            "memory": 49,
+            "throughput": 83
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 29,
+            "memory": 63,
+            "throughput": 46
+          }
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "holdout-0",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 18,
+            "throughput": 69
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 67,
+            "throughput": 82
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 5,
+            "memory": 32,
+            "throughput": 67
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 25,
+            "memory": 45,
+            "throughput": 44
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 7,
+            "memory": 26,
+            "throughput": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-1",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 18,
+            "memory": 46,
+            "throughput": 96
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 24,
+            "throughput": 52
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 24,
+            "memory": 70,
+            "throughput": 96
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 18,
+            "throughput": 67
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 25,
+            "memory": 91,
+            "throughput": 49
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-2",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 5,
+            "memory": 59,
+            "throughput": 79
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 25,
+            "memory": 47,
+            "throughput": 100
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 25,
+            "memory": 15,
+            "throughput": 76
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 22,
+            "memory": 85,
+            "throughput": 62
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 13,
+            "memory": 36,
+            "throughput": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-3",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 21,
+            "memory": 50,
+            "throughput": 43
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 5,
+            "memory": 45,
+            "throughput": 81
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 11,
+            "memory": 18,
+            "throughput": 52
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 14,
+            "memory": 77,
+            "throughput": 69
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 29,
+            "memory": 74,
+            "throughput": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-4",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 15,
+            "memory": 75,
+            "throughput": 91
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 13,
+            "memory": 81,
+            "throughput": 96
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 27,
+            "memory": 49,
+            "throughput": 81
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 28,
+            "memory": 97,
+            "throughput": 73
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 14,
+            "memory": 92,
+            "throughput": 72
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-5",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 23,
+            "memory": 64,
+            "throughput": 92
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 20,
+            "memory": 17,
+            "throughput": 95
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 12,
+            "memory": 29,
+            "throughput": 42
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 24,
+            "throughput": 72
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 23,
+            "memory": 22,
+            "throughput": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-6",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 27,
+            "memory": 69,
+            "throughput": 84
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 17,
+            "memory": 97,
+            "throughput": 60
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 15,
+            "memory": 57,
+            "throughput": 51
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 19,
+            "memory": 52,
+            "throughput": 86
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 8,
+            "memory": 91,
+            "throughput": 82
+          }
+        }
+      ]
+    },
+    {
+      "id": "holdout-7",
+      "baseline": "a0",
+      "alternatives": [
+        {
+          "id": "a0",
+          "feasible": true,
+          "observations": {
+            "latency": 26,
+            "memory": 77,
+            "throughput": 68
+          }
+        },
+        {
+          "id": "a1",
+          "feasible": true,
+          "observations": {
+            "latency": 18,
+            "memory": 89,
+            "throughput": 42
+          }
+        },
+        {
+          "id": "a2",
+          "feasible": true,
+          "observations": {
+            "latency": 16,
+            "memory": 21,
+            "throughput": 60
+          }
+        },
+        {
+          "id": "a3",
+          "feasible": true,
+          "observations": {
+            "latency": 18,
+            "memory": 56,
+            "throughput": 69
+          }
+        },
+        {
+          "id": "a4",
+          "feasible": false,
+          "observations": {
+            "latency": 23,
+            "memory": 56,
+            "throughput": 42
+          }
+        }
+      ]
+    }
+  ]
+}

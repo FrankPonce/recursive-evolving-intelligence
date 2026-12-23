@@ -1,0 +1,6 @@
+[
+  {"id":"D1","buyer":"Synthetic facility seeking lower load fluctuations","metric":"changes","direction":"decrease","minimum_gain":1,"unit_value":0.4,"evidence":"Synthetic example only; no documented demand or buyer contact."},
+  {"id":"D2","buyer":"Synthetic shared laboratory seeking consolidated equipment time","metric":"occupied","direction":"decrease","minimum_gain":0.3,"unit_value":1.5,"evidence":"Synthetic example only; no documented demand or buyer contact."},
+  {"id":"D3","buyer":"Synthetic facility seeking lower peaks","metric":"peak","direction":"decrease","minimum_gain":0.2,"unit_value":2,"evidence":"Synthetic example only; baseline already optimizes peak."},
+  {"id":"D4","buyer":"Synthetic operator seeking faster execution","metric":"wait","direction":"decrease","minimum_gain":0.5,"unit_value":0.3,"evidence":"Synthetic example only; delay trade-offs must be reviewed."}
+]

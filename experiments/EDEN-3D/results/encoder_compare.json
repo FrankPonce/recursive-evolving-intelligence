@@ -1,0 +1,53 @@
+{
+ "round": 1,
+ "accuracy": {
+  "broad_11": {
+   "sampled": 1.0,
+   "full": 1.0
+  },
+  "broad_22": {
+   "sampled": 1.0,
+   "full": 1.0
+  },
+  "broad_45": {
+   "sampled": 1.0,
+   "full": 1.0
+  },
+  "broad_90": {
+   "sampled": 1.0,
+   "full": 1.0
+  },
+  "fine_11": {
+   "sampled": 0.674,
+   "full": 0.809
+  },
+  "fine_22": {
+   "sampled": 0.921,
+   "full": 0.994
+  },
+  "fine_45": {
+   "sampled": 0.96,
+   "full": 1.0
+  },
+  "fine_90": {
+   "sampled": 1.0,
+   "full": 1.0
+  }
+ },
+ "real": {
+  "n": 32,
+  "sampled": 32,
+  "full": 32
+ },
+ "ms_per_object_768": {
+  "sampled": 6.814,
+  "full": 1.038
+ },
+ "rule": {
+  "S": true,
+  "D": false,
+  "R": true,
+  "T": true
+ },
+ "adopt": false
+}

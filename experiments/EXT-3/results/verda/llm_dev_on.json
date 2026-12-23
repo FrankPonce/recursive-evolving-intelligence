@@ -1,0 +1,3066 @@
+{
+ "config": {
+  "backend": "openai",
+  "model": "Qwen/Qwen3.5-2B",
+  "think": "on",
+  "mode": "program",
+  "track": "examples",
+  "policy": "visible-3",
+  "max_tokens": 16384,
+  "ctx": 16384,
+  "seed": 20261220,
+  "workers": 24,
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5
+  }
+ },
+ "summary": {
+  "tasks": 77,
+  "hidden_scored": 72,
+  "hidden_pass": 17,
+  "visible_pass": 19,
+  "errors": 0,
+  "calls": 204,
+  "completion_tokens": 673808,
+  "prompt_tokens": 128588,
+  "truncated_calls": 17,
+  "no_answer_calls": 17,
+  "latency_s_sum": 6139.93,
+  "wall_s": 363.37,
+  "workers": 24,
+  "gpu": {
+   "available": true,
+   "samples": 364,
+   "seconds": 363.0,
+   "energy_j": 104961.2,
+   "mean_w": 289.0,
+   "max_w": 301.72,
+   "peak_mem_mib": 42241.0,
+   "method": "nvidia-smi power.draw, 1 s, trapezoid"
+  }
+ },
+ "rows": [
+  {
+   "id": "mbppplus/57",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 92,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": 138,
+     "completion_tokens": 5077,
+     "latency_s": 47.43306482699995,
+     "finish_reason": "stop",
+     "response_sha256": "a8731d3bde5420ff",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 223,
+     "completion_tokens": 1512,
+     "latency_s": 12.871217894999972,
+     "finish_reason": "stop",
+     "response_sha256": "bb5571a93c4a1f0d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/463",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 155,
+     "completion_tokens": 876,
+     "latency_s": 12.750773859999981,
+     "finish_reason": "stop",
+     "response_sha256": "ebc4908a03fe0b5f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 286,
+     "completion_tokens": 511,
+     "latency_s": 4.0666167609999775,
+     "finish_reason": "stop",
+     "response_sha256": "96e420b0953c4c1c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 447,
+     "completion_tokens": 696,
+     "latency_s": 5.755753394999942,
+     "finish_reason": "stop",
+     "response_sha256": "97569bfe5a9bf7de",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/476",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 5,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 127,
+     "completion_tokens": 2676,
+     "latency_s": 27.45993906600006,
+     "finish_reason": "stop",
+     "response_sha256": "c196935f3fd28aa6",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 326,
+     "completion_tokens": 16384,
+     "latency_s": 150.76335409299998,
+     "finish_reason": "length",
+     "response_sha256": "9508e202f633763d",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 360,
+     "completion_tokens": 692,
+     "latency_s": 6.659723571999848,
+     "finish_reason": "stop",
+     "response_sha256": "f01745a2a7c8f12b",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/620",
+   "visible_pass": true,
+   "hidden_pass": false,
+   "hidden_passed_tests": 10,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 157,
+     "completion_tokens": 973,
+     "latency_s": 13.514765054000009,
+     "finish_reason": "stop",
+     "response_sha256": "8d55831f7de5891b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 385,
+     "completion_tokens": 862,
+     "latency_s": 6.971927830000027,
+     "finish_reason": "stop",
+     "response_sha256": "6562f771596b283f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 667,
+     "completion_tokens": 3063,
+     "latency_s": 25.42324655599998,
+     "finish_reason": "stop",
+     "response_sha256": "c21afb138a939566",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/635",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 2,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 220,
+     "completion_tokens": 520,
+     "latency_s": 9.919971357000009,
+     "finish_reason": "stop",
+     "response_sha256": "89db7f768915d0ad",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/734",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 108,
+     "completion_tokens": 11913,
+     "latency_s": 108.65696689699996,
+     "finish_reason": "stop",
+     "response_sha256": "86c63bfca5ce2d23",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 404,
+     "completion_tokens": 1054,
+     "latency_s": 9.952768858000127,
+     "finish_reason": "stop",
+     "response_sha256": "de381d94c695f4bd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 601,
+     "completion_tokens": 695,
+     "latency_s": 6.6964764440001545,
+     "finish_reason": "stop",
+     "response_sha256": "f3444dd240213a0d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/751",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 89,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 152,
+     "completion_tokens": 678,
+     "latency_s": 11.153910739999901,
+     "finish_reason": "stop",
+     "response_sha256": "08ef2d9580111d64",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 391,
+     "completion_tokens": 1141,
+     "latency_s": 9.172099573999958,
+     "finish_reason": "stop",
+     "response_sha256": "b2a0847600645a21",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 556,
+     "completion_tokens": 1608,
+     "latency_s": 13.398485995999977,
+     "finish_reason": "stop",
+     "response_sha256": "de3295fb5cdd9389",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/760",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 105,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 130,
+     "completion_tokens": 527,
+     "latency_s": 9.971324203999984,
+     "finish_reason": "stop",
+     "response_sha256": "4102369a43e50401",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/777",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 189,
+     "completion_tokens": 2600,
+     "latency_s": 26.85210409399997,
+     "finish_reason": "stop",
+     "response_sha256": "ef2fc1d906ee48ec",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 348,
+     "completion_tokens": 1174,
+     "latency_s": 9.789221924000003,
+     "finish_reason": "stop",
+     "response_sha256": "34913cdba8734f4f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 495,
+     "completion_tokens": 872,
+     "latency_s": 7.196039553999981,
+     "finish_reason": "stop",
+     "response_sha256": "5869328ae9f7a94c",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/784",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 5,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 169,
+     "completion_tokens": 689,
+     "latency_s": 11.263170961000014,
+     "finish_reason": "stop",
+     "response_sha256": "a25abd5121fee849",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 250,
+     "completion_tokens": 694,
+     "latency_s": 5.526776620000078,
+     "finish_reason": "stop",
+     "response_sha256": "1b067a31c0f88f56",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 409,
+     "completion_tokens": 983,
+     "latency_s": 8.180363588999967,
+     "finish_reason": "stop",
+     "response_sha256": "f2054e2b35814bb7",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "humanevalplus/HumanEval/69",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 58,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 136,
+     "completion_tokens": 4160,
+     "latency_s": 39.81563639000001,
+     "finish_reason": "stop",
+     "response_sha256": "70400c568dd72d0b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 312,
+     "completion_tokens": 1019,
+     "latency_s": 8.46602213999995,
+     "finish_reason": "stop",
+     "response_sha256": "eee60bdc12022f50",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 607,
+     "completion_tokens": 754,
+     "latency_s": 6.4566395640000565,
+     "finish_reason": "stop",
+     "response_sha256": "626a3f75d3f3575d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3779",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 141,
+     "completion_tokens": 1331,
+     "latency_s": 16.34527897700002,
+     "finish_reason": "stop",
+     "response_sha256": "5ca551372bcdee52",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 297,
+     "completion_tokens": 909,
+     "latency_s": 7.484554255000035,
+     "finish_reason": "stop",
+     "response_sha256": "ef658203705ac604",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 569,
+     "completion_tokens": 1377,
+     "latency_s": 11.474521337000056,
+     "finish_reason": "stop",
+     "response_sha256": "69f1e8fdf1c5a145",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3788",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 149,
+     "completion_tokens": 1022,
+     "latency_s": 13.909050475000072,
+     "finish_reason": "stop",
+     "response_sha256": "ad915b23127c67a8",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 247,
+     "completion_tokens": 644,
+     "latency_s": 5.153938274999973,
+     "finish_reason": "stop",
+     "response_sha256": "04aaf26343a31c20",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 363,
+     "completion_tokens": 999,
+     "latency_s": 8.347767728000008,
+     "finish_reason": "stop",
+     "response_sha256": "36d97356f60e7a70",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3832",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 154,
+     "completion_tokens": 2411,
+     "latency_s": 25.294128606000072,
+     "finish_reason": "stop",
+     "response_sha256": "4dc020bad1c0a777",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 377,
+     "completion_tokens": 876,
+     "latency_s": 7.19676511900002,
+     "finish_reason": "stop",
+     "response_sha256": "c24e4f9ea5d16b41",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 700,
+     "completion_tokens": 1659,
+     "latency_s": 13.88525722299994,
+     "finish_reason": "stop",
+     "response_sha256": "e67f931dfbc8e5a8",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3773",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 113,
+     "completion_tokens": 1536,
+     "latency_s": 17.984851686999946,
+     "finish_reason": "stop",
+     "response_sha256": "fd0a38d412a4c938",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 374,
+     "completion_tokens": 731,
+     "latency_s": 6.06947509500003,
+     "finish_reason": "stop",
+     "response_sha256": "240daee29ac2f379",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 608,
+     "completion_tokens": 949,
+     "latency_s": 7.819075091000059,
+     "finish_reason": "stop",
+     "response_sha256": "b050df668af73d96",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3747",
+   "visible_pass": true,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 111,
+     "completion_tokens": 1863,
+     "latency_s": 20.749489739999945,
+     "finish_reason": "stop",
+     "response_sha256": "01edcdbe31ab4b7f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c002",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 214,
+     "completion_tokens": 859,
+     "latency_s": 12.582076282999992,
+     "finish_reason": "stop",
+     "response_sha256": "5ad441a7a3a68096",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 309,
+     "completion_tokens": 1711,
+     "latency_s": 14.005702398999915,
+     "finish_reason": "stop",
+     "response_sha256": "6bceae3380612c14",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 488,
+     "completion_tokens": 1130,
+     "latency_s": 9.423392939999985,
+     "finish_reason": "stop",
+     "response_sha256": "53e923ea8be81a3f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c008",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": 418,
+     "completion_tokens": 16384,
+     "latency_s": 151.40395867799998,
+     "finish_reason": "length",
+     "response_sha256": "aee6d6cb5964cb58",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 452,
+     "completion_tokens": 11700,
+     "latency_s": 108.62982797200016,
+     "finish_reason": "stop",
+     "response_sha256": "3ea8cd225da9fe7f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c009",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": 325,
+     "completion_tokens": 727,
+     "latency_s": 11.546929171999977,
+     "finish_reason": "stop",
+     "response_sha256": "7d42e682f6dae582",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 477,
+     "completion_tokens": 1562,
+     "latency_s": 12.725017283000057,
+     "finish_reason": "stop",
+     "response_sha256": "39dcf928f0ac96a8",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c017",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 334,
+     "completion_tokens": 2056,
+     "latency_s": 22.28378024799997,
+     "finish_reason": "stop",
+     "response_sha256": "5ba263e318d70270",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 421,
+     "completion_tokens": 1331,
+     "latency_s": 11.025104166000006,
+     "finish_reason": "stop",
+     "response_sha256": "e8abf2c0033b87f1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 623,
+     "completion_tokens": 830,
+     "latency_s": 7.002883263000058,
+     "finish_reason": "stop",
+     "response_sha256": "7223136589112282",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c019",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 7,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 259,
+     "completion_tokens": 1068,
+     "latency_s": 14.25345301799996,
+     "finish_reason": "stop",
+     "response_sha256": "a02bbafaac6e783b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 365,
+     "completion_tokens": 704,
+     "latency_s": 5.643285835000029,
+     "finish_reason": "stop",
+     "response_sha256": "fa378d8d344d3e05",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 495,
+     "completion_tokens": 1140,
+     "latency_s": 9.523095672999943,
+     "finish_reason": "stop",
+     "response_sha256": "2cd4d1f3e67a5d07",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c024",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 466,
+     "completion_tokens": 1856,
+     "latency_s": 20.641385367999987,
+     "finish_reason": "stop",
+     "response_sha256": "f63932c008ca85b0",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 827,
+     "completion_tokens": 1850,
+     "latency_s": 15.39188590599997,
+     "finish_reason": "stop",
+     "response_sha256": "b00d74ff95185efc",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1297,
+     "completion_tokens": 1996,
+     "latency_s": 17.069359539999937,
+     "finish_reason": "stop",
+     "response_sha256": "c06906aa357d758d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c025",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 286,
+     "completion_tokens": 4062,
+     "latency_s": 38.99629982199997,
+     "finish_reason": "stop",
+     "response_sha256": "64623f477bad2674",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c026",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 340,
+     "completion_tokens": 12822,
+     "latency_s": 117.13877207700011,
+     "finish_reason": "stop",
+     "response_sha256": "2f7d43c173fa82f5",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c030",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 365,
+     "completion_tokens": 1483,
+     "latency_s": 11.990603925000073,
+     "finish_reason": "stop",
+     "response_sha256": "f0d116533e1badd6",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 468,
+     "completion_tokens": 1235,
+     "latency_s": 10.19750285300006,
+     "finish_reason": "stop",
+     "response_sha256": "0a9672b462f50e79",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 737,
+     "completion_tokens": 906,
+     "latency_s": 7.650868715000001,
+     "finish_reason": "stop",
+     "response_sha256": "394195a2e2862b0e",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c033",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 466,
+     "completion_tokens": 1768,
+     "latency_s": 14.355157686999974,
+     "finish_reason": "stop",
+     "response_sha256": "5b9bcd3e8b389e0d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 725,
+     "completion_tokens": 1676,
+     "latency_s": 13.952829770999983,
+     "finish_reason": "stop",
+     "response_sha256": "d036be152db2f3f7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 990,
+     "completion_tokens": 683,
+     "latency_s": 5.639234377999969,
+     "finish_reason": "stop",
+     "response_sha256": "07040325ecb8832d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c034",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 406,
+     "completion_tokens": 988,
+     "latency_s": 8.15513513499991,
+     "finish_reason": "stop",
+     "response_sha256": "30cb01235d9192e6",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 625,
+     "completion_tokens": 1180,
+     "latency_s": 9.905452753000077,
+     "finish_reason": "stop",
+     "response_sha256": "0b2df0b51aa8ffec",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 913,
+     "completion_tokens": 6222,
+     "latency_s": 55.57463313099993,
+     "finish_reason": "stop",
+     "response_sha256": "0b573fce53946c9e",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c040",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 364,
+     "completion_tokens": 16384,
+     "latency_s": 149.90304545800007,
+     "finish_reason": "length",
+     "response_sha256": "c7db467beeb98ee1",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 398,
+     "completion_tokens": 1663,
+     "latency_s": 15.980404957000019,
+     "finish_reason": "stop",
+     "response_sha256": "2b405900be767410",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 687,
+     "completion_tokens": 1954,
+     "latency_s": 18.253730618999953,
+     "finish_reason": "stop",
+     "response_sha256": "504d66fb7da93614",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c044",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 441,
+     "completion_tokens": 1510,
+     "latency_s": 12.605617679000034,
+     "finish_reason": "stop",
+     "response_sha256": "ac696b722f4a80aa",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c047",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 424,
+     "completion_tokens": 1292,
+     "latency_s": 10.708070002,
+     "finish_reason": "stop",
+     "response_sha256": "b8d5a601073aa98a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 815,
+     "completion_tokens": 1699,
+     "latency_s": 14.239439855,
+     "finish_reason": "stop",
+     "response_sha256": "be48af6dd9da3de8",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1124,
+     "completion_tokens": 1329,
+     "latency_s": 11.391949849999946,
+     "finish_reason": "stop",
+     "response_sha256": "4846c2e2f89bf636",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c052",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 3,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 421,
+     "completion_tokens": 882,
+     "latency_s": 7.309890419999988,
+     "finish_reason": "stop",
+     "response_sha256": "23d82a1bfef0bf42",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 538,
+     "completion_tokens": 3028,
+     "latency_s": 25.52054723499998,
+     "finish_reason": "stop",
+     "response_sha256": "51f82e9c299ba7fc",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 655,
+     "completion_tokens": 1066,
+     "latency_s": 9.397463598999934,
+     "finish_reason": "stop",
+     "response_sha256": "dd459614ff641430",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c055",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 373,
+     "completion_tokens": 16384,
+     "latency_s": 151.18255611099994,
+     "finish_reason": "length",
+     "response_sha256": "ceb4b23d0e72941f",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 407,
+     "completion_tokens": 16384,
+     "latency_s": 138.40648417300008,
+     "finish_reason": "length",
+     "response_sha256": "532a4c9721e8b30d",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 441,
+     "completion_tokens": 1226,
+     "latency_s": 9.043442695000067,
+     "finish_reason": "stop",
+     "response_sha256": "6d81777a42332d56",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c056",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 8,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 451,
+     "completion_tokens": 2108,
+     "latency_s": 17.660445177000042,
+     "finish_reason": "stop",
+     "response_sha256": "8b231b62bd0c8950",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 828,
+     "completion_tokens": 1301,
+     "latency_s": 11.160447873000066,
+     "finish_reason": "stop",
+     "response_sha256": "ec2380d8d598f333",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1201,
+     "completion_tokens": 2072,
+     "latency_s": 18.256791107000026,
+     "finish_reason": "stop",
+     "response_sha256": "d53e83b07df5f0a5",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c062",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 352,
+     "completion_tokens": 1144,
+     "latency_s": 9.494662631999972,
+     "finish_reason": "stop",
+     "response_sha256": "cbe193b0d5ebda6f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c063",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 302,
+     "completion_tokens": 16384,
+     "latency_s": 151.94149872699995,
+     "finish_reason": "length",
+     "response_sha256": "cdcccf592d00ae3f",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 336,
+     "completion_tokens": 779,
+     "latency_s": 7.258880531000159,
+     "finish_reason": "stop",
+     "response_sha256": "c6bc3c54c33d8aff",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 449,
+     "completion_tokens": 16384,
+     "latency_s": 135.43172720799998,
+     "finish_reason": "length",
+     "response_sha256": "ce4d78b4fbd5b584",
+     "answer": false
+    }
+   ],
+   "load_error": "KeyError: 'f'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c069",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 492,
+     "completion_tokens": 1619,
+     "latency_s": 13.488580027000012,
+     "finish_reason": "stop",
+     "response_sha256": "086e89b5302851ed",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 679,
+     "completion_tokens": 972,
+     "latency_s": 8.280720538999958,
+     "finish_reason": "stop",
+     "response_sha256": "4466d620948709af",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 997,
+     "completion_tokens": 1075,
+     "latency_s": 9.357635628000025,
+     "finish_reason": "stop",
+     "response_sha256": "3f1f238d6c3bc892",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c070",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 520,
+     "completion_tokens": 10252,
+     "latency_s": 92.145675762,
+     "finish_reason": "stop",
+     "response_sha256": "150cf8d32eb7b9b6",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c075",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 277,
+     "completion_tokens": 3223,
+     "latency_s": 27.356526417000055,
+     "finish_reason": "stop",
+     "response_sha256": "6c2d0dfa4e8ab323",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c082",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 11,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 245,
+     "completion_tokens": 1822,
+     "latency_s": 15.327592786000082,
+     "finish_reason": "stop",
+     "response_sha256": "4cb17b185119cf5f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 399,
+     "completion_tokens": 1403,
+     "latency_s": 12.094862212999942,
+     "finish_reason": "stop",
+     "response_sha256": "75fffbe802bd0596",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 597,
+     "completion_tokens": 921,
+     "latency_s": 8.168609402000016,
+     "finish_reason": "stop",
+     "response_sha256": "31e57f9317e58e9e",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c094",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 493,
+     "completion_tokens": 674,
+     "latency_s": 5.52743134800005,
+     "finish_reason": "stop",
+     "response_sha256": "e1c38af90dbaf8e7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 724,
+     "completion_tokens": 670,
+     "latency_s": 5.767308515999957,
+     "finish_reason": "stop",
+     "response_sha256": "a258fbef3497223a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 933,
+     "completion_tokens": 1060,
+     "latency_s": 9.109962733999964,
+     "finish_reason": "stop",
+     "response_sha256": "f225b187d59d8077",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c096",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 568,
+     "completion_tokens": 2951,
+     "latency_s": 25.37345164599992,
+     "finish_reason": "stop",
+     "response_sha256": "e64ab8338b6d68da",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c098",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 487,
+     "completion_tokens": 783,
+     "latency_s": 6.689624078999941,
+     "finish_reason": "stop",
+     "response_sha256": "1caa1a46b65324e3",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c101",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 600,
+     "completion_tokens": 1290,
+     "latency_s": 10.957041218999962,
+     "finish_reason": "stop",
+     "response_sha256": "7e0f4f4b30645c51",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c107",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 480,
+     "completion_tokens": 821,
+     "latency_s": 7.052401964000069,
+     "finish_reason": "stop",
+     "response_sha256": "7845bfaa789f7b0a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 644,
+     "completion_tokens": 1420,
+     "latency_s": 12.208242184000028,
+     "finish_reason": "stop",
+     "response_sha256": "184728443b6c344e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 868,
+     "completion_tokens": 1077,
+     "latency_s": 9.479740691000075,
+     "finish_reason": "stop",
+     "response_sha256": "776fd5bb08beb487",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c111",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 4,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 362,
+     "completion_tokens": 16384,
+     "latency_s": 153.28051983900002,
+     "finish_reason": "length",
+     "response_sha256": "8ba5fe2855ebfa03",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 396,
+     "completion_tokens": 684,
+     "latency_s": 6.3439171219999935,
+     "finish_reason": "stop",
+     "response_sha256": "35cc3cde6009ce31",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 638,
+     "completion_tokens": 15777,
+     "latency_s": 128.26493153299998,
+     "finish_reason": "stop",
+     "response_sha256": "f427b679ef3359e9",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c114",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 365,
+     "completion_tokens": 1476,
+     "latency_s": 12.64748969599998,
+     "finish_reason": "stop",
+     "response_sha256": "749f618c86bcdba1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 523,
+     "completion_tokens": 1204,
+     "latency_s": 10.528104016000043,
+     "finish_reason": "stop",
+     "response_sha256": "2dbe0963e4afd2f7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 679,
+     "completion_tokens": 1067,
+     "latency_s": 9.62491426500003,
+     "finish_reason": "stop",
+     "response_sha256": "b1fd887b0e2b5982",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c116",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 416,
+     "completion_tokens": 1503,
+     "latency_s": 13.04808996700001,
+     "finish_reason": "stop",
+     "response_sha256": "5aa3bdca359de478",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 641,
+     "completion_tokens": 1125,
+     "latency_s": 9.919689809999909,
+     "finish_reason": "stop",
+     "response_sha256": "fb70186c64d0843e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 966,
+     "completion_tokens": 2292,
+     "latency_s": 20.841136963000054,
+     "finish_reason": "stop",
+     "response_sha256": "a293dd156e2df343",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c118",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 6,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 346,
+     "completion_tokens": 612,
+     "latency_s": 5.200918885000078,
+     "finish_reason": "stop",
+     "response_sha256": "c51faf14ab2542e5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 471,
+     "completion_tokens": 16384,
+     "latency_s": 154.55176799100002,
+     "finish_reason": "length",
+     "response_sha256": "4a95f4d33ef62fb0",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 505,
+     "completion_tokens": 1097,
+     "latency_s": 10.146315724000033,
+     "finish_reason": "stop",
+     "response_sha256": "daa83ba2fbefcf12",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c123",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 298,
+     "completion_tokens": 937,
+     "latency_s": 8.25117737800008,
+     "finish_reason": "stop",
+     "response_sha256": "fcf8cc192eb6d253",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 470,
+     "completion_tokens": 16384,
+     "latency_s": 154.95850760400003,
+     "finish_reason": "length",
+     "response_sha256": "b739dfff534629e2",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 504,
+     "completion_tokens": 16384,
+     "latency_s": 127.34589869599995,
+     "finish_reason": "length",
+     "response_sha256": "e72091645e542b00",
+     "answer": false
+    }
+   ],
+   "load_error": "KeyError: 'f'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c125",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 377,
+     "completion_tokens": 1941,
+     "latency_s": 17.052502215000004,
+     "finish_reason": "stop",
+     "response_sha256": "b5e4534184a73f17",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 566,
+     "completion_tokens": 1466,
+     "latency_s": 13.244045363000055,
+     "finish_reason": "stop",
+     "response_sha256": "2b01957e591dac60",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 691,
+     "completion_tokens": 1605,
+     "latency_s": 15.106263586999944,
+     "finish_reason": "stop",
+     "response_sha256": "16f0e877765e350a",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c130",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 415,
+     "completion_tokens": 1543,
+     "latency_s": 13.494396921999964,
+     "finish_reason": "stop",
+     "response_sha256": "ca81743bbd51bc17",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1549,
+     "completion_tokens": 1121,
+     "latency_s": 10.114263864999998,
+     "finish_reason": "stop",
+     "response_sha256": "8093a86478baa279",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1788,
+     "completion_tokens": 1057,
+     "latency_s": 9.625871037000024,
+     "finish_reason": "stop",
+     "response_sha256": "d64854e6aa5b83c7",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c132",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 457,
+     "completion_tokens": 2939,
+     "latency_s": 26.194470246000037,
+     "finish_reason": "stop",
+     "response_sha256": "f1e43800f995f6ee",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 611,
+     "completion_tokens": 1080,
+     "latency_s": 10.370407182999998,
+     "finish_reason": "stop",
+     "response_sha256": "c86d618f538f4191",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 759,
+     "completion_tokens": 1828,
+     "latency_s": 17.43788688099994,
+     "finish_reason": "stop",
+     "response_sha256": "3522775db6b10066",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c135",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 456,
+     "completion_tokens": 1634,
+     "latency_s": 14.53593446299999,
+     "finish_reason": "stop",
+     "response_sha256": "f6542ea9ce71d9cd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 860,
+     "completion_tokens": 2787,
+     "latency_s": 25.828427719999922,
+     "finish_reason": "stop",
+     "response_sha256": "867b799c7afcf99d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1161,
+     "completion_tokens": 1122,
+     "latency_s": 10.627733960999876,
+     "finish_reason": "stop",
+     "response_sha256": "cf30d4a8a3cd457b",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c141",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 509,
+     "completion_tokens": 551,
+     "latency_s": 4.868131615000038,
+     "finish_reason": "stop",
+     "response_sha256": "52b6686af31a2174",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 741,
+     "completion_tokens": 786,
+     "latency_s": 7.072313177999945,
+     "finish_reason": "stop",
+     "response_sha256": "35ab5b8cd0fa5a79",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 943,
+     "completion_tokens": 2932,
+     "latency_s": 27.062340497000037,
+     "finish_reason": "stop",
+     "response_sha256": "0464b179e21884b1",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c146",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 528,
+     "completion_tokens": 3388,
+     "latency_s": 30.523107955000114,
+     "finish_reason": "stop",
+     "response_sha256": "48b2b6b8e31c8050",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 680,
+     "completion_tokens": 2239,
+     "latency_s": 21.440837651000038,
+     "finish_reason": "stop",
+     "response_sha256": "5cc4b80e78abd48d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 858,
+     "completion_tokens": 1397,
+     "latency_s": 13.32988496400003,
+     "finish_reason": "stop",
+     "response_sha256": "58e4fd055063b42b",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c148",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 391,
+     "completion_tokens": 3604,
+     "latency_s": 32.64462711400006,
+     "finish_reason": "stop",
+     "response_sha256": "2ecacab8c1e9a7b3",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3381,
+     "completion_tokens": 1746,
+     "latency_s": 16.736607494000054,
+     "finish_reason": "stop",
+     "response_sha256": "a1d42ba9f7a6e510",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3645,
+     "completion_tokens": 1184,
+     "latency_s": 11.443879268000046,
+     "finish_reason": "stop",
+     "response_sha256": "09715bfb88feee90",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c149",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 273,
+     "completion_tokens": 5961,
+     "latency_s": 55.72980733499992,
+     "finish_reason": "stop",
+     "response_sha256": "4991999560dbdf88",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 378,
+     "completion_tokens": 895,
+     "latency_s": 8.406031445999815,
+     "finish_reason": "stop",
+     "response_sha256": "d8e7832c86db1b03",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 480,
+     "completion_tokens": 1399,
+     "latency_s": 13.727927746000205,
+     "finish_reason": "stop",
+     "response_sha256": "09b20afb2f52de14",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c156",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 572,
+     "completion_tokens": 1912,
+     "latency_s": 17.277520828999968,
+     "finish_reason": "stop",
+     "response_sha256": "89949a602ca77202",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 738,
+     "completion_tokens": 1489,
+     "latency_s": 14.11561937700003,
+     "finish_reason": "stop",
+     "response_sha256": "8e1cea0d597a5a5a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1048,
+     "completion_tokens": 647,
+     "latency_s": 6.129198105000114,
+     "finish_reason": "stop",
+     "response_sha256": "7d18d6f5ce2d3b55",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c159",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 445,
+     "completion_tokens": 1503,
+     "latency_s": 13.61617563499999,
+     "finish_reason": "stop",
+     "response_sha256": "5cd6cd639712d9f9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 757,
+     "completion_tokens": 969,
+     "latency_s": 9.269987662000176,
+     "finish_reason": "stop",
+     "response_sha256": "cb63addd34546727",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1126,
+     "completion_tokens": 1148,
+     "latency_s": 10.97516864499994,
+     "finish_reason": "stop",
+     "response_sha256": "4f962d0cba99bcdf",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c168",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 510,
+     "completion_tokens": 16384,
+     "latency_s": 155.2770662270001,
+     "finish_reason": "length",
+     "response_sha256": "f5aa5598bb38f1ab",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 544,
+     "completion_tokens": 999,
+     "latency_s": 8.672935680999899,
+     "finish_reason": "stop",
+     "response_sha256": "b055912792618374",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 680,
+     "completion_tokens": 716,
+     "latency_s": 6.120411934999993,
+     "finish_reason": "stop",
+     "response_sha256": "703f6837b4f94aa5",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c174",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 538,
+     "completion_tokens": 1579,
+     "latency_s": 15.001532300999997,
+     "finish_reason": "stop",
+     "response_sha256": "0d7026aa3f839de5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 996,
+     "completion_tokens": 1700,
+     "latency_s": 16.181806002999792,
+     "finish_reason": "stop",
+     "response_sha256": "f725c9d327fec4d8",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1253,
+     "completion_tokens": 16384,
+     "latency_s": 150.77033502300014,
+     "finish_reason": "length",
+     "response_sha256": "d1db64e5516a36d8",
+     "answer": false
+    }
+   ],
+   "load_error": "KeyError: 'f'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c179",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 568,
+     "completion_tokens": 14106,
+     "latency_s": 134.55392380800004,
+     "finish_reason": "stop",
+     "response_sha256": "4b2a39eeced4bd5d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 752,
+     "completion_tokens": 989,
+     "latency_s": 8.908770074000131,
+     "finish_reason": "stop",
+     "response_sha256": "f9b1b04fa0322c97",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 936,
+     "completion_tokens": 899,
+     "latency_s": 7.752111366000008,
+     "finish_reason": "stop",
+     "response_sha256": "aec66c9593be1b1c",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c195",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 504,
+     "completion_tokens": 1773,
+     "latency_s": 16.92271315799985,
+     "finish_reason": "stop",
+     "response_sha256": "a58d9ed64bd7899b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 716,
+     "completion_tokens": 957,
+     "latency_s": 9.189092516999835,
+     "finish_reason": "stop",
+     "response_sha256": "8e5555f5ea3d4755",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1158,
+     "completion_tokens": 7628,
+     "latency_s": 73.76249374699978,
+     "finish_reason": "stop",
+     "response_sha256": "b041aded33433965",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c201",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 9,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 386,
+     "completion_tokens": 13963,
+     "latency_s": 132.84292173199992,
+     "finish_reason": "stop",
+     "response_sha256": "ed2527d991b4e12a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 594,
+     "completion_tokens": 14742,
+     "latency_s": 112.13327150000009,
+     "finish_reason": "stop",
+     "response_sha256": "0c18dafed2bb8c58",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 779,
+     "completion_tokens": 2202,
+     "latency_s": 11.851675061999913,
+     "finish_reason": "stop",
+     "response_sha256": "2d5b5b445738f5fd",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c204",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 344,
+     "completion_tokens": 6132,
+     "latency_s": 59.341508707,
+     "finish_reason": "stop",
+     "response_sha256": "b0f3dc9053a9c67c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 619,
+     "completion_tokens": 1305,
+     "latency_s": 13.104397846999973,
+     "finish_reason": "stop",
+     "response_sha256": "da57492c674dcd60",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 884,
+     "completion_tokens": 973,
+     "latency_s": 9.245163362000085,
+     "finish_reason": "stop",
+     "response_sha256": "3e631a981ed1527e",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c205",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 4,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 326,
+     "completion_tokens": 1718,
+     "latency_s": 16.416035081000018,
+     "finish_reason": "stop",
+     "response_sha256": "c425ea08a18f7fa6",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1501,
+     "completion_tokens": 11653,
+     "latency_s": 110.72437914200009,
+     "finish_reason": "stop",
+     "response_sha256": "00574eafc4da45be",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1697,
+     "completion_tokens": 1062,
+     "latency_s": 9.168730595999932,
+     "finish_reason": "stop",
+     "response_sha256": "dd488d27808997ee",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c209",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 418,
+     "completion_tokens": 16384,
+     "latency_s": 152.12204300300004,
+     "finish_reason": "length",
+     "response_sha256": "31352a41d6ecb6d8",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 452,
+     "completion_tokens": 1186,
+     "latency_s": 9.535925762999796,
+     "finish_reason": "stop",
+     "response_sha256": "b6aacba9acb5c842",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 671,
+     "completion_tokens": 886,
+     "latency_s": 6.790526256000021,
+     "finish_reason": "stop",
+     "response_sha256": "9e5ff0f9b43e0d02",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: closing parenthesis ')' does not match opening parenthesis '[' (candidate.py, line 11)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c210",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 518,
+     "completion_tokens": 1225,
+     "latency_s": 11.753098565000073,
+     "finish_reason": "stop",
+     "response_sha256": "d0234016d1a72690",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 647,
+     "completion_tokens": 16384,
+     "latency_s": 150.1663510589999,
+     "finish_reason": "length",
+     "response_sha256": "34d4e0409b5e5965",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 681,
+     "completion_tokens": 1357,
+     "latency_s": 10.358407268000065,
+     "finish_reason": "stop",
+     "response_sha256": "c794a8043b099ad4",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c215",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 472,
+     "completion_tokens": 16384,
+     "latency_s": 151.20826535699985,
+     "finish_reason": "length",
+     "response_sha256": "eebae2e31ae35c52",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 506,
+     "completion_tokens": 775,
+     "latency_s": 6.1484920559998955,
+     "finish_reason": "stop",
+     "response_sha256": "7647175058e9cec7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 621,
+     "completion_tokens": 626,
+     "latency_s": 4.764251384999852,
+     "finish_reason": "stop",
+     "response_sha256": "2e00201c0dceee32",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 2)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c219",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 469,
+     "completion_tokens": 3641,
+     "latency_s": 35.30948414300019,
+     "finish_reason": "stop",
+     "response_sha256": "77c7512e3a39feea",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3447,
+     "completion_tokens": 1056,
+     "latency_s": 10.73506759199995,
+     "finish_reason": "stop",
+     "response_sha256": "96c7affd42d5fc6a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3616,
+     "completion_tokens": 1127,
+     "latency_s": 11.147337088000086,
+     "finish_reason": "stop",
+     "response_sha256": "1fa4018b297a34c4",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c222",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 443,
+     "completion_tokens": 1194,
+     "latency_s": 11.333622328000047,
+     "finish_reason": "stop",
+     "response_sha256": "aece1b9426c77627",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 876,
+     "completion_tokens": 1403,
+     "latency_s": 13.865080732000024,
+     "finish_reason": "stop",
+     "response_sha256": "b672fbeae97c3d41",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1225,
+     "completion_tokens": 1192,
+     "latency_s": 11.963011154000014,
+     "finish_reason": "stop",
+     "response_sha256": "27dc3e00d1b2a23a",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c229",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 467,
+     "completion_tokens": 1547,
+     "latency_s": 14.669822443000157,
+     "finish_reason": "stop",
+     "response_sha256": "0dfeff6f6dc34f00",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 653,
+     "completion_tokens": 811,
+     "latency_s": 8.023759448999954,
+     "finish_reason": "stop",
+     "response_sha256": "150ba7198d1e18ef",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 840,
+     "completion_tokens": 1146,
+     "latency_s": 11.470495464999885,
+     "finish_reason": "stop",
+     "response_sha256": "535e532da6325083",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c232",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 251,
+     "completion_tokens": 1827,
+     "latency_s": 17.677262463000034,
+     "finish_reason": "stop",
+     "response_sha256": "9a006ccc56d28d96",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 371,
+     "completion_tokens": 536,
+     "latency_s": 5.344994982000117,
+     "finish_reason": "stop",
+     "response_sha256": "70aa82f9c4852ff7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 498,
+     "completion_tokens": 1043,
+     "latency_s": 10.544312717999901,
+     "finish_reason": "stop",
+     "response_sha256": "2ace6ecb75aa331f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c238",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 394,
+     "completion_tokens": 662,
+     "latency_s": 6.5570310040000095,
+     "finish_reason": "stop",
+     "response_sha256": "60e27e051afecb43",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 642,
+     "completion_tokens": 1548,
+     "latency_s": 15.527891897000018,
+     "finish_reason": "stop",
+     "response_sha256": "a0d7ada3bdc6d34d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 794,
+     "completion_tokens": 787,
+     "latency_s": 7.9086470740001005,
+     "finish_reason": "stop",
+     "response_sha256": "d3e5dc25d0bddb5e",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c243",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 386,
+     "completion_tokens": 16384,
+     "latency_s": 145.20960113599995,
+     "finish_reason": "length",
+     "response_sha256": "8cf40aed5deaf6e1",
+     "answer": false
+    },
+    {
+     "prompt_tokens": 420,
+     "completion_tokens": 1027,
+     "latency_s": 7.714363700000149,
+     "finish_reason": "stop",
+     "response_sha256": "834231d8c0996fb5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 574,
+     "completion_tokens": 2019,
+     "latency_s": 15.351149504999967,
+     "finish_reason": "stop",
+     "response_sha256": "c31edf75ada07c17",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c244",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 367,
+     "completion_tokens": 4694,
+     "latency_s": 44.86897050300013,
+     "finish_reason": "stop",
+     "response_sha256": "a1b321176f3a516f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1925,
+     "completion_tokens": 1277,
+     "latency_s": 11.78406135299997,
+     "finish_reason": "stop",
+     "response_sha256": "5467ce60e4db38b0",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 2497,
+     "completion_tokens": 1074,
+     "latency_s": 9.857071320999921,
+     "finish_reason": "stop",
+     "response_sha256": "81582043bf7adc0f",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c250",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 570,
+     "completion_tokens": 5163,
+     "latency_s": 49.06859117299996,
+     "finish_reason": "stop",
+     "response_sha256": "00d72e971b517505",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1169,
+     "completion_tokens": 2153,
+     "latency_s": 19.67567056300004,
+     "finish_reason": "stop",
+     "response_sha256": "7b3824eed168365f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1608,
+     "completion_tokens": 2598,
+     "latency_s": 22.486093739999887,
+     "finish_reason": "stop",
+     "response_sha256": "00aa0e1792125aca",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  }
+ ]
+}

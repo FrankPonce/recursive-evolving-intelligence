@@ -1,0 +1,23 @@
+ok   complete: 200 sessions expected, 0 missing
+ok   0 state changes in 11200 exam tasks: {'witness statistics': 0, 'other engine state': 0, 'procedural store': 0, 'vocabulary / library': 0, 'other solver state': 0}
+ok   every restore matched its saved fingerprint
+ok   trajectories consistent
+ok   lockstep: no wave overlapped the previous one
+ok   task errors 0
+ok   shard-0-of-4: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-0-of-4: arms balanced in the shard {'FRESH': 1, 'LOCAL': 1, 'LOCAL+MEM': 1, 'LOCAL+MEM+ACT': 1, 'LOCAL+MEM+RAND': 1}
+     shard-0-of-4: worker utilization under lockstep 57% (8 workers, 40 sessions, 4808 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 1%
+ok   shard-1-of-4: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-1-of-4: arms balanced in the shard {'FRESH': 2, 'LOCAL': 2, 'LOCAL+MEM': 2, 'LOCAL+MEM+ACT': 2, 'LOCAL+MEM+RAND': 2}
+     shard-1-of-4: worker utilization under lockstep 64% (8 workers, 80 sessions, 8805 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 1%
+ok   shard-2-of-4: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-2-of-4: arms balanced in the shard {'FRESH': 1, 'LOCAL': 1, 'LOCAL+MEM': 1, 'LOCAL+MEM+ACT': 1, 'LOCAL+MEM+RAND': 1}
+     shard-2-of-4: worker utilization under lockstep 58% (8 workers, 40 sessions, 5103 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 1%
+ok   shard-3-of-4: 8 wave logs, queue blocked by unit with every arm in each block
+ok   shard-3-of-4: arms balanced in the shard {'FRESH': 1, 'LOCAL': 1, 'LOCAL+MEM': 1, 'LOCAL+MEM+ACT': 1, 'LOCAL+MEM+RAND': 1}
+     shard-3-of-4: worker utilization under lockstep 58% (8 workers, 40 sessions, 4546 s of waves); session-in-task overhead (restore/new REI, probes, checkpoint) 1%
+flags: {'probe threshold': "this shard's own probe median (no --calib-thr given)", 'sessions (current)': 200, 'flagged (current)': 18, 'flagged fraction (current)': 0.09, 'flagged (all runs)': 18, 'superseded session runs (kept)': 0, 'flagged by arm (current)': {'FRESH': 3, 'LOCAL': 2, 'LOCAL+MEM': 0, 'LOCAL+MEM+ACT': 6, 'LOCAL+MEM+RAND': 7}, 'reasons (current)': {'probe_after': 13, 'probe_before': 7}}
+manipulation ACT vs RAND: [3175, 3196]
+per arm L1-L3 (mean): {'FRESH': 9.25, 'LOCAL': 9.25, 'LOCAL+MEM': 9.25, 'LOCAL+MEM+ACT': 13.25, 'LOCAL+MEM+RAND': 9.25}
+compute: {'FRESH': {'sessions': 40, 'task CPU s': 20642.5, 'candidates tried': 58024923, 'backward operations': 130912825, 'probe throughput (median)': 13810}, 'LOCAL': {'sessions': 40, 'task CPU s': 20968.2, 'candidates tried': 58050246, 'backward operations': 130926783, 'probe throughput (median)': 13685}, 'LOCAL+MEM': {'sessions': 40, 'task CPU s': 20978.5, 'candidates tried': 57742755, 'backward operations': 130314072, 'probe throughput (median)': 13715}, 'LOCAL+MEM+ACT': {'sessions': 40, 'task CPU s': 23613.6, 'candidates tried': 52774005, 'backward operations': 136998229, 'probe throughput (median)': 13725}, 'LOCAL+MEM+RAND': {'sessions': 40, 'task CPU s': 24140.1, 'candidates tried': 53598606, 'backward operations': 138468023, 'probe throughput (median)': 13887}}
+CHECK: passed

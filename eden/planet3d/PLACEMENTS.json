@@ -1,0 +1,1516 @@
+{
+ "convention": "lat/lon degrees, home (0, 0), dir = (cos lat cos lon, cos lat sin lon, sin lat); sizes mm",
+ "source": "planet/scripts/sites.gd places, moved into the core frame",
+ "placements": [
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    0.354,
+    1.09
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    0.927,
+    0.674
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    1.146,
+    0.0
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    0.927,
+    -0.674
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    0.354,
+    -1.09
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    -0.354,
+    -1.09
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    -0.927,
+    -0.674
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    -1.146,
+    -0.0
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    -0.927,
+    0.674
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:pillar",
+   "latlon": [
+    -0.354,
+    1.09
+   ],
+   "size_mm": {
+    "radius": 150,
+    "height": 2400
+   },
+   "does": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    1.168,
+    3.596
+   ],
+   "size_mm": {
+    "length": 3000,
+    "thickness": 150,
+    "height": 2300,
+    "facing_bearing": 198
+   },
+   "does": "library: back wall; doorway side faces home"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    0.708,
+    3.384
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": -72
+   },
+   "does": "library: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    1.416,
+    3.154
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 108
+   },
+   "does": "library: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "tablet",
+   "latlon": [
+    1.151,
+    3.541
+   ],
+   "size_mm": {
+    "radius": 250,
+    "height": 500
+   },
+   "does": "library: sign over the door (marks from the core script)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:shelf",
+   "latlon": [
+    1.142,
+    3.514
+   ],
+   "size_mm": {
+    "length": 2400,
+    "depth": 300,
+    "height": 1600
+   },
+   "does": "solid shelf; later the place where records REI may read are kept (W4+)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    3.059,
+    2.223
+   ],
+   "size_mm": {
+    "length": 3000,
+    "thickness": 150,
+    "height": 2300,
+    "facing_bearing": 234
+   },
+   "does": "study: back wall; doorway side faces home"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    2.562,
+    2.322
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": -36
+   },
+   "does": "study: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    3.0,
+    1.72
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 144
+   },
+   "does": "study: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "tablet",
+   "latlon": [
+    3.013,
+    2.189
+   ],
+   "size_mm": {
+    "radius": 250,
+    "height": 500
+   },
+   "does": "study: sign over the door (marks from the core script)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:desk",
+   "latlon": [
+    2.897,
+    2.105
+   ],
+   "size_mm": {
+    "length": 1600,
+    "depth": 800,
+    "height": 750
+   },
+   "does": "solid desk"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    3.782,
+    0.0
+   ],
+   "size_mm": {
+    "length": 3000,
+    "thickness": 150,
+    "height": 2300,
+    "facing_bearing": 270
+   },
+   "does": "workshop: back wall; doorway side faces home"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    3.438,
+    0.372
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 0
+   },
+   "does": "workshop: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    3.438,
+    -0.372
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 180
+   },
+   "does": "workshop: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "tablet",
+   "latlon": [
+    3.724,
+    0.0
+   ],
+   "size_mm": {
+    "radius": 250,
+    "height": 500
+   },
+   "does": "workshop: sign over the door (marks from the core script)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:desk",
+   "latlon": [
+    3.61,
+    0.0
+   ],
+   "size_mm": {
+    "length": 2200,
+    "depth": 900,
+    "height": 900
+   },
+   "does": "solid workbench"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "box",
+   "latlon": [
+    3.372,
+    0.055
+   ],
+   "size_mm": {},
+   "does": "a movable block to build with"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    1.168,
+    -3.596
+   ],
+   "size_mm": {
+    "length": 3000,
+    "thickness": 150,
+    "height": 2300,
+    "facing_bearing": 342
+   },
+   "does": "gallery: back wall; doorway side faces home"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    1.416,
+    -3.154
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 72
+   },
+   "does": "gallery: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    0.708,
+    -3.384
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 252
+   },
+   "does": "gallery: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "tablet",
+   "latlon": [
+    1.151,
+    -3.541
+   ],
+   "size_mm": {
+    "radius": 250,
+    "height": 500
+   },
+   "does": "gallery: sign over the door (marks from the core script)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:plinth",
+   "latlon": [
+    1.154,
+    -3.338
+   ],
+   "size_mm": {
+    "radius": 260,
+    "height": 500
+   },
+   "does": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:plinth",
+   "latlon": [
+    1.097,
+    -3.378
+   ],
+   "size_mm": {
+    "radius": 260,
+    "height": 500
+   },
+   "does": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:plinth",
+   "latlon": [
+    1.028,
+    -3.379
+   ],
+   "size_mm": {
+    "radius": 260,
+    "height": 500
+   },
+   "does": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:tower",
+   "latlon": [
+    -1.062,
+    -3.269
+   ],
+   "size_mm": {
+    "radius": 700,
+    "height": 5200
+   },
+   "does": "solid tower; a telescope instrument at the top later"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    -3.059,
+    -2.223
+   ],
+   "size_mm": {
+    "length": 3000,
+    "thickness": 150,
+    "height": 2300,
+    "facing_bearing": 414
+   },
+   "does": "communication: back wall; doorway side faces home"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    -2.562,
+    -2.322
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 144
+   },
+   "does": "communication: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:wall",
+   "latlon": [
+    -3.0,
+    -1.72
+   ],
+   "size_mm": {
+    "length": 2400,
+    "thickness": 150,
+    "height": 1100,
+    "facing_bearing": 324
+   },
+   "does": "communication: low side wall"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "tablet",
+   "latlon": [
+    -3.013,
+    -2.189
+   ],
+   "size_mm": {
+    "radius": 250,
+    "height": 500
+   },
+   "does": "communication: sign over the door (marks from the core script)"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:panel_inactive",
+   "latlon": [
+    -2.99,
+    -2.173
+   ],
+   "size_mm": {
+    "radius": 450,
+    "height": 1400
+   },
+   "does": "communication chamber screen; inert until Frank decides on contact"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:bench",
+   "latlon": [
+    -3.51,
+    -0.124
+   ],
+   "size_mm": {
+    "length": 1200,
+    "depth": 450,
+    "height": 450
+   },
+   "does": "solid bench facing outward"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "new:bench",
+   "latlon": [
+    -3.51,
+    0.124
+   ],
+   "size_mm": {
+    "length": 1200,
+    "depth": 450,
+    "height": 450
+   },
+   "does": "solid bench facing outward"
+  },
+  {
+   "group": "sanctuary",
+   "kind": "terrain:basin",
+   "latlon": [
+    -2.781,
+    2.021
+   ],
+   "size_mm": {
+    "radius": 2000,
+    "depth": 500
+   },
+   "does": "shallow pond (above DEEP, so it can be entered)"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:pillar",
+   "latlon": [
+    -2.507,
+    -14.296
+   ],
+   "size_mm": {
+    "radius": 100,
+    "height": 2300
+   },
+   "does": "pergola post; the slats above are scenery"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:pillar",
+   "latlon": [
+    -2.507,
+    -15.704
+   ],
+   "size_mm": {
+    "radius": 100,
+    "height": 2300
+   },
+   "does": "pergola post; the slats above are scenery"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:pillar",
+   "latlon": [
+    -3.493,
+    -15.704
+   ],
+   "size_mm": {
+    "radius": 100,
+    "height": 2300
+   },
+   "does": "pergola post; the slats above are scenery"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:pillar",
+   "latlon": [
+    -3.493,
+    -14.296
+   ],
+   "size_mm": {
+    "radius": 100,
+    "height": 2300
+   },
+   "does": "pergola post; the slats above are scenery"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:desk",
+   "latlon": [
+    -2.656,
+    -15.0
+   ],
+   "size_mm": {
+    "length": 2400,
+    "depth": 800,
+    "height": 750
+   },
+   "does": "solid workbench"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:weight",
+   "latlon": [
+    -2.677,
+    -14.882
+   ],
+   "size_mm": {
+    "radius": 120,
+    "height": 120,
+    "mass": 5000
+   },
+   "does": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:weight",
+   "latlon": [
+    -2.656,
+    -15.0
+   ],
+   "size_mm": {
+    "radius": 170,
+    "height": 180,
+    "mass": 10000
+   },
+   "does": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:weight",
+   "latlon": [
+    -2.677,
+    -15.118
+   ],
+   "size_mm": {
+    "radius": 220,
+    "height": 240,
+    "mass": 20000
+   },
+   "does": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:balance",
+   "latlon": [
+    -2.653,
+    -15.201
+   ],
+   "size_mm": {
+    "radius": 450,
+    "height": 1000
+   },
+   "does": "two pans; visible state tilt in {-1, 0, 1} from the masses placed on them"
+  },
+  {
+   "group": "atelier",
+   "kind": "switch",
+   "latlon": [
+    -3.196,
+    -15.538
+   ],
+   "size_mm": {},
+   "does": "a lever; wire it to the lamp below"
+  },
+  {
+   "group": "atelier",
+   "kind": "lamp",
+   "latlon": [
+    -3.645,
+    -15.372
+   ],
+   "size_mm": {},
+   "does": "lit by the lever"
+  },
+  {
+   "group": "atelier",
+   "kind": "mirror",
+   "latlon": [
+    -3.404,
+    -14.853
+   ],
+   "size_mm": {},
+   "does": "turnable mirror, same law as site C"
+  },
+  {
+   "group": "atelier",
+   "kind": "mirror",
+   "latlon": [
+    -3.215,
+    -14.628
+   ],
+   "size_mm": {},
+   "does": "turnable mirror, same law as site C"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:lens",
+   "latlon": [
+    -3.0,
+    -14.484
+   ],
+   "size_mm": {
+    "radius": 220,
+    "height": 1000
+   },
+   "does": "optics item for a later light law (focus); not in the core yet"
+  },
+  {
+   "group": "atelier",
+   "kind": "new:gear_train",
+   "latlon": [
+    -2.891,
+    -15.621
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 900
+   },
+   "does": "gears: turning one turns the next with a fixed ratio (later)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.078,
+    -15.215
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.162,
+    -15.162
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.215,
+    -15.078
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.228,
+    -14.98
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.198,
+    -14.885
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "atelier",
+   "kind": "box",
+   "latlon": [
+    -3.131,
+    -14.812
+   ],
+   "size_mm": {},
+   "does": "construction block (movable)"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:area",
+   "latlon": [
+    16.0,
+    -2.0
+   ],
+   "size_mm": {
+    "radius": 3200
+   },
+   "does": "reset area: the core's area_reset restores every part inside exactly"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:wall",
+   "latlon": [
+    16.63,
+    -2.0
+   ],
+   "size_mm": {
+    "length": 4400,
+    "thickness": 200,
+    "height": 2000,
+    "facing_bearing": 270
+   },
+   "does": "chamber wall"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:wall",
+   "latlon": [
+    16.0,
+    -2.63
+   ],
+   "size_mm": {
+    "length": 4400,
+    "thickness": 200,
+    "height": 2000,
+    "facing_bearing": 360
+   },
+   "does": "chamber wall"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:wall",
+   "latlon": [
+    16.0,
+    -1.37
+   ],
+   "size_mm": {
+    "length": 4400,
+    "thickness": 200,
+    "height": 2000,
+    "facing_bearing": 180
+   },
+   "does": "chamber wall"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:wall",
+   "latlon": [
+    15.37,
+    -2.415
+   ],
+   "size_mm": {
+    "length": 1500,
+    "thickness": 200,
+    "height": 2000,
+    "facing_bearing": 90
+   },
+   "does": "front wall beside the doorway (faces home)"
+  },
+  {
+   "group": "chamber",
+   "kind": "new:wall",
+   "latlon": [
+    15.37,
+    -1.585
+   ],
+   "size_mm": {
+    "length": 1500,
+    "thickness": 200,
+    "height": 2000,
+    "facing_bearing": 90
+   },
+   "does": "front wall beside the doorway (faces home)"
+  },
+  {
+   "group": "chamber",
+   "kind": "plate",
+   "latlon": [
+    16.248,
+    -2.143
+   ],
+   "size_mm": {},
+   "does": "pressure plate (50 kg)"
+  },
+  {
+   "group": "chamber",
+   "kind": "crate",
+   "latlon": [
+    15.752,
+    -1.857
+   ],
+   "size_mm": {},
+   "does": "80 kg crate: heavy enough for the plate"
+  },
+  {
+   "group": "chamber",
+   "kind": "beacon",
+   "latlon": [
+    16.258,
+    -1.553
+   ],
+   "size_mm": {},
+   "does": "emitter"
+  },
+  {
+   "group": "chamber",
+   "kind": "photocell",
+   "latlon": [
+    15.742,
+    -2.447
+   ],
+   "size_mm": {},
+   "does": "receiver; wire it to the lamp"
+  },
+  {
+   "group": "chamber",
+   "kind": "lamp",
+   "latlon": [
+    16.272,
+    -2.471
+   ],
+   "size_mm": {},
+   "does": "shows the receiver"
+  },
+  {
+   "group": "chamber",
+   "kind": "tablet",
+   "latlon": [
+    16.573,
+    -2.0
+   ],
+   "size_mm": {},
+   "does": "marks naming the parts, like sites A to C"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    18.0,
+    16.602
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1300
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    18.47,
+    16.375
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1450
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    18.587,
+    15.866
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1600
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    18.261,
+    15.458
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1300
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    17.739,
+    15.458
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1450
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    17.413,
+    15.866
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1600
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "tablet",
+   "latlon": [
+    17.53,
+    16.375
+   ],
+   "size_mm": {
+    "radius": 400,
+    "height": 1300
+   },
+   "does": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "group": "grove",
+   "kind": "rock_low",
+   "latlon": [
+    18.0,
+    16.0
+   ],
+   "size_mm": {},
+   "does": "centre stone"
+  },
+  {
+   "group": "grove",
+   "kind": "scatter:tree",
+   "latlon": [
+    18.0,
+    16.0
+   ],
+   "size_mm": {
+    "radius_deg": 6,
+    "count": 40
+   },
+   "does": "dense forest around the ring, kept 4 m clear of it"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    15.5,
+    -19.0
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 1200,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    15.5,
+    -19.286
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 900,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    15.328,
+    -19.0
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    17.0,
+    -17.0
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 1450,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    17.0,
+    -17.286
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 1050,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    16.828,
+    -17.0
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    13.5,
+    -21.0
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 1700,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    13.5,
+    -21.286
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 1200,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    13.328,
+    -21.0
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    17.5,
+    -20.5
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 1950,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    17.5,
+    -20.786
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 1350,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    17.328,
+    -20.5
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    15.0,
+    -23.0
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 2200,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    15.0,
+    -23.286
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 1500,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    14.828,
+    -23.0
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    18.5,
+    -23.5
+   ],
+   "size_mm": {
+    "length": 2200,
+    "thickness": 250,
+    "height": 2450,
+    "facing_bearing": 0
+   },
+   "does": "ruined house wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:wall",
+   "latlon": [
+    18.5,
+    -23.786
+   ],
+   "size_mm": {
+    "length": 1800,
+    "thickness": 250,
+    "height": 1650,
+    "facing_bearing": 90
+   },
+   "does": "ruined house side wall"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    18.328,
+    -23.5
+   ],
+   "size_mm": {
+    "radius": 600,
+    "height": 900
+   },
+   "does": "inscription in the core script on the house"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:pillar",
+   "latlon": [
+    13.5,
+    -17.714
+   ],
+   "size_mm": {
+    "radius": 200,
+    "height": 3200
+   },
+   "does": "city gate post"
+  },
+  {
+   "group": "silent_city",
+   "kind": "new:pillar",
+   "latlon": [
+    13.5,
+    -18.286
+   ],
+   "size_mm": {
+    "radius": 200,
+    "height": 3200
+   },
+   "does": "city gate post"
+  },
+  {
+   "group": "silent_city",
+   "kind": "tablet",
+   "latlon": [
+    13.5,
+    -18.0
+   ],
+   "size_mm": {
+    "radius": 700,
+    "height": 600
+   },
+   "does": "gate inscription (lintel above is scenery)"
+  },
+  {
+   "group": "astrarium",
+   "kind": "terrain:hill",
+   "latlon": [
+    -20.0,
+    18.0
+   ],
+   "size_mm": {
+    "radius": 14000,
+    "top": 9000
+   },
+   "does": "a hill high enough to see the region from"
+  },
+  {
+   "group": "astrarium",
+   "kind": "new:tower",
+   "latlon": [
+    -20.0,
+    18.0
+   ],
+   "size_mm": {
+    "radius": 1300,
+    "height": 4400
+   },
+   "does": "observatory tower; telescope and dome are instruments for later"
+  },
+  {
+   "group": "astrarium",
+   "kind": "new:gnomon",
+   "latlon": [
+    -20.0,
+    18.859
+   ],
+   "size_mm": {
+    "radius": 900,
+    "height": 600
+   },
+   "does": "sundial: the gnomon's shadow on the dial follows the core's sun (shade is already in the light law)"
+  },
+  {
+   "group": "astrarium",
+   "kind": "new:pillar",
+   "latlon": [
+    -14.0,
+    22.0
+   ],
+   "size_mm": {
+    "radius": 350,
+    "height": 2400
+   },
+   "does": "mouth of the Echoing Depths, left post"
+  },
+  {
+   "group": "astrarium",
+   "kind": "new:pillar",
+   "latlon": [
+    -14.0,
+    22.859
+   ],
+   "size_mm": {
+    "radius": 350,
+    "height": 2400
+   },
+   "does": "mouth of the Echoing Depths, right post (caves later)"
+  },
+  {
+   "group": "landmark",
+   "kind": "new:monolith_tall",
+   "latlon": [
+    -10.0,
+    40.0
+   ],
+   "size_mm": {
+    "radius": 1200,
+    "height": 10000
+   },
+   "does": "the Monolith; one line of marks near the top; purpose not shown"
+  },
+  {
+   "group": "landmark",
+   "kind": "column",
+   "latlon": [
+    30.0,
+    -40.0
+   ],
+   "size_mm": {
+    "height": 4500
+   },
+   "does": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "group": "landmark",
+   "kind": "column",
+   "latlon": [
+    32.0,
+    -36.0
+   ],
+   "size_mm": {
+    "height": 3900
+   },
+   "does": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "group": "landmark",
+   "kind": "column",
+   "latlon": [
+    34.0,
+    -32.0
+   ],
+   "size_mm": {
+    "height": 3300
+   },
+   "does": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "group": "landmark",
+   "kind": "new:tower",
+   "latlon": [
+    -35.0,
+    -20.0
+   ],
+   "size_mm": {
+    "radius": 700,
+    "height": 6000
+   },
+   "does": "Foundry chimney"
+  }
+ ]
+}

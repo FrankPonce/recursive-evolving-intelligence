@@ -1,0 +1,444 @@
+{
+ "verdict": "NO VERDICT (gate failed: unit tests (full suite inside the Verda script))",
+ "gates": {
+  "unit tests (full suite inside the Verda script)": false,
+  "8 streams in every arm, same names": true,
+  "8 sessions in every stream": true,
+  "the same solves in every arm": true,
+  "no solve ended in an error": true,
+  "charged work: no solve above its allowance + 0.05 s": true,
+  "determinism: reruns identical in every arm": true
+ },
+ "rule": {
+  "score against LL >= +20 over the 8 streams": true,
+  "positive in >= 6 of 8 streams": true,
+  "guard: ONE end-of-session controls in sessions 6-7 (summed) not below LL": true
+ },
+ "score ONE vs LL": {
+  "total": 435,
+  "per stream": {
+   "S0-S3_WXYZ": 55,
+   "S0-S3_WZYX": 50,
+   "S0-S3_XWZY": 71,
+   "S0-S3_XYZW": 39,
+   "S0-S3_YXWZ": 58,
+   "S0-S3_YZWX": 46,
+   "S0-S3_ZWXY": 54,
+   "S0-S3_ZYXW": 62
+  },
+  "positive streams": 8
+ },
+ "score ONE vs ONE-OFF (what learning adds)": {
+  "total": 63,
+  "per stream": {
+   "S0-S3_WXYZ": 15,
+   "S0-S3_WZYX": 0,
+   "S0-S3_XWZY": 7,
+   "S0-S3_XYZW": 2,
+   "S0-S3_YXWZ": 11,
+   "S0-S3_YZWX": 8,
+   "S0-S3_ZWXY": 10,
+   "S0-S3_ZYXW": 10
+  }
+ },
+ "score ONE-OFF vs LL (the search alone)": {
+  "total": 372,
+  "per stream": {
+   "S0-S3_WXYZ": 40,
+   "S0-S3_WZYX": 50,
+   "S0-S3_XWZY": 64,
+   "S0-S3_XYZW": 37,
+   "S0-S3_YXWZ": 47,
+   "S0-S3_YZWX": 38,
+   "S0-S3_ZWXY": 44,
+   "S0-S3_ZYXW": 52
+  }
+ },
+ "right / wrong (rows)": {
+  "LL": {
+   "total": [
+    1366,
+    89
+   ],
+   "per stream": {
+    "S0-S3_WXYZ": [
+     181,
+     13
+    ],
+    "S0-S3_WZYX": [
+     167,
+     11
+    ],
+    "S0-S3_XWZY": [
+     167,
+     18
+    ],
+    "S0-S3_XYZW": [
+     174,
+     8
+    ],
+    "S0-S3_YXWZ": [
+     168,
+     10
+    ],
+    "S0-S3_YZWX": [
+     175,
+     9
+    ],
+    "S0-S3_ZWXY": [
+     173,
+     11
+    ],
+    "S0-S3_ZYXW": [
+     161,
+     9
+    ]
+   }
+  },
+  "ONE": {
+   "total": [
+    1677,
+    27
+   ],
+   "per stream": {
+    "S0-S3_WXYZ": [
+     216,
+     3
+    ],
+    "S0-S3_WZYX": [
+     203,
+     4
+    ],
+    "S0-S3_XWZY": [
+     206,
+     2
+    ],
+    "S0-S3_XYZW": [
+     205,
+     4
+    ],
+    "S0-S3_YXWZ": [
+     214,
+     4
+    ],
+    "S0-S3_YZWX": [
+     209,
+     3
+    ],
+    "S0-S3_ZWXY": [
+     211,
+     3
+    ],
+    "S0-S3_ZYXW": [
+     213,
+     4
+    ]
+   }
+  },
+  "ONE-OFF": {
+   "total": [
+    1608,
+    24
+   ],
+   "per stream": {
+    "S0-S3_WXYZ": [
+     201,
+     3
+    ],
+    "S0-S3_WZYX": [
+     201,
+     3
+    ],
+    "S0-S3_XWZY": [
+     201,
+     3
+    ],
+    "S0-S3_XYZW": [
+     201,
+     3
+    ],
+    "S0-S3_YXWZ": [
+     201,
+     3
+    ],
+    "S0-S3_YZWX": [
+     201,
+     3
+    ],
+    "S0-S3_ZWXY": [
+     201,
+     3
+    ],
+    "S0-S3_ZYXW": [
+     201,
+     3
+    ]
+   }
+  }
+ },
+ "by phase": {
+  "LL": {
+   "learn": {
+    "right": 936,
+    "wrong": 56,
+    "rows": 2816
+   },
+   "L3": {
+    "right": 46,
+    "wrong": 15,
+    "rows": 1280
+   },
+   "control": {
+    "right": 228,
+    "wrong": 10,
+    "rows": 640
+   },
+   "cold": {
+    "right": 156,
+    "wrong": 8,
+    "rows": 1664
+   }
+  },
+  "ONE": {
+   "learn": {
+    "right": 1164,
+    "wrong": 8,
+    "rows": 2816
+   },
+   "L3": {
+    "right": 11,
+    "wrong": 7,
+    "rows": 1280
+   },
+   "control": {
+    "right": 336,
+    "wrong": 4,
+    "rows": 640
+   },
+   "cold": {
+    "right": 166,
+    "wrong": 8,
+    "rows": 1664
+   }
+  },
+  "ONE-OFF": {
+   "learn": {
+    "right": 1128,
+    "wrong": 8,
+    "rows": 2816
+   },
+   "L3": {
+    "right": 0,
+    "wrong": 8,
+    "rows": 1280
+   },
+   "control": {
+    "right": 344,
+    "wrong": 0,
+    "rows": 640
+   },
+   "cold": {
+    "right": 136,
+    "wrong": 8,
+    "rows": 1664
+   }
+  }
+ },
+ "end-of-session controls by session index (summed over streams)": {
+  "LL": [
+   30,
+   30,
+   30,
+   27,
+   30,
+   28,
+   28,
+   25
+  ],
+  "ONE": [
+   44,
+   44,
+   44,
+   40,
+   44,
+   40,
+   40,
+   40
+  ],
+  "ONE-OFF": [
+   44,
+   44,
+   44,
+   42,
+   44,
+   42,
+   42,
+   42
+  ]
+ },
+ "library size by session index (mean per stream)": {
+  "LL": [
+   8.5,
+   17.12,
+   23.38,
+   28.62,
+   34.0,
+   36.88,
+   40.38,
+   43.62
+  ],
+  "ONE": [
+   91.25,
+   114.5,
+   132.0,
+   150.12,
+   164.62,
+   176.38,
+   186.62,
+   195.38
+  ],
+  "ONE-OFF": [
+   64.0,
+   64.0,
+   64.0,
+   64.0,
+   64.0,
+   64.0,
+   64.0,
+   64.0
+  ]
+ },
+ "transitions LL -> ONE": {
+  "none -> right": {
+   "rows": 477,
+   "distinct tasks": 78
+  },
+  "right -> none": {
+   "rows": 207,
+   "distinct tasks": 34
+  },
+  "right -> wrong": {
+   "rows": 11,
+   "distinct tasks": 2
+  },
+  "wrong -> none": {
+   "rows": 21,
+   "distinct tasks": 6
+  },
+  "wrong -> right": {
+   "rows": 52,
+   "distinct tasks": 8
+  }
+ },
+ "transitions ONE-OFF -> ONE": {
+  "none -> right": {
+   "rows": 93,
+   "distinct tasks": 33
+  },
+  "right -> none": {
+   "rows": 21,
+   "distinct tasks": 4
+  },
+  "right -> wrong": {
+   "rows": 4,
+   "distinct tasks": 2
+  },
+  "wrong -> right": {
+   "rows": 1,
+   "distinct tasks": 1
+  }
+ },
+ "transitions LL -> ONE-OFF": {
+  "none -> right": {
+   "rows": 441,
+   "distinct tasks": 56
+  },
+  "right -> none": {
+   "rows": 238,
+   "distinct tasks": 34
+  },
+  "right -> wrong": {
+   "rows": 9,
+   "distinct tasks": 1
+  },
+  "wrong -> none": {
+   "rows": 26,
+   "distinct tasks": 8
+  },
+  "wrong -> right": {
+   "rows": 48,
+   "distinct tasks": 6
+  }
+ },
+ "knowledge kept and used": {
+  "LL": {
+   "rows using library entries (right)": 59,
+   "rows using library entries (wrong)": 11,
+   "rows using stored memories (right)": 541,
+   "rows using stored memories (wrong)": 28,
+   "stored memories at the end (mean per stream)": 79.88
+  },
+  "ONE": {
+   "rows using library entries (right)": 898,
+   "rows using library entries (wrong)": 27,
+   "rows using stored memories (right)": 0,
+   "rows using stored memories (wrong)": 0,
+   "rows using learned entries (right)": 760,
+   "rows using learned entries (wrong)": 27,
+   "learned entries at the end (mean per stream)": 131.38,
+   "learned entries ever used (mean per stream)": 8.0
+  },
+  "ONE-OFF": {
+   "rows using library entries (right)": 208,
+   "rows using library entries (wrong)": 0,
+   "rows using stored memories (right)": 0,
+   "rows using stored memories (wrong)": 0,
+   "rows using learned entries (right)": 0,
+   "rows using learned entries (wrong)": 0,
+   "learned entries at the end (mean per stream)": 0.0,
+   "learned entries ever used (mean per stream)": 0.0
+  }
+ },
+ "LIB-BOUND cuts in LL (reported only)": {
+  "solves with a LIB-BOUND record": 6010,
+  "solves where entries were cut": 3917,
+  "solves where a proven entry was cut": 0,
+  "outcomes where entries were cut": {
+   "right": 578,
+   "wrong": 29,
+   "none": 3310
+  },
+  "outcomes where a proven entry was cut": {
+   "right": 0,
+   "wrong": 0,
+   "none": 0
+  },
+  "entries cut (total)": 22087
+ },
+ "charged-work violations": {
+  "LL": 0,
+  "ONE": 0,
+  "ONE-OFF": 0
+ },
+ "determinism per stream": {
+  "LL": {
+   "S0-S3_XYZW": true
+  },
+  "ONE": {
+   "S0-S3_XYZW": true
+  },
+  "ONE-OFF": {
+   "S0-S3_XYZW": true
+  }
+ },
+ "LL equals PEER-METER arm B rows (reported only)": {
+  "S0-S3_WXYZ": true,
+  "S0-S3_WZYX": true,
+  "S0-S3_XWZY": true,
+  "S0-S3_XYZW": true,
+  "S0-S3_YXWZ": true,
+  "S0-S3_YZWX": true,
+  "S0-S3_ZWXY": true,
+  "S0-S3_ZYXW": true
+ }
+}

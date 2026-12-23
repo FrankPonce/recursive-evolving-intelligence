@@ -1,0 +1,194 @@
+{
+ "errors": {},
+ "step_errors": 0,
+ "rows": {
+  "CONTROL": 159,
+  "SEEDED+H": 159,
+  "SEEDED+H+PIECES": 159
+ },
+ "backend": {
+  "native3": 477
+ },
+ "batch B (the rule)": {
+  "concepts": 95,
+  "acquired_a": 40,
+  "acquired_b": 30,
+  "wins": 11,
+  "losses": 1,
+  "extra_kept_wrong": -1,
+  "net": 12,
+  "p_one_sided": 0.00317
+ },
+ "verdict": "GO",
+ "beside it": {
+  "batch B, domain as the unit": {
+   "domains": 25,
+   "net": 12,
+   "domains_up": 11,
+   "domains_down": 1,
+   "p_one_sided": 0.00317
+  },
+  "batch B, missed without a lesson": {
+   "concepts": 91,
+   "acquired_a": 36,
+   "acquired_b": 26,
+   "wins": 11,
+   "losses": 1,
+   "extra_kept_wrong": -1,
+   "net": 12,
+   "p_one_sided": 0.00317
+  },
+  "batch B, not known from earlier sets": {
+   "concepts": 88,
+   "acquired_a": 37,
+   "acquired_b": 28,
+   "wins": 10,
+   "losses": 1,
+   "extra_kept_wrong": -1,
+   "net": 11,
+   "p_one_sided": 0.00586
+  },
+  "batch B, uses an A concept": {
+   "concepts": 75,
+   "acquired_a": 30,
+   "acquired_b": 20,
+   "wins": 11,
+   "losses": 1,
+   "extra_kept_wrong": -1,
+   "net": 12,
+   "p_one_sided": 0.00317
+  },
+  "batch B, uses none": {
+   "concepts": 20,
+   "acquired_a": 10,
+   "acquired_b": 10,
+   "wins": 0,
+   "losses": 0,
+   "extra_kept_wrong": 0,
+   "net": 0,
+   "p_one_sided": 1.0
+  },
+  "batch A": {
+   "concepts": 64,
+   "acquired_a": 37,
+   "acquired_b": 35,
+   "wins": 3,
+   "losses": 1,
+   "extra_kept_wrong": 0,
+   "net": 2,
+   "p_one_sided": 0.3125
+  },
+  "batch A, missed without a lesson": {
+   "concepts": 64,
+   "acquired_a": 37,
+   "acquired_b": 35,
+   "wins": 3,
+   "losses": 1,
+   "extra_kept_wrong": 0,
+   "net": 2,
+   "p_one_sided": 0.3125
+  },
+  "both batches, up to 4 asked steps": {
+   "concepts": 81,
+   "acquired_a": 43,
+   "acquired_b": 41,
+   "wins": 3,
+   "losses": 1,
+   "extra_kept_wrong": 0,
+   "net": 2,
+   "p_one_sided": 0.3125
+  },
+  "both batches, 5 to 8 asked steps": {
+   "concepts": 54,
+   "acquired_a": 24,
+   "acquired_b": 20,
+   "wins": 5,
+   "losses": 1,
+   "extra_kept_wrong": -1,
+   "net": 6,
+   "p_one_sided": 0.10938
+  },
+  "both batches, more than 8 asked steps": {
+   "concepts": 24,
+   "acquired_a": 10,
+   "acquired_b": 4,
+   "wins": 6,
+   "losses": 0,
+   "extra_kept_wrong": 0,
+   "net": 6,
+   "p_one_sided": 0.01562
+  }
+ },
+ "arms": {
+  "A": {
+   "SEEDED+H": {
+    "acquired": 35,
+    "kept_wrong": 0,
+    "work": 1188.4,
+    "pre_pieces": 0,
+    "pre_pieces_found": 0,
+    "pre_pieces_found_gate_rejected": 0,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 0
+   },
+   "SEEDED+H+PIECES": {
+    "acquired": 37,
+    "kept_wrong": 0,
+    "work": 899.1,
+    "pre_pieces": 106,
+    "pre_pieces_found": 86,
+    "pre_pieces_found_gate_rejected": 6,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 0
+   },
+   "CONTROL": {
+    "acquired": 0,
+    "kept_wrong": 0,
+    "work": 1063.2,
+    "pre_pieces": 0,
+    "pre_pieces_found": 0,
+    "pre_pieces_found_gate_rejected": 0,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 0
+   }
+  },
+  "B": {
+   "SEEDED+H": {
+    "acquired": 30,
+    "kept_wrong": 2,
+    "work": 3633.1,
+    "pre_pieces": 0,
+    "pre_pieces_found": 0,
+    "pre_pieces_found_gate_rejected": 0,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 5
+   },
+   "SEEDED+H+PIECES": {
+    "acquired": 40,
+    "kept_wrong": 1,
+    "work": 2740.4,
+    "pre_pieces": 372,
+    "pre_pieces_found": 284,
+    "pre_pieces_found_gate_rejected": 11,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 6
+   },
+   "CONTROL": {
+    "acquired": 4,
+    "kept_wrong": 2,
+    "work": 3155.8,
+    "pre_pieces": 0,
+    "pre_pieces_found": 0,
+    "pre_pieces_found_gate_rejected": 0,
+    "store_failed": 0,
+    "types_fallback": 0,
+    "kept_wrong_pieces": 0
+   }
+  }
+ }
+}

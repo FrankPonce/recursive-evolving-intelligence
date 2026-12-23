@@ -1,0 +1,52 @@
+{
+ "exercises": 1500,
+ "attempted": 1500,
+ "not_attempted": 0,
+ "outcome": {
+  "fast": 132,
+  "slow": 306,
+  "failed": 1062
+ },
+ "alternatives": 117,
+ "errors": 0,
+ "workers": [
+  {
+   "worker": 0,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "ok": true
+  }
+ ],
+ "wall_s": 168.9,
+ "config": {
+  "secs": 10.0,
+  "backend": "native3",
+  "deadline": 1797849460.0
+ }
+}

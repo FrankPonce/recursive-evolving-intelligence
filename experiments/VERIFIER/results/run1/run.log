@@ -1,0 +1,113 @@
+
+=== 2026-12-21T03:57:39Z [0 min] 0 data and environment
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+numpy 1.26.4
+
+=== 2026-12-21T03:57:39Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 16
+
+=== 2026-12-21T03:58:36Z [0 min] 2 data: generated tasks, REI's own hypotheses (N_GEN=6000 at work 10 s, N_EXT=1500 at work 30 s)
+{"tasks": 6000, "minutes": 4.14, "workers": [{"worker": 0, "tasks": 375}, {"worker": 1, "tasks": 375}, {"worker": 2, "tasks": 375}, {"worker": 3, "tasks": 375}, {"worker": 4, "tasks": 375}, {"worker": 5, "tasks": 375}, {"worker": 6, "tasks": 375}, {"worker": 7, "tasks": 375}, {"worker": 8, "tasks": 375}, {"worker": 9, "tasks": 375}, {"worker": 10, "tasks": 375}, {"worker": 11, "tasks": 375}, {"worker": 12, "tasks": 375}, {"worker": 13, "tasks": 375}, {"worker": 14, "tasks": 375}, {"worker": 15, "tasks": 375}]}
+{"tasks": 1500, "minutes": 2.87, "workers": [{"worker": 0, "tasks": 94}, {"worker": 1, "tasks": 94}, {"worker": 2, "tasks": 94}, {"worker": 3, "tasks": 94}, {"worker": 4, "tasks": 94}, {"worker": 5, "tasks": 94}, {"worker": 6, "tasks": 94}, {"worker": 7, "tasks": 94}, {"worker": 8, "tasks": 94}, {"worker": 9, "tasks": 94}, {"worker": 10, "tasks": 94}, {"worker": 11, "tasks": 94}, {"worker": 12, "tasks": 93}, {"worker": 13, "tasks": 93}, {"worker": 14, "tasks": 93}, {"worker": 15, "tasks": 93}]}
+6000
+1500
+
+=== 2026-12-21T04:05:38Z [7 min] 3 train (numpy) and export rei/verifier_model.json
+    "verifier_correct": 624,
+    "fixes": 28,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 124,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   }
+  },
+  "mlp": {
+   "epochs": 60,
+   "tune_bce": 0.19976370177014308,
+   "auc_tune": 0.9549084128551059,
+   "auc_test": 0.9360360058894391,
+   "margin": 0.15,
+   "tau": 0.1,
+   "abstain": true,
+   "tune": {
+    "tasks": 797,
+    "incumbent_correct": 633,
+    "occam_correct": 641,
+    "verifier_correct": 651,
+    "fixes": 18,
+    "breaks": 0,
+    "wrong_fits_incumbent": 164,
+    "wrong_fits_verifier": 146,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 618,
+    "fixes": 22,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 130,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 0
+   },
+   "test_with_abstain": {
+    "tasks": 748,
+    "incumbent_correct": 599,
+    "occam_correct": 606,
+    "verifier_correct": 618,
+    "fixes": 22,
+    "breaks": 3,
+    "wrong_fits_incumbent": 149,
+    "wrong_fits_verifier": 86,
+    "abstained_correct_lost": 0,
+    "abstained_wrong_removed": 44
+   }
+  }
+ },
+ "exported": {
+  "path": "rei/verifier_model.json",
+  "version": "verifier-432e1deb8fba"
+ }
+}
+a0ca5a5aea3eb9d630faa9d43576dfec3796bf04b626112b33c02489d57fa8c4  rei/verifier_model.json
+
+=== 2026-12-21T04:05:39Z [8 min] 4 benchmark, work 10 s: B, V, M on dev592, dev83, SM55
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+V": {"tasks": 592, "visible_fit": 168, "hidden_valid": 166, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+M": {"tasks": 592, "visible_fit": 176, "hidden_valid": 174, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+V": {"tasks": 77, "visible_fit": 24, "hidden_valid": 17, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+M": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+V": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+M": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+V": {"tasks": 77, "visible_fit": 24, "hidden_valid": 17, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+V": {"tasks": 77, "visible_fit": 31, "hidden_valid": 23, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T04:08:56Z [11 min] 5 summary
+dev592 {'B': (175, 2), 'V': (166, 2), 'M': (174, 2)} wins 0 losses 9 wrong removed 0 wrong new 0
+dev83 {'B': (20, 10), 'V': (17, 4), 'M': (20, 10)} wins 0 losses 3 wrong removed 6 wrong new 0
+sm55 {'B': (12, 0), 'V': (12, 0), 'M': (12, 0)} wins 0 losses 0 wrong removed 0 wrong new 0
+{
+ "wrong_total": {
+  "B": 12,
+  "V": 6,
+  "M": 12
+ },
+ "rule1_hidden_valid_each_set": false,
+ "rule2_fewer_wrong_total": true,
+ "rule3_unit_gate": true,
+ "rule4_determinism": true,
+ "errors": 0,
+ "verdict": "KEEP OFF"
+}
+VERIFIER VERDICT: KEEP OFF
+VERIFIER RUN DONE in 11 min

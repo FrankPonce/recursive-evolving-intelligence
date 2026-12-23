@@ -1,0 +1,253 @@
+{
+ "work": {
+  "dev592": {
+   "NEW+ALL+M2r+W2": {
+    "hidden_valid": 181,
+    "wrong": 2,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 592
+   },
+   "NEW+ALL+M2r+W2+NC2": {
+    "hidden_valid": 182,
+    "wrong": 2,
+    "nc2_hidden_valid": 1,
+    "nc2_wrong": 0,
+    "tasks": 592
+   },
+   "NEW+ALL+M2r+W2+NC2V3": {
+    "hidden_valid": 181,
+    "wrong": 2,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 592
+   }
+  },
+  "dev83": {
+   "NEW+ALL+M2r+W2": {
+    "hidden_valid": 24,
+    "wrong": 6,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 77
+   },
+   "NEW+ALL+M2r+W2+NC2": {
+    "hidden_valid": 25,
+    "wrong": 6,
+    "nc2_hidden_valid": 1,
+    "nc2_wrong": 0,
+    "tasks": 77
+   },
+   "NEW+ALL+M2r+W2+NC2V3": {
+    "hidden_valid": 25,
+    "wrong": 6,
+    "nc2_hidden_valid": 1,
+    "nc2_wrong": 0,
+    "tasks": 77
+   }
+  },
+  "sm55": {
+   "NEW+ALL+M2r+W2": {
+    "hidden_valid": 36,
+    "wrong": 1,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 55
+   },
+   "NEW+ALL+M2r+W2+NC2": {
+    "hidden_valid": 36,
+    "wrong": 1,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 55
+   },
+   "NEW+ALL+M2r+W2+NC2V3": {
+    "hidden_valid": 36,
+    "wrong": 1,
+    "nc2_hidden_valid": 0,
+    "nc2_wrong": 0,
+    "tasks": 55
+   }
+  }
+ },
+ "diffs": [
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-C-06",
+   "NEW+ALL+M2r+W2": [
+    false,
+    null
+   ],
+   "NEW+ALL+M2r+W2+NC2": [
+    true,
+    "neuro_c2"
+   ],
+   "NEW+ALL+M2r+W2+NC2V3": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "NEW+ALL+M2r+W2": [
+    false,
+    null
+   ],
+   "NEW+ALL+M2r+W2+NC2": [
+    true,
+    "neuro_c2"
+   ],
+   "NEW+ALL+M2r+W2+NC2V3": [
+    true,
+    "neuro_c2"
+   ]
+  }
+ ],
+ "nc2 answers": [
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-C-06",
+   "arm": "NEW+ALL+M2r+W2+NC2",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 11880,
+    "exhausted": false,
+    "model": "nc2-c8dcb7aceab8",
+    "proposals": 620
+   }
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "arm": "NEW+ALL+M2r+W2+NC2",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 5280,
+    "exhausted": false,
+    "model": "nc2-c8dcb7aceab8",
+    "proposals": 568
+   }
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "arm": "NEW+ALL+M2r+W2+NC2V3",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 5848,
+    "exhausted": false,
+    "model": "nc2-b6a59c527b20",
+    "proposals": 175
+   }
+  }
+ ],
+ "run 2 tasks recur": {
+  "NEW+ALL+M2r+W2+NC2": {
+   "S0-B-C-06": true,
+   "S0-B-L2-02": false,
+   "c174": true
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "S0-B-C-06": false,
+   "S0-B-L2-02": false,
+   "c174": true
+  }
+ },
+ "wall_dev83 (3 runs)": {
+  "NEW+ALL+M2r+W2": {
+   "runs (hidden-valid, wrong)": [
+    [
+     30,
+     11
+    ],
+    [
+     30,
+     11
+    ],
+    [
+     30,
+     11
+    ]
+   ],
+   "median hidden-valid": 30
+  },
+  "NEW+ALL+M2r+W2+NC2": {
+   "runs (hidden-valid, wrong)": [
+    [
+     31,
+     11
+    ],
+    [
+     31,
+     11
+    ],
+    [
+     31,
+     11
+    ]
+   ],
+   "median hidden-valid": 31
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "runs (hidden-valid, wrong)": [
+    [
+     31,
+     11
+    ],
+    [
+     31,
+     11
+    ],
+    [
+     31,
+     11
+    ]
+   ],
+   "median hidden-valid": 31
+  }
+ },
+ "total (work)": {
+  "NEW+ALL+M2r+W2": {
+   "hidden_valid": 241,
+   "wrong": 9,
+   "nc2_hidden_valid": 0,
+   "nc2_wrong": 0
+  },
+  "NEW+ALL+M2r+W2+NC2": {
+   "hidden_valid": 243,
+   "wrong": 9,
+   "nc2_hidden_valid": 2,
+   "nc2_wrong": 0
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "hidden_valid": 242,
+   "wrong": 9,
+   "nc2_hidden_valid": 1,
+   "nc2_wrong": 0
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+NC2": {
+   "not lower on any work set": true,
+   "higher in total": true,
+   "wrong fits not higher": true,
+   "median wall dev83 not lower": true,
+   "passes": true
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "not lower on any work set": true,
+   "higher in total": true,
+   "wrong fits not higher": true,
+   "median wall dev83 not lower": true,
+   "passes": true
+  }
+ },
+ "verdict": "ADOPT NC2 v2 INTO THE DEFAULT"
+}

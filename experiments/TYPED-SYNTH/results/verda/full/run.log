@@ -1,0 +1,88 @@
+
+=== 2026-12-21T04:09:57Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+e1c1a885b9fcfae9c0b5f6a0a4ab5f9ee3671b454a1f498636bdbb3cb0f4004e  data/cross1/strings_dev.jsonl
+
+=== 2026-12-21T04:09:57Z [0 min] 1 native build and unit gate
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T04:13:02Z [3 min] 2 single shot, work 10 s (both arms)
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+POLY": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+POLY": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+POLY": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 30, "visible_fit": 29, "hidden_valid": 24, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+POLY": {"tasks": 30, "visible_fit": 29, "hidden_valid": 24, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T04:15:34Z [5 min] 3 trajectory int -> strings (descriptive; POLY off vs on)
+{"OFF": {"learn_tasks": 296, "learn_fits": 80, "learn_hidden": 73, "exam_tasks": 30, "exam_hidden": 16, "exam_wrong_fit": 4, "exam_via_poly": 0, "exam_poly_from_learned": 0, "exam_calls_int_library": 2, "library": 56, "poly_stats": null}, "POLY": {"learn_tasks": 296, "learn_fits": 77, "learn_hidden": 73, "exam_tasks": 30, "exam_hidden": 17, "exam_wrong_fit": 4, "exam_via_poly": 10, "exam_poly_from_learned": 6, "exam_calls_int_library": 0, "library": 51, "poly_stats": {"tasks": 326, "typed_tasks": 326, "considered": 40354, "type_compatible": 21534, "tried": 41390, "exact": 39, "exact_cross_type": 10, "composed": 4, "lifted": 0, "projected": 0, "partial": 13, "schemas": 144, "untyped": 18}}, "wins": ["str-upper"], "losses": [], "errors": []}
+
+=== 2026-12-21T04:20:38Z [10 min] 4 summary (frozen rule)
+    "str-run_groups",
+    "str-sort_chars",
+    "str-swapcase",
+    "str-word_count",
+    "str-words"
+   ]
+  },
+  "POLY": {
+   "learn_tasks": 296,
+   "learn_fits": 77,
+   "learn_hidden": 73,
+   "exam_tasks": 30,
+   "exam_hidden": 17,
+   "exam_wrong_fit": 4,
+   "exam_via_poly": 10,
+   "exam_poly_from_learned": 6,
+   "exam_calls_int_library": 0,
+   "library": 51,
+   "poly_stats": {
+    "tasks": 326,
+    "typed_tasks": 326,
+    "considered": 40354,
+    "type_compatible": 21534,
+    "tried": 41390,
+    "exact": 39,
+    "exact_cross_type": 10,
+    "composed": 4,
+    "lifted": 0,
+    "projected": 0,
+    "partial": 13,
+    "schemas": 144,
+    "untyped": 18
+   },
+   "hidden_ids": [
+    "str-digits_only",
+    "str-drop_first",
+    "str-drop_last",
+    "str-every_other",
+    "str-first_char",
+    "str-is_palindrome",
+    "str-last_char",
+    "str-length",
+    "str-mirror",
+    "str-reverse",
+    "str-rotate_left",
+    "str-run_groups",
+    "str-sort_chars",
+    "str-swapcase",
+    "str-upper",
+    "str-word_count",
+    "str-words"
+   ]
+  },
+  "wins": [
+   "str-upper"
+  ],
+  "losses": [],
+  "errors": []
+ }
+}
+TYPED-SYNTH SCREEN DONE in 10 min

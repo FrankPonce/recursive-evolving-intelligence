@@ -1,0 +1,22 @@
+WHY MISSED  first step of the known solution she did not produce, by cause (failures)
+cause                                         run
+a  form: outside what her search builds         0
+b  level or budget not reached                111
+c  built, but dropped                           0
+d  in her library, not offered                 15
+e  parts there, never combined                  3
+f  a wrong program was returned                 1
+?  cannot tell                                278
+failures                                      408
+-- run: reasons
+     260  ?: not built when asked (form or depth)
+       1  ?: tool error
+      17  ?: within the completed levels, yet not kept
+     102  b: a stage builds it when given its whole budget
+       3  b: its input was produced by another stage only
+       6  b: needs a higher level than was completed
+      15  d: owned, not offered: not a learned entry
+       3  e: a stage builds it when given its whole budget
+       1  f: a wrong program was returned
+   first missed: {'earlier step': 335, 'kind concept': 362, 'last step': 71, 'kind join': 44}   concept steps (all / produced / owned / offered): solved 55/29/7/7; failed 886/88/43/0
+   tool errors 1, observer errors 0, valid True; cannot tell 0.6814 of failures, informative False

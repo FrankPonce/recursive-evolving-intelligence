@@ -1,0 +1,6 @@
+{
+ "note": "FIXED-LIBRARY baseline (CS-1): a hand-written complete rolling-sum procedure over the packed input [xs, k], installed directly as a library entry. Uses the same language extension (e_zscan, rei/scanz.py) every arm has.",
+ "program": ["e_zscan", ["add", ["d_head", ["input"]], ["subtract", ["d_nth", ["input"], ["d_k1", ["input"]]], ["d_last", ["input"]]]],
+             ["sum", ["d_take", ["d_a0l", ["input"]], ["d_a1n", ["input"]]]],
+             ["zip", ["d_drop", ["d_a0l", ["input"]], ["d_a1n", ["input"]]], ["d_a0l", ["input"]]]]
+}

@@ -1,0 +1,186 @@
+{
+ "sets": {
+  "dev592": {
+   "B": {
+    "tasks": 592,
+    "H": 175,
+    "WF": 2
+   },
+   "MH2": {
+    "tasks": 592,
+    "H": 174,
+    "WF": 2,
+    "solves with record": 176,
+    "selection changes": 4,
+    "candidates mean": 5.21,
+    "distinct syntax mean": 2.26,
+    "distinct behaviours mean": 1.1,
+    "contested (>1 behaviour)": 14,
+    "kept groups mean": 1.1,
+    "source yields (candidates)": {
+     "backward": 64,
+     "decompose": 171,
+     "conditional": 219,
+     "composition": 188,
+     "constants": 99
+    },
+    "oracle: tasks with a hidden-valid candidate": 169,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 5
+   },
+   "MH2V": {
+    "tasks": 592,
+    "H": 174,
+    "WF": 2,
+    "solves with record": 176,
+    "selection changes": 9,
+    "candidates mean": 5.21,
+    "distinct syntax mean": 2.26,
+    "distinct behaviours mean": 1.1,
+    "contested (>1 behaviour)": 14,
+    "kept groups mean": 1.1,
+    "source yields (candidates)": {
+     "backward": 64,
+     "decompose": 171,
+     "conditional": 219,
+     "composition": 188,
+     "constants": 99
+    },
+    "oracle: tasks with a hidden-valid candidate": 169,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 5
+   }
+  },
+  "dev83": {
+   "B": {
+    "tasks": 77,
+    "H": 20,
+    "WF": 10
+   },
+   "MH2": {
+    "tasks": 77,
+    "H": 23,
+    "WF": 7,
+    "solves with record": 35,
+    "selection changes": 11,
+    "candidates mean": 5.06,
+    "distinct syntax mean": 2.71,
+    "distinct behaviours mean": 1.62,
+    "contested (>1 behaviour)": 16,
+    "kept groups mean": 1.62,
+    "source yields (candidates)": {
+     "backward": 25,
+     "decompose": 33,
+     "conditional": 30,
+     "composition": 37,
+     "constants": 17
+    },
+    "oracle: tasks with a hidden-valid candidate": 23,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 4,
+    "timeouts (selection exhausted)": 1
+   },
+   "MH2V": {
+    "tasks": 77,
+    "H": 24,
+    "WF": 6,
+    "solves with record": 35,
+    "selection changes": 10,
+    "candidates mean": 5.06,
+    "distinct syntax mean": 2.71,
+    "distinct behaviours mean": 1.62,
+    "contested (>1 behaviour)": 16,
+    "kept groups mean": 1.62,
+    "source yields (candidates)": {
+     "backward": 25,
+     "decompose": 33,
+     "conditional": 30,
+     "composition": 37,
+     "constants": 17
+    },
+    "oracle: tasks with a hidden-valid candidate": 23,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 4,
+    "timeouts (selection exhausted)": 1
+   }
+  },
+  "sm55": {
+   "B": {
+    "tasks": 55,
+    "H": 12,
+    "WF": 0
+   },
+   "MH2": {
+    "tasks": 55,
+    "H": 12,
+    "WF": 0,
+    "solves with record": 12,
+    "selection changes": 0,
+    "candidates mean": 5.17,
+    "distinct syntax mean": 3.25,
+    "distinct behaviours mean": 1.33,
+    "contested (>1 behaviour)": 3,
+    "kept groups mean": 1.33,
+    "source yields (candidates)": {
+     "backward": 0,
+     "decompose": 8,
+     "conditional": 18,
+     "composition": 0,
+     "constants": 24
+    },
+    "oracle: tasks with a hidden-valid candidate": 12,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 0
+   },
+   "MH2V": {
+    "tasks": 55,
+    "H": 12,
+    "WF": 0,
+    "solves with record": 12,
+    "selection changes": 0,
+    "candidates mean": 5.17,
+    "distinct syntax mean": 3.25,
+    "distinct behaviours mean": 1.33,
+    "contested (>1 behaviour)": 3,
+    "kept groups mean": 1.33,
+    "source yields (candidates)": {
+     "backward": 0,
+     "decompose": 8,
+     "conditional": 18,
+     "composition": 0,
+     "constants": 24
+    },
+    "oracle: tasks with a hidden-valid candidate": 12,
+    "oracle: B wrong or unsolved with a hidden-valid candidate": 0,
+    "timeouts (selection exhausted)": 0
+   }
+  }
+ },
+ "total": {
+  "B": {
+   "H": 207,
+   "WF": 12
+  },
+  "MH2": {
+   "H": 209,
+   "WF": 9
+  },
+  "MH2V": {
+   "H": 210,
+   "WF": 8
+  }
+ },
+ "verdict": {
+  "MH2": {
+   "not lower on any set": false,
+   "higher in total": true,
+   "wrong fits not higher": true,
+   "adopt": false
+  },
+  "MH2V": {
+   "not lower on any set": false,
+   "higher in total": true,
+   "wrong fits not higher": true,
+   "adopt": false
+  }
+ },
+ "adopted": "none (KEEP OFF)"
+}

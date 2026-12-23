@@ -1,0 +1,386 @@
+{
+ "prereg": "experiments/TRACKER-SEL/PREREG.md",
+ "smoke": false,
+ "H_MIN": 0.25,
+ "A_MIN": 250.0,
+ "integrity_val": {
+  "geometric": {
+   "liquid1": 1390.7,
+   "regenerated": 1390.7,
+   "equal": true
+  },
+  "gru": {
+   "liquid1": 1961.7,
+   "regenerated": 1961.7,
+   "equal": true
+  }
+ },
+ "integrity_test": {
+  "geometric": {
+   "liquid1": 1775.3,
+   "regenerated": 1775.3,
+   "equal": true
+  },
+  "gru": {
+   "liquid1": 2412.8,
+   "regenerated": 2412.8,
+   "equal": true
+  }
+ },
+ "test_headroom": {
+  "all": {
+   "n": 51936,
+   "median_geometric": 1775.3,
+   "median_gru": 2412.8,
+   "median_oracle": 1296.1,
+   "H": 0.2699,
+   "A_mm": 479.1,
+   "p90_geometric": 36383.5,
+   "p90_gru": 8214.1,
+   "p90_oracle": 7858.6,
+   "gru_closer_share": 0.5036,
+   "median_oracle3": 919.5
+  },
+  "kinematic": {
+   "n": 49900,
+   "median_geometric": 2084.7,
+   "median_gru": 2411.0,
+   "median_oracle": 1437.9,
+   "H": 0.3102,
+   "A_mm": 646.7,
+   "p90_geometric": 36965.3,
+   "p90_gru": 8275.6,
+   "p90_oracle": 7971.0,
+   "gru_closer_share": 0.5228,
+   "median_oracle3": 1028.7
+  },
+  "moving": {
+   "n": 17197,
+   "median_geometric": 3905.7,
+   "median_gru": 3346.1,
+   "median_oracle": 2667.5,
+   "H": 0.2028,
+   "A_mm": 678.6,
+   "p90_geometric": 36223.4,
+   "p90_gru": 10058.0,
+   "p90_oracle": 9792.4,
+   "gru_closer_share": 0.6148,
+   "median_oracle3": 1662.1
+  },
+  "natural_10_29": {
+   "n": 8941,
+   "median_geometric": 1304.2,
+   "median_gru": 2219.7,
+   "median_oracle": 1042.1,
+   "H": 0.201,
+   "A_mm": 262.1,
+   "p90_geometric": 9755.6,
+   "p90_gru": 5524.7,
+   "p90_oracle": 4481.1,
+   "gru_closer_share": 0.3826,
+   "median_oracle3": 665.7
+  },
+  "natural_ge30": {
+   "n": 21191,
+   "median_geometric": 23045.6,
+   "median_gru": 5151.1,
+   "median_oracle": 4763.1,
+   "H": 0.0753,
+   "A_mm": 388.0,
+   "p90_geometric": 49452.9,
+   "p90_gru": 10825.9,
+   "p90_oracle": 10498.8,
+   "gru_closer_share": 0.8494,
+   "median_oracle3": 4589.8
+  },
+  "natural_lt10": {
+   "n": 12853,
+   "median_geometric": 363.6,
+   "median_gru": 1193.9,
+   "median_oracle": 328.0,
+   "H": 0.0979,
+   "A_mm": 35.6,
+   "p90_geometric": 2329.2,
+   "p90_gru": 3504.1,
+   "p90_oracle": 1839.3,
+   "gru_closer_share": 0.2106,
+   "median_oracle3": 168.4
+  },
+  "planet": {
+   "n": 2036,
+   "median_geometric": 1.5,
+   "median_gru": 2460.9,
+   "median_oracle": 1.5,
+   "H": 0.0,
+   "A_mm": 0.0,
+   "p90_geometric": 18.8,
+   "p90_gru": 6863.6,
+   "p90_oracle": 18.8,
+   "gru_closer_share": 0.0309,
+   "median_oracle3": 1.4
+  },
+  "span20": {
+   "n": 2746,
+   "median_geometric": 647.3,
+   "median_gru": 1494.0,
+   "median_oracle": 551.5,
+   "H": 0.148,
+   "A_mm": 95.8,
+   "p90_geometric": 4192.3,
+   "p90_gru": 4044.0,
+   "p90_oracle": 3020.1,
+   "gru_closer_share": 0.3052,
+   "median_oracle3": 412.1
+  },
+  "span5": {
+   "n": 6002,
+   "median_geometric": 254.7,
+   "median_gru": 1088.3,
+   "median_oracle": 240.9,
+   "H": 0.0544,
+   "A_mm": 13.9,
+   "p90_geometric": 1941.5,
+   "p90_gru": 2702.6,
+   "p90_oracle": 1478.0,
+   "gru_closer_share": 0.1864,
+   "median_oracle3": 131.7
+  },
+  "span60": {
+   "n": 203,
+   "median_geometric": 1213.6,
+   "median_gru": 2317.4,
+   "median_oracle": 969.6,
+   "H": 0.2011,
+   "A_mm": 244.0,
+   "p90_geometric": 6057.0,
+   "p90_gru": 5757.4,
+   "p90_oracle": 3398.5,
+   "gru_closer_share": 0.335,
+   "median_oracle3": 843.0
+  },
+  "static_kin": {
+   "n": 32703,
+   "median_geometric": 1025.5,
+   "median_gru": 1928.1,
+   "median_oracle": 805.2,
+   "H": 0.2149,
+   "A_mm": 220.3,
+   "p90_geometric": 37505.0,
+   "p90_gru": 7283.4,
+   "p90_oracle": 6995.8,
+   "gru_closer_share": 0.4745,
+   "median_oracle3": 743.6
+  }
+ },
+ "val_headroom": {
+  "all": {
+   "n": 11702,
+   "median_geometric": 1390.7,
+   "median_gru": 1961.7,
+   "median_oracle": 1052.4,
+   "H": 0.2433,
+   "A_mm": 338.3,
+   "p90_geometric": 30102.3,
+   "p90_gru": 7392.6,
+   "p90_oracle": 7072.9,
+   "gru_closer_share": 0.4811,
+   "median_oracle3": 739.7
+  },
+  "kinematic": {
+   "n": 11702,
+   "median_geometric": 1390.7,
+   "median_gru": 1961.7,
+   "median_oracle": 1052.4,
+   "H": 0.2433,
+   "A_mm": 338.3,
+   "p90_geometric": 30102.3,
+   "p90_gru": 7392.6,
+   "p90_oracle": 7072.9,
+   "gru_closer_share": 0.4811,
+   "median_oracle3": 739.7
+  },
+  "moving": {
+   "n": 3878,
+   "median_geometric": 2853.3,
+   "median_gru": 2768.1,
+   "median_oracle": 2099.1,
+   "H": 0.2417,
+   "A_mm": 669.0,
+   "p90_geometric": 30896.0,
+   "p90_gru": 8911.6,
+   "p90_oracle": 8608.6,
+   "gru_closer_share": 0.5717,
+   "median_oracle3": 1225.1
+  },
+  "natural_10_29": {
+   "n": 1840,
+   "median_geometric": 1497.5,
+   "median_gru": 2062.4,
+   "median_oracle": 1058.7,
+   "H": 0.293,
+   "A_mm": 438.8,
+   "p90_geometric": 9225.5,
+   "p90_gru": 5272.9,
+   "p90_oracle": 4312.9,
+   "gru_closer_share": 0.4147,
+   "median_oracle3": 750.9
+  },
+  "natural_ge30": {
+   "n": 3887,
+   "median_geometric": 21479.8,
+   "median_gru": 4851.8,
+   "median_oracle": 4624.1,
+   "H": 0.0469,
+   "A_mm": 227.7,
+   "p90_geometric": 46766.6,
+   "p90_gru": 10492.9,
+   "p90_oracle": 10176.6,
+   "gru_closer_share": 0.8809,
+   "median_oracle3": 4483.2
+  },
+  "natural_lt10": {
+   "n": 2963,
+   "median_geometric": 401.7,
+   "median_gru": 1122.3,
+   "median_oracle": 351.9,
+   "H": 0.1238,
+   "A_mm": 49.7,
+   "p90_geometric": 2526.5,
+   "p90_gru": 3310.5,
+   "p90_oracle": 1859.4,
+   "gru_closer_share": 0.2369,
+   "median_oracle3": 181.6
+  },
+  "span20": {
+   "n": 676,
+   "median_geometric": 751.4,
+   "median_gru": 1431.3,
+   "median_oracle": 568.4,
+   "H": 0.2436,
+   "A_mm": 183.0,
+   "p90_geometric": 4564.1,
+   "p90_gru": 4064.5,
+   "p90_oracle": 3150.2,
+   "gru_closer_share": 0.3373,
+   "median_oracle3": 446.1
+  },
+  "span5": {
+   "n": 2310,
+   "median_geometric": 333.0,
+   "median_gru": 1095.0,
+   "median_oracle": 294.3,
+   "H": 0.1164,
+   "A_mm": 38.8,
+   "p90_geometric": 2330.1,
+   "p90_gru": 2741.2,
+   "p90_oracle": 1676.7,
+   "gru_closer_share": 0.2182,
+   "median_oracle3": 156.7
+  },
+  "span60": {
+   "n": 26,
+   "median_geometric": 1326.6,
+   "median_gru": 2270.3,
+   "median_oracle": 1076.7,
+   "H": 0.1884,
+   "A_mm": 249.9,
+   "p90_geometric": 7100.1,
+   "p90_gru": 4586.6,
+   "p90_oracle": 2788.5,
+   "gru_closer_share": 0.3462,
+   "median_oracle3": 1044.7
+  },
+  "static_kin": {
+   "n": 7824,
+   "median_geometric": 766.7,
+   "median_gru": 1612.3,
+   "median_oracle": 596.4,
+   "H": 0.2221,
+   "A_mm": 170.3,
+   "p90_geometric": 29633.8,
+   "p90_gru": 6532.2,
+   "p90_oracle": 6211.9,
+   "gru_closer_share": 0.4362,
+   "median_oracle3": 530.2
+  }
+ },
+ "rule1": {
+  "H": 0.2699,
+  "A_mm": 479.1,
+  "best_single": "geometric",
+  "real_headroom": true
+ },
+ "rule2": {
+  "tree": {
+   "feature": "walked_mm",
+   "threshold": 5701.0,
+   "n": 11702,
+   "le": {
+    "feature": "ticks_unseen",
+    "threshold": 23,
+    "n": 8192,
+    "le": {
+     "pick": "geometric",
+     "n": 7425
+    },
+    "gt": {
+     "feature": "fit_share_unseen",
+     "threshold": 0.4,
+     "n": 767,
+     "le": {
+      "pick": "gru",
+      "n": 385
+     },
+     "gt": {
+      "pick": "geometric",
+      "n": 382
+     }
+    }
+   },
+   "gt": {
+    "feature": "fit_share_unseen",
+    "threshold": 0.6470588235294118,
+    "n": 3510,
+    "le": {
+     "pick": "gru",
+     "n": 3161
+    },
+    "gt": {
+     "feature": "walked_mm",
+     "threshold": 12249.0,
+     "n": 349,
+     "le": {
+      "pick": "geometric",
+      "n": 280
+     },
+     "gt": {
+      "pick": "gru",
+      "n": 69
+     }
+    }
+   }
+  },
+  "selector_median": 1691.6,
+  "target_median": 1535.8,
+  "planet_selector_median": 1.5,
+  "planet_best_single_median": 1.5,
+  "a_recovers_half": false,
+  "b_planet_guard": true,
+  "captures_headroom": false,
+  "gru_chosen_share": 0.3669,
+  "selector_by_condition": {
+   "all": 1691.6,
+   "kinematic": 1875.1,
+   "moving": 3215.0,
+   "natural_10_29": 1327.6,
+   "natural_ge30": 5086.6,
+   "natural_lt10": 363.6,
+   "planet": 1.5,
+   "span20": 679.1,
+   "span5": 255.9,
+   "span60": 1584.9,
+   "static_kin": 1065.6
+  }
+ },
+ "verdict": "REAL HEADROOM; selector DOES NOT CAPTURE IT"
+}

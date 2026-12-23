@@ -1,0 +1,563 @@
+{
+ "n": 55,
+ "per_format": {
+  "T": {
+   "tasks": 13,
+   "expressible_now": 8,
+   "fit_1x": 3,
+   "hidden_1x": 3,
+   "long_1x": 3,
+   "fit_4x": 3,
+   "hidden_4x": 3,
+   "long_4x": 3,
+   "wrong_fit_1x": 0,
+   "wrong_fit_4x": 0
+  },
+  "P": {
+   "tasks": 13,
+   "expressible_now": 7,
+   "fit_1x": 3,
+   "hidden_1x": 3,
+   "long_1x": 3,
+   "fit_4x": 6,
+   "hidden_4x": 3,
+   "long_4x": 3,
+   "wrong_fit_1x": 0,
+   "wrong_fit_4x": 3
+  },
+  "O": {
+   "tasks": 11,
+   "expressible_now": 4,
+   "fit_1x": 0,
+   "hidden_1x": 0,
+   "long_1x": 0,
+   "fit_4x": 0,
+   "hidden_4x": 0,
+   "long_4x": 0,
+   "wrong_fit_1x": 0,
+   "wrong_fit_4x": 0
+  },
+  "C1": {
+   "tasks": 13,
+   "expressible_now": 8,
+   "fit_1x": 1,
+   "hidden_1x": 1,
+   "long_1x": 1,
+   "fit_4x": 1,
+   "hidden_4x": 1,
+   "long_4x": 1,
+   "wrong_fit_1x": 0,
+   "wrong_fit_4x": 0
+  },
+  "C2": {
+   "tasks": 5,
+   "expressible_now": 0,
+   "fit_1x": 0,
+   "hidden_1x": 0,
+   "long_1x": 0,
+   "fit_4x": 0,
+   "hidden_4x": 0,
+   "long_4x": 0,
+   "wrong_fit_1x": 0,
+   "wrong_fit_4x": 0
+  }
+ },
+ "per_ability": {
+  "learn": {
+   "tasks": 13,
+   "E_expressible_now": 8,
+   "S_1x": 3,
+   "S_4x": 3,
+   "H_headroom": 5,
+   "solved_without_ref": []
+  },
+  "predict": {
+   "tasks": 24,
+   "E_expressible_now": 11,
+   "S_1x": 3,
+   "S_4x": 3,
+   "H_headroom": 8,
+   "solved_without_ref": []
+  },
+  "plan": {
+   "tasks": 18,
+   "E_expressible_now": 8,
+   "S_1x": 1,
+   "S_4x": 1,
+   "H_headroom": 7,
+   "solved_without_ref": []
+  }
+ },
+ "per_class": {
+  "arith": {
+   "tasks": 12,
+   "expressible_now": 11,
+   "hidden_1x": 6,
+   "hidden_4x": 6
+  },
+  "cond": {
+   "tasks": 22,
+   "expressible_now": 14,
+   "hidden_1x": 0,
+   "hidden_4x": 0
+  },
+  "table": {
+   "tasks": 21,
+   "expressible_now": 2,
+   "hidden_1x": 1,
+   "hidden_4x": 1
+  }
+ },
+ "go_rule": {
+  "H_total": 20,
+  "S4_minus_S1": 0,
+  "half_H": 10.0,
+  "go": true,
+  "first_ability": "predict",
+  "C1_headroom": 7
+ },
+ "failures_4x": {
+  "search reach (ref<=15, synthesize finds body: I1)": 3,
+  "search reach (ref>15, synthesize finds body: I1)": 4,
+  "wrong fit: overfit": 2,
+  "search reach (ref>15)": 4,
+  "missing primitive": 5,
+  "representation (fuel)": 9,
+  "wrong fit: evidence": 1,
+  "search reach (ref>15, synthesize finds body: no)": 5,
+  "evidence": 6,
+  "representation (depth)": 1,
+  "representation (nodes+fuel)": 8
+ },
+ "failures_4x_by_format": {
+  "T": {
+   "search reach (ref>15, synthesize finds body: I1)": 2,
+   "search reach (ref>15, synthesize finds body: no)": 3,
+   "representation (fuel)": 3,
+   "representation (nodes+fuel)": 2
+  },
+  "P": {
+   "wrong fit: overfit": 2,
+   "wrong fit: evidence": 1,
+   "evidence": 6,
+   "representation (nodes+fuel)": 1
+  },
+  "O": {
+   "search reach (ref>15)": 4,
+   "representation (fuel)": 2,
+   "representation (depth)": 1,
+   "representation (nodes+fuel)": 4
+  },
+  "C1": {
+   "search reach (ref<=15, synthesize finds body: I1)": 3,
+   "search reach (ref>15, synthesize finds body: I1)": 2,
+   "representation (fuel)": 4,
+   "search reach (ref>15, synthesize finds body: no)": 2,
+   "representation (nodes+fuel)": 1
+  },
+  "C2": {
+   "missing primitive": 5
+  }
+ },
+ "failure_labels": {
+  "SM0-D1-parity-C1": "search reach (ref<=15, synthesize finds body: I1)",
+  "SM0-D1-symparity2-C1": "search reach (ref>15, synthesize finds body: I1)",
+  "SM0-D1-symparity2-P": "wrong fit: overfit",
+  "SM0-D1-symparity2-T": "search reach (ref>15, synthesize finds body: I1)",
+  "SM0-D2-modk32-C1": "search reach (ref<=15, synthesize finds body: I1)",
+  "SM0-D2-modk32-O": "search reach (ref>15)",
+  "SM0-D2-modk53-C1": "search reach (ref<=15, synthesize finds body: I1)",
+  "SM0-D2-modk53-C2": "missing primitive",
+  "SM0-D2-modk53-O": "search reach (ref>15)",
+  "SM0-D3-reset3-C1": "representation (fuel)",
+  "SM0-D3-reset3-O": "search reach (ref>15)",
+  "SM0-D3-reset3-P": "wrong fit: evidence",
+  "SM0-D3-reset3-T": "search reach (ref>15, synthesize finds body: no)",
+  "SM0-D3-reset5-C1": "representation (fuel)",
+  "SM0-D3-reset5-C2": "missing primitive",
+  "SM0-D3-reset5-O": "search reach (ref>15)",
+  "SM0-D3-reset5-P": "evidence",
+  "SM0-D3-reset5-T": "search reach (ref>15, synthesize finds body: no)",
+  "SM0-D3-satreset4-C1": "search reach (ref>15, synthesize finds body: no)",
+  "SM0-D3-satreset4-C2": "missing primitive",
+  "SM0-D3-satreset4-O": "representation (fuel)",
+  "SM0-D3-satreset4-P": "evidence",
+  "SM0-D3-satreset4-T": "search reach (ref>15, synthesize finds body: no)",
+  "SM0-D4-track6-C1": "search reach (ref>15, synthesize finds body: no)",
+  "SM0-D4-track6-C2": "missing primitive",
+  "SM0-D4-track6-O": "representation (depth)",
+  "SM0-D4-track6-P": "evidence",
+  "SM0-D4-track6-T": "search reach (ref>15, synthesize finds body: I1)",
+  "SM0-D5-lock3a2-C1": "representation (fuel)",
+  "SM0-D5-lock3a2-O": "representation (nodes+fuel)",
+  "SM0-D5-lock3a2-P": "evidence",
+  "SM0-D5-lock3a2-T": "representation (fuel)",
+  "SM0-D5-lock3a3-C1": "search reach (ref>15, synthesize finds body: I1)",
+  "SM0-D5-lock3a3-O": "representation (nodes+fuel)",
+  "SM0-D5-lock3a3-P": "evidence",
+  "SM0-D5-lock3a3-T": "representation (nodes+fuel)",
+  "SM0-D6-random3x2s11-O": "representation (fuel)",
+  "SM0-D6-random3x2s11-P": "wrong fit: overfit",
+  "SM0-D6-random3x2s11-T": "representation (fuel)",
+  "SM0-D6-random3x3s12-C1": "representation (fuel)",
+  "SM0-D6-random3x3s12-O": "representation (nodes+fuel)",
+  "SM0-D6-random3x3s12-P": "evidence",
+  "SM0-D6-random3x3s12-T": "representation (fuel)",
+  "SM0-D6-random4x2s13-C1": "representation (nodes+fuel)",
+  "SM0-D6-random4x2s13-C2": "missing primitive",
+  "SM0-D6-random4x2s13-O": "representation (nodes+fuel)",
+  "SM0-D6-random4x2s13-P": "representation (nodes+fuel)",
+  "SM0-D6-random4x2s13-T": "representation (nodes+fuel)"
+ },
+ "diag_induce": {
+  "T I1": {
+   "tasks": 13,
+   "body_found": 5,
+   "hidden_ok": 5,
+   "long_ok": 5
+  },
+  "C1 I1": {
+   "tasks": 13,
+   "body_found": 9,
+   "hidden_ok": 9,
+   "long_ok": 8
+  },
+  "T I1+cond": {
+   "tasks": 13,
+   "body_found": 5,
+   "hidden_ok": 4,
+   "long_ok": 5
+  },
+  "C1 I1+cond": {
+   "tasks": 13,
+   "body_found": 10,
+   "hidden_ok": 10,
+   "long_ok": 7
+  }
+ },
+ "diag_ident": {
+  "P": {
+   "tasks": 13,
+   "Q_min_equals_true_Q": 12,
+   "first_generalizes": 5,
+   "all_generalize": 4,
+   "cap_hit": 3,
+   "undetermined (cap hit, no machine found)": 1
+  },
+  "O": {
+   "tasks": 11,
+   "Q_min_equals_true_Q": 11,
+   "first_generalizes": 8,
+   "all_generalize": 4,
+   "cap_hit": 4,
+   "undetermined (cap hit, no machine found)": 3
+  }
+ },
+ "solved": {
+  "SM0-D1-parity-P": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "d_mod",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  },
+  "SM0-D1-parity-T": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "deduce",
+   "program_4x": [
+    "h_map",
+    [
+     "d_mod",
+     [
+      "input"
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_scan",
+     [
+      "input"
+     ]
+    ]
+   ]
+  },
+  "SM0-D1-symparity2-P": {
+   "1x": false,
+   "4x": false,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "subtract",
+     [
+      "d_nth",
+      [
+       "input"
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_max",
+      [
+       "delta",
+       [
+        "d_nsort",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  "SM0-D2-modk32-P": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "d_mod",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  },
+  "SM0-D2-modk32-T": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "deduce",
+   "program_4x": [
+    "h_map",
+    [
+     "d_mod",
+     [
+      "input"
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_scan",
+     [
+      "input"
+     ]
+    ]
+   ]
+  },
+  "SM0-D2-modk53-P": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "d_mod",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  },
+  "SM0-D2-modk53-T": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "deduce",
+   "program_4x": [
+    "h_map",
+    [
+     "d_mod",
+     [
+      "input"
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_scan",
+     [
+      "input"
+     ]
+    ]
+   ]
+  },
+  "SM0-D3-reset3-P": {
+   "1x": false,
+   "4x": false,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "add",
+     [
+      "abs",
+      [
+       "d_max",
+       [
+        "delta",
+        [
+         "d_every2",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_product",
+      [
+       "d_drop",
+       [
+        "input"
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  "SM0-D6-random3x2s11-C1": {
+   "1x": true,
+   "4x": true,
+   "via_4x": "deduce",
+   "program_4x": [
+    "h_map",
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "input"
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  },
+  "SM0-D6-random3x2s11-P": {
+   "1x": false,
+   "4x": false,
+   "via_4x": "bidir",
+   "program_4x": [
+    "d_single",
+    [
+     "subtract",
+     [
+      "d_nth",
+      [
+       "input"
+      ],
+      [
+       "d_min",
+       [
+        "delta",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_min",
+      [
+       "delta",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "integrity": {
+  "state_changed": 0,
+  "errors": 0,
+  "over_allowance": 0
+ },
+ "wall_s": {
+  "1x": 279,
+  "4x": 686
+ }
+}

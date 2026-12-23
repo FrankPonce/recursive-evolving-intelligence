@@ -1,0 +1,45 @@
+phase 1 done 655 s ['ok', 'ok', 'ok', 'ok', 'ok']
+{
+ "smoke": false,
+ "secs": 10.0,
+ "sessions": 4,
+ "arms": [
+  "FRESH",
+  "LOCAL",
+  "LOCAL+MEM",
+  "LOCAL+MEM+ACT",
+  "LOCAL+MEM+RAND"
+ ],
+ "specs": 30,
+ "spec errors": 0,
+ "session errors": 0,
+ "compared groups": 20,
+ "differing groups": 0,
+ "over-allowance accepted solves": 0,
+ "learn-phase state changes by outcome (SEQ)": {
+  "solved": {
+   "solves": 295,
+   "changed any": 45,
+   "by component": {
+    "witness statistics": 45
+   }
+  },
+  "exhausted": {
+   "solves": 574,
+   "changed any": 574,
+   "by component": {
+    "witness statistics": 574
+   }
+  },
+  "unsolved": {
+   "solves": 11,
+   "changed any": 11,
+   "by component": {
+    "witness statistics": 11
+   }
+  }
+ },
+ "wall s": 1834
+}
+differing: []
+GATE 0: PASSED

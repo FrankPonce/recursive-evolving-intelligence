@@ -1,0 +1,324 @@
+{
+ "table": {
+  "RANDOM": {
+   "held_auc_mean": 0.6661,
+   "held_auc_sd": 0.0095,
+   "val_auc_mean": 0.6871,
+   "n": 6
+  },
+  "EVOLUTION": {
+   "held_auc_mean": 0.6563,
+   "held_auc_sd": 0.0279,
+   "val_auc_mean": 0.6721,
+   "n": 6
+  },
+  "EXPERIENCE": {
+   "held_auc_mean": 0.657,
+   "held_auc_sd": 0.0323,
+   "val_auc_mean": 0.6742,
+   "n": 6
+  },
+  "V10-FIXED-NOKEEP": {
+   "held_auc_mean": 0.6333,
+   "held_auc_sd": 0.0296,
+   "val_auc_mean": 0.6567,
+   "n": 3
+  },
+  "V2-FIXED": {
+   "held_auc_mean": 0.4728,
+   "held_auc_sd": 0.0598,
+   "val_auc_mean": 0.5142,
+   "n": 3
+  }
+ },
+ "bests": {
+  "RANDOM-0": {
+   "proc": [
+    [
+     "search",
+     32,
+     0.83
+    ],
+    [
+     "search",
+     8,
+     0.05
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "fitness": 0.673333,
+   "n": 18,
+   "generator": "random"
+  },
+  "RANDOM-1": {
+   "proc": [
+    [
+     "residual"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     64,
+     0.83
+    ]
+   ],
+   "fitness": 0.683333,
+   "n": 16,
+   "generator": "random"
+  },
+  "EVOLUTION-0": {
+   "proc": [
+    [
+     "antiunify"
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     64,
+     1.0
+    ],
+    [
+     "residual"
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "fitness": 0.686667,
+   "n": 22,
+   "generator": "evolve"
+  },
+  "EVOLUTION-1": {
+   "proc": [
+    [
+     "keep",
+     0.05
+    ],
+    [
+     "keep",
+     0.1
+    ],
+    [
+     "reset"
+    ],
+    [
+     "keep",
+     0.02
+    ],
+    [
+     "search",
+     64,
+     0.1
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "fitness": 0.636667,
+   "n": 19,
+   "generator": "evolve"
+  },
+  "EXPERIENCE-0": {
+   "proc": [
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     64,
+     1.0
+    ]
+   ],
+   "fitness": 0.686667,
+   "n": 28,
+   "generator": "mutate"
+  },
+  "EXPERIENCE-1": {
+   "proc": [
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     16,
+     1.0
+    ]
+   ],
+   "fitness": 0.666667,
+   "n": 6,
+   "generator": "prune"
+  }
+ },
+ "readings": {
+  "R1": {
+   "RANDOM": {
+    "a": "RANDOM",
+    "b": "V10-FIXED-NOKEEP",
+    "delta_held_auc": 0.0329,
+    "threshold": 0.0592,
+    "beats": false
+   },
+   "EVOLUTION": {
+    "a": "EVOLUTION",
+    "b": "V10-FIXED-NOKEEP",
+    "delta_held_auc": 0.023,
+    "threshold": 0.0592,
+    "beats": false
+   },
+   "EXPERIENCE": {
+    "a": "EXPERIENCE",
+    "b": "V10-FIXED-NOKEEP",
+    "delta_held_auc": 0.0237,
+    "threshold": 0.0646,
+    "beats": false
+   },
+   "any_arm_beats_V10": false
+  },
+  "R2": {
+   "vs_RANDOM": {
+    "a": "EXPERIENCE",
+    "b": "RANDOM",
+    "delta_held_auc": -0.0092,
+    "threshold": 0.0646,
+    "beats": false
+   },
+   "vs_EVOLUTION": {
+    "a": "EXPERIENCE",
+    "b": "EVOLUTION",
+    "delta_held_auc": 0.0007,
+    "threshold": 0.0646,
+    "beats": false
+   },
+   "experience_advantage": false
+  },
+  "R3": {
+   "RANDOM-0": {
+    "evaluated_V10_itself": false,
+    "best_has_no_keep": true,
+    "first_no_keep_n": 2,
+    "best_fitness": 0.673333,
+    "best_found_at_n": 18
+   },
+   "RANDOM-1": {
+    "evaluated_V10_itself": false,
+    "best_has_no_keep": true,
+    "first_no_keep_n": 4,
+    "best_fitness": 0.683333,
+    "best_found_at_n": 16
+   },
+   "EVOLUTION-0": {
+    "evaluated_V10_itself": false,
+    "best_has_no_keep": true,
+    "first_no_keep_n": 2,
+    "best_fitness": 0.686667,
+    "best_found_at_n": 22
+   },
+   "EVOLUTION-1": {
+    "evaluated_V10_itself": false,
+    "best_has_no_keep": false,
+    "first_no_keep_n": 4,
+    "best_fitness": 0.636667,
+    "best_found_at_n": 19
+   },
+   "EXPERIENCE-0": {
+    "evaluated_V10_itself": false,
+    "best_has_no_keep": true,
+    "first_no_keep_n": 2,
+    "best_fitness": 0.686667,
+    "best_found_at_n": 28
+   },
+   "EXPERIENCE-1": {
+    "evaluated_V10_itself": true,
+    "best_has_no_keep": true,
+    "first_no_keep_n": 4,
+    "best_fitness": 0.666667,
+    "best_found_at_n": 6
+   }
+  },
+  "R4": {
+   "RANDOM-0": {
+    "search_fitness": 0.673333,
+    "judged_val_auc": 0.6842,
+    "judged_held_auc": 0.6584
+   },
+   "RANDOM-1": {
+    "search_fitness": 0.683333,
+    "judged_val_auc": 0.69,
+    "judged_held_auc": 0.6739
+   },
+   "EVOLUTION-0": {
+    "search_fitness": 0.686667,
+    "judged_val_auc": 0.6917,
+    "judged_held_auc": 0.6806
+   },
+   "EVOLUTION-1": {
+    "search_fitness": 0.636667,
+    "judged_val_auc": 0.6525,
+    "judged_held_auc": 0.6319
+   },
+   "EXPERIENCE-0": {
+    "search_fitness": 0.686667,
+    "judged_val_auc": 0.6917,
+    "judged_held_auc": 0.6806
+   },
+   "EXPERIENCE-1": {
+    "search_fitness": 0.666667,
+    "judged_val_auc": 0.6567,
+    "judged_held_auc": 0.6333
+   }
+  },
+  "R5": {
+   "decision": "no arm beats V10: ISO v1 headroom is exhausted by dropping keep; language v2 (P2/P3) before the freeze, V10 is the fixed procedure",
+   "mechanism": "no experiential advantage shown"
+  }
+ },
+ "integrity": {
+  "bound_evaluations": 0,
+  "max_work_over_budget": 0,
+  "evals_per_arm_rep": {
+   "RANDOM-0": 30,
+   "RANDOM-1": 30,
+   "EVOLUTION-0": 30,
+   "EVOLUTION-1": 30,
+   "EXPERIENCE-0": 30,
+   "EXPERIENCE-1": 30
+  },
+  "judge_rows": 24
+ },
+ "provenance": {
+  "commit": "e0c12152aeb7f2d7ae27f4894139df5633081d4d",
+  "dirty": true,
+  "python": "3.12.1",
+  "sha256": {
+   "experiments/ISO-2/run.py": "cb6e85fda4e307b743a49b4af1a53991e5dc703d7534d4b63bac84df02e32b61",
+   "rei/isocompute.py": "08451010e4fe192f4b2c9f858175c489a224f809f7ee8bde896517edc0032d1d",
+   "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+   "engine/results/law-mine2-2026-12-06/LIST2.json": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760"
+  },
+  "utc": "2026-12-17T06:55:21Z"
+ }
+}

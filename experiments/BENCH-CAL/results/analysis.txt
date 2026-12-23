@@ -1,0 +1,98 @@
+
+## m1: AMD EPYC 9654 96-Core Processor; 16 logical CPUs, 8 physical cores; hypervisor True; total 2170 s
+single-worker enumeration throughput 25228 candidates/s; exec probe 44669 executions/s
+mode      workers  ratio(min of rounds)  cv(max)  cpu/wall(min)  gap(max)  steal
+none           1     0.999             0.006    1.000        0.000   0.0
+none           2     0.990             0.007    1.000        0.011   0.0
+none           4     0.992             0.010    1.000        0.012   0.0
+none           6     0.995             0.012    1.000        0.022   0.0
+none           8     0.995             0.013    1.000        0.013   0.0
+none          10     0.989             0.200    1.000        0.394   0.0
+none          12     0.626             0.247    1.000        0.402   0.0
+none          14     0.606             0.234    1.000        0.311   0.0004730370027265638
+none          16     0.601             0.021    1.000        0.015   0.0004748338081671415
+physical       1     1.000             0.006    1.000        0.000   0.0
+physical       2     0.999             0.010    1.000        0.009   0.0
+physical       4     0.995             0.010    1.000        0.012   0.0
+physical       6     0.996             0.010    1.000        0.028   0.0
+physical       8     0.995             0.013    1.000        0.019   0.0
+siblings       2     0.605             0.006    1.000        0.003   0.0
+siblings       4     0.607             0.006    1.000        0.010   0.0
+siblings       6     0.605             0.008    1.000        0.010   0.0
+siblings       8     0.606             0.012    1.000        0.010   0.00046959382725033467
+siblings      10     0.604             0.016    1.000        0.012   0.0
+siblings      12     0.602             0.017    1.000        0.014   0.00047596382674916705
+siblings      14     0.599             0.019    1.000        0.022   0.0004601932811780948
+siblings      16     0.600             0.019    1.000        0.015   0.0004734848484848485
+decision: {'mode': 'physical', 'baseline': 25228.132751506193, 'chosen': 8}
+stability: 8 concurrent REIs, mode physical, chosen by rule True
+  attempts differing across replicates: 0 of 148 (0.0 %)
+  S0A: L1-L3 solves per replicate [8, 8, 8, 8, 8, 8, 8, 8]; probe 24648-25430 (spread 3.1 %); session CPU/wall 1.000-1.000
+  S1A: L1-L3 solves per replicate [2, 2, 2, 2, 2, 2, 2, 2]; probe 24173-25260 (spread 4.4 %); session CPU/wall 1.000-1.000
+  exam state changes: 0
+
+## m2: AMD EPYC 9654 96-Core Processor; 16 logical CPUs, 8 physical cores; hypervisor True; total 2176 s
+single-worker enumeration throughput 25057 candidates/s; exec probe 44649 executions/s
+mode      workers  ratio(min of rounds)  cv(max)  cpu/wall(min)  gap(max)  steal
+none           1     1.004             0.007    1.000        0.000   0.0
+none           2     1.004             0.010    1.000        0.015   0.0
+none           4     0.997             0.011    1.000        0.012   0.0
+none           6     0.998             0.010    1.000        0.015   0.0
+none           8     1.001             0.018    1.000        0.020   0.0
+none          10     0.994             0.201    1.000        0.400   0.0
+none          12     0.626             0.246    1.000        0.404   0.0
+none          14     0.607             0.237    1.000        0.316   0.0
+none          16     0.603             0.039    1.000        0.021   0.0004692632566870014
+physical       1     0.982             0.006    1.000        0.000   0.0
+physical       2     0.996             0.011    1.000        0.006   0.0
+physical       4     0.995             0.011    1.000        0.014   0.0
+physical       6     1.001             0.014    1.000        0.018   0.0
+physical       8     1.002             0.015    1.000        0.025   0.0
+siblings       2     0.609             0.010    1.000        0.014   0.0
+siblings       4     0.607             0.011    1.000        0.021   0.0
+siblings       6     0.605             0.010    1.000        0.021   0.0
+siblings       8     0.606             0.011    1.000        0.011   0.0004647940388841314
+siblings      10     0.605             0.013    1.000        0.022   0.0004665267340386263
+siblings      12     0.604             0.018    1.000        0.014   0.0
+siblings      14     0.604             0.019    1.000        0.019   0.0
+siblings      16     0.604             0.020    1.000        0.019   0.00045495905368516835
+decision: {'mode': 'physical', 'baseline': 24779.813754791816, 'chosen': 8}
+stability: 8 concurrent REIs, mode physical, chosen by rule True
+  attempts differing across replicates: 0 of 148 (0.0 %)
+  S0A: L1-L3 solves per replicate [8, 8, 8, 8, 8, 8, 8, 8]; probe 24107-25204 (spread 4.4 %); session CPU/wall 1.000-1.000
+  S1A: L1-L3 solves per replicate [2, 2, 2, 2, 2, 2, 2, 2]; probe 23698-24851 (spread 4.8 %); session CPU/wall 1.000-1.000
+  exam state changes: 0
+
+## t1: AMD EPYC 9655 96-Core Processor; 16 logical CPUs, 8 physical cores; hypervisor True; total 2078 s
+single-worker enumeration throughput 35864 candidates/s; exec probe 62170 executions/s
+mode      workers  ratio(min of rounds)  cv(max)  cpu/wall(min)  gap(max)  steal
+none           1     0.949             0.015    0.996        0.000   0.0
+none           2     1.009             0.012    1.000        0.016   0.0
+none           4     0.993             0.014    1.000        0.022   0.0
+none           6     0.939             0.018    1.000        0.036   0.0
+none           8     0.928             0.018    1.000        0.022   0.0
+none          10     0.923             0.226    1.000        0.450   0.0
+none          12     0.525             0.292    1.000        0.450   0.0
+none          14     0.517             0.290    1.000        0.359   0.0005715919300824961
+none          16     0.516             0.059    1.000        0.036   0.0005777007510109763
+physical       1     1.009             0.011    1.000        0.000   0.0
+physical       2     0.985             0.014    1.000        0.008   0.0
+physical       4     0.994             0.016    1.000        0.025   0.0
+physical       6     0.928             0.013    1.000        0.021   0.0
+physical       8     0.929             0.022    1.000        0.032   0.0
+siblings       2     0.540             0.012    1.000        0.005   0.0
+siblings       4     0.540             0.016    1.000        0.032   0.0
+siblings       6     0.556             0.020    1.000        0.033   0.0
+siblings       8     0.556             0.023    1.000        0.035   0.0
+siblings      10     0.533             0.023    1.000        0.042   0.0005924170616113745
+siblings      12     0.528             0.101    1.000        0.035   0.0
+siblings      14     0.516             0.025    1.000        0.041   0.0005452564325542469
+siblings      16     0.509             0.067    1.000        0.037   0.0005787037037037037
+decision: {'mode': 'physical', 'baseline': 36398.79926767012, 'chosen': 8}
+stability: 8 concurrent REIs, mode physical, chosen by rule True
+  attempts differing across replicates: 0 of 148 (0.0 %)
+  S0A: L1-L3 solves per replicate [9, 9, 9, 9, 9, 9, 9, 9]; probe 31103-33983 (spread 8.7 %); session CPU/wall 1.000-1.000
+  S1A: L1-L3 solves per replicate [2, 2, 2, 2, 2, 2, 2, 2]; probe 30699-35482 (spread 14.7 %); session CPU/wall 1.000-1.000
+  exam state changes: 0
+
+## instances: single-worker throughput {'m1': 25228, 'm2': 25057, 't1': 35864} max/min 1.431

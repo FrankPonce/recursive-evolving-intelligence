@@ -1,0 +1,41 @@
+WHY MISSED  first step of the known solution she did not produce, by cause (failures)
+cause                                     default learning
+a  form: outside what her search builds         0        0
+b  level or budget not reached                  2        2
+c  built, but dropped                           0        0
+d  in her library, not offered                  0        0
+e  parts there, never combined                  0        0
+f  a wrong program was returned                 0        0
+?  cannot tell                                  3        3
+failures                                        5        5
+-- default: reasons
+       3  ?: not built when asked (form or depth)
+       2  b: a stage builds it when given its whole budget
+   first missed: {'last step': 2, 'kind concept': 5, 'earlier step': 3}   concept steps (all / produced / owned / offered): solved 2/1/1/1; failed 11/2/3/0
+   tool errors 0, observer errors 0, valid True; cannot tell 0.6 of failures, informative False
+-- learning: reasons
+       3  ?: not built when asked (form or depth)
+       2  b: a stage builds it when given its whole budget
+   first missed: {'last step': 2, 'kind concept': 5, 'earlier step': 3}   concept steps (all / produced / owned / offered): solved 2/1/1/1; failed 11/2/4/4
+   tool errors 0, observer errors 0, valid True; cannot tell 0.6 of failures, informative False
+-- learning: FIVE STEPS (learning run; failed level 2 and 3 tasks: 2, with every needed concept right before: 1)
+   needed concept got as far as             tasks concepts
+   never solved alone                           1        1
+   solved alone, wrongly                        0        0
+   right, not kept as an entry                  1        2
+   an entry, not offered                        0        0
+   offered, not used                            0        1
+   every part used, still failed                0        0
+   not offered because: {}; right before but not produced now: 3 concepts; single-concept tasks right 2 of 3, kept: {'stored': 1, 'unknown operator': 1}
+PASS  all tasks recorded
+PASS  one cause per failure
+PASS  no tool error
+PASS  easy task solved
+PASS  hard task fails at step 0
+PASS  two-step task fails at the hard step
+PASS  private
+PASS  learning run: every fitting answer has a stored record
+PASS  learning run: a concept right before is found again
+PASS  kill test ran
+PASS  claims only the hard concept, and it opens the task
+WHY-MISSED CONTROL PASSED python

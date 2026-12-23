@@ -1,0 +1,52 @@
+{
+ "dev": {
+  "agreement": 0.2665,
+  "base_rate_solvable": 0.7335,
+  "c6_by_list": {
+   "search ran out | solvable": 300,
+   "search ran out | unsolvable": 109
+  },
+  "compared": 409,
+  "kappa": 0.0,
+  "primary_by_list": {
+   "C1 duplicate candidates | solvable": 19,
+   "C1 duplicate candidates | unsolvable": 5,
+   "C3 useful partial solution | solvable": 25,
+   "C3 useful partial solution | unsolvable": 14,
+   "C5 correct candidate discarded | solvable": 2,
+   "C8 cost misprediction | solvable": 254,
+   "C8 cost misprediction | unsolvable": 90
+  },
+  "space_ended_precision_for_solvable": null,
+  "useful_for_missing_abstraction": false
+ },
+ "failed_here_not_listed": 1,
+ "in_both_lists": 0,
+ "labelled_and_listed": 409,
+ "labels": 410,
+ "listed_not_failed_here": 0,
+ "prediction_view": "rei",
+ "rei": {
+  "agreement": 0.2665,
+  "base_rate_solvable": 0.7335,
+  "c6_by_list": {
+   "search ran out | solvable": 300,
+   "search ran out | unsolvable": 109
+  },
+  "compared": 409,
+  "kappa": 0.0,
+  "primary_by_list": {
+   "C1 duplicate candidates | solvable": 19,
+   "C1 duplicate candidates | unsolvable": 5,
+   "C3 useful partial solution | solvable": 25,
+   "C3 useful partial solution | unsolvable": 14,
+   "C5 correct candidate discarded | solvable": 2,
+   "C8 cost misprediction | solvable": 254,
+   "C8 cost misprediction | unsolvable": 90
+  },
+  "space_ended_precision_for_solvable": null,
+  "useful_for_missing_abstraction": false
+ },
+ "solvable_ids": 300,
+ "unsolvable_ids": 109
+}

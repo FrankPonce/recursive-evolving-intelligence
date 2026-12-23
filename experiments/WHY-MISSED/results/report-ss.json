@@ -1,0 +1,77 @@
+{
+ "before": {
+  "tasks": 592,
+  "failures": 408,
+  "causes": {
+   "a": 0,
+   "b": 111,
+   "c": 0,
+   "d": 15,
+   "e": 3,
+   "f": 1,
+   "?": 278
+  },
+  "reasons": {
+   "?: not built when asked (form or depth)": 260,
+   "?: tool error": 1,
+   "?: within the completed levels, yet not kept": 17,
+   "b: a stage builds it when given its whole budget": 102,
+   "b: its input was produced by another stage only": 3,
+   "b: needs a higher level than was completed": 6,
+   "d: owned, not offered: not a learned entry": 15,
+   "e: a stage builds it when given its whole budget": 3,
+   "f: a wrong program was returned": 1
+  },
+  "inner_of_f": {
+   "cannot tell": 1
+  },
+  "first_missed": {
+   "earlier step": 335,
+   "kind concept": 362,
+   "last step": 71,
+   "kind join": 44
+  },
+  "by_family": {
+   "S0": {
+    "b": 24,
+    "?": 71,
+    "e": 1,
+    "f": 1
+   },
+   "S1": {
+    "?": 73,
+    "b": 32,
+    "e": 2
+   },
+   "S2": {
+    "?": 79,
+    "b": 26
+   },
+   "S3": {
+    "?": 55,
+    "b": 29,
+    "d": 15
+   }
+  },
+  "concept_steps": {
+   "solved": {
+    "all": 55,
+    "produced": 29,
+    "owned": 7,
+    "offered": 7
+   },
+   "failed": {
+    "all": 886,
+    "produced": 88,
+    "owned": 43,
+    "offered": 0
+   }
+  },
+  "chain": null,
+  "tool_errors": 1,
+  "observer_errors": 0,
+  "cannot_tell_share": 0.6814,
+  "valid": true,
+  "informative": false
+ }
+}

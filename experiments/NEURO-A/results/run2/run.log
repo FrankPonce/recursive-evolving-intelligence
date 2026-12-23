@@ -1,0 +1,64 @@
+
+=== 2026-12-21T05:45:47Z [0 min] 0 data and environment
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+6db119da93a75d0422ccd67daec6a495b1647b88a3e96187dee280746b690bfe  rei/guidance/models/op_model.json
+381a12c170624bad2af522b8664748510616a1f464804813230f41d0ee1e6539  experiments/NEURO-A/data/ds1.jsonl.gz
+
+=== 2026-12-21T05:45:47Z [0 min] 1 native build and unit gate
+OK
+OK
+OK
+native bidir op_cost: yes
+workers (one per physical core): 8
+
+=== 2026-12-21T05:47:13Z [1 min] 2 offline retrain from the committed dataset (report only)
+{'logistic': {'tasks': 3976, 'mAP': 0.8521050227457938, 'recall_top25': 0.9664240863373157, 'recall_top50': 0.9738831262913255, 'all_in_top25': 0.908702213279678, 'all_in_top50': 0.9278169014084507, 'mean_op_auc': 0.8709937825551942}, 'mlp': {'tasks': 3976, 'mAP': 0.8539716267214287, 'recall_top25': 0.9711098934879115, 'recall_top50': 0.9979040912139503, 'all_in_top25': 0.9298289738430584, 'all_in_top50': 0.993963782696177, 'mean_op_auc': 0.8908714550537656}}
+frequency {'tasks': 3976, 'mAP': 0.42236566091198324, 'recall_top25': 0.9491409998452252, 'recall_top50': 0.9991616364855801, 'all_in_top25': 0.8883299798792756, 'all_in_top50': 0.9979879275653923, 'mean_op_auc': 0.5572176013022144}
+
+=== 2026-12-21T05:47:31Z [1 min] 3 benchmark, work 10 s: B, NA, NAs, NAe on dev592, dev83, SM55
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA": {"tasks": 592, "visible_fit": 183, "hidden_valid": 180, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA1": {"tasks": 592, "visible_fit": 183, "hidden_valid": 180, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA": {"tasks": 77, "visible_fit": 40, "hidden_valid": 25, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA1": {"tasks": 77, "visible_fit": 40, "hidden_valid": 25, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA1": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2+NA": {"tasks": 77, "visible_fit": 40, "hidden_valid": 25, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA": {"tasks": 77, "visible_fit": 44, "hidden_valid": 28, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+NA1": {"tasks": 77, "visible_fit": 44, "hidden_valid": 28, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T05:53:46Z [7 min] 4 summary
+   "hidden_valid": 30,
+   "wrong_fit": 12,
+   "errors": 0,
+   "units": 0,
+   "wall_s": 248.8
+  },
+  "NA": {
+   "tasks": 77,
+   "hidden_valid": 28,
+   "wrong_fit": 11,
+   "errors": 0,
+   "units": 0,
+   "wall_s": 279.9
+  },
+  "NA1": {
+   "tasks": 77,
+   "hidden_valid": 28,
+   "wrong_fit": 11,
+   "errors": 0,
+   "units": 0,
+   "wall_s": 279.1
+  },
+  "NAs": null,
+  "NAe": null
+ },
+ "run": 2,
+ "errors": 0,
+ "verdict": "KEEP OFF"
+}
+NEURO-A VERDICT: KEEP OFF
+NEURO-A SCREEN DONE in 7 min

@@ -1,0 +1,272 @@
+{
+ "tasks": 417,
+ "errors": {},
+ "by_line": {
+  "no_answer": 404,
+  "wrong": 13
+ },
+ "budget 1 s, measured": {
+  "no_answer": {
+   "tasks": 404,
+   "offered": 404,
+   "found": 1,
+   "right": 1,
+   "wrong": 0,
+   "unjudged": 0,
+   "net": 1,
+   "right_where_LAST_not_right": 0,
+   "where_LAST_none": {
+    "tasks": 397,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 1,
+   "level_done": {
+    "2": 403,
+    "3": 1
+   },
+   "size_found": {
+    "5": 1
+   },
+   "uses_found": {
+    "1": 1
+   },
+   "work_median": 1.0,
+   "picker_work_median": 1.001
+  },
+  "wrong": {
+   "tasks": 13,
+   "offered": 12,
+   "found": 6,
+   "right": 2,
+   "wrong": 4,
+   "unjudged": 0,
+   "net": -6,
+   "right_where_LAST_not_right": 1,
+   "where_LAST_none": {
+    "tasks": 1,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 6,
+   "level_done": {
+    "1": 1,
+    "2": 10,
+    "3": 1
+   },
+   "size_found": {
+    "2": 1,
+    "3": 4,
+    "5": 1
+   },
+   "uses_found": {
+    "1": 5,
+    "2": 1
+   },
+   "work_median": 1.0,
+   "picker_work_median": 0.684
+  }
+ },
+ "budget 1 s, fix": {
+  "no_answer": {
+   "tasks": 404,
+   "offered": 404,
+   "found": 1,
+   "right": 1,
+   "wrong": 0,
+   "unjudged": 0,
+   "net": 1,
+   "right_where_LAST_not_right": 0,
+   "where_LAST_none": {
+    "tasks": 397,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 1,
+   "level_done": {
+    "2": 403,
+    "3": 1
+   },
+   "size_found": {
+    "5": 1
+   },
+   "uses_found": {
+    "1": 1
+   },
+   "work_median": 1.0,
+   "picker_work_median": 1.001
+  },
+  "wrong": {
+   "tasks": 13,
+   "offered": 12,
+   "found": 6,
+   "right": 2,
+   "wrong": 4,
+   "unjudged": 0,
+   "net": -6,
+   "right_where_LAST_not_right": 1,
+   "where_LAST_none": {
+    "tasks": 1,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 6,
+   "level_done": {
+    "1": 1,
+    "2": 11
+   },
+   "size_found": {
+    "2": 1,
+    "3": 5
+   },
+   "uses_found": {
+    "1": 5,
+    "2": 1
+   },
+   "work_median": 1.0,
+   "picker_work_median": 0.684
+  }
+ },
+ "budget 2 s, measured": {
+  "no_answer": {
+   "tasks": 404,
+   "offered": 404,
+   "found": 7,
+   "right": 6,
+   "wrong": 1,
+   "unjudged": 0,
+   "net": 4,
+   "right_where_LAST_not_right": 3,
+   "where_LAST_none": {
+    "tasks": 397,
+    "right": 3,
+    "wrong": 1,
+    "net": 1
+   },
+   "k1_size3_done": 9,
+   "level_done": {
+    "2": 395,
+    "3": 9
+   },
+   "size_found": {
+    "4": 2,
+    "5": 5
+   },
+   "uses_found": {
+    "1": 4,
+    "2": 3
+   },
+   "work_median": 2.0,
+   "picker_work_median": 1.001
+  },
+  "wrong": {
+   "tasks": 13,
+   "offered": 12,
+   "found": 7,
+   "right": 3,
+   "wrong": 4,
+   "unjudged": 0,
+   "net": -5,
+   "right_where_LAST_not_right": 2,
+   "where_LAST_none": {
+    "tasks": 1,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 10,
+   "level_done": {
+    "1": 1,
+    "2": 6,
+    "3": 5
+   },
+   "size_found": {
+    "2": 1,
+    "3": 4,
+    "5": 2
+   },
+   "uses_found": {
+    "1": 6,
+    "2": 1
+   },
+   "work_median": 1.279,
+   "picker_work_median": 0.684
+  }
+ },
+ "budget 2 s, fix": {
+  "no_answer": {
+   "tasks": 404,
+   "offered": 404,
+   "found": 7,
+   "right": 7,
+   "wrong": 0,
+   "unjudged": 0,
+   "net": 7,
+   "right_where_LAST_not_right": 3,
+   "where_LAST_none": {
+    "tasks": 397,
+    "right": 3,
+    "wrong": 0,
+    "net": 3
+   },
+   "k1_size3_done": 8,
+   "level_done": {
+    "2": 396,
+    "3": 8
+   },
+   "size_found": {
+    "4": 2,
+    "5": 5
+   },
+   "uses_found": {
+    "1": 6,
+    "2": 1
+   },
+   "work_median": 2.0,
+   "picker_work_median": 1.001
+  },
+  "wrong": {
+   "tasks": 13,
+   "offered": 12,
+   "found": 7,
+   "right": 3,
+   "wrong": 4,
+   "unjudged": 0,
+   "net": -5,
+   "right_where_LAST_not_right": 2,
+   "where_LAST_none": {
+    "tasks": 1,
+    "right": 0,
+    "wrong": 0,
+    "net": 0
+   },
+   "k1_size3_done": 10,
+   "level_done": {
+    "1": 1,
+    "2": 7,
+    "3": 4
+   },
+   "size_found": {
+    "2": 1,
+    "3": 5,
+    "5": 1
+   },
+   "uses_found": {
+    "1": 6,
+    "2": 1
+   },
+   "work_median": 1.403,
+   "picker_work_median": 0.684
+  }
+ },
+ "kill": {
+  "rule": "fewer than 5 net (right - 2 x wrong) new on the no-answer tasks at the better budget, measured version (KEPT_NAME_FIX off)",
+  "best_net": 4,
+  "verdict": "NOT WORTH BUILDING FOR SINGLE SHOT"
+ },
+ "fix_best_net": 7
+}

@@ -1,0 +1,269 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "floor-root",
+ "title": "Largest r with r*r <= n, by halving an interval",
+ "types": {
+  "in": "Int",
+  "out": "Int"
+ },
+ "args": [
+  "n"
+ ],
+ "requires": [],
+ "reference_python": "def solve(n):\n    r = 0\n    while (r + 1) * (r + 1) <= n:\n        r += 1\n    return r",
+ "cases": [
+  {
+   "input": 0,
+   "edge": true,
+   "output": 0
+  },
+  {
+   "input": 1,
+   "edge": true,
+   "output": 1
+  },
+  {
+   "input": 10,
+   "output": 3
+  },
+  {
+   "input": 30,
+   "output": 5
+  },
+  {
+   "input": 16,
+   "output": 4
+  },
+  {
+   "input": 99,
+   "output": 9
+  },
+  {
+   "input": 50,
+   "output": 7
+  }
+ ],
+ "steps": [
+  {
+   "name": "top",
+   "pattern": "direct",
+   "reads": [
+    "n"
+   ],
+   "type": "Int",
+   "python": "n + 1"
+  },
+  {
+   "name": "root",
+   "pattern": "repeat",
+   "reads": [
+    "n",
+    "top"
+   ],
+   "type": "Int",
+   "start": {
+    "low": "0",
+    "high": "top",
+    "mid": "top // 2"
+   },
+   "while": "high - low > 1",
+   "update": {
+    "low": "mid if mid * mid <= n else low",
+    "high": "high if mid * mid <= n else mid",
+    "mid": "(mid + high) // 2 if mid * mid <= n else (low + mid) // 2"
+   },
+   "at_most": "top",
+   "result": {
+    "var": "low",
+    "take": "last"
+   }
+  }
+ ],
+ "trace_cases": [
+  5,
+  3
+ ],
+ "traces": [
+  {
+   "case": 5,
+   "steps": {
+    "top": {
+     "value": 100
+    },
+    "root": {
+     "start": {
+      "low": 0,
+      "high": 100,
+      "mid": 50
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "low": 0,
+        "high": 100,
+        "mid": 50
+       },
+       "after": {
+        "low": 0,
+        "high": 50,
+        "mid": 25
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "low": 0,
+        "high": 50,
+        "mid": 25
+       },
+       "after": {
+        "low": 0,
+        "high": 25,
+        "mid": 12
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "low": 0,
+        "high": 25,
+        "mid": 12
+       },
+       "after": {
+        "low": 0,
+        "high": 12,
+        "mid": 6
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "low": 0,
+        "high": 12,
+        "mid": 6
+       },
+       "after": {
+        "low": 6,
+        "high": 12,
+        "mid": 9
+       }
+      },
+      {
+       "index": 4,
+       "before": {
+        "low": 6,
+        "high": 12,
+        "mid": 9
+       },
+       "after": {
+        "low": 9,
+        "high": 12,
+        "mid": 10
+       }
+      },
+      {
+       "index": 5,
+       "before": {
+        "low": 9,
+        "high": 12,
+        "mid": 10
+       },
+       "after": {
+        "low": 9,
+        "high": 10,
+        "mid": 9
+       }
+      }
+     ],
+     "at_most": 100,
+     "value": 9
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "top": {
+     "value": 31
+    },
+    "root": {
+     "start": {
+      "low": 0,
+      "high": 31,
+      "mid": 15
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "low": 0,
+        "high": 31,
+        "mid": 15
+       },
+       "after": {
+        "low": 0,
+        "high": 15,
+        "mid": 7
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "low": 0,
+        "high": 15,
+        "mid": 7
+       },
+       "after": {
+        "low": 0,
+        "high": 7,
+        "mid": 3
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "low": 0,
+        "high": 7,
+        "mid": 3
+       },
+       "after": {
+        "low": 3,
+        "high": 7,
+        "mid": 5
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "low": 3,
+        "high": 7,
+        "mid": 5
+       },
+       "after": {
+        "low": 5,
+        "high": 7,
+        "mid": 6
+       }
+      },
+      {
+       "index": 4,
+       "before": {
+        "low": 5,
+        "high": 7,
+        "mid": 6
+       },
+       "after": {
+        "low": 5,
+        "high": 6,
+        "mid": 5
+       }
+      }
+     ],
+     "at_most": 31,
+     "value": 5
+    }
+   }
+  }
+ ]
+}

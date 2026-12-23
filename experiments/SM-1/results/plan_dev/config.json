@@ -1,0 +1,21 @@
+{
+ "secs": 10.0,
+ "arms": "B1,PL",
+ "modes": "own,oracle,none",
+ "machines": [
+  "modk53",
+  "reset5",
+  "satreset4",
+  "track6",
+  "random4x2s13",
+  "modk42",
+  "modk43",
+  "modk52",
+  "reset4",
+  "satreset5",
+  "track4",
+  "track5",
+  "track7"
+ ],
+ "jobs": 78
+}

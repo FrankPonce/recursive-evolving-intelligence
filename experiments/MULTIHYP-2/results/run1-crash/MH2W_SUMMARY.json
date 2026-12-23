@@ -1,0 +1,170 @@
+{
+ "sets": {
+  "dev592": {
+   "B": {
+    "tasks": 592,
+    "hidden_valid": 175,
+    "wrong_fit": 2,
+    "errors": 0,
+    "mh_tasks": 177,
+    "multi_behaviour_tasks": 14,
+    "behaviours": 188,
+    "candidates": 918,
+    "widen_tasks": 0,
+    "widen_rounds": 0,
+    "widen_generated": 0,
+    "widen_harvested": 0,
+    "oracle_any": 169,
+    "oracle_tasks": 171
+   },
+   "W": {
+    "tasks": 592,
+    "hidden_valid": 76,
+    "wrong_fit": 2,
+    "errors": 99,
+    "mh_tasks": 78,
+    "multi_behaviour_tasks": 29,
+    "behaviours": 131,
+    "candidates": 485,
+    "widen_tasks": 72,
+    "widen_rounds": 360,
+    "widen_generated": 979374,
+    "widen_harvested": 59,
+    "oracle_any": 72,
+    "oracle_tasks": 72
+   },
+   "wins": 0,
+   "losses": 99,
+   "wrong_new": 2,
+   "wrong_removed": 2
+  },
+  "dev83": {
+   "B": {
+    "tasks": 77,
+    "hidden_valid": 24,
+    "wrong_fit": 6,
+    "errors": 0,
+    "mh_tasks": 35,
+    "multi_behaviour_tasks": 16,
+    "behaviours": 55,
+    "candidates": 177,
+    "widen_tasks": 0,
+    "widen_rounds": 0,
+    "widen_generated": 0,
+    "widen_harvested": 0,
+    "oracle_any": 23,
+    "oracle_tasks": 29
+   },
+   "W": {
+    "tasks": 77,
+    "hidden_valid": 15,
+    "wrong_fit": 6,
+    "errors": 10,
+    "mh_tasks": 25,
+    "multi_behaviour_tasks": 20,
+    "behaviours": 129,
+    "candidates": 224,
+    "widen_tasks": 24,
+    "widen_rounds": 120,
+    "widen_generated": 485114,
+    "widen_harvested": 106,
+    "oracle_any": 15,
+    "oracle_tasks": 20
+   },
+   "wins": 0,
+   "losses": 9,
+   "wrong_new": 0,
+   "wrong_removed": 0
+  },
+  "sm55": {
+   "B": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong_fit": 1,
+    "errors": 0,
+    "mh_tasks": 37,
+    "multi_behaviour_tasks": 6,
+    "behaviours": 43,
+    "candidates": 136,
+    "widen_tasks": 0,
+    "widen_rounds": 0,
+    "widen_generated": 0,
+    "widen_harvested": 0,
+    "oracle_any": 36,
+    "oracle_tasks": 37
+   },
+   "W": {
+    "tasks": 55,
+    "hidden_valid": 6,
+    "wrong_fit": 0,
+    "errors": 31,
+    "mh_tasks": 6,
+    "multi_behaviour_tasks": 0,
+    "behaviours": 6,
+    "candidates": 12,
+    "widen_tasks": 6,
+    "widen_rounds": 30,
+    "widen_generated": 28139,
+    "widen_harvested": 0,
+    "oracle_any": 6,
+    "oracle_tasks": 6
+   },
+   "wins": 0,
+   "losses": 30,
+   "wrong_new": 0,
+   "wrong_removed": 1
+  }
+ },
+ "wall_dev83": {
+  "B": {
+   "tasks": 77,
+   "hidden_valid": 31,
+   "wrong_fit": 11,
+   "errors": 0,
+   "mh_tasks": 47,
+   "multi_behaviour_tasks": 18,
+   "behaviours": 68,
+   "candidates": 222,
+   "widen_tasks": 0,
+   "widen_rounds": 0,
+   "widen_generated": 0,
+   "widen_harvested": 0,
+   "oracle_any": 33,
+   "oracle_tasks": 42
+  },
+  "W": {
+   "tasks": 77,
+   "hidden_valid": 32,
+   "wrong_fit": 10,
+   "errors": 0,
+   "mh_tasks": 47,
+   "multi_behaviour_tasks": 28,
+   "behaviours": 195,
+   "candidates": 473,
+   "widen_tasks": 47,
+   "widen_rounds": 235,
+   "widen_generated": 2221009,
+   "widen_harvested": 247,
+   "oracle_any": 35,
+   "oracle_tasks": 42
+  }
+ },
+ "totals": {
+  "B": {
+   "hidden_valid": 235,
+   "wrong_fit": 9
+  },
+  "W": {
+   "hidden_valid": 97,
+   "wrong_fit": 8
+  }
+ },
+ "rule1_each_set": false,
+ "rule2_more_solves": false,
+ "rule3_wrong_not_more": true,
+ "rule4_wall_dev83": true,
+ "rule5_unit_gate": true,
+ "rule6_determinism": true,
+ "errors": 140,
+ "verdict": "KEEP OFF"
+}

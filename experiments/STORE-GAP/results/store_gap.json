@@ -1,0 +1,144 @@
+{
+ "diagnostic": "STORE-GAP (LABELLED DIAGNOSTIC; REI trunk checkpoints)",
+ "checkpoints": 3,
+ "totals": {
+  "lost": 5,
+  "lost with stage-only operators": 5,
+  "tagged storage would keep": 5,
+  "common environment would keep": 5,
+  "exact translation keeps": 5
+ },
+ "per checkpoint": [
+  {
+   "checkpoint": "F0-F3_XYZW/ckpt/LOCAL+MEM+ACT__F0-F3_XYZW__r0/s7.r0.pkl",
+   "pool": 101,
+   "store": 69,
+   "recorded store rejections": {
+    "not executable in REI context": 2
+   },
+   "lost (distinct programs)": 1,
+   "lost": [
+    {
+     "via": "macfac-v1",
+     "source": "F0B:F0-B-L0-09",
+     "stage_only_ops": [
+      "e_scan0"
+     ],
+     "size": 4,
+     "store_env_executes": false,
+     "tagged_env_executes": true,
+     "common_env_executes": true,
+     "translation": "exact (validated; probe-equal)",
+     "translated_size": 12
+    }
+   ],
+   "library candidates rejected by the type filter": {
+    "unknown operator": 43,
+    "type mismatch": 25
+   },
+   "library rejections involving stage-only operators": {
+    "e_scan0": 1
+   },
+   "unknown names in rejected library candidates": {
+    "activated memory (d_m...)": 50,
+    "stage-only operator": 1
+   }
+  },
+  {
+   "checkpoint": "F4-F7_XYZW/ckpt/LOCAL+MEM+ACT__F4-F7_XYZW__r0/s7.r0.pkl",
+   "pool": 89,
+   "store": 55,
+   "recorded store rejections": {
+    "not executable in REI context": 1
+   },
+   "lost (distinct programs)": 1,
+   "lost": [
+    {
+     "via": "macfac-v1",
+     "source": "F7A:F7-A-L1-08",
+     "stage_only_ops": [
+      "e_scan0"
+     ],
+     "size": 5,
+     "store_env_executes": false,
+     "tagged_env_executes": true,
+     "common_env_executes": true,
+     "translation": "exact (validated; probe-equal)",
+     "translated_size": 13
+    }
+   ],
+   "library candidates rejected by the type filter": {
+    "type mismatch": 26,
+    "unknown operator": 17
+   },
+   "library rejections involving stage-only operators": {
+    "e_scan0": 1
+   },
+   "unknown names in rejected library candidates": {
+    "activated memory (d_m...)": 16,
+    "stage-only operator": 1
+   }
+  },
+  {
+   "checkpoint": "S0-S3_XYZW/ckpt/LOCAL+MEM+ACT__S0-S3_XYZW__r0/s7.r0.pkl",
+   "pool": 108,
+   "store": 64,
+   "recorded store rejections": {
+    "not executable in REI context": 4
+   },
+   "lost (distinct programs)": 3,
+   "lost": [
+    {
+     "via": "macfac-v1",
+     "source": "S2A:S2-A-L1-09",
+     "stage_only_ops": [
+      "e_scan0"
+     ],
+     "size": 4,
+     "store_env_executes": false,
+     "tagged_env_executes": true,
+     "common_env_executes": true,
+     "translation": "exact (validated; probe-equal)",
+     "translated_size": 12
+    },
+    {
+     "via": "macfac-v1",
+     "source": "S2A:S2-A-L1-10",
+     "stage_only_ops": [
+      "e_scan0"
+     ],
+     "size": 5,
+     "store_env_executes": false,
+     "tagged_env_executes": true,
+     "common_env_executes": true,
+     "translation": "exact (validated; probe-equal)",
+     "translated_size": 13
+    },
+    {
+     "via": "macfac-v1",
+     "source": "S1B:S1-B-L1-11",
+     "stage_only_ops": [
+      "e_scan0"
+     ],
+     "size": 5,
+     "store_env_executes": false,
+     "tagged_env_executes": true,
+     "common_env_executes": true,
+     "translation": "exact (validated; probe-equal)",
+     "translated_size": 13
+    }
+   ],
+   "library candidates rejected by the type filter": {
+    "type mismatch": 25,
+    "unknown operator": 54
+   },
+   "library rejections involving stage-only operators": {
+    "e_scan0": 3
+   },
+   "unknown names in rejected library candidates": {
+    "activated memory (d_m...)": 64,
+    "stage-only operator": 3
+   }
+  }
+ ]
+}

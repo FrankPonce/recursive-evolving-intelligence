@@ -1,0 +1,30 @@
+{
+ "diagnostic": "MBX-A0 analyst-side taxonomy (LABELLED DIAGNOSTIC; development or spent material)",
+ "tasks": 52,
+ "primary labels": {
+  "knowledge-access headroom demonstrated": 18,
+  "combined knowledge/search headroom": 18,
+  "genuinely unknown": 10,
+  "unresolved compositional limitation": 5,
+  "possible parameterization limitation": 1
+ },
+ "flag counts (non-exclusive)": {
+  "k_task_1x": 18,
+  "k_all_only": 0,
+  "knowledge_access": 18,
+  "search_reach": 3,
+  "combined": 18,
+  "selection_a0": 0,
+  "wrong_generalization": 1,
+  "expressibility_demonstrated": 36,
+  "unresolved": 16
+ },
+ "coverage levels (summed over tasks; finite behavioral matching)": {
+  "present": 14,
+  "probe_supported": 11,
+  "executable": 14,
+  "searchable": 9,
+  "selected": 5,
+  "used": 2
+ }
+}

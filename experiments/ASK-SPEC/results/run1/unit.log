@@ -1,0 +1,8 @@
+......./root/exn/experiments/EXT-3/bench_mode.py:215: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgri6ua9o/failed.jsonl' mode='r' encoding='utf-8'>
+  for l in open(f, encoding='utf-8'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+............
+----------------------------------------------------------------------
+Ran 19 tests in 0.170s
+
+OK

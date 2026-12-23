@@ -1,0 +1,190 @@
+{
+ "in_clusters": {
+  "failed": 383,
+  "solvable": 280,
+  "unsolvable": 102
+ },
+ "outside": {
+  "failed": 27,
+  "solvable": 20,
+  "unsolvable": 7
+ },
+ "clusters": [
+  {
+   "cluster": 1,
+   "failed": 85,
+   "solvable": 60,
+   "unsolvable": 25,
+   "solved_same_signature": 8,
+   "n_relations": null
+  },
+  {
+   "cluster": 2,
+   "failed": 37,
+   "solvable": 23,
+   "unsolvable": 14,
+   "solved_same_signature": 2,
+   "n_relations": null
+  },
+  {
+   "cluster": 3,
+   "failed": 33,
+   "solvable": 29,
+   "unsolvable": 4,
+   "solved_same_signature": 14,
+   "n_relations": null
+  },
+  {
+   "cluster": 4,
+   "failed": 31,
+   "solvable": 22,
+   "unsolvable": 9,
+   "solved_same_signature": 1,
+   "n_relations": null
+  },
+  {
+   "cluster": 5,
+   "failed": 28,
+   "solvable": 22,
+   "unsolvable": 6,
+   "solved_same_signature": 10,
+   "n_relations": null
+  },
+  {
+   "cluster": 6,
+   "failed": 25,
+   "solvable": 23,
+   "unsolvable": 2,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 7,
+   "failed": 23,
+   "solvable": 12,
+   "unsolvable": 11,
+   "solved_same_signature": 2,
+   "n_relations": null
+  },
+  {
+   "cluster": 8,
+   "failed": 18,
+   "solvable": 17,
+   "unsolvable": 1,
+   "solved_same_signature": 2,
+   "n_relations": null
+  },
+  {
+   "cluster": 9,
+   "failed": 13,
+   "solvable": 6,
+   "unsolvable": 7,
+   "solved_same_signature": 31,
+   "n_relations": null
+  },
+  {
+   "cluster": 10,
+   "failed": 11,
+   "solvable": 9,
+   "unsolvable": 2,
+   "solved_same_signature": 1,
+   "n_relations": null
+  },
+  {
+   "cluster": 11,
+   "failed": 10,
+   "solvable": 7,
+   "unsolvable": 3,
+   "solved_same_signature": 7,
+   "n_relations": null
+  },
+  {
+   "cluster": 12,
+   "failed": 9,
+   "solvable": 9,
+   "unsolvable": 0,
+   "solved_same_signature": 2,
+   "n_relations": null
+  },
+  {
+   "cluster": 13,
+   "failed": 9,
+   "solvable": 3,
+   "unsolvable": 6,
+   "solved_same_signature": 26,
+   "n_relations": null
+  },
+  {
+   "cluster": 14,
+   "failed": 9,
+   "solvable": 8,
+   "unsolvable": 1,
+   "solved_same_signature": 5,
+   "n_relations": null
+  },
+  {
+   "cluster": 15,
+   "failed": 8,
+   "solvable": 8,
+   "unsolvable": 0,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 16,
+   "failed": 7,
+   "solvable": 7,
+   "unsolvable": 0,
+   "solved_same_signature": 3,
+   "n_relations": null
+  },
+  {
+   "cluster": 17,
+   "failed": 6,
+   "solvable": 4,
+   "unsolvable": 2,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 18,
+   "failed": 5,
+   "solvable": 2,
+   "unsolvable": 3,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 19,
+   "failed": 5,
+   "solvable": 4,
+   "unsolvable": 0,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 20,
+   "failed": 4,
+   "solvable": 0,
+   "unsolvable": 4,
+   "solved_same_signature": 9,
+   "n_relations": null
+  },
+  {
+   "cluster": 21,
+   "failed": 4,
+   "solvable": 4,
+   "unsolvable": 0,
+   "solved_same_signature": 0,
+   "n_relations": null
+  },
+  {
+   "cluster": 22,
+   "failed": 3,
+   "solvable": 1,
+   "unsolvable": 2,
+   "solved_same_signature": 1,
+   "n_relations": null
+  }
+ ]
+}

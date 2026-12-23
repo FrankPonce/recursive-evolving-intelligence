@@ -1,0 +1,104 @@
+{
+ "family": "SM0-D6",
+ "material": "development",
+ "machines": {
+  "random3x2s11": {
+   "family": "random",
+   "params": {
+    "Q": 3,
+    "A": 2,
+    "seed": 11
+   },
+   "Q": 3,
+   "A": 2,
+   "delta": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "lam": [
+    1,
+    0,
+    0
+   ],
+   "dev_family": "D6"
+  },
+  "random3x3s12": {
+   "family": "random",
+   "params": {
+    "Q": 3,
+    "A": 3,
+    "seed": 12
+   },
+   "Q": 3,
+   "A": 3,
+   "delta": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "lam": [
+    0,
+    1,
+    1
+   ],
+   "dev_family": "D6"
+  },
+  "random4x2s13": {
+   "family": "random",
+   "params": {
+    "Q": 4,
+    "A": 2,
+    "seed": 13
+   },
+   "Q": 4,
+   "A": 2,
+   "delta": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "lam": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "dev_family": "D6"
+  }
+ }
+}

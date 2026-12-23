@@ -1,0 +1,87 @@
+
+=== 2026-12-21T04:56:58Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+cfbbdbef3f43aae228dacd2ed34346610cfa544bbec93feb2bdf2f535b3e0a9c  data/ext3/lf_train.jsonl
+
+=== 2026-12-21T04:56:58Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T04:58:20Z [1 min] 2 archives (5 pre-learned libraries in parallel, 10 s per task)
+ALL: {"tasks": 681, "fit": 182, "learned_hidden_valid": 164, "learned_hidden_invalid": 18, "consolidations": 62, "by_part": {"families": [592, 152], "list_functions_train": [89, 30]}, "library": 154, "solu
+NOT0: {"tasks": 533, "fit": 132, "learned_hidden_valid": 124, "learned_hidden_invalid": 8, "consolidations": 49, "by_part": {"families": [444, 102], "list_functions_train": [89, 30]}, "library": 123, "solut
+NOT1: {"tasks": 533, "fit": 133, "learned_hidden_valid": 119, "learned_hidden_invalid": 14, "consolidations": 49, "by_part": {"families": [444, 104], "list_functions_train": [89, 29]}, "library": 119, "solu
+NOT2: {"tasks": 533, "fit": 152, "learned_hidden_valid": 142, "learned_hidden_invalid": 10, "consolidations": 49, "by_part": {"families": [444, 123], "list_functions_train": [89, 29]}, "library": 145, "solu
+NOT3: {"tasks": 533, "fit": 147, "learned_hidden_valid": 131, "learned_hidden_invalid": 16, "consolidations": 49, "by_part": {"families": [444, 117], "list_functions_train": [89, 30]}, "library": 143, "solu
+
+=== 2026-12-21T05:19:29Z [22 min] 3 single shot, work 10 s, arm NEW+ALL+M2r+W2: BASE / LIB / REL8 / P6 on every set
+dev592_S0 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 51, "hidden_valid": 49, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592_S0 LIB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 43, "hidden_valid": 42, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+dev592_S0 REL8: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 56, "hidden_valid": 54, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592_S0 P6: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 55, "hidden_valid": 53, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 40, "hidden_valid": 40, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 LIB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 36, "hidden_valid": 33, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 REL8: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 42, "hidden_valid": 38, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 P6: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 40, "hidden_valid": 37, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 43, "hidden_valid": 43, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 LIB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 44, "hidden_valid": 38, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 REL8: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 44, "hidden_valid": 40, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 P6: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 44, "hidden_valid": 40, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 43, "hidden_valid": 43, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 LIB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 46, "hidden_valid": 46, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 REL8: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 45, "hidden_valid": 45, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 P6: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 46, "hidden_valid": 46, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev83 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+dev83 LIB: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 29, "hidden_valid": 17, "wrong_fit": 7, "compiled_disagree": 0, "errors": 0}}
+dev83 REL8: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 21, "wrong_fit": 9, "compiled_disagree": 0, "errors": 0}}
+dev83 P6: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 21, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+sm55 BASE: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+sm55 LIB: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 11, "hidden_valid": 11, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+sm55 REL8: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 13, "hidden_valid": 13, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+sm55 P6: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 12, "hidden_valid": 12, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T05:40:46Z [43 min] 4 lifelong, cascade, streams S0-S3:XYZW,S0-S3:ZWXY,S0-S3:YZWX,S0-S3:WXYZ,S0-S3:WZYX,S0-S3:YXWZ,S0-S3:ZYXW,S0-S3:XWZY: BASE, P6 (then LIB-1 arms)
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XWZY ok
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XWZY ok
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:XWZY ok
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+
+=== 2026-12-21T09:37:53Z [280 min] 5 frozen default-on verdict (P6 vs BASE)
+| set | BASE | LIB | REL8 | P6 |
+|---|---|---|---|---|
+| dev592_S0 | 49 / 2 | 42 / 1 | 54 / 2 | 53 / 2 |
+| dev592_S1 | 40 / 0 | 33 / 3 | 38 / 4 | 37 / 3 |
+| dev592_S2 | 43 / 0 | 38 / 6 | 40 / 4 | 40 / 4 |
+| dev592_S3 | 43 / 0 | 46 / 0 | 45 / 0 | 46 / 0 |
+| dev83 | 20 / 10 | 17 / 7 | 21 / 9 | 21 / 10 |
+| sm55 | 12 / 0 | 11 / 0 | 13 / 0 | 12 / 0 |
+| lifelong | 1240 / 86 | - | - | 1267 / 88 |
+
+(hidden-valid / wrong fits)
+
+- no set lower: FAIL
+- total higher: PASS
+- single-shot wrong fits not higher: FAIL
+- lifelong wrong fits not higher: FAIL
+- unit gate: PASS
+- totals: BASE 1447, P6 1476; sets lower: ['dev592_S1', 'dev592_S2']; wrong fits single-shot {'BASE': 12, 'P6': 19}, lifelong {'BASE': 86, 'P6': 88}
+
+VERDICT: KEEP OFF
+done in 280 min

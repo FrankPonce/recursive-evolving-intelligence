@@ -1,0 +1,569 @@
+{
+ "verdict": "FAIL",
+ "checks": {
+  "TAUGHT - BASE >= 10": false,
+  "TAUGHT - PLACEBO >= 8": true,
+  "wrong fits up by at most 3": true,
+  "controls down by at most 1": false,
+  "dev592 down by at most 3": false
+ },
+ "by_part": {
+  "compositions": {
+   "problems": 32,
+   "hidden_valid": {
+    "BASE": 3,
+    "TAUGHT": 8,
+    "PLACEBO": 3,
+    "EXAMPLES": 3
+   },
+   "TAUGHT - PLACEBO": 5,
+   "TAUGHT - BASE": 5,
+   "TAUGHT - EXAMPLES": 5,
+   "TAUGHT against PLACEBO": {
+    "gained": 6,
+    "lost": 1,
+    "both": 2
+   }
+  },
+  "direct": {
+   "problems": 32,
+   "hidden_valid": {
+    "BASE": 7,
+    "TAUGHT": 7,
+    "PLACEBO": 4,
+    "EXAMPLES": 8
+   },
+   "TAUGHT - PLACEBO": 3,
+   "TAUGHT - BASE": 0,
+   "TAUGHT - EXAMPLES": -1,
+   "TAUGHT against PLACEBO": {
+    "gained": 3,
+    "lost": 0,
+    "both": 4
+   }
+  },
+  "control": {
+   "problems": 16,
+   "hidden_valid": {
+    "BASE": 5,
+    "TAUGHT": 3,
+    "PLACEBO": 3,
+    "EXAMPLES": 5
+   },
+   "TAUGHT - PLACEBO": 0,
+   "TAUGHT - BASE": -2,
+   "TAUGHT - EXAMPLES": -2,
+   "TAUGHT against PLACEBO": {
+    "gained": 0,
+    "lost": 0,
+    "both": 3
+   }
+  },
+  "all without window-totals": {
+   "problems": 73,
+   "hidden_valid": {
+    "BASE": 15,
+    "TAUGHT": 16,
+    "PLACEBO": 10,
+    "EXAMPLES": 16
+   },
+   "TAUGHT - PLACEBO": 6,
+   "TAUGHT - BASE": 1,
+   "TAUGHT - EXAMPLES": 0,
+   "TAUGHT against PLACEBO": {
+    "gained": 7,
+    "lost": 1,
+    "both": 9
+   }
+  },
+  "compositions without window-totals": {
+   "problems": 27,
+   "hidden_valid": {
+    "BASE": 3,
+    "TAUGHT": 6,
+    "PLACEBO": 3,
+    "EXAMPLES": 3
+   },
+   "TAUGHT - PLACEBO": 3,
+   "TAUGHT - BASE": 3,
+   "TAUGHT - EXAMPLES": 3,
+   "TAUGHT against PLACEBO": {
+    "gained": 4,
+    "lost": 1,
+    "both": 2
+   }
+  }
+ },
+ "integrity": {
+  "test complete": true,
+  "dev592 complete": true,
+  "no solve errors": true,
+  "compiled programs agree": true,
+  "BASE+STAGE same outcomes": true
+ },
+ "identity": {
+  "compared": 592,
+  "different_outcome": 0,
+  "different_units": 0
+ },
+ "lessons": {
+  "TAUGHT": {
+   "lessons": 16,
+   "acquired_from_steps": 10,
+   "acquired_by_search": 2,
+   "reference_s": 5001.7,
+   "fresh_exact": 9,
+   "fresh": {
+    "best-block": {
+     "inputs": 300,
+     "agree": 266
+    },
+    "binary-search": {
+     "inputs": 300,
+     "agree": 270
+    },
+    "count-value": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "insert-sorted": {
+     "inputs": 300,
+     "agree": 183
+    },
+    "max-with-position": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "merge-sorted": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "middle-and-mean": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "running-totals": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "window-totals": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "frequency-table": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "range-total": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "remove-duplicates": {
+     "inputs": 300,
+     "agree": 300
+    }
+   },
+   "failed_sub_steps": {
+    "find-value": {
+     "step": null,
+     "part": "no assembly reproduces every case"
+    },
+    "remove-duplicates": {
+     "step": null,
+     "part": "no assembly reproduces every case"
+    },
+    "run-lengths": {
+     "step": null,
+     "part": "no assembly reproduces every case"
+    },
+    "merge-sorted": {
+     "step": null,
+     "part": "no assembly reproduces every case"
+    },
+    "group-totals": {
+     "step": "slot_totals",
+     "part": "update of totals"
+    },
+    "fewest-coins": {
+     "step": "coin_turns",
+     "part": "rule"
+    }
+   }
+  },
+  "PLACEBO": {
+   "lessons": 16,
+   "acquired_from_steps": 11,
+   "acquired_by_search": 0,
+   "reference_s": 7371.8,
+   "fresh_exact": 6,
+   "fresh": {
+    "back-to-front-scale": {
+     "inputs": 300,
+     "agree": 136
+    },
+    "crossed-partners": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "gear-pairs": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "hopping-marker": {
+     "inputs": 300,
+     "agree": 98
+    },
+    "lamp-and-dial": {
+     "inputs": 300,
+     "agree": 66
+    },
+    "mirror-token": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "opposite-gaps": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "place-tilt": {
+     "inputs": 300,
+     "agree": 48
+    },
+    "swap-registers": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "latched-gaps": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "third-skip-mirror": {
+     "inputs": 300,
+     "agree": 26
+    }
+   },
+   "failed_sub_steps": {
+    "circle-knockout": {
+     "step": "taken_order",
+     "part": "update of circle"
+    },
+    "digit-pairs": {
+     "step": null,
+     "part": "no assembly reproduces every case"
+    },
+    "fold-and-flip": {
+     "step": "flipped",
+     "part": "update of back"
+    },
+    "carry-weave": {
+     "step": "woven",
+     "part": "rule"
+    },
+    "conveyor-fold": {
+     "step": "belt_end",
+     "part": "update of belt"
+    }
+   }
+  },
+  "EXAMPLES": {
+   "lessons": 16,
+   "acquired_from_steps": 0,
+   "acquired_by_search": 6,
+   "reference_s": 286.8,
+   "fresh_exact": 4,
+   "fresh": {
+    "best-block": {
+     "inputs": 300,
+     "agree": 134
+    },
+    "count-value": {
+     "inputs": 300,
+     "agree": 134
+    },
+    "insert-sorted": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "merge-sorted": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "running-totals": {
+     "inputs": 300,
+     "agree": 300
+    },
+    "remove-duplicates": {
+     "inputs": 300,
+     "agree": 300
+    }
+   },
+   "failed_sub_steps": {}
+  }
+ },
+ "test": {
+  "BASE": {
+   "problems": 80,
+   "hidden_valid": 15,
+   "wrong_fits": 6,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "control": 5,
+    "direct": 7,
+    "composition": 3
+   },
+   "via": {
+    "deduce": 3,
+    "bidir": 10,
+    "decompose-v1": 1,
+    "conceptgraph-v1": 1
+   },
+   "solves_calling_a_procedure": 0,
+   "procedures_used": {},
+   "solved_within_reference_s": {
+    "0.1": 1,
+    "0.3": 2,
+    "1": 9,
+    "3": 13,
+    "10": 15
+   },
+   "median_reference_s_to_solve": 0.554
+  },
+  "TAUGHT": {
+   "problems": 80,
+   "hidden_valid": 18,
+   "wrong_fits": 4,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "control": 3,
+    "direct": 7,
+    "composition": 8
+   },
+   "via": {
+    "deduce": 2,
+    "bidir": 11,
+    "taught": 5
+   },
+   "solves_calling_a_procedure": 13,
+   "procedures_used": {
+    "merge-sorted": 4,
+    "frequency-table": 3,
+    "window-totals": 2,
+    "middle-and-mean": 3,
+    "count-value": 1,
+    "remove-duplicates": 3,
+    "running-totals": 3,
+    "max-with-position": 2
+   },
+   "solved_within_reference_s": {
+    "0.1": 1,
+    "0.3": 4,
+    "1": 10,
+    "3": 14,
+    "10": 18
+   },
+   "median_reference_s_to_solve": 0.554
+  },
+  "PLACEBO": {
+   "problems": 80,
+   "hidden_valid": 10,
+   "wrong_fits": 3,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "control": 3,
+    "direct": 4,
+    "composition": 3
+   },
+   "via": {
+    "deduce": 3,
+    "bidir": 7
+   },
+   "solves_calling_a_procedure": 0,
+   "procedures_used": {},
+   "solved_within_reference_s": {
+    "0.1": 0,
+    "0.3": 0,
+    "1": 2,
+    "3": 7,
+    "10": 10
+   },
+   "median_reference_s_to_solve": 2.532
+  },
+  "EXAMPLES": {
+   "problems": 80,
+   "hidden_valid": 16,
+   "wrong_fits": 4,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "control": 5,
+    "direct": 8,
+    "composition": 3
+   },
+   "via": {
+    "deduce": 2,
+    "bidir": 8,
+    "taught": 4,
+    "decompose-v1": 1,
+    "conceptgraph-v1": 1
+   },
+   "solves_calling_a_procedure": 7,
+   "procedures_used": {
+    "remove-duplicates": 4,
+    "running-totals": 2,
+    "insert-sorted": 1,
+    "count-value": 2
+   },
+   "solved_within_reference_s": {
+    "0.1": 4,
+    "0.3": 4,
+    "1": 9,
+    "3": 11,
+    "10": 16
+   },
+   "median_reference_s_to_solve": 0.554
+  }
+ },
+ "dev592": {
+  "BASE": {
+   "problems": 592,
+   "hidden_valid": 131,
+   "wrong_fits": 7,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "dev": 131
+   },
+   "via": {
+    "deduce": 61,
+    "bidir": 47,
+    "conceptgraph-v1": 5,
+    "decompose-v1": 13,
+    "macfac-v1": 5
+   },
+   "solves_calling_a_procedure": 0,
+   "procedures_used": {},
+   "solved_within_reference_s": {
+    "0.1": 43,
+    "0.3": 58,
+    "1": 60,
+    "3": 104,
+    "10": 131
+   },
+   "median_reference_s_to_solve": 1.478
+  },
+  "BASE+STAGE": {
+   "problems": 592,
+   "hidden_valid": 131,
+   "wrong_fits": 7,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "dev": 131
+   },
+   "via": {
+    "deduce": 61,
+    "bidir": 47,
+    "conceptgraph-v1": 5,
+    "decompose-v1": 13,
+    "macfac-v1": 5
+   },
+   "solves_calling_a_procedure": 0,
+   "procedures_used": {},
+   "solved_within_reference_s": {
+    "0.1": 43,
+    "0.3": 58,
+    "1": 60,
+    "3": 104,
+    "10": 131
+   },
+   "median_reference_s_to_solve": 1.478
+  },
+  "TAUGHT": {
+   "problems": 592,
+   "hidden_valid": 108,
+   "wrong_fits": 9,
+   "errors": 0,
+   "compile_errors": 0,
+   "compiled_disagree": 0,
+   "by_kind": {
+    "dev": 108
+   },
+   "via": {
+    "deduce": 53,
+    "bidir": 32,
+    "macfac-v1": 4,
+    "taught": 19
+   },
+   "solves_calling_a_procedure": 22,
+   "procedures_used": {
+    "remove-duplicates": 11,
+    "window-totals": 4,
+    "best-block": 1,
+    "running-totals": 7
+   },
+   "solved_within_reference_s": {
+    "0.1": 2,
+    "0.3": 8,
+    "1": 18,
+    "3": 70,
+    "10": 108
+   },
+   "median_reference_s_to_solve": 2.124
+  }
+ },
+ "test_pairs": {
+  "BASE": {
+   "gained": 7,
+   "lost": 4,
+   "both": 11,
+   "cheaper_by_half": 2,
+   "dearer_by_double": 5,
+   "reference_s_both": [
+    17.14,
+    7.87
+   ]
+  },
+  "PLACEBO": {
+   "gained": 9,
+   "lost": 1,
+   "both": 9,
+   "cheaper_by_half": 3,
+   "dearer_by_double": 0,
+   "reference_s_both": [
+    13.84,
+    21.96
+   ]
+  },
+  "EXAMPLES": {
+   "gained": 7,
+   "lost": 5,
+   "both": 11,
+   "cheaper_by_half": 0,
+   "dearer_by_double": 5,
+   "reference_s_both": [
+    17.14,
+    11.18
+   ]
+  }
+ },
+ "dev592_pairs": {
+  "gained": 5,
+  "lost": 28,
+  "both": 103,
+  "cheaper_by_half": 6,
+  "dearer_by_double": 91,
+  "reference_s_both": [
+   282.35,
+   80.61
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "gates": {
+  "identity gates of 1b and 3a": true,
+  "at least 2000 enumerator runs compared": true,
+  "the same test modules in all arms": true,
+  "no test fails in A or B that passes in P": true,
+  "test_const_compose and test_stage_pools pass completely in every arm": true
+ },
+ "pass": true,
+ "smoke": false,
+ "pool_runs": 2816,
+ "fresh": {
+  "A": {},
+  "B": {}
+ }
+}

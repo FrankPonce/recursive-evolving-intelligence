@@ -1,0 +1,2 @@
+Model name:                              AMD EPYC 7B12 64-Core Processor
+BIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz

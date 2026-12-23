@@ -1,0 +1,87 @@
+{
+ "prereg": "PREREG_EXT1.md",
+ "material": "evaluation",
+ "tasks": 200,
+ "arms": {
+  "TG": {
+   "hidden_valid": 61,
+   "visible_only": 4,
+   "gains_vs_P": [
+    "c171",
+    "c187",
+    "c237"
+   ],
+   "losses_vs_P": [
+    "c002",
+    "c082"
+   ],
+   "task_cpu": 1347.4,
+   "setup_cpu": 0.03,
+   "cpu_per_solve": 22.09
+  },
+  "P": {
+   "hidden_valid": 60,
+   "visible_only": 2,
+   "gains_vs_P": [],
+   "losses_vs_P": [],
+   "task_cpu": 1884.8,
+   "setup_cpu": 0.0,
+   "cpu_per_solve": 31.41
+  },
+  "DG": {
+   "hidden_valid": 59,
+   "visible_only": 4,
+   "gains_vs_P": [
+    "c187"
+   ],
+   "losses_vs_P": [
+    "c002",
+    "c082"
+   ],
+   "task_cpu": 1338.8,
+   "setup_cpu": 0.02,
+   "cpu_per_solve": 22.69
+  },
+  "TIG": {
+   "hidden_valid": 58,
+   "visible_only": 4,
+   "gains_vs_P": [
+    "c187"
+   ],
+   "losses_vs_P": [
+    "c002",
+    "c082",
+    "c227"
+   ],
+   "task_cpu": 1317.9,
+   "setup_cpu": 0.03,
+   "cpu_per_solve": 22.72
+  }
+ },
+ "TG_vs_P": {
+  "gains": 3,
+  "losses": 2,
+  "mcnemar_exact_p": 1.0
+ },
+ "accessibility_4C": [
+  {
+   "task": "c171",
+   "hidden_valid": false,
+   "generated": 800000
+  },
+  {
+   "task": "c187",
+   "hidden_valid": false,
+   "generated": 800000
+  },
+  {
+   "task": "c237",
+   "hidden_valid": false,
+   "generated": 800000
+  }
+ ],
+ "curriculum_sha256": {
+  "cs_v0.json": "2411c38248170a80353bf841e351d088c8d13bf78454676a0d07dd2bf5c417a9",
+  "math_v1.json": "181396aaf3340c879557723d2f77b8ef243cdb9c6d0f0e54c64348a973940f83"
+ }
+}

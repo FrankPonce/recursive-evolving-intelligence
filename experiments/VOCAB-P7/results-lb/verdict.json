@@ -1,0 +1,154 @@
+{
+ "single_shot": {
+  "dev592_S0": {
+   "BASE": {
+    "hv": 49,
+    "wrong": 2,
+    "tasks": 148
+   },
+   "P7LB": {
+    "hv": 51,
+    "wrong": 2,
+    "tasks": 148
+   }
+  },
+  "dev592_S1": {
+   "BASE": {
+    "hv": 40,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P7LB": {
+    "hv": 37,
+    "wrong": 0,
+    "tasks": 148
+   }
+  },
+  "dev592_S2": {
+   "BASE": {
+    "hv": 43,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P7LB": {
+    "hv": 44,
+    "wrong": 0,
+    "tasks": 148
+   }
+  },
+  "dev592_S3": {
+   "BASE": {
+    "hv": 49,
+    "wrong": 0,
+    "tasks": 148
+   },
+   "P7LB": {
+    "hv": 48,
+    "wrong": 0,
+    "tasks": 148
+   }
+  },
+  "dev83": {
+   "BASE": {
+    "hv": 24,
+    "wrong": 6,
+    "tasks": 77
+   },
+   "P7LB": {
+    "hv": 24,
+    "wrong": 6,
+    "tasks": 77
+   }
+  },
+  "sm55": {
+   "BASE": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55
+   },
+   "P7LB": {
+    "hv": 29,
+    "wrong": 1,
+    "tasks": 55
+   }
+  },
+  "wall_dev83": {
+   "BASE": {
+    "hv": 30,
+    "wrong": 11,
+    "tasks": 77,
+    "runs": [
+     [
+      30,
+      11
+     ],
+     [
+      30,
+      11
+     ],
+     [
+      30,
+      11
+     ]
+    ]
+   },
+   "P7LB": {
+    "hv": 30,
+    "wrong": 12,
+    "tasks": 77,
+    "runs": [
+     [
+      30,
+      12
+     ],
+     [
+      30,
+      12
+     ],
+     [
+      30,
+      12
+     ]
+    ]
+   }
+  }
+ },
+ "lifelong": {
+  "BASE": {
+   "hv": 1324,
+   "wrong": 65,
+   "library": 340,
+   "families": {
+    "S0": 419,
+    "S1": 262,
+    "S2": 319,
+    "S3": 324
+   },
+   "streams": 8
+  },
+  "P7LB": {
+   "hv": 1326,
+   "wrong": 60,
+   "library": 522,
+   "families": {
+    "S0": 409,
+    "S1": 261,
+    "S2": 317,
+    "S3": 339
+   },
+   "streams": 8
+  }
+ },
+ "checks": {
+  "no set or family group lower": false,
+  "total higher": false,
+  "single-shot wrong fits not higher": false,
+  "lifelong wrong fits not higher": true,
+  "unit gate": true
+ },
+ "totals": {
+  "BASE": 1595,
+  "P7LB": 1589
+ },
+ "verdict": "KEEP OFF"
+}

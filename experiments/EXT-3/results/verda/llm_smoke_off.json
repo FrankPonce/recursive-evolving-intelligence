@@ -1,0 +1,142 @@
+{
+ "config": {
+  "backend": "openai",
+  "model": "Qwen/Qwen3.5-2B",
+  "think": "off",
+  "mode": "program",
+  "track": "examples",
+  "policy": "visible-3",
+  "max_tokens": 4096,
+  "ctx": 16384,
+  "seed": 20261220,
+  "workers": 1,
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 2.0
+  }
+ },
+ "summary": {
+  "tasks": 3,
+  "hidden_scored": 3,
+  "hidden_pass": 3,
+  "visible_pass": 3,
+  "errors": 0,
+  "calls": 5,
+  "completion_tokens": 12481,
+  "prompt_tokens": 5448,
+  "truncated_calls": 1,
+  "no_answer_calls": 0,
+  "latency_s_sum": 67.28,
+  "wall_s": 67.48,
+  "workers": 1,
+  "gpu": {
+   "available": true,
+   "samples": 68,
+   "seconds": 67.0,
+   "energy_j": 19283.4,
+   "mean_w": 286.2,
+   "max_w": 300.17,
+   "peak_mem_mib": 42241.0,
+   "method": "nvidia-smi power.draw, 1 s, trapezoid"
+  }
+ },
+ "rows": [
+  {
+   "id": "smoke/double",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 8,
+   "attempts": 1,
+   "calls": [
+    {
+     "prompt_tokens": 186,
+     "completion_tokens": 1112,
+     "latency_s": 5.907096247000027,
+     "finish_reason": "stop",
+     "response_sha256": "54084a2ffb429a13",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "smoke/sort-desc",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 8,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": 234,
+     "completion_tokens": 4096,
+     "latency_s": 21.61801212100005,
+     "finish_reason": "length",
+     "response_sha256": "7af0758b658c2271",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4382,
+     "completion_tokens": 3669,
+     "latency_s": 20.72286882999998,
+     "finish_reason": "stop",
+     "response_sha256": "5467c0001e547647",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "smoke/sum",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 8,
+   "attempts": 2,
+   "calls": [
+    {
+     "prompt_tokens": 157,
+     "completion_tokens": 1746,
+     "latency_s": 9.210759339000049,
+     "finish_reason": "stop",
+     "response_sha256": "79feefaee3713bde",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 489,
+     "completion_tokens": 1858,
+     "latency_s": 9.820664992000047,
+     "finish_reason": "stop",
+     "response_sha256": "6ba1ec1e82a707a5",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  }
+ ]
+}

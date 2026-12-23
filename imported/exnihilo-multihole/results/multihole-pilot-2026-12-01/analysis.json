@@ -1,0 +1,354 @@
+{
+ "means": {
+  "unary": {
+   "inter@1000": 0,
+   "inter@3000": 0,
+   "deep@3000": 1.15,
+   "library": 40.85,
+   "binary": 0,
+   "binary_use": 0.0,
+   "seconds": 18.935260465006287,
+   "work": 124512.8,
+   "solved_with_binary": 0
+  },
+  "bin-affordance": {
+   "inter@1000": 0,
+   "inter@3000": 0,
+   "deep@3000": 1.15,
+   "library": 51.3,
+   "binary": 13.95,
+   "binary_use": 0.07805,
+   "seconds": 19.44567809500295,
+   "work": 131854.3,
+   "solved_with_binary": 0
+  },
+  "bin-compression": {
+   "inter@1000": 0,
+   "inter@3000": 0.05,
+   "deep@3000": 0.9,
+   "library": 60.95,
+   "binary": 25.8,
+   "binary_use": 0.10645,
+   "seconds": 19.58706978999835,
+   "work": 140802.45,
+   "solved_with_binary": 0
+  },
+  "bin-random": {
+   "inter@1000": 0,
+   "inter@3000": 0,
+   "deep@3000": 1.65,
+   "library": 64,
+   "binary": 37.5,
+   "binary_use": 0.08203333333333333,
+   "seconds": 13.66690168500063,
+   "work": 114641.75,
+   "solved_with_binary": 0
+  },
+  "hand": {
+   "inter@1000": 0.75,
+   "inter@3000": 1.25,
+   "deep@3000": 1.25,
+   "library": 37.75,
+   "binary": 0,
+   "binary_use": 0.0,
+   "seconds": 17.018117185003938,
+   "work": 116504.35,
+   "solved_with_binary": 0
+  },
+  "random6": {
+   "inter@1000": 0,
+   "inter@3000": 0,
+   "deep@3000": 0.3,
+   "library": 0,
+   "binary": 0,
+   "binary_use": 0.0,
+   "seconds": 5.534538770001381,
+   "work": 89284.45,
+   "solved_with_binary": 0
+  }
+ },
+ "vs_unary": {
+  "bin-affordance/inter/equal_trials": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-affordance/inter/equal_seconds": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-affordance/inter/equal_work": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-affordance/deep/equal_trials": {
+   "mean": 0,
+   "ci95": [
+    -0.45,
+    0.4
+   ],
+   "pos": 6,
+   "neg": 5
+  },
+  "bin-affordance/deep/equal_seconds": {
+   "mean": -0.05,
+   "ci95": [
+    -0.5,
+    0.35
+   ],
+   "pos": 5,
+   "neg": 5
+  },
+  "bin-affordance/deep/equal_work": {
+   "mean": -0.05,
+   "ci95": [
+    -0.5,
+    0.35
+   ],
+   "pos": 5,
+   "neg": 5
+  },
+  "bin-compression/inter/equal_trials": {
+   "mean": 0.05,
+   "ci95": [
+    0,
+    0.15
+   ],
+   "pos": 1,
+   "neg": 0
+  },
+  "bin-compression/inter/equal_seconds": {
+   "mean": 0.05,
+   "ci95": [
+    0,
+    0.15
+   ],
+   "pos": 1,
+   "neg": 0
+  },
+  "bin-compression/inter/equal_work": {
+   "mean": 0.05,
+   "ci95": [
+    0,
+    0.15
+   ],
+   "pos": 1,
+   "neg": 0
+  },
+  "bin-compression/deep/equal_trials": {
+   "mean": -0.25,
+   "ci95": [
+    -0.7,
+    0.2
+   ],
+   "pos": 4,
+   "neg": 8
+  },
+  "bin-compression/deep/equal_seconds": {
+   "mean": -0.3,
+   "ci95": [
+    -0.75,
+    0.15
+   ],
+   "pos": 4,
+   "neg": 9
+  },
+  "bin-compression/deep/equal_work": {
+   "mean": -0.3,
+   "ci95": [
+    -0.75,
+    0.15
+   ],
+   "pos": 4,
+   "neg": 9
+  },
+  "bin-random/inter/equal_trials": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-random/inter/equal_seconds": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-random/inter/equal_work": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "bin-random/deep/equal_trials": {
+   "mean": 0.5,
+   "ci95": [
+    -0.3,
+    1.3
+   ],
+   "pos": 9,
+   "neg": 4
+  },
+  "bin-random/deep/equal_seconds": {
+   "mean": 0.5,
+   "ci95": [
+    -0.3,
+    1.3
+   ],
+   "pos": 9,
+   "neg": 4
+  },
+  "bin-random/deep/equal_work": {
+   "mean": 0.5,
+   "ci95": [
+    -0.3,
+    1.3
+   ],
+   "pos": 9,
+   "neg": 4
+  },
+  "hand/inter/equal_trials": {
+   "mean": 1.25,
+   "ci95": [
+    0.85,
+    1.65
+   ],
+   "pos": 15,
+   "neg": 0
+  },
+  "hand/inter/equal_seconds": {
+   "mean": 1.2,
+   "ci95": [
+    0.85,
+    1.55
+   ],
+   "pos": 15,
+   "neg": 0
+  },
+  "hand/inter/equal_work": {
+   "mean": 1.2,
+   "ci95": [
+    0.85,
+    1.55
+   ],
+   "pos": 15,
+   "neg": 0
+  },
+  "hand/deep/equal_trials": {
+   "mean": 0.1,
+   "ci95": [
+    -0.5,
+    0.7
+   ],
+   "pos": 8,
+   "neg": 7
+  },
+  "hand/deep/equal_seconds": {
+   "mean": 0,
+   "ci95": [
+    -0.6,
+    0.65
+   ],
+   "pos": 7,
+   "neg": 7
+  },
+  "hand/deep/equal_work": {
+   "mean": 0,
+   "ci95": [
+    -0.6,
+    0.65
+   ],
+   "pos": 7,
+   "neg": 7
+  },
+  "random6/inter/equal_trials": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "random6/inter/equal_seconds": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "random6/inter/equal_work": {
+   "mean": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pos": 0,
+   "neg": 0
+  },
+  "random6/deep/equal_trials": {
+   "mean": -0.85,
+   "ci95": [
+    -1.45,
+    -0.35
+   ],
+   "pos": 1,
+   "neg": 10
+  },
+  "random6/deep/equal_seconds": {
+   "mean": -0.85,
+   "ci95": [
+    -1.45,
+    -0.35
+   ],
+   "pos": 1,
+   "neg": 10
+  },
+  "random6/deep/equal_work": {
+   "mean": -0.85,
+   "ci95": [
+    -1.45,
+    -0.35
+   ],
+   "pos": 1,
+   "neg": 10
+  }
+ },
+ "seconds": 152.44975529998192,
+ "per_task_solved_runs": {
+  "bin-compression": {
+   "duplicate-count": 1
+  },
+  "hand": {
+   "keys-minus-rows": 14,
+   "duplicate-count": 8,
+   "case-variant-words": 1,
+   "duplicate-mass": 2
+  }
+ }
+}

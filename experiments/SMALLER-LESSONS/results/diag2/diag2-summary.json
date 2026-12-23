@@ -1,0 +1,189 @@
+{
+ "steps": 59,
+ "errors": {},
+ "inner": {
+  "n": 47,
+  "class": {
+   "assembled program not small": 1,
+   "piece never offered": 39,
+   "offered and in range, not reached in order": 6,
+   "over a cap": 1
+  },
+  "asm_ops": {
+   "2": 9,
+   "3": 34,
+   "4": 1,
+   "5": 1,
+   "8": 1,
+   "9": 1
+  },
+  "asm_nodes": {
+   "4": 15,
+   "5": 30,
+   "6": 1,
+   "7": 1
+  },
+  "asm_depth": {
+   "3": 44,
+   "4": 1,
+   "5": 2
+  },
+  "with_procedure": 45,
+  "relevant_reason": {
+   "one call, the rest on its values": 6,
+   "procedure inside a loop body": 4,
+   "more than one procedure call": 11,
+   "input used outside the call": 24,
+   "no procedure": 2
+  },
+  "procedure_in_body": 4,
+  "procedures_live": 0,
+  "library_live_all": 47,
+  "ops_absent_steps": 0,
+  "families_absent": {},
+  "families": {
+   "A3 / extras": 50,
+   "higher-order": 5,
+   "kernel base": 6
+  },
+  "over_kernel_cap": 0,
+  "body_over_pool": 5,
+  "kernel_fits": 47,
+  "bare_found": 41,
+  "bare_right": 40,
+  "bare_found_work": [
+   0.002,
+   0.003,
+   0.007,
+   0.009,
+   0.01,
+   0.01,
+   0.011,
+   0.011,
+   0.024,
+   0.026,
+   0.027,
+   0.027,
+   0.028,
+   0.03,
+   0.031,
+   0.032,
+   0.032,
+   0.036,
+   0.037,
+   0.04,
+   0.054,
+   0.151,
+   0.159,
+   0.164,
+   0.165,
+   0.172,
+   0.174,
+   0.174,
+   0.174,
+   0.194,
+   0.355,
+   0.358,
+   0.451,
+   0.506,
+   0.661,
+   60.018,
+   60.025,
+   60.031,
+   60.04,
+   60.04,
+   60.673
+  ],
+  "bare_level_when_not_found": {
+   "1": 1,
+   "2": 3,
+   "9": 2
+  },
+  "class_by_asm_ops": {
+   "assembled program not small": {
+    "9": 1
+   },
+   "offered and in range, not reached in order": {
+    "3": 5,
+    "5": 1
+   },
+   "over a cap": {
+    "3": 1
+   },
+   "piece never offered": {
+    "2": 9,
+    "3": 28,
+    "4": 1,
+    "8": 1
+   }
+  }
+ },
+ "roots": {
+  "n": 12,
+  "class": {
+   "piece never offered": 10,
+   "offered and in range, not reached in order": 2
+  },
+  "asm_ops": {
+   "2": 7,
+   "3": 4,
+   "5": 1
+  },
+  "asm_nodes": {
+   "4": 9,
+   "5": 3
+  },
+  "asm_depth": {
+   "3": 11,
+   "4": 1
+  },
+  "with_procedure": 11,
+  "relevant_reason": {
+   "procedure inside a loop body": 7,
+   "more than one procedure call": 2,
+   "one call, the rest on its values": 1,
+   "no procedure": 1,
+   "input used outside the call": 1
+  },
+  "procedure_in_body": 7,
+  "procedures_live": 0,
+  "library_live_all": 12,
+  "ops_absent_steps": 0,
+  "families_absent": {},
+  "families": {
+   "higher-order": 7,
+   "kernel base": 2,
+   "A3 / extras": 7
+  },
+  "over_kernel_cap": 0,
+  "body_over_pool": 7,
+  "kernel_fits": 12,
+  "bare_found": 10,
+  "bare_right": 10,
+  "bare_found_work": [
+   0.005,
+   0.01,
+   0.014,
+   0.019,
+   0.121,
+   0.121,
+   0.17,
+   0.184,
+   1.356,
+   4.872
+  ],
+  "bare_level_when_not_found": {
+   "1": 2
+  },
+  "class_by_asm_ops": {
+   "offered and in range, not reached in order": {
+    "3": 1,
+    "5": 1
+   },
+   "piece never offered": {
+    "2": 7,
+    "3": 3
+   }
+  }
+ }
+}

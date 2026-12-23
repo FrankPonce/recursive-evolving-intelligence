@@ -1,0 +1,41 @@
+
+=== 2026-12-22T20:28:46Z [0 min] 1 native build and unit gate
+repo_commit: 194d620
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+4
+Python 3.12.3
+tasks_sha256: d4359367ebcc79240b132e01f3dd0cea7c90f6e97f0bf76a1acddcc5ff92cfbf
+OK
+workers: 2
+
+=== 2026-12-22T20:29:25Z [0 min] 2 the three arms
+valid: 88 tasks, sha256 d4359367ebcc79240b132e01f3dd0cea7c90f6e97f0bf76a1acddcc5ff92cfbf
+arm A native3: 88 of 88 rows, row errors 0 [], dead workers 0, rows with a failed stage 0
+arm B native3: 21 of 21 rows, row errors 0 [], dead workers 0, rows with a failed stage 0
+arm C native3: 24 of 24 rows, row errors 0 [], dead workers 0, rows with a failed stage 0
+
+=== 2026-12-22T20:32:37Z [3 min] 3 the frozen score
+| ability | tests right | controls right | wrong fits | gaps | of these too slow | reversed | as expected |
+|---|---|---|---|---|---|---|---|
+| T1 | 4 of 4 | 4 of 4 | 0 | 0 | 0 | 0 | yes |
+| T2 | 0 of 4 | 4 of 4 | 0 | 4 | 3 | 0 | yes |
+| T3 | 0 of 4 | 0 of 4 | 0 | 0 | 0 | 0 | no |
+| T4 | 0 of 4 | 0 of 4 | 0 | 0 | 0 | 0 | no |
+| T5 | 0 of 4 | 2 of 4 | 1 | 2 | 0 | 0 | no |
+| T6 | 0 of 4 | 4 of 4 | 0 | 4 | 2 | 0 | open |
+| T7 | 0 of 4 | 4 of 4 | 2 | 4 | 0 | 0 | open |
+| T8 | 0 of 4 | 0 of 4 | 1 | 0 | 0 | 0 | open |
+| T9 | 0 of 4 | 3 of 4 | 0 | 3 | 0 | 0 | yes |
+| T10 | 1 of 4 | 0 of 4 | 0 | 0 | 0 | 1 | no |
+| T11 | 0 of 4 | 4 of 4 | 0 | 4 | 0 | 0 | no |
+
+| group | pairs | controls right | net gap | result |
+|---|---|---|---|---|
+| constants | 12 | 4 | 1 | NOT MEASURED |
+| bodies | 8 | 5 | 5 | NO BUILD PROPOSAL (gap too small) |
+| conditions | 8 | 4 | 4 | NO BUILD PROPOSAL (gap too small) |
+
+Constants handed in (arm C against A, 24 tasks): extra right 8, extra wrong 0, score 8 (6 needed).
+First: none.
+TEXT-ABILITIES DONE in 3 min

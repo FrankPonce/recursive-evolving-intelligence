@@ -1,0 +1,278 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "smaller-of-each",
+ "title": "Walk two lists together; keep the smaller head and move on in both; stop with the shorter list",
+ "types": {
+  "in": "Pack[Seq[Int],Seq[Int]]",
+  "out": "Seq[Int]"
+ },
+ "args": [
+  "xs",
+  "ys"
+ ],
+ "requires": [],
+ "reference_python": "def solve(xs, ys):\n    return [min(a, b) for a, b in zip(xs, ys)]",
+ "cases": [
+  {
+   "input": [
+    [],
+    [
+     4
+    ]
+   ],
+   "edge": true,
+   "output": []
+  },
+  {
+   "input": [
+    [
+     2
+    ],
+    []
+   ],
+   "edge": true,
+   "output": []
+  },
+  {
+   "input": [
+    [
+     5,
+     1,
+     8
+    ],
+    [
+     3,
+     7,
+     9
+    ]
+   ],
+   "output": [
+    3,
+    1,
+    8
+   ]
+  },
+  {
+   "input": [
+    [
+     4,
+     4,
+     0,
+     6
+    ],
+    [
+     9,
+     2,
+     2
+    ]
+   ],
+   "output": [
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "input": [
+    [
+     -3,
+     6
+    ],
+    [
+     0,
+     -5
+    ]
+   ],
+   "output": [
+    -3,
+    -5
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "name": "kept",
+   "pattern": "repeat",
+   "reads": [
+    "xs",
+    "ys"
+   ],
+   "type": "Seq[Int]",
+   "start": {
+    "out": "[]",
+    "at": "0"
+   },
+   "while": "at < len(xs) and at < len(ys)",
+   "update": {
+    "out": "out + [xs[at] if xs[at] < ys[at] else ys[at]]",
+    "at": "at + 1"
+   },
+   "at_most": "len(xs)",
+   "result": {
+    "var": "out",
+    "take": "last"
+   }
+  },
+  {
+   "name": "answer",
+   "pattern": "direct",
+   "reads": [
+    "kept"
+   ],
+   "type": "Seq[Int]",
+   "python": "kept + []"
+  }
+ ],
+ "trace_cases": [
+  2,
+  3
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "kept": {
+     "start": {
+      "out": [],
+      "at": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "out": [],
+        "at": 0
+       },
+       "after": {
+        "out": [
+         3
+        ],
+        "at": 1
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "out": [
+         3
+        ],
+        "at": 1
+       },
+       "after": {
+        "out": [
+         3,
+         1
+        ],
+        "at": 2
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "out": [
+         3,
+         1
+        ],
+        "at": 2
+       },
+       "after": {
+        "out": [
+         3,
+         1,
+         8
+        ],
+        "at": 3
+       }
+      }
+     ],
+     "at_most": 3,
+     "value": [
+      3,
+      1,
+      8
+     ]
+    },
+    "answer": {
+     "value": [
+      3,
+      1,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "kept": {
+     "start": {
+      "out": [],
+      "at": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "out": [],
+        "at": 0
+       },
+       "after": {
+        "out": [
+         4
+        ],
+        "at": 1
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "out": [
+         4
+        ],
+        "at": 1
+       },
+       "after": {
+        "out": [
+         4,
+         2
+        ],
+        "at": 2
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "out": [
+         4,
+         2
+        ],
+        "at": 2
+       },
+       "after": {
+        "out": [
+         4,
+         2,
+         0
+        ],
+        "at": 3
+       }
+      }
+     ],
+     "at_most": 4,
+     "value": [
+      4,
+      2,
+      0
+     ]
+    },
+    "answer": {
+     "value": [
+      4,
+      2,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

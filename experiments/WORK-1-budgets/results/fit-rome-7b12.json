@@ -1,0 +1,20 @@
+{
+ "solves": 592,
+ "rates": {
+  "generated": 2e-06,
+  "executed": 9.317842174519842e-05,
+  "visits_logical": 3.8945135656993414e-06,
+  "executions": 2.8768340229805856e-05,
+  "witness_ops": 3.1941951718459574e-06,
+  "structural": 7.5e-07,
+  "retrieval": 7.5e-06
+ },
+ "R2": 0.9493,
+ "virtual/wall per solve (p10, median, p90)": [
+  0.902,
+  0.994,
+  1.176
+ ],
+ "total wall s": 5829.6,
+ "total virtual s": 5847.1
+}

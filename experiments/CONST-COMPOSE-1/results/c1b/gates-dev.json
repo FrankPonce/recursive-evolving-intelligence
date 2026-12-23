@@ -1,0 +1,263 @@
+{
+ "material": "DEV",
+ "status": "development screening (secondary, reported only)",
+ "accounting": [
+  "v7"
+ ],
+ "rates": [
+  "rome-7b12-2"
+ ],
+ "families": [
+  "S0",
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "tasks": 592,
+ "H_WF": {
+  "B0": [
+   114,
+   7
+  ],
+  "B1": [
+   126,
+   7
+  ],
+  "B1+P-1b": [
+   147,
+   7
+  ],
+  "OFF": [
+   114,
+   7
+  ],
+  "P-1b": [
+   141,
+   7
+  ],
+  "P-SW": [
+   131,
+   7
+  ],
+  "P-SWP": [
+   133,
+   7
+  ]
+ },
+ "H_by_family": {
+  "B0": {
+   "S0": 32,
+   "S1": 26,
+   "S2": 29,
+   "S3": 27
+  },
+  "B1": {
+   "S0": 36,
+   "S1": 29,
+   "S2": 31,
+   "S3": 30
+  },
+  "B1+P-1b": {
+   "S0": 43,
+   "S1": 33,
+   "S2": 33,
+   "S3": 38
+  },
+  "OFF": {
+   "S0": 32,
+   "S1": 26,
+   "S2": 29,
+   "S3": 27
+  },
+  "P-1b": {
+   "S0": 41,
+   "S1": 33,
+   "S2": 31,
+   "S3": 36
+  },
+  "P-SW": {
+   "S0": 36,
+   "S1": 31,
+   "S2": 31,
+   "S3": 33
+  },
+  "P-SWP": {
+   "S0": 36,
+   "S1": 33,
+   "S2": 31,
+   "S3": 33
+  }
+ },
+ "I integrity": {
+  "identity B0 vs OFF": {
+   "value": [
+    592,
+    0
+   ],
+   "ok": true
+  },
+  "exam fingerprints unchanged": {
+   "value": 0,
+   "ok": true
+  },
+  "overshoot within bound": {
+   "value": {
+    "bound": 1056289476,
+    "max": 86590892,
+    "arm": "B1+P-1b"
+   },
+   "ok": true
+  },
+  "completion >= 85% in every arm": {
+   "value": 1.0,
+   "ok": true
+  },
+  "determinism replicate (P-1b, every 4th task)": {
+   "value": null,
+   "ok": false
+  }
+ },
+ "II mechanism": {
+  "pass": true,
+  "better_baseline": "B1",
+  "checks": {
+   "H - max(H_B0, H_B1) >= 3": {
+    "value": 15,
+    "ok": true
+   },
+   "positive in >= 3 families (vs better baseline)": {
+    "value": {
+     "S0": 5,
+     "S1": 4,
+     "S2": 0,
+     "S3": 6
+    },
+    "ok": true
+   },
+   "no family negative by more than 1": {
+    "value": {
+     "S0": 5,
+     "S1": 4,
+     "S2": 0,
+     "S3": 6
+    },
+    "ok": true
+   },
+   "WF delta vs B0 <= +2": {
+    "value": 0,
+    "ok": true
+   },
+   "losses vs B0 <= max(1, 5% of H_B0)": {
+    "value": [
+     0,
+     5.7
+    ],
+    "ok": true
+   }
+  }
+ },
+ "II partial lookup adds (P-1b vs P-SW)": {
+  "pass": true,
+  "net": 10,
+  "no_regression": true,
+  "contrast": {
+   "common": 592,
+   "gains": 10,
+   "losses": 0,
+   "net": 10,
+   "H_a": 141,
+   "H_b": 131,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 5,
+    "S1": 2,
+    "S3": 3
+   },
+   "units_ratio_med_both_solved": 1.0
+  }
+ },
+ "II memory guard (binding)": {
+  "pass": false,
+  "note": "no --mem run"
+ },
+ "descriptive: P-1b vs P-SWP": {
+  "H": [
+   141,
+   133
+  ],
+  "contrast": {
+   "common": 592,
+   "gains": 8,
+   "losses": 0,
+   "net": 8,
+   "H_a": 141,
+   "H_b": 133,
+   "WF_delta": 0,
+   "net_by_stream": {
+    "S0": 5,
+    "S3": 3
+   },
+   "units_ratio_med_both_solved": 1.0
+  },
+  "median_units_both_solved": [
+   56061353958,
+   55549602600,
+   133
+  ]
+ },
+ "descriptive: partial-lookup work (P-1b)": {
+  "totals": {
+   "p_A": 1700,
+   "p_forced": 68760,
+   "p_postings_read": 846,
+   "p_rarest_total": 129,
+   "p_survivors": 11,
+   "p_comparisons": 157,
+   "p_index_entries": 306511,
+   "p_self": 0,
+   "p_worst_case": 242936
+  },
+  "hidden-valid routes": {
+   "complement": 20,
+   "forward": 49,
+   "suffix": 8,
+   "partial": 11,
+   "prefix": 8
+  },
+  "observed (postings read + comparisons) / worst case": 0.004128659400006586,
+  "median per run": {
+   "p_A": 0.0,
+   "p_forced": 0.0,
+   "p_postings_read": 0.0,
+   "p_rarest_total": 0.0,
+   "p_survivors": 0.0,
+   "p_comparisons": 0.0,
+   "p_index_entries": 24.0,
+   "p_self": 0.0,
+   "p_worst_case": 1.0
+  }
+ },
+ "descriptive: B1+P-1b vs B1": {
+  "common": 592,
+  "gains": 23,
+  "losses": 2,
+  "net": 21,
+  "H_a": 147,
+  "H_b": 126,
+  "WF_delta": 0,
+  "net_by_stream": {
+   "S0": 7,
+   "S1": 4,
+   "S2": 2,
+   "S3": 8
+  },
+  "units_ratio_med_both_solved": 1.1587360408270815
+ },
+ "binding gates": {
+  "I integrity": false,
+  "II mechanism": true,
+  "II partial lookup adds": true,
+  "II memory guard": false
+ },
+ "verdict": "inconclusive (secondary material: reported only, never gated)"
+}

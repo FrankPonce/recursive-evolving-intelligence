@@ -1,0 +1,22 @@
+6400 Counter({'solve': 6400, 'session': 64}) Counter({'solve': 6400, 'session': 64}) 0
+all n 6400 ONE (1807, 43) LL (1518, 113) won 565 lost 276 net 429
+order WXYZ n 800 ONE (227, 5) LL (204, 15) won 66 lost 43 net 43
+order WZYX n 800 ONE (221, 5) LL (188, 15) won 66 lost 33 net 53
+order XWZY n 800 ONE (221, 5) LL (202, 14) won 63 lost 44 net 37
+order XYZW n 800 ONE (221, 6) LL (185, 12) won 68 lost 32 net 48
+order YXWZ n 800 ONE (230, 6) LL (183, 12) won 75 lost 28 net 59
+order YZWX n 800 ONE (233, 5) LL (187, 16) won 78 lost 32 net 68
+order ZWXY n 800 ONE (224, 5) LL (188, 16) won 71 lost 35 net 58
+order ZYXW n 800 ONE (230, 6) LL (181, 13) won 78 lost 29 net 63
+phase cold n 1664 ONE (186, 16) LL (198, 16) won 67 lost 79 net -12
+phase eval n 1920 ONE (418, 11) LL (341, 11) won 131 lost 54 net 77
+phase learn n 2816 ONE (1203, 16) LL (979, 86) won 367 lost 143 net 364
+('cold', 1) n 384 ONE (154, 8) LL (153, 8) won 45 lost 44 net 1
+('cold', 2) n 640 ONE (30, 0) LL (37, 2) won 20 lost 27 net -3
+('cold', 3) n 640 ONE (2, 8) LL (8, 6) won 2 lost 8 net -10
+('eval', 'control') n 640 ONE (402, 3) LL (292, 4) won 122 lost 12 net 112
+('eval', 3) n 1280 ONE (16, 8) LL (49, 7) won 9 lost 42 net -35
+('learn', 0) n 768 ONE (768, 0) LL (571, 64) won 197 lost 0 net 325
+('learn', 1) n 768 ONE (337, 16) LL (290, 20) won 113 lost 66 net 55
+('learn', 2) n 1280 ONE (98, 0) LL (118, 2) won 57 lost 77 net -16
+wall h 2.8561035555555554 3.4265523055555556

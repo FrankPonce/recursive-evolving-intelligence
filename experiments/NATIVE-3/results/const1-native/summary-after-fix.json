@@ -1,0 +1,32 @@
+{
+ "probe": [],
+ "errors": {},
+ "native3": {
+  "tasks": 40,
+  "differing rows": 0,
+  "differing tasks": [],
+  "fit": 10,
+  "hidden-valid": 10,
+  "programs with literals": 5,
+  "solve errors": 0,
+  "exec_native": 1755234,
+  "exec_python": 2517,
+  "native searches": {
+   "factorial": 127,
+   "typed": 30
+  },
+  "search fallbacks": {},
+  "fit scans": {
+   "native": 65
+  },
+  "fit scan fallbacks": {}
+ },
+ "python": {
+  "tasks": 40,
+  "fit": 10,
+  "hidden-valid": 10,
+  "programs with literals": 5,
+  "const stage ran": 40,
+  "solve errors": 0
+ }
+}

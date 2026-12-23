@@ -1,0 +1,10 @@
+{
+ "out": "D:/Repos/rei-build/cs1/local10",
+ "tasks": "D:\\Repos\\REI\\.claude\\worktrees\\lang-str-7ca3ad\\experiments\\CS-1\\tasks\\eval.jsonl",
+ "secs": 10.0,
+ "workers": 1,
+ "arms": "BASE,FIXED,TAUGHT",
+ "limit": 0,
+ "lesson_secs": 10.0,
+ "n_tasks": 15
+}

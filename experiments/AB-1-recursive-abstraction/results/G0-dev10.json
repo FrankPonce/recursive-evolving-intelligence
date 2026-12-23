@@ -1,0 +1,254 @@
+{
+ "seconds per task": 10.0,
+ "workers": 18,
+ "K": 12,
+ "families": {
+  "G0": {
+   "source sha256": "c484f61ec60ddccc22e8737ff3c0920b8b1d14af5fe47e392f803fc620a72653",
+   "n": {
+    "0": 12,
+    "1": 12,
+    "2": 20,
+    "3": 19,
+    "control": 10
+   },
+   "solved": {
+    "0": {
+     "none": 9
+    },
+    "1": {
+     "none": 3,
+     "onestep": 5,
+     "recursive": 5,
+     "onestep+": 5
+    },
+    "2": {
+     "none": 0,
+     "onestep": 0,
+     "recursive": 8,
+     "onestep+": 0
+    },
+    "3": {
+     "none": 0,
+     "onestep": 0,
+     "recursive": 2,
+     "onestep+": 0
+    },
+    "control": {
+     "none": 0,
+     "onestep": 0,
+     "recursive": 0
+    }
+   },
+   "library sizes (final)": {
+    "none": 0,
+    "onestep": 4,
+    "recursive": 24,
+    "onestep+": 4
+   },
+   "recursive library growth": [
+    {
+     "round": 0,
+     "added": 4,
+     "built on earlier": 0
+    },
+    {
+     "round": 1,
+     "added": 8,
+     "built on earlier": 4
+    },
+    {
+     "round": 2,
+     "added": 12,
+     "built on earlier": 12
+    }
+   ]
+  }
+ },
+ "paired": {
+  "recursive - onestep (levels 2,3)": {
+   "diff": 10,
+   "n": 39,
+   "wins": 10,
+   "losses": 0,
+   "boot95": [
+    5,
+    16
+   ],
+   "per family": {
+    "G0": 10
+   }
+  },
+  "recursive - onestep+ (levels 2,3)": {
+   "diff": 10,
+   "n": 39,
+   "wins": 10,
+   "losses": 0,
+   "boot95": [
+    5,
+    16
+   ],
+   "per family": {
+    "G0": 10
+   }
+  },
+  "recursive - none (levels 2,3)": {
+   "diff": 10,
+   "n": 39,
+   "wins": 10,
+   "losses": 0,
+   "boot95": [
+    5,
+    16
+   ],
+   "per family": {
+    "G0": 10
+   }
+  },
+  "onestep - none (levels 1,2,3)": {
+   "diff": 2,
+   "n": 51,
+   "wins": 2,
+   "losses": 0,
+   "boot95": [
+    0,
+    5
+   ],
+   "per family": {
+    "G0": 2
+   }
+  },
+  "recursive - onestep (levels 3)": {
+   "diff": 2,
+   "n": 19,
+   "wins": 2,
+   "losses": 0,
+   "boot95": [
+    0,
+    5
+   ],
+   "per family": {
+    "G0": 2
+   }
+  },
+  "recursive - none (levels control)": {
+   "diff": 0,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "boot95": [
+    0,
+    0
+   ],
+   "per family": {
+    "G0": 0
+   }
+  },
+  "onestep - none (levels control)": {
+   "diff": 0,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "boot95": [
+    0,
+    0
+   ],
+   "per family": {
+    "G0": 0
+   }
+  }
+ },
+ "total s": 197.1,
+ "libraries": {
+  "G0": {
+   "none": [],
+   "onestep": [
+    "[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]",
+    "[\"h_map\",[\"d_mul\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"input\"]]",
+    "[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"input\"]]"
+   ],
+   "recursive": [
+    "[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]",
+    "[\"h_map\",[\"d_mul\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"input\"]]",
+    "[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"input\"]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]]",
+    "[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]",
+    "[\"reverse\",[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]]",
+    "[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]",
+    "[\"delta\",[\"d_nsort\",[\"input\"]]]",
+    "[\"d_every2\",[\"d_init\",[\"reverse\",[\"input\"]]]]",
+    "[\"reverse\",[\"delta\",[\"d_nsort\",[\"input\"]]]]",
+    "[\"d_init\",[\"reverse\",[\"input\"]]]",
+    "[\"reverse\",[\"d_nsort\",[\"d_take\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]],[\"d_k5\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]]]]]]",
+    "[\"d_nsort\",[\"d_take\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]],[\"d_k5\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]]]]]",
+    "[\"d_take\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]],[\"d_k5\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]]]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"reverse\",[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]]]]]",
+    "[\"d_nsort\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"d_every2\",[\"d_init\",[\"reverse\",[\"input\"]]]]]]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"d_every2\",[\"d_init\",[\"reverse\",[\"input\"]]]]]]]",
+    "[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"reverse\",[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"delta\",[\"d_nsort\",[\"input\"]]]]]]",
+    "[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"reverse\",[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]]]",
+    "[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"d_every2\",[\"d_init\",[\"reverse\",[\"input\"]]]]]]",
+    "[\"d_every2\",[\"d_init\",[\"reverse\",[\"reverse\",[\"d_nsort\",[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]]]]]]",
+    "[\"d_tail\",[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"delta\",[\"d_nsort\",[\"input\"]]]]]"
+   ],
+   "onestep+": [
+    "[\"h_map\",[\"add\",[\"input\"],[\"d_k3\",[\"input\"]]],[\"input\"]]",
+    "[\"h_map\",[\"d_mul\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"input\"]]",
+    "[\"d_take\",[\"input\"],[\"d_k5\",[\"input\"]]]",
+    "[\"h_filter\",[\"d_even\",[\"input\"]],[\"input\"]]"
+   ]
+  }
+ },
+ "solved ids": {
+  "G0": {
+   "none": [
+    "G0-L0-01",
+    "G0-L0-02",
+    "G0-L0-03",
+    "G0-L0-04",
+    "G0-L0-05",
+    "G0-L0-06",
+    "G0-L0-07",
+    "G0-L0-08",
+    "G0-L0-12",
+    "G0-L1-01",
+    "G0-L1-02",
+    "G0-L1-03"
+   ],
+   "onestep": [
+    "G0-L1-01",
+    "G0-L1-02",
+    "G0-L1-03",
+    "G0-L1-09",
+    "G0-L1-11"
+   ],
+   "recursive": [
+    "G0-L1-01",
+    "G0-L1-02",
+    "G0-L1-03",
+    "G0-L1-09",
+    "G0-L1-11",
+    "G0-L2-01",
+    "G0-L2-02",
+    "G0-L2-05",
+    "G0-L2-06",
+    "G0-L2-12",
+    "G0-L2-14",
+    "G0-L2-18",
+    "G0-L2-19",
+    "G0-L3-03",
+    "G0-L3-12"
+   ],
+   "onestep+": [
+    "G0-L1-01",
+    "G0-L1-02",
+    "G0-L1-03",
+    "G0-L1-09",
+    "G0-L1-11"
+   ]
+  }
+ }
+}

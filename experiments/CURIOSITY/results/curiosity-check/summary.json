@@ -1,0 +1,638 @@
+{
+ "topics": {
+  "2:list|int|n/a|new": {
+   "practiced": false,
+   "grade by round": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": false,
+   "graded part moves": false,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 6
+  },
+  "2:list|list|<c|sub": {
+   "practiced": false,
+   "grade by round": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "moves": false,
+   "graded part moves": false,
+   "solved by round": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "tasks": 3
+  },
+  "2:list|list|<|new": {
+   "practiced": true,
+   "grade by round": [
+    0.4286,
+    0.6658,
+    0.6658,
+    0.6837
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "tasks": 7
+  },
+  "2:list|list|<|sub": {
+   "practiced": true,
+   "grade by round": [
+    0.5455,
+    0.7469,
+    0.7816,
+    0.7852
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "tasks": 11
+  },
+  "2:list|list|<|sub|srt": {
+   "practiced": true,
+   "grade by round": [
+    0.0,
+    0.5644,
+    0.6771,
+    0.6771
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 4
+  },
+  "2:list|list|=|new": {
+   "practiced": true,
+   "grade by round": [
+    0.3333,
+    0.7192,
+    0.7192,
+    0.7192
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "tasks": 9
+  },
+  "2:list|list|=|new|srt": {
+   "practiced": true,
+   "grade by round": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "moves": false,
+   "graded part moves": false,
+   "solved by round": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "tasks": 3
+  },
+  "2:list|list|=|perm": {
+   "practiced": true,
+   "grade by round": [
+    0.4167,
+    0.7714,
+    0.7808,
+    0.7969
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    10,
+    9,
+    10,
+    10
+   ],
+   "tasks": 24
+  },
+  "2:list|list|>c|new": {
+   "practiced": true,
+   "grade by round": [
+    0.3333,
+    0.6273,
+    0.631,
+    0.631
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "tasks": 12
+  },
+  "2:list|list|mixed|new": {
+   "practiced": true,
+   "grade by round": [
+    0.4667,
+    0.7425,
+    0.7517,
+    0.7683
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    7,
+    7,
+    8,
+    8
+   ],
+   "tasks": 15
+  },
+  "2:list|list|mixed|new|srt": {
+   "practiced": true,
+   "grade by round": [
+    0.0,
+    0.4217,
+    0.4634,
+    0.4634
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 3
+  },
+  "2:list|list|mixed|sub": {
+   "practiced": true,
+   "grade by round": [
+    0.6667,
+    0.8211,
+    0.8285,
+    0.8312
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "tasks": 18
+  },
+  "2:list|list|mixed|sub|srt": {
+   "practiced": true,
+   "grade by round": [
+    0.0,
+    0.2459,
+    0.2505,
+    0.2505
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 5
+  },
+  "3:list|int|n/a|new": {
+   "practiced": false,
+   "grade by round": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": false,
+   "graded part moves": false,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 6
+  },
+  "3:list|list|<|new": {
+   "practiced": true,
+   "grade by round": [
+    0.8,
+    0.9,
+    0.925,
+    0.925
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "tasks": 5
+  },
+  "3:list|list|<|sub": {
+   "practiced": true,
+   "grade by round": [
+    0.5,
+    0.6949,
+    0.734,
+    0.7514
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "tasks": 14
+  },
+  "3:list|list|=|new": {
+   "practiced": true,
+   "grade by round": [
+    0.5556,
+    0.7354,
+    0.7369,
+    0.7369
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "tasks": 9
+  },
+  "3:list|list|=|new|srt": {
+   "practiced": true,
+   "grade by round": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "moves": false,
+   "graded part moves": false,
+   "solved by round": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "tasks": 3
+  },
+  "3:list|list|=|perm": {
+   "practiced": true,
+   "grade by round": [
+    0.2917,
+    0.7432,
+    0.7432,
+    0.7432
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "tasks": 24
+  },
+  "3:list|list|>c|new": {
+   "practiced": true,
+   "grade by round": [
+    0.1667,
+    0.4538,
+    0.4538,
+    0.4538
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "tasks": 12
+  },
+  "3:list|list|mixed|new": {
+   "practiced": true,
+   "grade by round": [
+    0.3684,
+    0.6005,
+    0.6674,
+    0.668
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    7,
+    9,
+    9,
+    9
+   ],
+   "tasks": 19
+  },
+  "3:list|list|mixed|new|srt": {
+   "practiced": true,
+   "grade by round": [
+    0.0,
+    0.252,
+    0.3963,
+    0.3963
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tasks": 4
+  },
+  "3:list|list|mixed|sub": {
+   "practiced": true,
+   "grade by round": [
+    0.5455,
+    0.8432,
+    0.8456,
+    0.852
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "tasks": 11
+  },
+  "3:list|list|mixed|sub|srt": {
+   "practiced": true,
+   "grade by round": [
+    0.25,
+    0.671,
+    0.686,
+    0.7089
+   ],
+   "moves": true,
+   "graded part moves": true,
+   "solved by round": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "tasks": 8
+  }
+ },
+ "by group": {
+  "practiced": {
+   "topics": 21,
+   "moving": 19,
+   "moving share": 0.905,
+   "graded part moving": 19,
+   "graded part share": 0.905
+  },
+  "rested": {
+   "topics": 3,
+   "moving": 0,
+   "moving share": 0.0,
+   "graded part moving": 0,
+   "graded part share": 0.0
+  }
+ },
+ "signal cost: partial units / solve units": 0.0018,
+ "consolidations": [
+  {
+   "shard": 2,
+   "after_round": 1,
+   "added": 30,
+   "entries": 30,
+   "library": 94
+  },
+  {
+   "shard": 2,
+   "after_round": 2,
+   "added": 24,
+   "entries": 54,
+   "library": 118
+  },
+  {
+   "shard": 2,
+   "after_round": 3,
+   "added": 13,
+   "entries": 67,
+   "library": 131
+  },
+  {
+   "shard": 2,
+   "after_round": 4,
+   "added": 12,
+   "entries": 79,
+   "library": 143
+  },
+  {
+   "shard": 3,
+   "after_round": 1,
+   "added": 24,
+   "entries": 24,
+   "library": 88
+  },
+  {
+   "shard": 3,
+   "after_round": 2,
+   "added": 21,
+   "entries": 45,
+   "library": 109
+  },
+  {
+   "shard": 3,
+   "after_round": 3,
+   "added": 13,
+   "entries": 58,
+   "library": 122
+  },
+  {
+   "shard": 3,
+   "after_round": 4,
+   "added": 12,
+   "entries": 70,
+   "library": 134
+  }
+ ],
+ "material": [
+  {
+   "shard": 2,
+   "material": {
+    "generated": 163,
+    "kept": 124,
+    "excluded_dev_match": 39,
+    "topics": 13,
+    "tasks in topics": 120
+   },
+   "topics": {
+    "list|int|n/a|new": {
+     "tasks": 6,
+     "practiced": false
+    },
+    "list|list|<c|sub": {
+     "tasks": 3,
+     "practiced": false
+    },
+    "list|list|<|new": {
+     "tasks": 7,
+     "practiced": true
+    },
+    "list|list|<|sub": {
+     "tasks": 11,
+     "practiced": true
+    },
+    "list|list|<|sub|srt": {
+     "tasks": 4,
+     "practiced": true
+    },
+    "list|list|=|new": {
+     "tasks": 9,
+     "practiced": true
+    },
+    "list|list|=|new|srt": {
+     "tasks": 3,
+     "practiced": true
+    },
+    "list|list|=|perm": {
+     "tasks": 24,
+     "practiced": true
+    },
+    "list|list|>c|new": {
+     "tasks": 12,
+     "practiced": true
+    },
+    "list|list|mixed|new": {
+     "tasks": 15,
+     "practiced": true
+    },
+    "list|list|mixed|new|srt": {
+     "tasks": 3,
+     "practiced": true
+    },
+    "list|list|mixed|sub": {
+     "tasks": 18,
+     "practiced": true
+    },
+    "list|list|mixed|sub|srt": {
+     "tasks": 5,
+     "practiced": true
+    }
+   }
+  },
+  {
+   "shard": 3,
+   "material": {
+    "generated": 165,
+    "kept": 122,
+    "excluded_dev_match": 43,
+    "topics": 11,
+    "tasks in topics": 115
+   },
+   "topics": {
+    "list|int|n/a|new": {
+     "tasks": 6,
+     "practiced": false
+    },
+    "list|list|<|new": {
+     "tasks": 5,
+     "practiced": true
+    },
+    "list|list|<|sub": {
+     "tasks": 14,
+     "practiced": true
+    },
+    "list|list|=|new": {
+     "tasks": 9,
+     "practiced": true
+    },
+    "list|list|=|new|srt": {
+     "tasks": 3,
+     "practiced": true
+    },
+    "list|list|=|perm": {
+     "tasks": 24,
+     "practiced": true
+    },
+    "list|list|>c|new": {
+     "tasks": 12,
+     "practiced": true
+    },
+    "list|list|mixed|new": {
+     "tasks": 19,
+     "practiced": true
+    },
+    "list|list|mixed|new|srt": {
+     "tasks": 4,
+     "practiced": true
+    },
+    "list|list|mixed|sub": {
+     "tasks": 11,
+     "practiced": true
+    },
+    "list|list|mixed|sub|srt": {
+     "tasks": 8,
+     "practiced": true
+    }
+   }
+  }
+ ],
+ "rule": {
+  "practiced topics moving >= 25%": true,
+  "practiced topics whose graded part moves >= 10%": true
+ },
+ "verdict": "GO: the graded signal moves; the selector can be built"
+}

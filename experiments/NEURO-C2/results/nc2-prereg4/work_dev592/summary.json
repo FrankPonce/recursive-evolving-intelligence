@@ -1,0 +1,148 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 592,
+   "visible_fit": 183,
+   "hidden_valid": 181,
+   "wrong_fit": 2,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 456.4,
+   "cpu_s": 456.4,
+   "units": 446659112115772,
+   "by_src": {
+    "S0A": 26,
+    "S0B": 23,
+    "S1A": 20,
+    "S1B": 20,
+    "S2A": 23,
+    "S2B": 20,
+    "S3A": 27,
+    "S3B": 22
+   },
+   "via": {
+    "bidir": 5,
+    "compose1": 100,
+    "const1": 35,
+    "decompose-v1": 5,
+    "deduce": 22,
+    "macfac-v1": 5,
+    "multihyp:bidir": 2,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4
+   }
+  },
+  "NEW+ALL+M2r+W2+NC2": {
+   "tasks": 592,
+   "visible_fit": 184,
+   "hidden_valid": 182,
+   "wrong_fit": 2,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 1,
+   "wall_s": 724.7,
+   "cpu_s": 724.6,
+   "units": 483405348123096,
+   "by_src": {
+    "S0A": 26,
+    "S0B": 24,
+    "S1A": 20,
+    "S1B": 20,
+    "S2A": 23,
+    "S2B": 20,
+    "S3A": 27,
+    "S3B": 22
+   },
+   "via": {
+    "bidir": 5,
+    "compose1": 100,
+    "const1": 35,
+    "decompose-v1": 5,
+    "deduce": 22,
+    "macfac-v1": 5,
+    "multihyp:bidir": 2,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "neuro_c2": 1
+   }
+  },
+  "NEW+ALL+M2r+W2+NC2V3": {
+   "tasks": 592,
+   "visible_fit": 183,
+   "hidden_valid": 181,
+   "wrong_fit": 2,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 731.6,
+   "cpu_s": 731.5,
+   "units": 483333049360424,
+   "by_src": {
+    "S0A": 26,
+    "S0B": 23,
+    "S1A": 20,
+    "S1B": 20,
+    "S2A": 23,
+    "S2B": 20,
+    "S3A": 27,
+    "S3B": 22
+   },
+   "via": {
+    "bidir": 5,
+    "compose1": 100,
+    "const1": 35,
+    "decompose-v1": 5,
+    "deduce": 22,
+    "macfac-v1": 5,
+    "multihyp:bidir": 2,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 93.7,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 94.0,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 96.7,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 97.8,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 94.3,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 93.0,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 93.4,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 93.9,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 263.1,
+ "energy_j": "not exposed"
+}

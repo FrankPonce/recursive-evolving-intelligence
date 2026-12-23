@@ -1,0 +1,226 @@
+{
+ "sets": {
+  "ss_dev592": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 592,
+    "hidden_valid": 175,
+    "wrong_fit": 2,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 592,
+    "hidden_valid": 173,
+    "wrong_fit": 2,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 592,
+    "hidden_valid": 173,
+    "wrong_fit": 2,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 592,
+    "hidden_valid": 176,
+    "wrong_fit": 6,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 592,
+    "hidden_valid": 173,
+    "wrong_fit": 2,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 592,
+    "hidden_valid": 175,
+    "wrong_fit": 6,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_dev83": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 11,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 10,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 77,
+    "hidden_valid": 20,
+    "wrong_fit": 11,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  },
+  "ss_sm55": {
+   "NEW+ALL+M2r+W2": {
+    "tasks": 55,
+    "hidden_valid": 12,
+    "wrong_fit": 0,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COND": {
+    "tasks": 55,
+    "hidden_valid": 25,
+    "wrong_fit": 1,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CONDs": {
+    "tasks": 55,
+    "hidden_valid": 25,
+    "wrong_fit": 1,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong_fit": 1,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+CV": {
+    "tasks": 55,
+    "hidden_valid": 32,
+    "wrong_fit": 1,
+    "compiled_disagree": 0,
+    "errors": 0
+   },
+   "NEW+ALL+M2r+W2+COVER+M": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong_fit": 1,
+    "compiled_disagree": 0,
+    "errors": 0
+   }
+  }
+ },
+ "missing_sets": [],
+ "unit_gate": true,
+ "totals": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 724,
+   "hidden_valid": 207,
+   "wrong_fit": 12,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COND": {
+   "tasks": 724,
+   "hidden_valid": 218,
+   "wrong_fit": 13,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+CONDs": {
+   "tasks": 724,
+   "hidden_valid": 218,
+   "wrong_fit": 13,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER": {
+   "tasks": 724,
+   "hidden_valid": 232,
+   "wrong_fit": 18,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+CV": {
+   "tasks": 724,
+   "hidden_valid": 225,
+   "wrong_fit": 13,
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER+M": {
+   "tasks": 724,
+   "hidden_valid": 231,
+   "wrong_fit": 18,
+   "compiled_disagree": 0,
+   "errors": 0
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+COND": {
+   "1_not_lower_on_any_set": false,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": false,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+CONDs": {
+   "1_not_lower_on_any_set": false,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": false,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+COVER": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": false,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+CV": {
+   "1_not_lower_on_any_set": false,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": false,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  },
+  "NEW+ALL+M2r+W2+COVER+M": {
+   "1_not_lower_on_any_set": true,
+   "2_higher_in_total": true,
+   "3_wrong_fits_not_higher": false,
+   "4_unit_gate": true,
+   "5_integrity": true,
+   "qualifies": false
+  }
+ },
+ "verdict": "no extra qualifies: the single-shot default stays NEW+ALL+M2r+W2 (recorded as a negative)",
+ "adopt": null
+}

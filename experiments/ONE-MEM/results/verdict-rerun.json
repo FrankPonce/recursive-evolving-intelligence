@@ -1,0 +1,283 @@
+{
+ "verdict": "GOES FORWARD: ONE+MEMORY to stage 2 (spent F0-F7, custodian-run) | score without exact recall: +183 | sets that get worse: eval Lcontrol",
+ "gates": {
+  "unit suite (run alone, before the arms)": true,
+  "8 ONE-MEM streams, all present in the ONE reference": true,
+  "8 sessions in every stream": true,
+  "the same solves in both arms": true,
+  "no solve ended in an error": true,
+  "charged work: no solve above its allowance + 0.05 s (ONE-MEM: search + recall)": true,
+  "determinism: the ONE-MEM rerun is identical": true
+ },
+ "rule": {
+  "net score against ONE above 0": true,
+  "one-sided paired sign test over distinct tasks that change, p < 0.05": true
+ },
+ "score ONE-MEM vs ONE": {
+  "total": 173,
+  "per stream": {
+   "S0-S3_WXYZ": 21,
+   "S0-S3_WZYX": 16,
+   "S0-S3_XWZY": 29,
+   "S0-S3_XYZW": 31,
+   "S0-S3_YXWZ": 2,
+   "S0-S3_YZWX": 27,
+   "S0-S3_ZWXY": 24,
+   "S0-S3_ZYXW": 23
+  },
+  "positive streams": 8,
+  "without exact recall": 183
+ },
+ "paired sign test, distinct tasks (the rule)": {
+  "tasks better": 50,
+  "tasks worse": 19,
+  "p one-sided": 0.000122
+ },
+ "paired sign test, streams (reading)": {
+  "streams better": 8,
+  "streams worse": 0,
+  "p one-sided": 0.003906
+ },
+ "target readings, net by set (no cutoff)": {
+  "eval L3": 43,
+  "learn L2": 55,
+  "cold L3": 27
+ },
+ "net by set (phase, level)": {
+  "cold L1": 19,
+  "cold L2": 8,
+  "cold L3": 27,
+  "eval L3": 43,
+  "eval Lcontrol": -13,
+  "learn L0": 0,
+  "learn L1": 34,
+  "learn L2": 55
+ },
+ "right / wrong (rows)": {
+  "ONE": {
+   "total": [
+    1807,
+    43
+   ],
+   "per stream": {
+    "S0-S3_WXYZ": [
+     227,
+     5
+    ],
+    "S0-S3_WZYX": [
+     221,
+     5
+    ],
+    "S0-S3_XWZY": [
+     221,
+     5
+    ],
+    "S0-S3_XYZW": [
+     221,
+     6
+    ],
+    "S0-S3_YXWZ": [
+     230,
+     6
+    ],
+    "S0-S3_YZWX": [
+     233,
+     5
+    ],
+    "S0-S3_ZWXY": [
+     224,
+     5
+    ],
+    "S0-S3_ZYXW": [
+     230,
+     6
+    ]
+   }
+  },
+  "ONE-MEM": {
+   "total": [
+    2014,
+    60
+   ],
+   "per stream": {
+    "S0-S3_WXYZ": [
+     260,
+     11
+    ],
+    "S0-S3_WZYX": [
+     243,
+     8
+    ],
+    "S0-S3_XWZY": [
+     252,
+     6
+    ],
+    "S0-S3_XYZW": [
+     250,
+     5
+    ],
+    "S0-S3_YXWZ": [
+     244,
+     12
+    ],
+    "S0-S3_YZWX": [
+     258,
+     4
+    ],
+    "S0-S3_ZWXY": [
+     254,
+     8
+    ],
+    "S0-S3_ZYXW": [
+     253,
+     6
+    ]
+   }
+  }
+ },
+ "L3 right": {
+  "ONE": 16,
+  "ONE-MEM": 59
+ },
+ "end-of-session controls by session index": {
+  "ONE": [
+   50,
+   50,
+   50,
+   50,
+   50,
+   52,
+   50,
+   50
+  ],
+  "ONE-MEM": [
+   50,
+   50,
+   50,
+   50,
+   50,
+   53,
+   51,
+   51
+  ]
+ },
+ "gains by group (rows, distinct tasks)": {
+  "memory of a related task": [
+   236,
+   50
+  ],
+  "neither": [
+   17,
+   11
+  ]
+ },
+ "losses by group (rows, distinct tasks)": {
+  "recall work only": [
+   37,
+   16
+  ],
+  "memories were activated": [
+   9,
+   3
+  ]
+ },
+ "transitions ONE -> ONE-MEM (rows, distinct tasks)": {
+  "none -> right": [
+   241,
+   54
+  ],
+  "none -> wrong": [
+   20,
+   7
+  ],
+  "right -> none": [
+   37,
+   16
+  ],
+  "right -> wrong": [
+   9,
+   3
+  ],
+  "wrong -> right": [
+   12,
+   3
+  ]
+ },
+ "wrong rows that used a memory": {
+  "rows": 28,
+  "of which the memory itself was wrong on hidden cases": 2
+ },
+ "exact recall": {
+  "rows": 391,
+  "same task": 0,
+  "right": 381,
+  "wrong": 10
+ },
+ "recall cap (1 of 10 s)": {
+  "solves where it was hit": 0,
+  "last session: mean recall s": 0.1072,
+  "last session: max recall s": 0.1496,
+  "last session: mean store size": 77.8
+ },
+ "work per stage, mean reference s per solve": {
+  "solves with memories activated": {
+   "deduce": 1.5125,
+   "bidir": 0.941,
+   "decompose-v1": 0.2942,
+   "conceptgraph-v1": 0.1086,
+   "macfac-v1": 0.1143
+  },
+  "solves without": {
+   "deduce": 1.6729,
+   "bidir": 1.7975,
+   "decompose-v1": 2.2904,
+   "conceptgraph-v1": 0.5706,
+   "macfac-v1": 0.5705
+  },
+  "solves with activation": 1671
+ },
+ "work outside the allowance, by session (mean reference s per solve; metered, not charged against the task)": {
+  "ONE": {
+   "evidence check (running learned entries)": [
+    0.0206,
+    0.0531,
+    0.078,
+    0.0942,
+    0.1215,
+    0.1366,
+    0.1585,
+    0.1811
+   ]
+  },
+  "ONE-MEM": {
+   "evidence check (running learned entries)": [
+    0.0073,
+    0.0192,
+    0.0259,
+    0.0342,
+    0.0385,
+    0.0469,
+    0.0502,
+    0.053
+   ]
+  }
+ },
+ "recall work inside the allowance, by session (mean reference s per solve, ONE-MEM)": [
+  0.0135,
+  0.0297,
+  0.0423,
+  0.0546,
+  0.0696,
+  0.0824,
+  0.0947,
+  0.1072
+ ],
+ "charged-work violations": {
+  "ONE": 0,
+  "ONE-MEM": 0
+ },
+ "determinism per stream": {
+  "S0-S3_XYZW": true
+ },
+ "identity per stream": {}
+}

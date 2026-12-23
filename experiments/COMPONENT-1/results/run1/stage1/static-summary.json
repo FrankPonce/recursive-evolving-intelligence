@@ -1,0 +1,43 @@
+{
+ "steps": 17,
+ "errors": {},
+ "status": "measured",
+ "inside": 13,
+ "grammar_ok": 16,
+ "found": 14,
+ "exact": 12,
+ "size": {
+  "3": 11,
+  "4": 5
+ },
+ "level_done": {
+  "3": 15,
+  "4": 2
+ },
+ "work": [
+  0.196,
+  0.285,
+  0.294,
+  0.645,
+  1.565,
+  1.681,
+  1.806,
+  1.822,
+  2.035,
+  2.035,
+  2.112,
+  2.289,
+  3.808,
+  4.735,
+  5.0,
+  5.0,
+  5.0
+ ],
+ "by_group": {
+  "unreached_element_rows:inside": 4,
+  "not_found:inside": 9,
+  "not_found:outside": 3,
+  "unreached_element_rows:outside": 1
+ },
+ "kill1": "PASSED"
+}

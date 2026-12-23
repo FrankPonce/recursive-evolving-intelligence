@@ -1,0 +1,2305 @@
+{
+ "schema": "gravital-capabilities/1",
+ "purpose": "Shared, machine-readable registry of reusable computational mechanisms produced anywhere in Gravital (every research initiative and product). Sessions query it BEFORE building something (tools/capabilities.py find), register what they produce, and never adopt an entry into an experiment whose protocol is frozen. Status meanings: adopted = in main and used by default in its scope; validated = tested and measured, adoption decision pending or scoped; experimental = exists, no demonstrated benefit; pending = on a branch or still running; rejected = tested and found not useful (kept so nobody rebuilds it); diagnostic = oracle/measurement tool, never deployable. Later, Cosmos and Genesis query the same file; entries with an ex0_kind can be wrapped as EX-0 capabilities (exnihilo/exchange.py) once a receiver-side executor exists.",
+ "capabilities": [
+  {
+   "id": "core.oe-enumerator",
+   "version": "1",
+   "name": "Typed bottom-up enumeration with observational equivalence",
+   "origin": "foundations",
+   "kind": "search-mechanism",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/search.py",
+    "symbol": "Enumerator",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "enumerates well-typed programs by level; keeps one representative per behaviour on the given inputs (pruning exact only on those inputs)",
+    "resource": "wall-clock budget per run; higher-order pool: legacy profile time-budgeted (machine dependent), reference/accelerated count-built (search.make_pools_count)"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/genesis.py",
+    "examples/ca2_diag.py",
+    "examples/ob1_engine.py",
+    "examples/ob2_laws.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_search.py"
+   ],
+   "measured": "~900 candidates/s on CA2 with A3+higher substrate (reference engine); 65% of executions are OE duplicates (OB2-0, 10 s)",
+   "limitations": [
+    "legacy pool contents depend on machine speed/load",
+    "duplicates are detected only after execution (65% of executions)"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "core.genesis-organism",
+   "version": "1",
+   "name": "Genesis persistent organism (learn / reason / hypotheses / experiment / save / load)",
+   "origin": "foundations",
+   "kind": "organism",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/genesis.py",
+    "symbol": "Genesis",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "JSON checkpoint (7-29 KB) restores identical behaviour; reason() returns an executable program or None",
+    "resource": "seconds budget per call"
+   },
+   "dependencies": [
+    "core.oe-enumerator",
+    "knowledge.library-learning",
+    "knowledge.protected-portfolio"
+   ],
+   "consumers": [
+    "Studio (claude/gravital-studio-d8ba46)",
+    "examples/ms1_controller.py",
+    "examples/m4_education.py"
+   ],
+   "evidence": [
+    "docs/GENESIS.md",
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_genesis.py"
+   ],
+   "measured": "portability audit GP1",
+   "limitations": [
+    "list-function domain only"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "knowledge.library-learning",
+   "version": "1",
+   "name": "Library learning from solutions (Stitch-like compression) + learned grammar prices",
+   "origin": "foundations (CA2, DC)",
+   "kind": "knowledge-mechanism",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/knowledge.py",
+    "symbol": "compress, fit_grammar",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "macros are base programs with one hole; applied by substitution, so every enumerated program stays a base program",
+    "resource": "acquisition time reported separately"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [
+    "exnihilo/genesis.py"
+   ],
+   "evidence": [
+    "PREREG_CA2.md",
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_genesis.py"
+   ],
+   "measured": "CA2 CONFIRMED on a sealed independently authored family (related held-out solves)",
+   "limitations": [
+    "helps related tasks; foreign libraries hurt unrelated tasks (H28, EH1-0)"
+   ],
+   "fallback": "plain enumeration",
+   "ex0_kind": "transformation"
+  },
+  {
+   "id": "knowledge.protected-portfolio",
+   "version": "1",
+   "name": "Protected knowledge access (65 % plain search, then knowledge)",
+   "origin": "foundations (CA1/CA2)",
+   "kind": "search-policy",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/genesis.py",
+    "symbol": "Genesis.reason(policy='portfolio')",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "never removes plain search; knowledge only adds",
+    "resource": "same total budget"
+   },
+   "dependencies": [
+    "knowledge.library-learning"
+   ],
+   "consumers": [
+    "exnihilo/genesis.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_genesis.py"
+   ],
+   "measured": "no average harm on unrelated tasks (CA1/CA2)",
+   "limitations": [
+    "fixed split; MS1-A found better fixed schedules but they do not transfer between lineages"
+   ],
+   "fallback": null,
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "exchange.ex0",
+   "version": "1",
+   "name": "EX-0 capability exchange (content-addressed contracts, receiver re-execution, no self-validation, dependent rollback, bounded certificates, sandbox)",
+   "origin": "EX-0",
+   "kind": "infrastructure",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/exchange.py",
+    "symbol": "capability, Registry",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "admits only artifacts whose behaviour the receiver reproduces with its own executor; refuses cycles, self-validation, unenforceable preconditions",
+    "resource": "max_probe_seconds; sandbox=True kills at the deadline"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/witnesses.py (kind witness)"
+   ],
+   "evidence": [
+    "docs/EX_NIHILO_LOOP.md"
+   ],
+   "tests": [
+    "tests/test_exchange.py"
+   ],
+   "measured": "11 tests",
+   "limitations": [
+    "no transfer yet shown to improve a receiver's learning"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "search.deferred-frontier",
+   "version": "2",
+   "name": "Guided enumeration with a persistent deferred frontier and exact catch-up",
+   "origin": "OUROBOROS (OB1)",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "examples/ob1_engine.py",
+    "symbol": "Guided",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "with release, reaches exactly the behaviours plain enumeration reaches (cheapest representatives kept); pre-execution and post-execution hooks",
+    "resource": "release and catch-up charged to the same budget"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [
+    "examples/ob1_run.py",
+    "examples/ob2_factorial.py",
+    "examples/ob2_laws.py",
+    "examples/pulsar_ob1.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_ob1_engine.py"
+   ],
+   "measured": "completeness tests pass (6); OB1 guidance through it gave no benefit",
+   "limitations": [
+    "lives in examples/, not the core"
+   ],
+   "fallback": "plain mode",
+   "ex0_kind": null
+  },
+  {
+   "id": "search.resumable-enumerator",
+   "version": "1",
+   "name": "Truly resumable enumeration (generator state persists across slices)",
+   "origin": "foundations (MS1-A v2)",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "examples/ms1_controller_v2.py",
+    "symbol": "Resumable",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "sliced run produces the same candidate sequence as an uninterrupted run, no revisits",
+    "resource": "per-slice seconds"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [
+    "examples/ms1_controller_v2.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_ms1_v2.py"
+   ],
+   "measured": "simulation matches live (H2 213 vs 214)",
+   "limitations": [],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "eval.hidden-case-validity",
+   "version": "1",
+   "name": "Independent hidden-case evaluator",
+   "origin": "foundations (MS1-A v2)",
+   "kind": "evaluation",
+   "status": "adopted",
+   "implementation": {
+    "path": "examples/ms1_controller_v2.py",
+    "symbol": "valid",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "a program counts only if it reproduces hidden cases never seen by search",
+    "resource": "negligible"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/ob1_run.py",
+    "examples/ob2_laws.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_ms1_v2.py"
+   ],
+   "measured": "standard endpoint since MS1-A v2",
+   "limitations": [
+    "8 hidden cases per task"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "cosmos.affordance-cells",
+   "version": "2",
+   "name": "Exploration cells = observable executable actions (+ learned inert-action filter, + selected macro retention)",
+   "origin": "foundations (RS1)",
+   "kind": "exploration-mechanism",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/rs1_v2.py",
+    "symbol": "run_arm",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "goal-independent exploration",
+    "resource": "elapsed-time budget"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "PREREG_RS1.md",
+    "docs/RESULTS.md"
+   ],
+   "tests": [],
+   "measured": "strong on our worlds; independent confirmation FAILED (P1 0/4, P2 1/4)",
+   "limitations": [
+    "informative only where capabilities change the set of executable actions; blind to position in navigation worlds"
+   ],
+   "fallback": null,
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "cosmos.value-predictor",
+   "version": "1",
+   "name": "Learned predictor of a macro's developmental value (RS2-B ridge)",
+   "origin": "foundations (RS2-B)",
+   "kind": "valuation",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/rs2b_predictor.py",
+    "symbol": "fit, score",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "ranks macros for retention from probe features",
+    "resource": "~1,800-2,000 probe steps per world; 0.77-3.07 M steps training"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [],
+   "measured": "beats affordance heuristic on fresh worlds of the same generator in 3/4 families; survives shuffled-label control; break-even ~190-380 worlds",
+   "limitations": [
+    "same-generator worlds only",
+    "close to a 2-feature heuristic"
+   ],
+   "fallback": "affordance-expansion heuristic",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "guidance.mined-predicates",
+   "version": "1",
+   "name": "Executable predicates / classifiers mined from search traces (OB1)",
+   "origin": "OUROBOROS (OB1)",
+   "kind": "search-guidance",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/ob1_run.py",
+    "symbol": "mine_all, hooks",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "defer candidates predicted useless",
+    "resource": "rule evaluation ~12-15 % of search time"
+   },
+   "dependencies": [
+    "search.deferred-frontier"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [
+    "tests/test_ob1_engine.py"
+   ],
+   "measured": "corrected OB1: no benefit at equal time or equal candidates; saved/cost 0.25-0.67",
+   "limitations": [
+    "acts after execution"
+   ],
+   "fallback": null,
+   "ex0_kind": "predicate"
+  },
+  {
+   "id": "void.type-certified-pruning",
+   "version": "1",
+   "name": "Type-reachability pruning certified for a bounded search space",
+   "origin": "VOID (OB1 B2)",
+   "kind": "deduction",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/ob1_diag.py",
+    "symbol": "type_reach",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "sound inside 'programs of at most Lmax levels' on the stated substrate",
+    "resource": "cheap"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [],
+   "measured": "removes ~0.3 % of candidates: almost every kind reaches every other in one operation",
+   "limitations": [
+    "types are too coarse; needs length/value abstract domains"
+   ],
+   "fallback": null,
+   "ex0_kind": "law"
+  },
+  {
+   "id": "diagnostic.ab1-oracle",
+   "version": "1",
+   "name": "Sound pruning oracle from complete solutions (AB1-0)",
+   "origin": "VOID",
+   "kind": "diagnostic",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/ab1_headroom.py",
+    "symbol": "run_task",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "ceiling of behaviour-level pruning; uses solution knowledge",
+    "resource": "two enumerations per task"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [],
+   "measured": "median ~60x fewer candidates on solved tasks",
+   "limitations": [
+    "never deployable",
+    "seconds ratios overstated (double execution)"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "diagnostic.eh1-coordinates",
+   "version": "1",
+   "name": "Oracle coordinate encodings (EH1-0)",
+   "origin": "EVENT HORIZON",
+   "kind": "diagnostic",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/eh1_headroom.py",
+    "symbol": "oracle_encoding, attempt",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "representation applied once at the leaves",
+    "resource": "per-task oracle"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md"
+   ],
+   "tests": [],
+   "measured": "114/120 related vs 80 as macros vs 26 plain",
+   "limitations": [
+    "oracle; selection of the coordinate is unsolved"
+   ],
+   "fallback": null,
+   "ex0_kind": "representation"
+  },
+  {
+   "id": "laws.ob2-certified-equivalences",
+   "version": "1",
+   "name": "Cosmos-mined computational laws (Ruler-style rewrite inference, bounded certification) applied before execution",
+   "origin": "OUROBOROS (OB2) + VOID",
+   "kind": "law-set",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ob2_laws.py",
+    "symbol": "mine, matcher",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "a skipped candidate is equivalent to a smaller term over every list shape in the certificate domain; certified laws only may remove candidates",
+    "resource": "~150-190 CPU s mining; per-candidate root-chain match"
+   },
+   "dependencies": [
+    "core.oe-enumerator",
+    "search.deferred-frontier"
+   ],
+   "consumers": [
+    "examples/ob2_laws.py",
+    "examples/prop0_bidir.py (arm D)"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/ob2-0-2026-12-02.json"
+   ],
+   "tests": [],
+   "measured": "live: ~200k executions skipped before execution (about 11%) with no lost behaviour; ~15x a hand-written law list; no change in valid solves at 10 s (46 vs 47 plain); OB2 x PULSAR factorial (families 44-53): 0.0/family alone, +0.1 [0.0, 0.3] with PULSAR (skips 11.5 % under PULSAR) - no solve benefit",
+   "limitations": [
+    "unary chains only",
+    "bounded certificate, not universal",
+    "constant-factor saving too small to complete an extra level at 10 s"
+   ],
+   "fallback": "plain enumeration",
+   "ex0_kind": "law"
+  },
+  {
+   "id": "quasar.obdd",
+   "version": "0",
+   "name": "Ordered binary decision diagram (model counting, oracle construction)",
+   "origin": "QUASAR (Q1)",
+   "kind": "substrate-candidate",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/quasar_oracle_search.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "runtime assertions only (no unittest)"
+   ],
+   "measured": "0.03 s on random 3-SAT n=18 vs 8-30 s for MPS; counts match brute force on 45 instances",
+   "limitations": [
+    "no variable reordering",
+    "no complement edges",
+    "node cap raises BDDLimit",
+    "fixed variable order"
+   ],
+   "fallback": null,
+   "ex0_kind": "representation"
+  },
+  {
+   "id": "quasar.banded-dp",
+   "version": "0",
+   "name": "Exact dynamic programming for banded cardinality-constrained QUBO",
+   "origin": "QUASAR (Q1)",
+   "kind": "substrate-candidate",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/quasar_generative.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "matches exhaustive search on 5 instances"
+   ],
+   "measured": "dominates the Born machine and SA on the chain family",
+   "limitations": [
+    "band structure must hold in the given order",
+    "returns cost only",
+    "single cardinality constraint"
+   ],
+   "fallback": null,
+   "ex0_kind": "representation"
+  },
+  {
+   "id": "quasar.product-sampler",
+   "version": "0",
+   "name": "Conditioned product (UMDA-style) sampler",
+   "origin": "QUASAR (Q1)",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/quasar_generative.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "sampler TV 0.0099 vs exact"
+   ],
+   "measured": "strong cheap baseline (regret 0.005 vs SA 0.002, portfolio N=40)",
+   "limitations": [
+    "product model only",
+    "single cardinality constraint"
+   ],
+   "fallback": null,
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "quasar.swap-sa",
+   "version": "0",
+   "name": "Swap simulated annealing for cardinality-constrained quadratic objectives",
+   "origin": "QUASAR (Q1)",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/quasar_generative.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "exact optimum in 94% of N=20 runs at 300 evaluations"
+   ],
+   "measured": "strongest arm in Q1b at equal evaluations and equal time",
+   "limitations": [
+    "quadratic objectives only",
+    "fixed schedule"
+   ],
+   "fallback": null,
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "quasar.mps-boolean-image",
+   "version": "0",
+   "name": "Matrix-product-state image of a Boolean oracle",
+   "origin": "QUASAR (Q1)",
+   "kind": "substrate-candidate",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/quasar_oracle_search.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "counts match OBDD on 70 CNF instances"
+   ],
+   "measured": "267-1000x slower to construct than OBDD; numerical failure on the n=70 multiplexer (6 of 64 directions lost)",
+   "limitations": [
+    "floating point",
+    "no SVD",
+    "fixed variable order"
+   ],
+   "fallback": null,
+   "ex0_kind": "representation"
+  },
+  {
+   "id": "quasar.mps-born-machine",
+   "version": "0",
+   "name": "Projected MPS Born machine for generative optimization",
+   "origin": "QUASAR (Q1)",
+   "kind": "search-mechanism",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/quasar_generative.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "normalization equals brute force"
+   ],
+   "measured": "chi=4 lost to SA, UMDA and chi=1 at equal evaluations (negative under this protocol)",
+   "limitations": [
+    "hyperparameters untuned",
+    "no held-out likelihood"
+   ],
+   "fallback": null,
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "quasar.dpll-toy",
+   "version": "0",
+   "name": "Toy DPLL SAT solver (baseline only)",
+   "origin": "QUASAR (Q1)",
+   "kind": "baseline",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/quasar_oracle_search.py",
+    "symbol": null,
+    "branch": "claude/exciting-vaughan-47d7b4"
+   },
+   "contract": {
+    "semantic": "exact unless stated",
+    "resource": "pure Python"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/QUASAR.md (branch)",
+    "results/quasar_q1/capabilities_q1.json (branch)"
+   ],
+   "tests": [
+    "agreement with brute force"
+   ],
+   "measured": "agrees with brute force for n <= 20",
+   "limitations": [
+    "no clause learning or restarts",
+    "replace with a real CDCL solver before any substrate experiment (install needs Frank's OK)"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m1-compositional-eval",
+   "version": "1",
+   "name": "Compositional evaluation from children's cached outputs (PULSAR M1)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "evaluate / Inputs / seed_cache; search.Enumerator._try_fast",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "exact mirror of cosmos.execute with lib={}: fuel (node visits charged per cached subtree), caught error classes -> UNDEFINED, bounds, root-only output-kind check (parents receive the raw value); identical behaviour sets, trial order, solutions and digest(state)",
+    "resource": "one cache entry (raw value + visits per input) per admitted program; +8..13 MB peak at 480k candidates"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [
+    "exnihilo/search.py (accelerated profile)",
+    "examples/pulsar_ob1.py FastGuided"
+   ],
+   "evidence": [
+    "docs/PULSAR.md",
+    "docs/PULSAR_FIXED_TIME_PROTOCOL.md",
+    "results/pulsar-2026-12-02/quiet/",
+    "results/pulsar-2026-12-02/fixed_time_34-43.jsonl"
+   ],
+   "tests": [
+    "tests/test_pulsar.py CompositionalEvaluation, EnumeratorEquivalence",
+    "tests/test_pulsar_ob1.py GuidedEquivalence"
+   ],
+   "measured": "quiet machine, 3 paired reps: CA2 enumeration 480k candidates x4.62 (4.58-4.64) with M3/M3b, 3,815 -> 17,647 cands/s; Genesis wake x5.40 (5.32-5.42); M1 alone x3.4 CPU (loaded machine). Fixed 10 s on fresh families 34-43 (frozen protocol): valid 61 -> 103 of 240 (+4.2/family, CI 2.8-5.6, 9/10 better, 0 lost), mean completed level 3.0 -> 3.0 (gain comes from covering ~4.8x more of the unfinished level 4); replicated in the OB2 factorial on families 44-53: 63 -> 107 valid (+4.4/family, CI 3.1-5.8, 10/10)",
+   "limitations": [
+    "falls back to the reference when a work meter is active, SELF_RELATE is on, or a child is not cached (macros)",
+    "OB1 Guided/AB1 Collect call cosmos.outputs directly (FastGuided in examples/pulsar_ob1.py covers OB1)",
+    "speed does not complete an extra level at 10 s on CA2 (levels grow faster than x5)"
+   ],
+   "fallback": "cosmos.execute (reference interpreter; profile reference)",
+   "ex0_kind": "transformation"
+  },
+  {
+   "id": "pulsar.m3-serialization",
+   "version": "1",
+   "name": "Fast serialization and scalar bounds inside M1 (PULSAR M3 fast_dump + M3b scalar_bounds)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "bounded_dump, bounded_scalar",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "byte-identical to cosmos.dump and the same exception class as cosmos.bounded for every value; behaviour keys unchanged (still JSON strings), so 1 / true / 1.0 stay distinct",
+    "resource": "none"
+   },
+   "dependencies": [
+    "pulsar.m1-compositional-eval"
+   ],
+   "consumers": [
+    "accelerated profile"
+   ],
+   "evidence": [
+    "docs/PULSAR.md"
+   ],
+   "tests": [
+    "tests/test_pulsar.py test_serialization_boundaries (huge ints, nested, empty, bounds, NaN/inf, tuples, non-str keys), test_scalar_bounds, test_behaviour_keys_adversarial"
+   ],
+   "measured": "about x1.25 each on top of M1 (enumeration x3.40 -> x4.24 CPU with M3; Genesis x5.19 -> x6.53 with M3b, loaded machine)",
+   "limitations": [
+    "flat-int shortcut requires type(v) is int exactly; other values use one reused JSONEncoder"
+   ],
+   "fallback": "cosmos.bounded + cosmos.dump",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m5-sleep-corpus",
+   "version": "1",
+   "name": "Incremental Cosmos sleep corpus (PULSAR M5)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "sleep_corpus (used by cosmos.sleep)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "same corpus, subtree counts and arm credits as the full rebuild; identical digest(state)",
+    "resource": "memo of the last 8 campaigns per process"
+   },
+   "dependencies": [],
+   "consumers": [
+    "cosmos.sleep (accelerated profile)"
+   ],
+   "evidence": [
+    "docs/PULSAR.md"
+   ],
+   "tests": [
+    "tests/test_pulsar.py SleepCorpus"
+   ],
+   "measured": "quiet machine, paired: x1.15 (1,500 trials), x1.33 (4,500), x1.48 (10,000); identical state hash at all three lengths",
+   "limitations": [
+    "full rebuild when the trials list is replaced, a world is removed or SELF_RELATE changes",
+    "assumes trial records and library programs are not mutated in place"
+   ],
+   "fallback": "full corpus rebuild (reference sleep)",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m2-struct-cache",
+   "version": "1",
+   "name": "Size/depth/redundancy/type from cached children (PULSAR M2)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "struct_info (flag struct_cache)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "same accept/reject decisions and kinds as size/redundant/infer",
+    "resource": "one tuple per admitted program"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/PULSAR.md section 3"
+   ],
+   "tests": [
+    "tests/test_pulsar.py StructuralCache, EnumeratorEquivalence"
+   ],
+   "measured": "no demonstrated gain (x1.26 CPU alone, range 0.47-2.06; no addition on top of M1+M3)",
+   "limitations": [
+    "SELF_RELATE off only"
+   ],
+   "fallback": "cosmos.size/redundant/infer",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m6-step-refs",
+   "version": "1",
+   "name": "Hoisted set(active) and iterative refs in the Cosmos step (PULSAR M6)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "refs_iter (flag step_refs)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "identical bank filter and state hash",
+    "resource": "none"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/PULSAR.md section 3"
+   ],
+   "tests": [
+    "tests/test_pulsar.py Refs, SleepCorpus"
+   ],
+   "measured": "no demonstrated gain (x1.02 CPU)",
+   "limitations": [],
+   "fallback": "cosmos.refs",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m7-fit-model-fast",
+   "version": "1",
+   "name": "Bottom-up kinds in fit_model's walk (PULSAR M7)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/cosmos.py",
+    "symbol": "fit_model (flag fit_model_fast)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "identical counts and abort points",
+    "resource": "none"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/PULSAR.md section 3"
+   ],
+   "tests": [
+    "tests/test_pulsar.py FitModel, SleepCorpus"
+   ],
+   "measured": "no demonstrated gain alone (x0.98 CPU)",
+   "limitations": [
+    "only without higher-order operators"
+   ],
+   "fallback": "reference walk with infer",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m4-rs1-actions",
+   "version": "1",
+   "name": "Memoized RS1 actions(world, state) (PULSAR M4; optional, off by default)",
+   "origin": "PULSAR",
+   "kind": "execution-optimization",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/rs1_v2.py",
+    "symbol": "_ACTS_ON / actions",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "identical RS1 trajectories (fingerprint)",
+    "resource": "4x peak memory (27 -> 115 MB): one action list per visited state"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "results/pulsar-2026-12-02/quiet/time_rs1.json"
+   ],
+   "tests": [
+    "tests/test_pulsar.py"
+   ],
+   "measured": "quiet machine x1.47 (1.46-1.49)",
+   "limitations": [
+    "memory"
+   ],
+   "fallback": "unmemoized actions",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.deterministic-pool",
+   "version": "1",
+   "name": "Count-built higher-order element-function pool",
+   "origin": "PULSAR",
+   "kind": "infrastructure",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/search.py",
+    "symbol": "make_pools_count, pool_key, pool_fingerprint",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "same enumeration as _make_pools, stopped at 1,500 executed candidates per element type instead of 2.5 s; independent of machine speed",
+    "resource": "built once per process (cacheable: element_pool)"
+   },
+   "dependencies": [
+    "core.oe-enumerator"
+   ],
+   "consumers": [
+    "reference and accelerated profiles"
+   ],
+   "evidence": [
+    "docs/PULSAR.md section 1"
+   ],
+   "tests": [
+    "tests/test_pulsar.py (pool equality with the bench pool)"
+   ],
+   "measured": "legacy pool reaches 118 of 604 level-3 functions in 2.5 s on this machine and varies with load",
+   "limitations": [
+    "differs from the legacy pool, so legacy results are not comparable with reference/accelerated ones"
+   ],
+   "fallback": "legacy time-budgeted pool",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.content-cache",
+   "version": "1",
+   "name": "Content-addressed cache of deterministic inputs",
+   "origin": "PULSAR",
+   "kind": "infrastructure",
+   "status": "validated",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "cached, content_key, source_closure, CACHEABLE",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "allow-list only (ca2_generate, element_pool); key = sha256(category, params, configuration [operators, higher-order ops, profile, flags, pool, python], bytes of the transitive repository import closure); evaluation-like names refused; hidden-case checks always re-run",
+    "resource": "JSON files under .pulsar_cache/ (git-ignored), atomic writes"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/pulsar_bench.py --cache"
+   ],
+   "evidence": [
+    "docs/PULSAR.md section 8.3"
+   ],
+   "tests": [
+    "tests/test_pulsar_ob1.py ContentCache"
+   ],
+   "measured": "cold vs warm reported separately (CACHE_STATS); smoke runs: Genesis 27 s -> 0.9 s, enum 70 s -> 19 s with a warm cache; identical fingerprints",
+   "limitations": [
+    "only two categories so far"
+   ],
+   "fallback": "recompute",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.compiled-mechanisms",
+   "version": "1",
+   "name": "Compiled lazy predicates + FastGuided for OB1-style guidance (infrastructure only; OB1 closed)",
+   "origin": "PULSAR",
+   "kind": "infrastructure",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/pulsar_ob1.py",
+    "symbol": "compile_rules, Feats, FastGuided",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "same pre/post decisions as ob1_run.hooks (96/96 identical, --verify checks every call)",
+    "resource": "none"
+   },
+   "dependencies": [
+    "pulsar.m1-compositional-eval"
+   ],
+   "consumers": [],
+   "evidence": [
+    "results/pulsar-2026-12-02/ob1_dev.jsonl"
+   ],
+   "tests": [
+    "tests/test_pulsar_ob1.py CompiledFeatures, GuidedEquivalence"
+   ],
+   "measured": "mechanism cost E 65.9 -> 8.3 us/candidate, B2 106 -> 2.2; avoided-execution / mechanism-cost 0.52 -> 1.19 (pre-deferrals only). Astra: 14.6 % overhead caps the direct gain at ~1.17x; no further OB1 rescue",
+   "limitations": [
+    "S and D mechanisms not stored in the OB1 results, not compiled"
+   ],
+   "fallback": "ob1_run.hooks",
+   "ex0_kind": null
+  },
+  {
+   "id": "pulsar.execution-profiles",
+   "version": "1",
+   "name": "Execution profiles legacy / reference / accelerated with provenance stamps",
+   "origin": "PULSAR",
+   "kind": "infrastructure",
+   "status": "adopted",
+   "implementation": {
+    "path": "exnihilo/pulsar.py",
+    "symbol": "profile, dev_default, stamp, frozen_runner",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "exnihilo.pulsar.profile(name) / env GRAVITAL_PROFILE select legacy | reference | accelerated. Library default with nothing selected = legacy (historical, frozen and preregistered runners replay unchanged); GRAVITAL_PROFILE is ignored inside frozen runners (scripts named in PREREG_*.md, *confirm*, sealed*). New runners call pulsar.profile(pulsar.dev_default()) -> accelerated unless GRAVITAL_PROFILE says otherwise. pulsar.stamp(seed, budget) records commit, dirty flag, profile, mechanisms+versions, pool mode/cap/fingerprint, seed, budget, python, platform.",
+    "resource": "none"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/PULSAR.md"
+   ],
+   "tests": [
+    "tests/test_pulsar.py"
+   ],
+   "measured": "legacy reproduces pre-PULSAR main digests; accelerated = child_outputs M1.1, fast_dump M3.1, scalar_bounds M3b.1, sleep_corpus M5.1",
+   "limitations": [
+    "library default is legacy: new runners must call pulsar.profile(pulsar.dev_default())"
+   ],
+   "fallback": "legacy",
+   "ex0_kind": null
+  },
+  {
+   "id": "void.bidirectional-witness-search",
+   "version": "1",
+   "name": "Bidirectional search: forward behaviour table + backward witness decomposition (hand-written witnesses)",
+   "origin": "VOID / OUROBOROS (PROP-0)",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "examples/prop0_bidir.py",
+    "symbol": "build_table, Backward, job (arm W20R)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "every assembled program is executed on the visible cases before it is returned; witnesses only propose (exact decompositions reverse, d_cons, d_snoc, pair; one-sided add, subtract, d_mul, concat)",
+    "resource": "forward share of the budget, then table build from the PULSAR cache and a bounded backward search; then forward resumes"
+   },
+   "dependencies": [
+    "pulsar.m1-compositional-eval",
+    "search.deferred-frontier"
+   ],
+   "consumers": [
+    "examples/prop1_parity.py (arm HAND)",
+    "examples/prop1_witness.py (arm HAND)"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/prop0-followup-2026-12-02/summary.json"
+   ],
+   "tests": [],
+   "measured": "dev families 1-3, 10 s: 144 -> 173 valid (+20 %), 33 gained / 4 lost, 78/80 backward solutions valid and beyond forward depth",
+   "limitations": [
+    "no kernel type check (d_cons head may be a list): 51/147 type-invalid returns in the PROP-1A parity diagnostic; superseded by void.generic-witness-engine",
+    "no unittest yet",
+    "redundant reverse(reverse) wrappers (OB2 laws can simplify)",
+    "witnesses hand-written"
+   ],
+   "fallback": "forward-only accelerated enumeration",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "void.witness-acquisition",
+   "version": "2",
+   "name": "Cosmos acquires witness functions (inverse / decompose / one-sided) with Genesis's enumerator; bounded-exhaustive certification",
+   "origin": "VOID / OUROBOROS (PROP-1A)",
+   "kind": "knowledge-acquisition",
+   "status": "validated",
+   "implementation": {
+    "path": "examples/prop1_witness.py",
+    "symbol": "slots, search_job, classify, classify_pair, discover",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "for each operator slot, synthesizes W from sampled (args, f(args)) by enumeration; classifies certified (reconstruction holds on every point of an exhaustive domain: ints -4..6, lists len <= 3 over -1..2), partial (>= 50 %), rejected; forms and domain are human-specified, mechanisms are found",
+    "resource": "v2: 72 slots x 3 s enumeration, 246 CPU s, 16 s wall on 18 workers"
+   },
+   "dependencies": [
+    "pulsar.m1-compositional-eval"
+   ],
+   "consumers": [
+    "examples/prop1_witness.py --v3",
+    "examples/prop1_parity.py"
+   ],
+   "evidence": [
+    "PREREG_PROP1A.md",
+    "PREREG_PROP1A_EXT.md",
+    "docs/RESULTS.md",
+    "results/prop1-v2-2026-12-02/witnesses.json",
+    "results/prop1-v3rep-2026-12-02/summary.json",
+    "results/prop1a-confirm-2026-12-02/analysis.json",
+    "results/prop1a-ext-2026-12-02/analysis.json"
+   ],
+   "tests": [],
+   "measured": "v2: 18 certified witnesses; PREREG_PROP1A confirmation (fresh families 54-63, 800 tasks, 10 s): 359 -> 611 valid (+25.2/family [20.5, 28.9]); B+ 360, SHAM 357; dev 144 -> 206; SEALED EXTERNAL (PREREG_PROP1A_EXT, 166 independently authored tasks): 46 -> 99 valid, COSMOS-B +31.6 pp [22.6, 39.3], controls ~0",
+   "limitations": [
+    "certified on a bounded domain only, not in general",
+    "witness forms human-specified",
+    "failed discoveries (no witness found, kept as a record): abs:inverse, add:decompose, adjacent:inverse, concat:decompose, concat:one-sided, d_drop:decompose, d_drop:one-sided, d_head:inverse, d_init:inverse, d_last:inverse, d_max:inverse, d_min:inverse, d_mod:decompose, d_mod:one-sided, d_mul:decompose, d_mul:one-sided, d_nth:decompose, d_nth:one-sided, d_product:inverse, d_tail:inverse, d_take:decompose, d_take:one-sided, delta:inverse, flatten:inverse, intersect:decompose, intersect:one-sided, pair:decompose, pair:one-sided, sort:inverse, subtract:decompose, sum:inverse, unique:inverse, zip:decompose, zip:one-sided",
+    "--v3 discovery (mixed-kind '*' instantiation, typed keys) implemented, not yet run"
+   ],
+   "fallback": "hand-written witnesses (void.bidirectional-witness-search)",
+   "ex0_kind": "knowledge"
+  },
+  {
+   "id": "void.generic-witness-engine",
+   "version": "2",
+   "name": "Generic backward engine for arbitrary witness programs: per-proposal rebuild + kernel-kind check, continue on rejection, fused one-sided scans",
+   "origin": "VOID / OUROBOROS (PROP-1A parity diagnostic)",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "examples/prop1_parity.py",
+    "symbol": "Gen1Counted (used by prop1_witness.py --v3)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "a witness proposal is accepted only if the operator, applied to the proposed sub-goal values, rebuilds the goal on every example and the values have the kernel's declared argument kinds ('*' = any); otherwise it is rejected with a reason and search continues; no witness-specific guards",
+    "resource": "deterministic operation budget (goal expansions, witness applications, lookups) or a deadline"
+   },
+   "dependencies": [
+    "void.bidirectional-witness-search"
+   ],
+   "consumers": [
+    "examples/prop1_witness.py --v3",
+    "exnihilo/backward.py (core copy, parity-tested)"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/prop1-parity-2026-12-02/summary.json",
+    "results/prop1-v3rep-2026-12-02/summary.json",
+    "results/prop1a-confirm-2026-12-02/analysis.json"
+   ],
+   "tests": [
+    "tests/test_prop1_parity.py"
+   ],
+   "measured": "parity (147 tasks, same tables and op budgets): hand witnesses 110 vs PROP-0 engine 75; acquired 107. End to end 10 s: hand witnesses 210 vs PROP-0 engine 176; PREREG_PROP1A: hand witnesses 653 vs PROP-0 engine 498 of 800, acquired 611",
+   "limitations": [
+    "developed on dev families 1-3",
+    "acquired one-sided list witnesses cost ~250x the operations for +1 task"
+   ],
+   "fallback": "prop0_bidir.Backward (hand-written witnesses)",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "void.generic-witness-engine-v0",
+   "version": "1",
+   "name": "First generic witness engine (GenericBackward): returns reconstructions without checking them",
+   "origin": "VOID / OUROBOROS (PROP-1A v1/v2)",
+   "kind": "search-mechanism",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/prop1_witness.py",
+    "symbol": "GenericBackward",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "kept only to reproduce v1/v2",
+    "resource": "deadline"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/prop1-parity-2026-12-02/summary.json"
+   ],
+   "tests": [],
+   "measured": "with acquired witnesses: 146/147 returned programs invalid, 1 valid (parity); end to end below forward search",
+   "limitations": [
+    "no rebuild check: first table hit ends the search",
+    "no type or applicability guard",
+    "decompositions keyed by operator name"
+   ],
+   "fallback": "void.generic-witness-engine",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "genesis.acquired-witnesses",
+   "version": "1",
+   "name": "Persistent acquired witnesses in Genesis: EX-0 kind 'witness', receiver re-certification, lifecycle, utility, provenance; bidirectional reasoning",
+   "origin": "VOID / OUROBOROS (PROP-1A persistent integration)",
+   "kind": "knowledge-integration",
+   "status": "validated",
+   "implementation": {
+    "path": "exnihilo/witnesses.py, exnihilo/backward.py, exnihilo/genesis.py",
+    "symbol": "witnesses.load_archive/capability/validator; backward.Backward/build_table; Genesis.admit_witness/set_witness_status/snapshot_witnesses/rollback_witnesses/feedback/adapt/reason(policy='bidirectional')",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "a witness is admitted only after EX-0 identity + probe re-execution + kernel-signature check + independent exhaustive re-certification; every use is re-checked (rebuild + kernel kinds); solutions carry the witness ids on their derivation path; the confirmed PROP-1A archive is loaded only if its sha256 matches; revoked is terminal",
+    "resource": "forward 20 % then backward (deadline or op budget) then forward resumes; pool build is a one-time cost outside the budget"
+   },
+   "dependencies": [
+    "exchange.ex0",
+    "void.generic-witness-engine",
+    "void.witness-acquisition"
+   ],
+   "consumers": [
+    "examples/genesis_witness_check.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/genesis-witness-check-2026-12-02/summary.json"
+   ],
+   "tests": [
+    "tests/test_backward.py"
+   ],
+   "measured": "dev family 1, 80 tasks, 10 s: plain 40, bidirectional without witnesses 40, with admitted acquired witnesses 68; core engine decisions identical to the confirmed engine",
+   "limitations": [
+    "adaptation is an explicit policy call, not autonomous",
+    "certification domain is bounded",
+    "concat/d_mul hand witnesses are not EX-0-transportable (no typed-DSL form)"
+   ],
+   "fallback": "reason(policy='plain')",
+   "ex0_kind": "witness"
+  },
+  {
+   "id": "void.witness-guided-discovery",
+   "version": "1",
+   "name": "Witness discovery for unfamiliar operators through the bidirectional engine: shared forward run, then Gen1Counted with already-acquired witnesses on the same table; bounded-domain certification",
+   "origin": "VOID / OUROBOROS (PROP-1B)",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/prop1b_discover.py",
+    "symbol": "disc_job, TagGen (derivation tags + generic pruning), classify_rows",
+    "branch": "claude/prop1b-37a57e"
+   },
+   "contract": {
+    "semantic": "for a black-box operator slot (inverse / decompose / one-sided), synthesize W from 10 samples: forward candidates first, then backward search with a given witness set on the same behavior table; a W counts only if it fits all samples and is certified (reconstruction on every point of the exhaustive bounded domain); the operator is never part of the discovery DSL",
+    "resource": "deterministic: forward candidate count C and backward operation budget O per slot"
+   },
+   "dependencies": [
+    "void.generic-witness-engine"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/prop1b-pilot1-2026-12-02/discovery_summary.json",
+    "results/prop1b-pilot2-c60k-2026-12-02/discovery_summary.json",
+    "results/prop1b-pilot3-c5k-2026-12-02/discovery_summary.json"
+   ],
+   "tests": [],
+   "measured": "certified new-witness instances of 69: forward 27 -> 54 with acquired witnesses (4x forward compute 33, sham 27), +7 % CPU; replicated at C=60k (33 -> 53) and C=5k (18 -> 48); downstream utility of the new witnesses not shown (ceiling +6 of 132)",
+   "limitations": [
+    "dev pilots only; operator set written by the same session",
+    "single-witness reuse; no learned construction procedure",
+    "adding the new witnesses to a deployment engine raises budget exhaustion (needs an access policy)"
+   ],
+   "fallback": "prop1_witness.search_job (forward-only discovery)",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "diagnostic.sel0-selection-headroom",
+   "version": "1",
+   "name": "SEL-0: witness-selection policies and per-task selection oracle on shared tables with deterministic budgets",
+   "origin": "OUROBOROS / metacognition (SEL-0)",
+   "kind": "diagnostic",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/sel0_selection.py",
+    "symbol": "job, POLICIES (BASE, ALL, PROG, UTIL, UTIL-PROG, RAND, ORACLE-SEL, ORACLE-W)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "ORACLE-SEL uses the answer (solution path at 10x budget): an upper bound, never a deployable policy",
+    "resource": "forward candidate budget + backward operation budgets"
+   },
+   "dependencies": [
+    "void.generic-witness-engine"
+   ],
+   "consumers": [],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/sel0-2026-12-02/summary.json"
+   ],
+   "tests": [],
+   "measured": "selection headroom +6/+8 (NEWOP 132) and +17/+17 (CA2 240); ALL harms CA2 by -13 vs BASE at 200k ops",
+   "limitations": [
+    "dev data",
+    "operator-level path sets"
+   ],
+   "fallback": "ALL",
+   "ex0_kind": null
+  },
+  {
+   "id": "genesis.witness-selection-sel1",
+   "version": "2",
+   "name": "SEL-1 selective activation of acquired witnesses (image guard, cost/utility order, passes with retained fallback, failure memo)",
+   "origin": "OUROBOROS / metacognition (SEL-1)",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/backward.py, exnihilo/genesis.py",
+    "symbol": "backward.Selective (progressive=False: SEL1-G); Genesis.reason(selector='sel1'); Genesis.witness_priors",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "heuristic image guard (certified image witnesses only, kernel kind checks), goal-local view without shared mutation (audit fix), never discards knowledge (unguarded fallback); equals backward.Backward with every feature off (tested); unbounded budget never loses a solution (tested); named Genesis selectors 'sel1' (progressive) and 'sel1g' (guarded, fallback on exhaustion)",
+    "resource": "same operation budget / deadline as Backward"
+   },
+   "dependencies": [
+    "genesis.acquired-witnesses"
+   ],
+   "consumers": [
+    "examples/sel1_fixedtime.py",
+    "examples/sel1_selection.py",
+    "void.operator-length-index"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/sel1-2026-12-02/summary.json",
+    "results/sel1-fixedtime-2026-12-02/summary.json",
+    "results/sel1-removal-2026-12-02/rows.json"
+   ],
+   "tests": [
+    "tests/test_backward.py"
+   ],
+   "measured": "op budgets: SEL1-G CA2 200k 196 vs ALL 180; fixed 10 s fresh dev: CA2 113 vs ALL 111 vs first-gen 120",
+   "limitations": [
+    "SEL1-G post hoc",
+    "cannot defer always-applicable (bijection) inverse witnesses",
+    "guard does not cover one-sided witnesses without image witnesses or redundant copies",
+    "little recovery at fixed time",
+    "pre-fix measurements confounded by the recursive guard-state bug"
+   ],
+   "fallback": "selector 'all' (backward.Backward)",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "genesis.reasoning-scheduler",
+   "version": "1",
+   "name": "Reasoning scheduler: exactly resumable forward search + protected phase plans (W20R, P20-50-30, P20-30-50)",
+   "origin": "OUROBOROS / metacognition (SCHED-1, Astra's SEL-1 audit)",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "exnihilo/schedule.py, exnihilo/genesis.py",
+    "symbol": "ResumableEnumerator, run_schedule, SCHEDULES; Genesis.reason(policy='scheduled', plan=...)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "sliced forward search traverses the identical candidate sequence as one run (tested, legacy and accelerated); a phase never exceeds its share plus carry-over, so the final forward continuation is protected (tested); modes are pluggable",
+    "resource": "one wall-clock deadline split by plan"
+   },
+   "dependencies": [
+    "genesis.acquired-witnesses"
+   ],
+   "consumers": [
+    "examples/sched1_fixedtime.py"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/sched1-fixedtime-2026-12-02/summary.json"
+   ],
+   "tests": [
+    "tests/test_schedule.py"
+   ],
+   "measured": "dev 10 s: all witnesses 194 (old W20R) -> 196 (P20-50-30); starvation losses recovered; first generation 200 -> 201",
+   "limitations": [
+    "backward phase not resumable",
+    "fixed plans only",
+    "branching-cost losses unaffected"
+   ],
+   "fallback": "policy 'bidirectional'",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "void.operator-length-index",
+   "version": "2",
+   "name": "Operator length relations (derived from the operator's behaviour on the certification domain) used to index list-pool scans in backward search",
+   "origin": "VOID / SHARE-0",
+   "kind": "search-mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "exnihilo/backward.py",
+    "symbol": "length_relation; Selective(index=True)._scan; Genesis selector 'sel1gi'",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "guarded passes retrieve only length-compatible list-pool entries; the unguarded exhaustion fallback scans the full pool, so no solution is lost with an unbounded budget (tested); singleton relations only (multi-offset -> full pool); relations cached per operator implementation identity and certification domain (tested); gain attributable to indexing, not witness-first order (ablation)",
+    "resource": "one index per backward run (pool length vectors)"
+   },
+   "dependencies": [
+    "genesis.witness-selection-sel1"
+   ],
+   "consumers": [
+    "examples/share0_index.py",
+    "examples/sched1_fixedtime.py --share0"
+   ],
+   "evidence": [
+    "docs/RESULTS.md",
+    "results/share0-fixedtime-2026-12-03/summary.json",
+    "results/share0-index-2026-12-03/index.json",
+    "results/share0-index-v2-2026-12-03/index.json"
+   ],
+   "tests": [
+    "tests/test_backward.py"
+   ],
+   "measured": "7 branching-cost losses: 571k -> 118k operations (first gen 155k; first gen + index 22k); fixed 10 s: both generations 204 vs first 201, 0 lost",
+   "limitations": [
+    "relation is bounded-domain evidence (heuristic beyond)",
+    "exhausted searches still full-scan in the fallback",
+    "numeric pools not indexed"
+   ],
+   "fallback": "selector 'sel1g'",
+   "ex0_kind": "strategy"
+  },
+  {
+   "id": "eh.representation-selection-a0",
+   "version": "0",
+   "name": "Representation selection from a supplied E/D library: validation harness, type-and-domain dispatcher, utility probe with adoption margin, structured deployment (protected raw share, then encode -> solve -> decode)",
+   "origin": "EVENT HORIZON / EH2-A0",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/eh2a_lib.py",
+    "symbol": "library; validate; dispatch; decide; deploy (runner examples/eh2a_run.py)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "candidates are supplied Python E/D pairs with a declared domain; reversibility is empirical (sampled and adversarial round trips), not certified; selection sees only stripped acquisition tasks and opaque candidate ids; no usable representation -> raw search with the whole budget",
+    "resource": "acquisition: candidates x acquisition tasks x probe seconds (successive halving 0.5 s then 2 s for the top 20 %); deployment: 30 % raw, 70 % encoded"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/eh2a_run.py"
+   ],
+   "evidence": [
+    "docs/EVENT_HORIZON.md",
+    "results/eh2a0-smoke-2026-12-03/summary.json"
+   ],
+   "tests": [
+    "tests/test_eh2a.py"
+   ],
+   "measured": "smoke only (spent EH2-0 seed-1 tasks, 3 s): no result claimed",
+   "limitations": [
+    "selection, not invention: the library contains the oracle pairs",
+    "probes are wall-clock, so selections are not bit-reproducible",
+    "adopted pairs are recorded in selection.json, not yet in Genesis state",
+    "development round on seeds 2 and 3 not run"
+   ],
+   "fallback": "raw Genesis search",
+   "ex0_kind": null
+  },
+  {
+   "id": "eh.representation-construction-a1",
+   "version": "0",
+   "name": "Representation construction by composing elementary structural primitives (enum, nz, fst, snd, swap, sortp, divmod_k, group, diff) and their inverses up to depth 4; decoders derived mechanically; candidates persist as data",
+   "origin": "EVENT HORIZON / EH2-A1",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/eh2a1_build.py",
+    "symbol": "construct; encode; decode; rebuild (runner examples/eh2a_run.py: acquire_a1)",
+    "branch": "main"
+   },
+   "contract": {
+    "semantic": "a candidate is a list of (primitive, direction, parameters) steps; E applies them, D applies the step inverses in reverse; the domain is the conjunction of explicit step predicates; parameters are fitted from acquisition values only; duplicates are dropped by structural cancellation and by equal encodings on acquisition values and independent draws; reversibility is empirical",
+    "resource": "construction about 7-10 CPU s per environment for up to 5,000 type-valid compositions (about 1,700-3,400 distinct candidates); selection cost is the probes, which dominate"
+   },
+   "dependencies": [
+    "eh.representation-selection-a0"
+   ],
+   "consumers": [
+    "examples/eh2a_run.py"
+   ],
+   "evidence": [
+    "docs/EVENT_HORIZON.md",
+    "results/eh2a1-smoke-2026-12-04/summary.json"
+   ],
+   "tests": [
+    "tests/test_eh2a1.py"
+   ],
+   "measured": "smoke only (DEV part, 3 s): no result claimed; at A0-matched acquisition CPU only 1-7 of the candidates can be probed",
+   "limitations": [
+    "bounded construction from hand-written primitives and inverses, authored knowing the oracle encoders",
+    "poly monomial coefficients are unreachable by design",
+    "enumeration-order budget cut never reaches depth >= 2 at A0-matched CPU (design issue open, see docs/EVENT_HORIZON.md)",
+    "no registered run"
+   ],
+   "fallback": "raw Genesis search",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.signature-screen",
+   "version": "0",
+   "name": "Signature screen for representation candidates: gains of invariant and direct-solve tests of level-1/2 programs order candidates before probing; budgeted multi-fidelity session with kept exploration",
+   "origin": "INVENTION ENGINE / IE-0, IE-1",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ie_engine.py",
+    "symbol": "plan; session; grammar; mechanism (signatures in examples/ie0_signal.py)",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "only orders candidates; validation, probes, the adoption rule and scoring stay in eh2a_lib; every 5th probe follows enumeration order",
+    "resource": "level 1 on 2 tasks: about 15 ms per candidate (50-60 CPU s for 3,000); all 252 signatures on 8 tasks: 1.3 CPU s per candidate"
+   },
+   "dependencies": [
+    "eh.representation-construction-a1",
+    "eh.representation-selection-a0"
+   ],
+   "consumers": [
+    "examples/ie_run.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie1-2026-12-04/summary.json",
+    "results/ie0-signal-2026-12-04/features.json"
+   ],
+   "tests": [
+    "tests/test_ie.py"
+   ],
+   "measured": "dev: 45 vs 32 of 48 unseen solves against enumeration at equal CPU where truths are depth 3; no gain at depth 2; depth 4 not reached",
+   "limitations": [
+    "designed by the author of the environments; needs independently authored environments",
+    "weak on pair-valued encodings (runs, grid)",
+    "acquisition of the policy and of a second-generation prior showed no benefit (IE-1)"
+   ],
+   "fallback": "raw Genesis search",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.relation-table",
+   "version": "0",
+   "name": "Shared execution table for relations between programs: p(E(x)) = q(E(y)) for all pairs from one memo per (program, side, case), case-major early exit, constants removed by rule, deterministic work units",
+   "origin": "INVENTION ENGINE / IE-2a (engineering, not acquired)",
+   "kind": "execution-optimization",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ie2_table.py",
+    "symbol": "Table; counts; enumerate_programs; view; through; work",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "returns exactly the relations that hold on every visible case with a defined, non-constant left side; (q, q) and (q, identity) reproduce IE-1's inv and sol features (parity test); executes views with the trusted primitive code; only scores, never validates or adopts",
+    "resource": "4.2 ms per candidate for the two IE-1 tests on 2 tasks (21.1 ms before), 4.35 ms for all 324 pairs; about 130 work units; views cost 6,000-11,000 units per candidate with 49 views on 8 tasks"
+   },
+   "dependencies": [
+    "eh.representation-construction-a1"
+   ],
+   "consumers": [
+    "examples/ie2_engine.py",
+    "examples/ie2a_signal.py",
+    "examples/ie2_run.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie2a-signal-2026-12-04/summary.json"
+   ],
+   "tests": [
+    "tests/test_ie2.py"
+   ],
+   "measured": "dev: 5 times faster than IE-1's feature code on the same 60 candidates per environment (paired, unprofiled, 16 environments)",
+   "limitations": [
+    "level-1 programs only",
+    "constants are removed by a rule on 12 generic inputs per kind",
+    "timing measured on one machine"
+   ],
+   "fallback": "examples/ie0_signal.py features",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.relation-set-selection",
+   "version": "0",
+   "name": "Relation sets as plain data, selected from probe experience by greedy marginal utility (soft concordance minus cost), with views built from adopted representations",
+   "origin": "INVENTION ENGINE / IE-2",
+   "kind": "search-guidance",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ie2_engine.py",
+    "symbol": "select; value; cost; views_of; families; channel_a",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "orders candidates inside channel A by counting selected relations; cannot validate, probe, adopt or score; unprobed background candidates are presumed not useful",
+    "resource": "selection 2.2 M work units on base programs, 8-12 M with a view pool; selected sets cost 0.41-0.56 of the full base table per candidate"
+   },
+   "dependencies": [
+    "ie.relation-table",
+    "ie.protected-channels"
+   ],
+   "consumers": [
+    "examples/ie2_run.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie2-2026-12-04/summary.json",
+    "results/ie2-2026-12-04/mechanisms.json"
+   ],
+   "tests": [
+    "tests/test_ie2.py"
+   ],
+   "measured": "dev, one seed: truth in probe slots 14 (base) and 17 (own views) of 24 against 12 for the two fixed tests; NOT ahead of views of unmet codings (19) and not separated from a random compact set (not run); no transfer to unfamiliar environments (9 of 12 for every arm)",
+   "limitations": [
+    "acquisition not shown by the readings fixed before the run (IE-2)",
+    "one seed",
+    "selection work is not matched across pools",
+    "no signal on pair-valued encodings (runs, grid)"
+   ],
+   "fallback": "the two IE-1 tests (ie.signature-screen)",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.protected-channels",
+   "version": "0",
+   "name": "Protected probe channels: baseline, mechanism and exploration slots with fixed sizes, the mechanism's scoring capped at the work of the baseline; probes shared per candidate, second stage repeated with the median",
+   "origin": "INVENTION ENGINE / IE-2",
+   "kind": "search-policy",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ie2_engine.py",
+    "symbol": "channel_b; channel_a; slots; Probes; env_job",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "baseline and exploration slots do not depend on the mechanism, so a wrong mechanism can cost at most its own slots; adoption rule and margin unchanged (eh2a_lib)",
+    "resource": "8 baseline + 8 mechanism + 4 exploration probes at 0.3 s, 3 promotions at 1.0 s repeated 3 times; channel A scoring equals the work of channel B"
+   },
+   "dependencies": [
+    "eh.representation-selection-a0",
+    "ie.relation-table"
+   ],
+   "consumers": [
+    "examples/ie2_run.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie2-2026-12-04/summary.json"
+   ],
+   "tests": [
+    "tests/test_ie2.py"
+   ],
+   "measured": "dev, one seed: no acquired arm missed a true encoding that the fixed baseline found (0 of 24); the unprotected-in-A engineered arm ALLPAIRS lost 3; 3 of 109 repeated second-stage probes disagreed, 2 across the adoption margin",
+   "limitations": [
+    "slot sizes are illustrative, not tuned",
+    "protection is against FIXED only: GEN and UNREL lost perm relative to REL",
+    "one seed"
+   ],
+   "fallback": "single ordering with every 5th probe from enumeration (ie.signature-screen)",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.macro-moves",
+   "version": "0",
+   "name": "Macro moves in the representation constructor: a reached representation and its inverse become single moves; candidates stay flat compositions of the trusted primitives; cost counted in primitive step applications; values bounded",
+   "origin": "INVENTION ENGINE / REACH-0",
+   "kind": "search-mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/ie3_reach.py",
+    "symbol": "construct; macros; inverse; reach; _small",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "breadth-first construction as eh2a1_build.construct, plus library moves that apply a whole stored composition in one step; every candidate is a flat list of trusted primitive steps, so validation, probing and adoption are unchanged and a macro can be removed without losing anything else; with an empty library it reproduces eh2a1_build.construct candidate for candidate, except that attempts whose values exceed 400 items or 10^6 in magnitude are charged and dropped",
+    "resource": "a base step costs 1, a macro of n steps costs n; about 700 step applications per second per process; peak working set about 47 MB at 64,000 steps (the frontier keeps specs, not values)"
+   },
+   "dependencies": [
+    "eh.representation-construction-a1"
+   ],
+   "consumers": [
+    "examples/ie3_reach.py",
+    "examples/ie3_factor.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie3-reach0b-2026-12-04/summary.json"
+   ],
+   "tests": [
+    "tests/test_ie3.py"
+   ],
+   "measured": "dev, 8 generated worlds, deterministic counts: where later codings compose what was reached, generation 3 is constructed in 45 of 46 environments at 500 steps against 8 of 46 at 64,000 without a library; a second level of moves cuts the budget from 2,000 to 500; on targets whose parts were never met the library costs about 1.8 times more steps",
+   "limitations": [
+    "positive control by construction; not tested on independently authored environments",
+    "construction is counted as adoption; no downstream task measured",
+    "exact stored compositions with fixed parameters only",
+    "every library move widens every node: an irrelevant library lowers reach (human-authored encodings: 3 of 39 against 31 at 4,000 steps)"
+   ],
+   "fallback": "eh.representation-construction-a1 without a library",
+   "ex0_kind": null
+  },
+  {
+   "id": "ie.shape-moves",
+   "version": "0",
+   "name": "Shape moves in the representation constructor: a reached representation kept as its (primitive, direction) sequence, each step refitting its parameters by trying every option the values allow",
+   "origin": "INVENTION ENGINE / REACH-1A",
+   "kind": "search-mechanism",
+   "status": "rejected",
+   "implementation": {
+    "path": "examples/ie3_reach.py",
+    "symbol": "shape_moves; construct(shapes=...)",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "a shape move applies its steps in order; each step takes its parameters from the primitive option rule on the values in front of it (no reference or label); every completed option combination is one candidate, flat and valid like any other",
+    "resource": "every primitive step applied is charged, over all option combinations: a two-step shape with divmod costs up to 49 constructions where an exact move costs one"
+   },
+   "dependencies": [
+    "ie.macro-moves"
+   ],
+   "consumers": [
+    "examples/ie3_shapes.py",
+    "examples/ie3_adopt.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie3-reach1a-2026-12-04/summary.json",
+    "results/ie3-adopt1a-2026-12-04/summary.json"
+   ],
+   "tests": [
+    "tests/test_ie3.py"
+   ],
+   "measured": "dev, 24 recorded environments not built for reuse: reference encodings reached at 4,000 steps 15 of 24 against 23 without a library and 21 with exact moves; unseen tasks 91 of 144 against 97; a random shape library reaches 16; one chain holds (bits as a shape gives grid in 2 moves, 103 against 544 steps)",
+   "limitations": [
+    "rejected as implemented: exhaustive refitting multiplies the cost of every move; shapes help only where they hit in one move",
+    "the idea is not refuted: parameters inferred from constraints, with selective access, are untested",
+    "tested where plain construction already reaches nearly everything (no reach headroom)"
+   ],
+   "fallback": "ie.macro-moves (exact moves) or no library",
+   "ex0_kind": null
+  },
+  {
+   "id": "diagnostic.gravity0-stone-valuation",
+   "version": "1",
+   "name": "GRAVITY-0: exact sub-library tables for a ladder's kept stones (reference value, own value, Shapley, add-one, leave-one-out, pair interactions, possession, accessibility loss, retention gap)",
+   "origin": "GRAVITY (GRAVITY-0)",
+   "kind": "diagnostic",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "examples/ie3_gravity.py",
+    "symbol": "lineage, oracle, cell, shapley, analyse",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "the reference value and the oracle library use hidden references: diagnostics, never deployable; the own value (best description-length gain under the generic coder) uses only what the organism sees",
+    "resource": "constructor steps: 2^K constructions per target at the cap (64 lineages for six stones)"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie3-gravity-judge1-2026-12-04/summary.json",
+    "results/ie3-gravity-dev1-2026-12-04/summary.json"
+   ],
+   "tests": [],
+   "measured": "worlds 40-47: own value against reference Shapley, Spearman 0.77 at 12,000 steps; kept library 13, best sub-library 22, oracle 60 of 60 targets; sampled estimate Pearson 0.97",
+   "limitations": [
+    "dev data, own generator",
+    "exact table is exponential in the number of stones",
+    "ladder engine and generic coder as frozen at 7a67f2a"
+   ],
+   "fallback": "none (measurement only)",
+   "ex0_kind": null
+  },
+  {
+   "id": "retention.set-greedy",
+   "version": "1",
+   "name": "Composition-aware set retention (set-greedy-v1) with shortest-first rollback (shortest-v0)",
+   "origin": "MIRROR-0 (Invention Engine 22.12-22.23)",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/retention.py",
+    "symbol": "select, VERSIONS",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "taught rule; reads only constructed candidates and their gains; no hidden reference; never re-promotes kept programs",
+    "resource": "bookkeeping over the candidate pool, about 0.2% of a ladder lineage"
+   },
+   "dependencies": [],
+   "consumers": [
+    "EDEN (offered, optional)"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/ie3-mirror-judge1-2026-12-05/summary.json",
+    "results/ie3-mirror-rep64-2026-12-05/summary.json"
+   ],
+   "tests": [
+    "tests/test_retention.py"
+   ],
+   "measured": "fresh worlds: 73 vs 68 of 104 against shortest first (J1 failed its margin); 318 vs 222 of 436 (R1 held); never below shortest first in 80 worlds",
+   "limitations": [
+    "one generator (our own)",
+    "taught, not acquired",
+    "first fresh-world test failed its registered margin",
+    "EDEN knowledge is not ladder candidates; transfer untested"
+   ],
+   "fallback": "shortest-v0",
+   "ex0_kind": null
+  },
+  {
+   "id": "selfknowledge.success-count",
+   "version": "1",
+   "name": "Self-knowledge of its own mechanisms: order phases by (successes+1)/(entries+2) from visible fits (success-count-v1) with static-v0 rollback",
+   "origin": "Invention Engine 28 (EVENT HORIZON phases)",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/selfknowledge.py",
+    "symbol": "Record, VERSIONS",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "taught rule; reads only which mechanisms were entered and which fitted the visible cases; never a hidden case or reference; state is JSON",
+    "resource": "a dictionary update per task"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/eh_learned_phases.py (inline copy)",
+    "examples/eh_tool_loop.py (inline copy)",
+    "examples/eh_lifecycle.py (inline copy)",
+    "EDEN (offered, optional)"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/eh-learned-phases-dev1-2026-12-05/summary.json"
+   ],
+   "tests": [
+    "tests/test_selfknowledge.py"
+   ],
+   "measured": "DEV: 316 vs 220 of 400 against static ordering in the second half of 40 streams (above in 28, below in none)",
+   "limitations": [
+    "development material only (EH2 DEV pools)",
+    "the environment label is given; no recognition",
+    "taught rule"
+   ],
+   "fallback": "static-v0",
+   "ex0_kind": null
+  },
+  {
+   "id": "acquisition.basis-dl",
+   "version": "1",
+   "name": "Unsupervised coordinate-system acquisition: least description length over self-built basis programs, exact rational coordinates",
+   "origin": "Invention Engine 24.2-24.5, 27.2 (EVENT HORIZON, operator acquisition B)",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "examples/eh_basis.py",
+    "symbol": "candidates, select_basis, BasisRep",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "reads only observed integer vectors (no labels, no reference); grammar {i,1,2,3,+,-,*,//} up to 9 nodes; returns an exact encoder/decoder pair; Undecodable outside the span",
+    "resource": "about 776 CPU s on 383 observations (laptop); candidate construction 61,860 programs"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/eh_tool_loop.py",
+    "examples/eh_lifecycle.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/eh-basis-dev5-2026-12-05/summary.json",
+    "results/eh-tool-loop-dev1-2026-12-05/summary.json"
+   ],
+   "tests": [],
+   "measured": "DEV poly: 17 of 20 downstream (monomial 18, oracle 20); without the oracle in the library, 129 vs 8 of 160 in the tool loop",
+   "limitations": [
+    "one environment family (poly), our generator",
+    "bases 30-40% longer than the generating basis under shifted priors",
+    "linear spans only",
+    "expensive"
+   ],
+   "fallback": "none (no acquisition)",
+   "ex0_kind": null
+  },
+  {
+   "id": "core.rei-lineage",
+   "version": "1",
+   "name": "REI canonical developmental lineage: write-once Genesis checkpoints with state['rei'] (identity, taught architecture, vocabulary with provenance, self-knowledge, experiences, resources), forks, consolidation, migrations",
+   "origin": "Invention Engine 32 (Frank and Astra, outbox (56))",
+   "kind": "organism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/lineage.py",
+    "symbol": "Lineage, Mind",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "refuses judging/sealed/hidden partitions; provenance acquired|taught|transferred; checkpoints never rewritten and verified by hash; Genesis.state_hash unchanged by state['rei']",
+    "resource": "a JSON checkpoint per commit (about 55 KB at birth)"
+   },
+   "dependencies": [
+    "core.genesis-organism",
+    "selfknowledge.success-count"
+   ],
+   "consumers": [
+    "EDEN (to host REI)"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "lineage/rei/history.jsonl"
+   ],
+   "tests": [
+    "tests/test_lineage.py"
+   ],
+   "measured": "engineering milestone; no developmental result yet",
+   "limitations": [
+    "no experiences yet",
+    "representations stored as data; executing them needs the EH runners",
+    "EDEN interface not built"
+   ],
+   "fallback": "plain Genesis checkpoints",
+   "ex0_kind": null
+  },
+  {
+   "id": "kernel.strict-operators",
+   "version": "1",
+   "name": "Strict operator set strict-v1: runtime type checks and preallocation bounds over the taught operators (context, default off)",
+   "origin": "Invention Engine 36.2, 37 (Rule et al. c242 MemoryError)",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/strict.py",
+    "symbol": "installed, COUNTS, TypeRejected, ResourceRejected",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "well-typed programs keep their outputs (tested); ill-typed values and oversized results are refused before allocation; pinned modules untouched",
+    "resource": "about 4% fewer candidates at matched time (Rule dev)"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/traces.py (strict=)",
+    "examples/strict_compare.py"
+   ],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md",
+    "results/strict-compare-rule-dev1-2026-12-06/summary.json"
+   ],
+   "tests": [
+    "tests/test_strict.py"
+   ],
+   "measured": "Rule dev 14 vs 15 of 50 (the difference is c004 stopping 4% short; same program found at the same candidate at 20 s); 789,210 type and 32,997 resource refusals",
+   "limitations": [
+    "refuses at run time, does not prune at construction",
+    "covers OPS and number-only HIGHER"
+   ],
+   "fallback": "default operators",
+   "ex0_kind": null
+  },
+  {
+   "id": "search.probe-jit",
+   "version": "1",
+   "name": "probe-v1: just-in-time learning from partial solutions within a task (Probe, OOPSLA 2020), quantised to three level tiers, plain reserve kept",
+   "origin": "docs/SEMANTIC_COGNITION.md 4.1",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/probe.py",
+    "symbol": "search, costs_from_fits, select_first_cheapest, TracedEnumerator",
+    "branch": "explore/semantic-cognition"
+   },
+   "contract": {
+    "semantic": "returns a program fitting the visible cases or None; its first slice is exactly plain search (tested); every candidate of every restart counts",
+    "resource": "C candidates per task",
+    "builds_on": "exnihilo/traces.py, exnihilo/construction.py, exnihilo/guidance.py"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/reasoning.py (peer probe-v1)",
+    "examples/sc_study.py"
+   ],
+   "evidence": [
+    "docs/SEMANTIC_COGNITION.md",
+    "results/sc-calibration-2026-12-07/summary.json",
+    "results/sc-development-2026-12-07/summary.json"
+   ],
+   "tests": [
+    "tests/test_semantic_cognition.py"
+   ],
+   "measured": "fresh dev 40 tasks, C=200k: PR 11 = P 11 = PR-sham 11 (no gain over its sham); 5% fewer candidates; contextual variant PR-ctx 12 (+f09, out of plain reach at 4C)",
+   "limitations": [
+    "unigram costs did not beat random costs (one run)",
+    "cycles are candidate slices, not Probe cost bounds",
+    "Z normalisation and Fit of unused rules not stated in the text read"
+   ],
+   "fallback": "plain forward search (the reserved half of the budget)",
+   "ex0_kind": null
+  },
+  {
+   "id": "memory.macfac-retrieval",
+   "version": "1",
+   "name": "MAC/FAC two-stage retrieval over semantic memory: battery-encoded relational content vectors (MAC), execution on the shortlist (FAC)",
+   "origin": "docs/SEMANTIC_COGNITION.md 4.2",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/macfac.py",
+    "symbol": "encode, activate, features, random_shortlist",
+    "branch": "explore/semantic-cognition"
+   },
+   "contract": {
+    "semantic": "same output form as semantic_memory.activate; consumed unchanged by semantic_memory.search",
+    "resource": "at most k_max x cases executions per task; one-time encoding of 17 variants x 12 battery inputs per memory",
+    "builds_on": "exnihilo/semantic_memory.py"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/reasoning.py (peer macfac-v1)",
+    "examples/sc_study.py"
+   ],
+   "evidence": [
+    "docs/SEMANTIC_COGNITION.md",
+    "results/sc-calibration-2026-12-07/summary.json",
+    "results/sc-development-2026-12-07/summary.json",
+    "results/sc2-2026-12-07/analysis.json"
+   ],
+   "tests": [
+    "tests/test_semantic_cognition.py"
+   ],
+   "measured": "fresh dev: MF 12 vs full-scan SG 13 (misses f26) at 5,142 vs 361,905 task-time activation executions (about 1/70); random shortlist 9; calibration MF = SG; SC-2: MFKG 33,960 activation executions vs SG 1,231,574 over 120 tasks",
+   "limitations": [
+    "MAC can miss the right variant (f26)",
+    "features are hand-chosen relational predicates for integer lists",
+    "FAC is execution, not SME"
+   ],
+   "fallback": "semantic_memory.activate (full scan)",
+   "ex0_kind": null
+  },
+  {
+   "id": "knowledge.typed-concept-graph",
+   "version": "1",
+   "name": "Typed computational knowledge graph: operators and memories as qualified typed transitions learned by execution, consumed by Hoogle+-style reachability",
+   "origin": "docs/SEMANTIC_COGNITION.md 4.3",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/concept_graph.py",
+    "symbol": "Graph, learn_concept, reach, search",
+    "branch": "explore/semantic-cognition"
+   },
+   "contract": {
+    "semantic": "qualifiers (requires, ensures, preserves, relations, evidence) learned only by executing REI operators and memories; chains checked by execution; M3 guard on chain solutions; plain reserve",
+    "resource": "at most 3,000 chain-check executions plus C candidates per task; one battery encoding per concept",
+    "builds_on": "exnihilo/semantic_memory.py, exnihilo/construction.py"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/reasoning.py (peer conceptgraph-v1)",
+    "examples/sc_study.py"
+   ],
+   "evidence": [
+    "docs/SEMANTIC_COGNITION.md",
+    "results/sc-calibration-2026-12-07/summary.json",
+    "results/sc-development-2026-12-07/summary.json",
+    "results/sc2-diagnostic-2026-12-07/summary.json",
+    "results/sc2-2026-12-07/analysis.json"
+   ],
+   "tests": [
+    "tests/test_semantic_cognition.py"
+   ],
+   "measured": "fresh dev 40 tasks, C=200k: KG 15 vs P 11 (+4/-0, sign p=0.125), 23% fewer candidates; unique gain f15 composes two lessons; all gains out of plain reach at 4C; visible-only fits 6 vs 5; diagnostic on the same tasks: no-qualifier graph also 15, graph-free behavioural chain beam 14, shuffled qualifiers 11, MAC/FAC-restricted graph 15 at lower cost -> the gain is mostly checked short chains, not type guidance; SC-2 (120 Kimi-authored tasks, prereg): KG 4 vs P 2 (primary 2/0, p=0.5, not supported), visible-only fits 8 vs 4 (reliability reading failed); material at floor",
+   "limitations": [
+    "more false fits than plain search on boolean-output tasks (SC-2: 8 vs 4)",
+    "type guidance (consistency filter, goal score) added nothing over the unguided graph on SC-1 material",
+    "a graph-free behavioural beam is nearly as good (14 vs 15)",
+    "unary chains only",
+    "gains use curriculum lessons written by the same author as the tasks",
+    "development material only"
+   ],
+   "fallback": "plain forward search",
+   "ex0_kind": null
+  },
+  {
+   "id": "search.decompose-v1",
+   "version": "1",
+   "name": "Goal-directed decomposition with dynamic body synthesis (map/filter/head/last/aggregate goals -> element specifications; bodies enumerated over the task's own element values; Levin schedule)",
+   "origin": "docs/INVENTION_ENGINE.md 69.9",
+   "kind": "mechanism",
+   "status": "validated",
+   "implementation": {
+    "path": "exnihilo/decompose.py",
+    "symbol": "synthesize, goals, BodyStream (peer decompose-v1 in exnihilo/reasoning.py)",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "returns a program fitting all visible cases or None; decomposition rules derived from operator semantics only",
+    "resource": "per-task wall budget; 30% typed forward share, rest decomposition"
+   },
+   "dependencies": [],
+   "consumers": [
+    "exnihilo/reasoning.py (peer decompose-v1)",
+    "examples/rei_best_dev.py (DEC, BESTD arms)"
+   ],
+   "evidence": [
+    "PREREG_COMP1.md",
+    "results/comp1-2026-12-07/analysis.json",
+    "results/dec-competence-2026-12-07/summary.json",
+    "results/dec-ext2r1-2026-12-07/summary.json"
+   ],
+   "tests": [
+    "tests/test_decompose.py"
+   ],
+   "measured": "COMP-1 (untouched seed 6909, 10 s): 156 vs scheduled-best 137 (+27/-8, p=0.0019); inside REI-best 164 vs 153; Kimi round 1 dev 26 vs 19 of 120",
+   "limitations": [
+    "one level of higher-order decomposition per goal (no recursive subgoals yet)",
+    "number-domain bodies only (no list-input bodies)",
+    "visible-only fits rise slightly"
+   ],
+   "fallback": "scheduled-best-v1",
+   "ex0_kind": null
+  },
+  {
+   "id": "search.elempool-v2",
+   "version": "1",
+   "name": "Element-function pool v2: count-built over -50..49 with complete generation and semantic pruning (pinned pool keeps sign-dependent and x-op-x bodies out)",
+   "origin": "docs/INVENTION_ENGINE.md 69.7",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/elempool.py",
+    "symbol": "installed, make_pools_v2",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "drop-in replacement of search.make_pools_count inside a context; default off",
+    "resource": "same candidate cap as the pinned pool"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/rei_best_dev.py (-p2 arms)",
+    "examples/reach_instrument.py"
+   ],
+   "evidence": [
+    "results/pool2-competence-2026-12-07/summary.json",
+    "results/comp1-2026-12-07/analysis.json"
+   ],
+   "tests": [
+    "tests/test_elempool.py"
+   ],
+   "measured": "suite 6908: BEST-v2 156 -> 161; on top of decompose: +4/-1 (p=0.38)",
+   "limitations": [
+    "raises visible-only fits",
+    "superseded by decompose-v1 dynamic bodies"
+   ],
+   "fallback": "pinned pool",
+   "ex0_kind": null
+  },
+  {
+   "id": "language.positional-v2",
+   "version": "1",
+   "name": "Language extension v2: index/window maps and filters, two-number scans, bounded fixed point, numeric sort d_nsort (kernel sort is textual)",
+   "origin": "docs/INVENTION_ENGINE.md 69.1, 69.2",
+   "kind": "mechanism",
+   "status": "experimental",
+   "implementation": {
+    "path": "exnihilo/positional.py",
+    "symbol": "installed, OPS, HIGHER",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "default-off operators; bodies get flat number lists; bounded and fuel-charged",
+    "resource": "kernel fuel"
+   },
+   "dependencies": [],
+   "consumers": [
+    "examples/rei_best_dev.py (-v2 arms)",
+    "examples/curriculum_positional.py",
+    "examples/ext2_gate.py"
+   ],
+   "evidence": [
+    "results/rei-best-ext2r1-2026-12-07/summary.json"
+   ],
+   "tests": [
+    "tests/test_positional.py"
+   ],
+   "measured": "EXT-2 round 1 dev: BEST 16 -> 20 of 120 with v2 (d_nsort 5 solves, positional 2)",
+   "limitations": [
+    "list-input bodies need typed row pools; plain search gives them an empty pool"
+   ],
+   "fallback": "canonical language",
+   "ex0_kind": null
+  },
+  {
+   "id": "validation.evidence-guard",
+   "version": "1",
+   "name": "Evidence guard: bits of visible outputs vs log2 of candidates examined; flags likely chance fits",
+   "origin": "docs/INVENTION_ENGINE.md 69, 69.3",
+   "kind": "mechanism",
+   "status": "diagnostic",
+   "implementation": {
+    "path": "exnihilo/evidence.py",
+    "symbol": "bits, accept",
+    "branch": "explore/invention-engine"
+   },
+   "contract": {
+    "semantic": "accept iff bits(visible outputs) >= log2(examined) + margin",
+    "resource": "none"
+   },
+   "dependencies": [],
+   "consumers": [],
+   "evidence": [
+    "docs/INVENTION_ENGINE.md 69.3"
+   ],
+   "tests": [
+    "tests/test_evidence.py"
+   ],
+   "measured": "not yet measured",
+   "limitations": [
+    "abstaining lowers solve counts; for EXT-2 used as a confidence flag, not abstention"
+   ],
+   "fallback": null,
+   "ex0_kind": null
+  }
+ ]
+}

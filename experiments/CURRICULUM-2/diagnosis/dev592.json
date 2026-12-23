@@ -1,0 +1,88 @@
+{
+ "source": "full stage at 6d3349c, dev592 rows; replayed on the laptop with one worker, native build of the same sources",
+ "replayed": 47,
+ "replayed_rows_equal_to_the_run": {
+  "BASE": 47,
+  "TAUGHT": 47
+ },
+ "lost": {
+  "tasks": 28,
+  "wrong answer from the composition stage": 4,
+  "out of work": 24,
+  "out of work: search widening alone loses it, pre-stages alone do not": 17,
+  "out of work: either alone loses it": 7,
+  "out of work: pre-stages alone lose it, widening does not": 0,
+  "also lost with the placebo procedures": 24,
+  "solved by the composition stage alone with 10 s": 0,
+  "wrong answer from it": 4
+ },
+ "doubled_sample": {
+  "tasks": 19,
+  "median_extra_s": {
+   "taught": 2.04,
+   "pre": 2.01,
+   "widen": 0.0,
+   "placebo": 2.01,
+   "placebo_widen": 0.0
+  },
+  "max_extra_s": {
+   "taught": 3.68,
+   "pre": 2.07,
+   "widen": 1.64,
+   "placebo": 3.65,
+   "placebo_widen": 1.64
+  }
+ },
+ "one_procedure_at_a_time": {
+  "best-block": {
+   "tasks": 8,
+   "still_solved": 8,
+   "extra_s_when_solved": [
+    0.68,
+    1.18,
+    2.22
+   ]
+  },
+  "middle-and-mean": {
+   "tasks": 8,
+   "still_solved": 8,
+   "extra_s_when_solved": [
+    0.46,
+    0.51,
+    0.96
+   ]
+  },
+  "max-with-position": {
+   "tasks": 8,
+   "still_solved": 8,
+   "extra_s_when_solved": [
+    0.91,
+    1.54,
+    2.5
+   ]
+  },
+  "frequency-table": {
+   "tasks": 8,
+   "still_solved": 0,
+   "extra_s_when_solved": null
+  },
+  "running-totals": {
+   "tasks": 8,
+   "still_solved": 8,
+   "extra_s_when_solved": [
+    0.4,
+    1.32,
+    1.88
+   ]
+  },
+  "remove-duplicates": {
+   "tasks": 8,
+   "still_solved": 8,
+   "extra_s_when_solved": [
+    0.02,
+    0.03,
+    0.08
+   ]
+  }
+ }
+}

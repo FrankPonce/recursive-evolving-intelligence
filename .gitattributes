@@ -1,0 +1,4 @@
+# Keep every file byte-for-byte as committed: imported files are verified by SHA-256 (PROVENANCE.json).
+* -text
+# git archive writes the commit into this file (read by rei/runinfo.py in trees without .git)
+.git_archival.txt export-subst

@@ -1,0 +1,79 @@
+
+=== 2026-12-21T12:28:48Z [0 min] 0 data
+
+=== 2026-12-21T12:28:48Z [0 min] 1 native build and unit gate
+OK
+workers: 8
+
+=== 2026-12-21T12:30:16Z [1 min] 2 identity + overhead on dev83 (work 1 s; 1 interleaved reps per level)
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T12:30:47Z [1 min] 3 DETAILED traces on dev592 and dev83 (work 1 s)
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T12:31:03Z [2 min] 4 summary
+  ],
+  [
+   "L0.10",
+   {
+    "decisions_changed": 1,
+    "mean_abs_dp": 0.113624
+   }
+  ],
+  [
+   "L0.18",
+   {
+    "decisions_changed": 1,
+    "mean_abs_dp": 0.088375
+   }
+  ],
+  [
+   "L0.3",
+   {
+    "decisions_changed": 1,
+    "mean_abs_dp": 0.070012
+   }
+  ],
+  [
+   "L1.15",
+   {
+    "decisions_changed": 1,
+    "mean_abs_dp": 0.047979
+   }
+  ],
+  [
+   "L1.4",
+   {
+    "decisions_changed": 0,
+    "mean_abs_dp": 0.039265
+   }
+  ],
+  [
+   "L0.26",
+   {
+    "decisions_changed": 0,
+    "mean_abs_dp": 0.032373
+   }
+  ],
+  [
+   "L0.23",
+   {
+    "decisions_changed": 0,
+    "mean_abs_dp": 0.032295
+   }
+  ],
+  [
+   "L1.11",
+   {
+    "decisions_changed": 0,
+    "mean_abs_dp": 0.032262
+   }
+  ]
+ ]
+}
+
+OBSERVATORY DONE in 2 min

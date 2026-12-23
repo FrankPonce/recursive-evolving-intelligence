@@ -1,0 +1,218 @@
+{
+ "integrity": {
+  "base_rows": 592,
+  "base_errors": 0,
+  "base_hidden_valid": 182,
+  "base_wrong_fits": 2,
+  "failed": 410,
+  "oracle2_failed_reference": 409,
+  "sample_size": 50,
+  "sample_inside_failed_set": true,
+  "sample_matches_seed": true
+ },
+ "retry60_failed": {
+  "tasks": 410,
+  "rows": 410,
+  "errors": 0,
+  "opened": 15,
+  "opened_share": 0.0366,
+  "opened_ci95": [
+   0.0223,
+   0.0595
+  ],
+  "wrong_fits": 4,
+  "wrong_fits_new": 2,
+  "wrong_fits_already_at_10s": 2,
+  "no_program": 391,
+  "net_opened_minus_new_wrong": 13,
+  "mean_ref_s": 54.786,
+  "used_whole_allowance": 88
+ },
+ "retry60_by_family": {
+  "S0": {
+   "tasks": 98,
+   "rows": 98,
+   "errors": 0,
+   "opened": 3,
+   "opened_share": 0.0306,
+   "opened_ci95": [
+    0.0105,
+    0.0862
+   ],
+   "wrong_fits": 2,
+   "wrong_fits_new": 0,
+   "wrong_fits_already_at_10s": 2,
+   "no_program": 93,
+   "net_opened_minus_new_wrong": 3,
+   "mean_ref_s": 54.939,
+   "used_whole_allowance": 26
+  },
+  "S1": {
+   "tasks": 108,
+   "rows": 108,
+   "errors": 0,
+   "opened": 5,
+   "opened_share": 0.0463,
+   "opened_ci95": [
+    0.0199,
+    0.1038
+   ],
+   "wrong_fits": 0,
+   "wrong_fits_new": 0,
+   "wrong_fits_already_at_10s": 0,
+   "no_program": 103,
+   "net_opened_minus_new_wrong": 5,
+   "mean_ref_s": 55.014,
+   "used_whole_allowance": 18
+  },
+  "S2": {
+   "tasks": 105,
+   "rows": 105,
+   "errors": 0,
+   "opened": 2,
+   "opened_share": 0.019,
+   "opened_ci95": [
+    0.0052,
+    0.0668
+   ],
+   "wrong_fits": 2,
+   "wrong_fits_new": 2,
+   "wrong_fits_already_at_10s": 0,
+   "no_program": 101,
+   "net_opened_minus_new_wrong": 0,
+   "mean_ref_s": 55.245,
+   "used_whole_allowance": 27
+  },
+  "S3": {
+   "tasks": 99,
+   "rows": 99,
+   "errors": 0,
+   "opened": 5,
+   "opened_share": 0.0505,
+   "opened_ci95": [
+    0.0218,
+    0.1128
+   ],
+   "wrong_fits": 0,
+   "wrong_fits_new": 0,
+   "wrong_fits_already_at_10s": 0,
+   "no_program": 94,
+   "net_opened_minus_new_wrong": 5,
+   "mean_ref_s": 53.897,
+   "used_whole_allowance": 17
+  }
+ },
+ "retry60_by_level": {
+  "C": {
+   "tasks": 37,
+   "rows": 37,
+   "errors": 0,
+   "opened": 2,
+   "opened_share": 0.0541,
+   "opened_ci95": [
+    0.015,
+    0.177
+   ],
+   "wrong_fits": 0,
+   "wrong_fits_new": 0,
+   "wrong_fits_already_at_10s": 0,
+   "no_program": 35,
+   "net_opened_minus_new_wrong": 2,
+   "mean_ref_s": 56.798,
+   "used_whole_allowance": 20
+  },
+  "L1": {
+   "tasks": 62,
+   "rows": 62,
+   "errors": 0,
+   "opened": 10,
+   "opened_share": 0.1613,
+   "opened_ci95": [
+    0.09,
+    0.2721
+   ],
+   "wrong_fits": 2,
+   "wrong_fits_new": 1,
+   "wrong_fits_already_at_10s": 1,
+   "no_program": 50,
+   "net_opened_minus_new_wrong": 9,
+   "mean_ref_s": 51.808,
+   "used_whole_allowance": 22
+  },
+  "L2": {
+   "tasks": 151,
+   "rows": 151,
+   "errors": 0,
+   "opened": 3,
+   "opened_share": 0.0199,
+   "opened_ci95": [
+    0.0068,
+    0.0568
+   ],
+   "wrong_fits": 0,
+   "wrong_fits_new": 0,
+   "wrong_fits_already_at_10s": 0,
+   "no_program": 148,
+   "net_opened_minus_new_wrong": 3,
+   "mean_ref_s": 55.531,
+   "used_whole_allowance": 31
+  },
+  "L3": {
+   "tasks": 160,
+   "rows": 160,
+   "errors": 0,
+   "opened": 0,
+   "opened_share": 0.0,
+   "opened_ci95": [
+    -0.0,
+    0.0234
+   ],
+   "wrong_fits": 2,
+   "wrong_fits_new": 1,
+   "wrong_fits_already_at_10s": 1,
+   "no_program": 158,
+   "net_opened_minus_new_wrong": -1,
+   "mean_ref_s": 54.77,
+   "used_whole_allowance": 15
+  }
+ },
+ "sample50_at_60s": {
+  "tasks": 50,
+  "rows": 50,
+  "errors": 0,
+  "opened": 0,
+  "opened_share": 0.0,
+  "opened_ci95": [
+   0.0,
+   0.0714
+  ],
+  "wrong_fits": 0,
+  "wrong_fits_new": 0,
+  "wrong_fits_already_at_10s": 0,
+  "no_program": 50,
+  "net_opened_minus_new_wrong": 0,
+  "mean_ref_s": 55.835,
+  "used_whole_allowance": 11
+ },
+ "sample50_at_600s": {
+  "tasks": 50,
+  "rows": 50,
+  "errors": 0,
+  "opened": 2,
+  "opened_share": 0.04,
+  "opened_ci95": [
+   0.011,
+   0.1346
+  ],
+  "wrong_fits": 0,
+  "wrong_fits_new": 0,
+  "wrong_fits_already_at_10s": 0,
+  "no_program": 48,
+  "net_opened_minus_new_wrong": 2,
+  "mean_ref_s": 556.018,
+  "used_whole_allowance": 12
+ },
+ "threshold": 0.1,
+ "seed": 20261222,
+ "decision": "ASK DIRECTLY: no retry before asking"
+}

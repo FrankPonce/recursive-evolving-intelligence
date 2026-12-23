@@ -1,0 +1,10 @@
+[
+ {
+  "backend": "native2",
+  "error": "Traceback (most recent call last):\n  File \"D:\\Repos\\REI\\.claude\\worktrees\\native-factorial-fd3a1f\\experiments\\NATIVE-3\\const1_native_diff.py\", line 135, in probe\n    idx, exh = K.fits_scan([['input'], p], cases, 0, None, True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fits_scan: a runtime type outside the native semantics\n"
+ },
+ {
+  "backend": "native3",
+  "error": "Traceback (most recent call last):\n  File \"D:\\Repos\\REI\\.claude\\worktrees\\native-factorial-fd3a1f\\experiments\\NATIVE-3\\const1_native_diff.py\", line 135, in probe\n    idx, exh = K.fits_scan([['input'], p], cases, 0, None, True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fits_scan: a runtime type outside the native semantics\n"
+ }
+]

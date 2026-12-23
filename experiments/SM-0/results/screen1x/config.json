@@ -1,0 +1,14 @@
+{
+ "secs": 10.0,
+ "scales": [
+  1.0
+ ],
+ "tasks": 55,
+ "jobs": 55,
+ "commit": "1ffbb03331e24f60e9e3e8bcabd670179156ea8e",
+ "io_sha256_16": "b98b094feb57e0b2",
+ "workers": 2,
+ "backend": "python",
+ "native": false,
+ "shard": "0/1"
+}

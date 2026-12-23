@@ -1,0 +1,29 @@
+{
+ "limits": "seq-8192",
+ "exported": "cs1-C-maxsum",
+ "program": [
+  "d_max",
+  [
+   "d_l430314a4",
+   [
+    "input"
+   ]
+  ]
+ ],
+ "via": "bidir",
+ "library_dependency": "d_l430314a4",
+ "hidden_passed": 25,
+ "hidden_total": 25,
+ "scaling_passed": 4,
+ "scaling_total": 4,
+ "load_error": null,
+ "isolation": [
+  "fresh-process",
+  "isolated-mode",
+  "empty-cwd",
+  "timeout",
+  "rlimits",
+  "no-network"
+ ],
+ "module_bytes": 8471
+}

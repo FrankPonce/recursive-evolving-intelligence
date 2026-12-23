@@ -1,0 +1,51 @@
+{
+  "id": "holdout-0",
+  "baseline": "a0",
+  "alternatives": [
+    {
+      "id": "a0",
+      "feasible": true,
+      "observations": {
+        "latency": 19,
+        "memory": 18,
+        "throughput": 69
+      }
+    },
+    {
+      "id": "a1",
+      "feasible": true,
+      "observations": {
+        "latency": 21,
+        "memory": 67,
+        "throughput": 82
+      }
+    },
+    {
+      "id": "a2",
+      "feasible": true,
+      "observations": {
+        "latency": 5,
+        "memory": 32,
+        "throughput": 67
+      }
+    },
+    {
+      "id": "a3",
+      "feasible": true,
+      "observations": {
+        "latency": 25,
+        "memory": 45,
+        "throughput": 44
+      }
+    },
+    {
+      "id": "a4",
+      "feasible": false,
+      "observations": {
+        "latency": 7,
+        "memory": 26,
+        "throughput": 50
+      }
+    }
+  ]
+}

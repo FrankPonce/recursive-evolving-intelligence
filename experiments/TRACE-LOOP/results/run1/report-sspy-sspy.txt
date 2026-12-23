@@ -1,0 +1,28 @@
+TRACE REPORT  before NEW+ALL+M2r+W2 (single-shot)  after NEW+ALL+M2r+W2 (single-shot)
+hidden-valid 29 -> 29   wrong fits 0 -> 0   gained 0 lost 0   adoption score +0
+  gained by stage: {}   lost (stage before / crossing after): {}
+stage            runs   sp/al  finds uniqO surv   rep%  prun%(cov)  lib off/try/used  lostfit heldfit
+-- before
+bidir               99   0.95    15     0  1.00  77.3   22.2(1.00)   0.2/ 0.2/0       0       0
+compose1           138   0.65    47     0  1.00  75.1    0.0(1.00)   0.4/ 0.4/4       0       0
+conceptgraph-v1     88   1.00     2     0     -  61.1    3.6(1.00)   0.1/ 0.1/0       0       0
+const1             106   0.02    10     0  1.00     -    n/v(   -)     -/ n/v/1     n/v     n/v
+decompose-v1        86   0.47     5     0  1.00  81.0    7.0(0.85)   0.1/ 0.1/0       0       0
+deduce             147   0.82    46     0  1.00     -    n/v(0.00)     -/ n/v/0     n/v     n/v
+macfac-v1           95   0.99     7     0  1.00  61.3    0.9(1.00)   0.2/ 0.2/0       0       0
+mh2-alternatives    22      -     0     0     -     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:deduce      0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+-- after
+bidir               99   0.95    15     0  1.00  77.3   22.2(1.00)   0.2/ 0.2/0       0       0
+compose1           138   0.65    47     0  1.00  75.1    0.0(1.00)   0.4/ 0.4/4       0       0
+conceptgraph-v1     88   1.00     2     0     -  61.1    3.6(1.00)   0.1/ 0.1/0       0       0
+const1             106   0.02    10     0  1.00     -    n/v(   -)     -/ n/v/1     n/v     n/v
+decompose-v1        86   0.47     5     0  1.00  81.0    7.0(0.85)   0.1/ 0.1/0       0       0
+deduce             147   0.82    46     0  1.00     -    n/v(0.00)     -/ n/v/0     n/v     n/v
+macfac-v1           95   0.99     7     0  1.00  61.3    0.9(1.00)   0.2/ 0.2/0       0       0
+mh2-alternatives    22      -     0     0     -     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:deduce      0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+uniqO = unique finds, observed (solved here, not in the other run), not marginal; marginal needs tools/trace_loo.py
+lostfit = exhausted after a Python enumerator kept the target; heldfit = stage reported a full visible fit (native keys included), did not return it, and the solve returned no program
+n/v = not visible: the per-candidate hook sees Python enumerators only (native search: 'not visible (native)'); heldfit needs kept behaviour keys (native bidir keeps none). For these columns run a Python-backend sample
+prediction error: REI makes no explicit prediction in task solving today

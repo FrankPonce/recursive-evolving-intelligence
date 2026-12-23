@@ -1,0 +1,89 @@
+
+=== 2026-12-22T05:30:56Z [0 min] 0 data (hashes only)
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+
+=== 2026-12-22T05:30:56Z [0 min] 1 native build and unit gate
+OK
+workers (one per physical core): 8
+
+=== 2026-12-22T05:31:31Z [0 min] 2 planted validation (native3, DETAILED, work 10 s)
+7 planted tasks -> results/failure-profiler/planted_io/P0-io.json
+{"NEW+ALL+M2r+W2": {"tasks": 7, "visible_fit": 1, "hidden_valid": 1, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{
+ "integrity": {
+  "rows": 7,
+  "hidden_valid": 1,
+  "wrong_fit": 0,
+  "failed": 6,
+  "failed_no_program": 6,
+  "failed_traced": 6,
+  "libraries": 1,
+  "truncated_episodes": 0,
+  "stats_errors": 0,
+  "episodes_per_failed_task_max": 1
+ },
+ "expected_labels": 15,
+ "misses": [],
+ "pass": true
+}
+
+=== 2026-12-22T05:31:42Z [0 min] 3 native identity and overhead (OFF vs DETAILED)
+{
+ "tasks_off": 64,
+ "tasks_detailed": 64,
+ "rows_differing": 0,
+ "fields_differing": {
+  "found": 0,
+  "via": 0,
+  "program": 0,
+  "units": 0,
+  "exhausted": 0,
+  "fit": 0,
+  "hidden_kernel": 0,
+  "mh_oracle": 0,
+  "error": 0
+ },
+ "identical": true,
+ "wall_s_off": 85.514,
+ "wall_s_detailed": 91.081,
+ "wall_ratio_detailed_over_off": 1.0651,
+ "trace_bytes": 795401,
+ "trace_bytes_per_task": 12428.1,
+ "note": "overhead: one wall run per arm on one machine, descriptive only"
+}
+
+=== 2026-12-22T05:32:21Z [1 min] 4 dev592, work 10 s, DETAILED
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T05:34:16Z [3 min] 5 profile (counts only)
+{"rows": 592, "hidden_valid": 182, "wrong_fit": 2, "failed": 410, "failed_no_program": 408, "failed_traced": 410, "libraries": 1, "truncated_episodes": 0, "stats_errors": 0, "episodes_per_failed_task_max": 1}
+
+developer: cause                                     tasks  only primary unknown  coverage
+           C2 search ran out (work-bound)              410     0       0       0  work_share 0.8987
+           C8 cost misprediction                       410     0     345       0  work_share 0.3927
+           C7 repeated structure                       383     0       0       0  task_share 1.0
+           C3 useful partial solution                   40     0      39       0  work_share 0.5047
+           C1 duplicate candidates                      29     0      24       0  work_share 0.7041
+           C5 correct candidate discarded                2     0       2       0  task_share 1.0
+           C4 relevant knowledge not activated           0     0       0       0  task_share 1.0
+           C6 missing operator or abstraction            0     0       0       0  work_share 0.8987
+           no cause present (unknown)                    0             0          
+
+rei_view: cause                                     tasks  only primary unknown  coverage
+          C2 search ran out (work-bound)              410     0       0       0  work_share 0.8987
+          C8 cost misprediction                       410     0     345       0  work_share 0.3927
+          C7 repeated structure                       383     0       0       0  task_share 1.0
+          C3 useful partial solution                   40     0      39       0  work_share 0.5047
+          C1 duplicate candidates                      29     0      24       0  work_share 0.7041
+          C5 correct candidate discarded                2     0       2       0  task_share 1.0
+          C4 relevant knowledge not activated           0     0       0       0  task_share 1.0
+          C6 missing operator or abstraction            0     0       0       0  work_share 0.8987
+          no cause present (unknown)                    0             0          
+done in 3 min

@@ -1,0 +1,64 @@
+{
+ "arm": "K-SC",
+ "development streams completed (declared)": 4,
+ "streams": [
+  "F0-F3_XYZW",
+  "F4-F7_XYZW"
+ ],
+ "exam totals": {
+  "ARM": 94,
+  "B0": 86,
+  "B1": 94
+ },
+ "family differences (arm - better of B0/B1)": {
+  "F7": -4,
+  "F1": 1,
+  "F5": 1,
+  "F6": 0,
+  "F0": 1,
+  "F3": 1,
+  "F4": -1,
+  "F2": 0
+ },
+ "controls diff per stream": {
+  "F0-F3_XYZW": 0,
+  "F4-F7_XYZW": 4
+ },
+ "wrong-generalization diff per stream": {
+  "F0-F3_XYZW": -1,
+  "F4-F7_XYZW": 0
+ },
+ "CONST-stage solves (hidden-valid)": 95,
+ "hidden-valid solves reusing CONST-stage knowledge": 33,
+ "families with such reuse": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7"
+ ],
+ "checks": {
+  "1a exams arm - max(B0, B1) >= +3": false,
+  "1b positive in >= 3 families, none negative by more than 1": false,
+  "2a controls not lower than B0 by more than 1 per stream": true,
+  "2b wrong generalizations not higher than B0 by more than 1 per stream": true,
+  "3 reuse of induced knowledge: >= 4 hidden-valid solves in >= 2 families": true
+ },
+ "verdict": "fail",
+ "B2 diagnostic (never a comparison baseline, prereg section 2)": {
+  "exam totals": {},
+  "arm - B2X4": null
+ },
+ "CONST-1 counts": {
+  "const1 solves": 100,
+  "const1 hidden-valid": 95,
+  "const1 exam solves (hidden-valid)": 23,
+  "learn_expanded": 0,
+  "learn_skipped": 0,
+  "library entries from const programs": 65,
+  "library rejections (recorded only)": 488,
+  "later hidden-valid reuse of const knowledge": 33
+ }
+}

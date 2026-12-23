@@ -1,0 +1,640 @@
+{
+ "verdict": "PASS",
+ "rule": {
+  "F1": true,
+  "F2": true,
+  "B1": true,
+  "W1": true,
+  "S1": true
+ },
+ "control": {
+  "warm_up_pictures": 3,
+  "pictures": [
+   612,
+   612
+  ],
+  "unchanged_scene_differs": 0,
+  "front_mark_changes_at_least": 45,
+  "timeouts": 0,
+  "retried_frames": 0,
+  "ok": true
+ },
+ "numbers": {
+  "F1_pictures": 72,
+  "F1_most_pixels": 0,
+  "F2_pictures": 138,
+  "F2_most_pixels": 0,
+  "other_back_first_seen_mm": {
+   "to_L_near_-300": 2222,
+   "to_R_near_-300": null,
+   "to_L_near_300": null,
+   "to_R_near_300": 2244,
+   "to_L_far_-300": 2606,
+   "to_R_far_-300": 2305,
+   "to_L_far_300": 2247,
+   "to_R_far_300": 2143
+  },
+  "ring": [
+   -5.3,
+   5.7
+  ],
+  "slash": [
+   29.7,
+   36.1
+  ],
+  "gap": 24.0,
+  "least_columns": 10,
+  "least_clearance_mm": 641,
+  "ends_mm": [
+   2430,
+   2583
+  ],
+  "acts": [
+   38,
+   54
+  ]
+ },
+ "walks": [
+  {
+   "clearance_mm": 666,
+   "events": [],
+   "ends_mm": 2544,
+   "acts": 40,
+   "start": [
+    "near",
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "clearance_mm": 690,
+   "events": [],
+   "ends_mm": 2583,
+   "acts": 41,
+   "start": [
+    "near",
+    -300,
+    -200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 680,
+   "events": [],
+   "ends_mm": 2527,
+   "acts": 42,
+   "start": [
+    "near",
+    -300,
+    -200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 681,
+   "events": [],
+   "ends_mm": 2478,
+   "acts": 38,
+   "start": [
+    "near",
+    -300,
+    200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 676,
+   "events": [],
+   "ends_mm": 2471,
+   "acts": 39,
+   "start": [
+    "near",
+    -300,
+    200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 662,
+   "events": [],
+   "ends_mm": 2510,
+   "acts": 42,
+   "start": [
+    "near",
+    300,
+    -200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 653,
+   "events": [],
+   "ends_mm": 2504,
+   "acts": 41,
+   "start": [
+    "near",
+    300,
+    -200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 646,
+   "events": [],
+   "ends_mm": 2582,
+   "acts": 40,
+   "start": [
+    "near",
+    300,
+    200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 647,
+   "events": [],
+   "ends_mm": 2583,
+   "acts": 39,
+   "start": [
+    "near",
+    300,
+    200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 660,
+   "events": [],
+   "ends_mm": 2449,
+   "acts": 51,
+   "start": [
+    "far",
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "clearance_mm": 673,
+   "events": [],
+   "ends_mm": 2482,
+   "acts": 52,
+   "start": [
+    "far",
+    -300,
+    -200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 689,
+   "events": [],
+   "ends_mm": 2430,
+   "acts": 53,
+   "start": [
+    "far",
+    -300,
+    -200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 673,
+   "events": [],
+   "ends_mm": 2514,
+   "acts": 50,
+   "start": [
+    "far",
+    -300,
+    200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 686,
+   "events": [],
+   "ends_mm": 2508,
+   "acts": 51,
+   "start": [
+    "far",
+    -300,
+    200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 645,
+   "events": [],
+   "ends_mm": 2571,
+   "acts": 54,
+   "start": [
+    "far",
+    300,
+    -200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 646,
+   "events": [],
+   "ends_mm": 2555,
+   "acts": 53,
+   "start": [
+    "far",
+    300,
+    -200,
+    4
+   ]
+  },
+  {
+   "clearance_mm": 649,
+   "events": [],
+   "ends_mm": 2478,
+   "acts": 51,
+   "start": [
+    "far",
+    300,
+    200,
+    -4
+   ]
+  },
+  {
+   "clearance_mm": 641,
+   "events": [],
+   "ends_mm": 2470,
+   "acts": 50,
+   "start": [
+    "far",
+    300,
+    200,
+    4
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "mark": "ring",
+   "slant": -2.9,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 34.9,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.1,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 4.3,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.3,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.3,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 29.8,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": 3.1,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.2,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 36.1,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.1,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": 4.3,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -3.6,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.1,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 30.4,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": 5.7,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": -4.4,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.1,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 30.5,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": 5.3,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -5.3,
+   "columns": 14
+  },
+  {
+   "mark": "slash",
+   "slant": 34.9,
+   "columns": 10
+  },
+  {
+   "mark": "slash",
+   "slant": 30.2,
+   "columns": 14
+  },
+  {
+   "mark": "ring",
+   "slant": 5.0,
+   "columns": 10
+  },
+  {
+   "mark": "ring",
+   "slant": -3.8,
+   "columns": 14
+  },
+  {
+   "mark": "slash",
+   "slant": 35.2,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 32.1,
+   "columns": 14
+  },
+  {
+   "mark": "ring",
+   "slant": 3.8,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -3.9,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.8,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.2,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 3.6,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.1,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.4,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.7,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 2.9,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.3,
+   "columns": 14
+  },
+  {
+   "mark": "slash",
+   "slant": 35.5,
+   "columns": 10
+  },
+  {
+   "mark": "slash",
+   "slant": 29.9,
+   "columns": 14
+  },
+  {
+   "mark": "ring",
+   "slant": 4.5,
+   "columns": 10
+  },
+  {
+   "mark": "ring",
+   "slant": -4.3,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 35.7,
+   "columns": 12
+  },
+  {
+   "mark": "slash",
+   "slant": 29.7,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 5.1,
+   "columns": 12
+  },
+  {
+   "mark": "ring",
+   "slant": -3.9,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 34.5,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 30.1,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 5.7,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -3.1,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 35.8,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.1,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 3.6,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.4,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 35.9,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 30.7,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 4.2,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -3.3,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 35.5,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 31.0,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 3.8,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.0,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 35.3,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 30.5,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 2.4,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.1,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 33.9,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 29.7,
+   "columns": 14
+  },
+  {
+   "mark": "ring",
+   "slant": 4.7,
+   "columns": 11
+  },
+  {
+   "mark": "ring",
+   "slant": -4.0,
+   "columns": 13
+  },
+  {
+   "mark": "slash",
+   "slant": 34.9,
+   "columns": 11
+  },
+  {
+   "mark": "slash",
+   "slant": 30.1,
+   "columns": 13
+  },
+  {
+   "mark": "ring",
+   "slant": 2.9,
+   "columns": 11
+  }
+ ],
+ "smoke": false,
+ "eye": "godot",
+ "wall_s": 165.1
+}

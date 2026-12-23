@@ -1,0 +1,848 @@
+{
+ "TREE1": {
+  "measured_us_per_choice": 6.053886854285069,
+  "measured_us_per_target": 3826.160500466358,
+  "grid": {
+   "flagged=python per_target=measured c=6.05389": {
+    "factor": 0.32,
+    "low": 0.24,
+    "high": 0.42,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=6": {
+    "factor": 0.32,
+    "low": 0.24,
+    "high": 0.42,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=1": {
+    "factor": 0.93,
+    "low": 0.69,
+    "high": 1.28,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=0.3": {
+    "factor": 1.37,
+    "low": 1.0,
+    "high": 1.92,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=0.1": {
+    "factor": 1.62,
+    "low": 1.17,
+    "high": 2.28,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=0.03": {
+    "factor": 1.74,
+    "low": 1.26,
+    "high": 2.45,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=measured c=0": {
+    "factor": 1.8,
+    "low": 1.29,
+    "high": 2.54,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=6.05389": {
+    "factor": 0.33,
+    "low": 0.25,
+    "high": 0.44,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=6": {
+    "factor": 0.33,
+    "low": 0.25,
+    "high": 0.44,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=1": {
+    "factor": 1.04,
+    "low": 0.76,
+    "high": 1.45,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.3": {
+    "factor": 1.65,
+    "low": 1.17,
+    "high": 2.35,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.1": {
+    "factor": 2.06,
+    "low": 1.43,
+    "high": 3.0,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.03": {
+    "factor": 2.28,
+    "low": 1.58,
+    "high": 3.33,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=100us c=0": {
+    "factor": 2.4,
+    "low": 1.66,
+    "high": 3.52,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=6.05389": {
+    "factor": 0.33,
+    "low": 0.25,
+    "high": 0.44,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=6": {
+    "factor": 0.33,
+    "low": 0.25,
+    "high": 0.44,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=1": {
+    "factor": 1.05,
+    "low": 0.76,
+    "high": 1.45,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.3": {
+    "factor": 1.67,
+    "low": 1.18,
+    "high": 2.38,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.1": {
+    "factor": 2.09,
+    "low": 1.45,
+    "high": 3.04,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.03": {
+    "factor": 2.32,
+    "low": 1.6,
+    "high": 3.4,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=python per_target=0 c=0": {
+    "factor": 2.44,
+    "low": 1.68,
+    "high": 3.59,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=measured c=6.05389": {
+    "factor": 0.48,
+    "low": 0.35,
+    "high": 0.66,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=measured c=6": {
+    "factor": 0.48,
+    "low": 0.35,
+    "high": 0.67,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=measured c=1": {
+    "factor": 2.06,
+    "low": 1.54,
+    "high": 2.78,
+    "variant": "TREE1|level|2|False"
+   },
+   "flagged=native per_target=measured c=0.3": {
+    "factor": 4.22,
+    "low": 3.26,
+    "high": 5.49,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=measured c=0.1": {
+    "factor": 6.7,
+    "low": 5.16,
+    "high": 8.72,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=measured c=0.03": {
+    "factor": 8.66,
+    "low": 6.63,
+    "high": 11.36,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=measured c=0": {
+    "factor": 10.01,
+    "low": 7.65,
+    "high": 13.23,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=100us c=6.05389": {
+    "factor": 0.51,
+    "low": 0.37,
+    "high": 0.7,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=100us c=6": {
+    "factor": 0.51,
+    "low": 0.37,
+    "high": 0.7,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=100us c=1": {
+    "factor": 2.46,
+    "low": 1.8,
+    "high": 3.39,
+    "variant": "TREE1|level|2|False"
+   },
+   "flagged=native per_target=100us c=0.3": {
+    "factor": 5.82,
+    "low": 4.38,
+    "high": 7.86,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=100us c=0.1": {
+    "factor": 11.49,
+    "low": 8.48,
+    "high": 15.74,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=100us c=0.03": {
+    "factor": 18.63,
+    "low": 13.36,
+    "high": 26.11,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=100us c=0": {
+    "factor": 27.0,
+    "low": 18.88,
+    "high": 38.83,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=0 c=6.05389": {
+    "factor": 0.51,
+    "low": 0.37,
+    "high": 0.7,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=0 c=6": {
+    "factor": 0.51,
+    "low": 0.37,
+    "high": 0.71,
+    "variant": "TREE1|level|4|False"
+   },
+   "flagged=native per_target=0 c=1": {
+    "factor": 2.48,
+    "low": 1.81,
+    "high": 3.42,
+    "variant": "TREE1|level|2|False"
+   },
+   "flagged=native per_target=0 c=0.3": {
+    "factor": 5.94,
+    "low": 4.46,
+    "high": 8.06,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=0 c=0.1": {
+    "factor": 12.01,
+    "low": 8.8,
+    "high": 16.54,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=0 c=0.03": {
+    "factor": 20.22,
+    "low": 14.29,
+    "high": 28.65,
+    "variant": "TREE1|level|1|False"
+   },
+   "flagged=native per_target=0 c=0": {
+    "factor": 31.11,
+    "low": 21.22,
+    "high": 45.72,
+    "variant": "TREE1|level|1|False"
+   }
+  },
+  "break_even flagged=python pt=measured bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 factor": 0.2135,
+  "break_even flagged=native pt=measured bar=5.0 low": 0.1102,
+  "break_even flagged=native pt=measured bar=5.0 high": 0.3554,
+  "break_even flagged=native pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=5.0 factor": 0.3781,
+  "break_even flagged=native pt=0 bar=5.0 low": 0.2543,
+  "break_even flagged=native pt=0 bar=5.0 high": 0.6156,
+  "break_even flagged=native pt=0 bar=16.6 factor": 0.0512,
+  "break_even flagged=native pt=0 bar=16.6 low": 0.0164,
+  "break_even flagged=native pt=0 bar=16.6 high": 0.0993
+ },
+ "SOFT": {
+  "measured_us_per_choice": 2.492085597761603,
+  "measured_us_per_target": 108.50999979084008,
+  "grid": {
+   "flagged=python per_target=measured c=2.49209": {
+    "factor": 0.2,
+    "low": 0.15,
+    "high": 0.27,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=python per_target=measured c=6": {
+    "factor": 0.13,
+    "low": 0.1,
+    "high": 0.17,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=python per_target=measured c=1": {
+    "factor": 0.28,
+    "low": 0.21,
+    "high": 0.39,
+    "variant": "SOFT|level|2|False"
+   },
+   "flagged=python per_target=measured c=0.3": {
+    "factor": 0.41,
+    "low": 0.31,
+    "high": 0.54,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=measured c=0.1": {
+    "factor": 0.49,
+    "low": 0.36,
+    "high": 0.66,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=measured c=0.03": {
+    "factor": 0.53,
+    "low": 0.4,
+    "high": 0.72,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=measured c=0": {
+    "factor": 0.55,
+    "low": 0.41,
+    "high": 0.75,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=100us c=2.49209": {
+    "factor": 0.2,
+    "low": 0.15,
+    "high": 0.27,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=python per_target=100us c=6": {
+    "factor": 0.13,
+    "low": 0.1,
+    "high": 0.17,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=python per_target=100us c=1": {
+    "factor": 0.28,
+    "low": 0.21,
+    "high": 0.39,
+    "variant": "SOFT|level|2|False"
+   },
+   "flagged=python per_target=100us c=0.3": {
+    "factor": 0.41,
+    "low": 0.31,
+    "high": 0.54,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.1": {
+    "factor": 0.49,
+    "low": 0.37,
+    "high": 0.66,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.03": {
+    "factor": 0.53,
+    "low": 0.4,
+    "high": 0.72,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=100us c=0": {
+    "factor": 0.55,
+    "low": 0.41,
+    "high": 0.75,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=0 c=2.49209": {
+    "factor": 0.2,
+    "low": 0.15,
+    "high": 0.27,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=python per_target=0 c=6": {
+    "factor": 0.13,
+    "low": 0.1,
+    "high": 0.17,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=python per_target=0 c=1": {
+    "factor": 0.28,
+    "low": 0.21,
+    "high": 0.39,
+    "variant": "SOFT|level|2|False"
+   },
+   "flagged=python per_target=0 c=0.3": {
+    "factor": 0.41,
+    "low": 0.31,
+    "high": 0.54,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.1": {
+    "factor": 0.49,
+    "low": 0.37,
+    "high": 0.66,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.03": {
+    "factor": 0.53,
+    "low": 0.4,
+    "high": 0.72,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=python per_target=0 c=0": {
+    "factor": 0.56,
+    "low": 0.41,
+    "high": 0.75,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=measured c=2.49209": {
+    "factor": 0.46,
+    "low": 0.35,
+    "high": 0.61,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=measured c=6": {
+    "factor": 0.23,
+    "low": 0.17,
+    "high": 0.3,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=measured c=1": {
+    "factor": 0.84,
+    "low": 0.64,
+    "high": 1.11,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=measured c=0.3": {
+    "factor": 1.48,
+    "low": 1.11,
+    "high": 2.0,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=native per_target=measured c=0.1": {
+    "factor": 2.27,
+    "low": 1.76,
+    "high": 2.96,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=measured c=0.03": {
+    "factor": 3.05,
+    "low": 2.31,
+    "high": 4.05,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=measured c=0": {
+    "factor": 3.72,
+    "low": 2.78,
+    "high": 5.05,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=100us c=2.49209": {
+    "factor": 0.46,
+    "low": 0.35,
+    "high": 0.61,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=100us c=6": {
+    "factor": 0.23,
+    "low": 0.17,
+    "high": 0.3,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=100us c=1": {
+    "factor": 0.84,
+    "low": 0.64,
+    "high": 1.11,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=100us c=0.3": {
+    "factor": 1.48,
+    "low": 1.11,
+    "high": 2.01,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=native per_target=100us c=0.1": {
+    "factor": 2.27,
+    "low": 1.76,
+    "high": 2.96,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=100us c=0.03": {
+    "factor": 3.05,
+    "low": 2.31,
+    "high": 4.06,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=100us c=0": {
+    "factor": 3.73,
+    "low": 2.78,
+    "high": 5.06,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=0 c=2.49209": {
+    "factor": 0.46,
+    "low": 0.35,
+    "high": 0.61,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=0 c=6": {
+    "factor": 0.23,
+    "low": 0.18,
+    "high": 0.3,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=0 c=1": {
+    "factor": 0.84,
+    "low": 0.64,
+    "high": 1.12,
+    "variant": "SOFT|level|16|False"
+   },
+   "flagged=native per_target=0 c=0.3": {
+    "factor": 1.5,
+    "low": 1.12,
+    "high": 2.03,
+    "variant": "SOFT|level|8|False"
+   },
+   "flagged=native per_target=0 c=0.1": {
+    "factor": 2.28,
+    "low": 1.77,
+    "high": 2.97,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=0 c=0.03": {
+    "factor": 3.08,
+    "low": 2.33,
+    "high": 4.09,
+    "variant": "SOFT|level|1|False"
+   },
+   "flagged=native per_target=0 c=0": {
+    "factor": 3.78,
+    "low": 2.82,
+    "high": 5.13,
+    "variant": "SOFT|level|1|False"
+   }
+  },
+  "break_even flagged=python pt=measured bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 high": 0.0011,
+  "break_even flagged=native pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=5.0 high": 0.0028,
+  "break_even flagged=native pt=0 bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=16.6 high": "not reached even at 0 us per choice"
+ },
+ "PRE": {
+  "measured_us_per_choice": 0.030144419702445885,
+  "measured_us_per_target": 23503.348500526045,
+  "grid": {
+   "flagged=python per_target=measured c=0.0301444": {
+    "factor": 2.1,
+    "low": 1.71,
+    "high": 2.59,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=measured c=6": {
+    "factor": 0.32,
+    "low": 0.26,
+    "high": 0.4,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=python per_target=measured c=1": {
+    "factor": 0.97,
+    "low": 0.79,
+    "high": 1.21,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=python per_target=measured c=0.3": {
+    "factor": 1.52,
+    "low": 1.25,
+    "high": 1.86,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=measured c=0.1": {
+    "factor": 1.9,
+    "low": 1.56,
+    "high": 2.34,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=measured c=0.03": {
+    "factor": 2.1,
+    "low": 1.71,
+    "high": 2.59,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=measured c=0": {
+    "factor": 2.24,
+    "low": 1.83,
+    "high": 2.75,
+    "variant": "PRE|level|1|False"
+   },
+   "flagged=python per_target=100us c=0.0301444": {
+    "factor": 7.7,
+    "low": 5.75,
+    "high": 10.56,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=100us c=6": {
+    "factor": 0.38,
+    "low": 0.3,
+    "high": 0.5,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=python per_target=100us c=1": {
+    "factor": 1.58,
+    "low": 1.22,
+    "high": 2.08,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=python per_target=100us c=0.3": {
+    "factor": 3.24,
+    "low": 2.43,
+    "high": 4.38,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=python per_target=100us c=0.1": {
+    "factor": 5.46,
+    "low": 4.14,
+    "high": 7.37,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=100us c=0.03": {
+    "factor": 7.71,
+    "low": 5.75,
+    "high": 10.57,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=100us c=0": {
+    "factor": 9.99,
+    "low": 7.55,
+    "high": 13.4,
+    "variant": "PRE|level|1|False"
+   },
+   "flagged=python per_target=0 c=0.0301444": {
+    "factor": 8.11,
+    "low": 5.97,
+    "high": 11.3,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=0 c=6": {
+    "factor": 0.38,
+    "low": 0.3,
+    "high": 0.5,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=python per_target=0 c=1": {
+    "factor": 1.59,
+    "low": 1.23,
+    "high": 2.1,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=python per_target=0 c=0.3": {
+    "factor": 3.3,
+    "low": 2.46,
+    "high": 4.49,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=python per_target=0 c=0.1": {
+    "factor": 5.61,
+    "low": 4.23,
+    "high": 7.62,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=0 c=0.03": {
+    "factor": 8.12,
+    "low": 5.98,
+    "high": 11.31,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=python per_target=0 c=0": {
+    "factor": 10.9,
+    "low": 8.14,
+    "high": 14.89,
+    "variant": "PRE|level|1|False"
+   },
+   "flagged=native per_target=measured c=0.0301444": {
+    "factor": 2.52,
+    "low": 2.07,
+    "high": 3.07,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=measured c=6": {
+    "factor": 0.33,
+    "low": 0.27,
+    "high": 0.42,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=native per_target=measured c=1": {
+    "factor": 1.08,
+    "low": 0.88,
+    "high": 1.34,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=native per_target=measured c=0.3": {
+    "factor": 1.75,
+    "low": 1.44,
+    "high": 2.12,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=measured c=0.1": {
+    "factor": 2.25,
+    "low": 1.85,
+    "high": 2.73,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=measured c=0.03": {
+    "factor": 2.52,
+    "low": 2.07,
+    "high": 3.07,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=measured c=0": {
+    "factor": 2.69,
+    "low": 2.22,
+    "high": 3.28,
+    "variant": "PRE|level|1|False"
+   },
+   "flagged=native per_target=100us c=0.0301444": {
+    "factor": 10.42,
+    "low": 7.88,
+    "high": 14.08,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=100us c=6": {
+    "factor": 0.4,
+    "low": 0.32,
+    "high": 0.52,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=native per_target=100us c=1": {
+    "factor": 1.78,
+    "low": 1.39,
+    "high": 2.33,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=native per_target=100us c=0.3": {
+    "factor": 3.97,
+    "low": 3.04,
+    "high": 5.28,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=native per_target=100us c=0.1": {
+    "factor": 6.92,
+    "low": 5.33,
+    "high": 9.17,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=100us c=0.03": {
+    "factor": 10.43,
+    "low": 7.89,
+    "high": 14.09,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=100us c=0": {
+    "factor": 14.27,
+    "low": 10.82,
+    "high": 18.95,
+    "variant": "PRE|level|1|False"
+   },
+   "flagged=native per_target=0 c=0.0301444": {
+    "factor": 11.06,
+    "low": 8.26,
+    "high": 15.2,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=0 c=6": {
+    "factor": 0.4,
+    "low": 0.32,
+    "high": 0.52,
+    "variant": "PRE|level|16|False"
+   },
+   "flagged=native per_target=0 c=1": {
+    "factor": 1.79,
+    "low": 1.39,
+    "high": 2.35,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=native per_target=0 c=0.3": {
+    "factor": 4.04,
+    "low": 3.09,
+    "high": 5.41,
+    "variant": "PRE|level|4|False"
+   },
+   "flagged=native per_target=0 c=0.1": {
+    "factor": 7.14,
+    "low": 5.46,
+    "high": 9.51,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=0 c=0.03": {
+    "factor": 11.08,
+    "low": 8.27,
+    "high": 15.22,
+    "variant": "PRE|level|2|False"
+   },
+   "flagged=native per_target=0 c=0": {
+    "factor": 15.96,
+    "low": 11.96,
+    "high": 21.64,
+    "variant": "PRE|level|1|False"
+   }
+  },
+  "break_even flagged=python pt=measured bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=5.0 factor": 0.1309,
+  "break_even flagged=python pt=0 bar=5.0 low": 0.0618,
+  "break_even flagged=python pt=0 bar=5.0 high": 0.2306,
+  "break_even flagged=python pt=0 bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=python pt=0 bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=5.0 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=measured bar=16.6 high": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=5.0 factor": 0.2012,
+  "break_even flagged=native pt=0 bar=5.0 low": 0.121,
+  "break_even flagged=native pt=0 bar=5.0 high": 0.3412,
+  "break_even flagged=native pt=0 bar=16.6 factor": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=16.6 low": "not reached even at 0 us per choice",
+  "break_even flagged=native pt=0 bar=16.6 high": 0.0214
+ }
+}

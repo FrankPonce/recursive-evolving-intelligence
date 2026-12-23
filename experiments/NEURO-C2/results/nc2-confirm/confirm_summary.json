@@ -1,0 +1,130 @@
+{
+ "work": {
+  "dev592": {
+   "new": [
+    183,
+    2
+   ],
+   "current": [
+    181,
+    2
+   ],
+   "tasks": [
+    592,
+    592
+   ]
+  },
+  "dev83": {
+   "new": [
+    25,
+    6
+   ],
+   "current": [
+    24,
+    6
+   ],
+   "tasks": [
+    77,
+    77
+   ]
+  },
+  "sm55": {
+   "new": [
+    36,
+    1
+   ],
+   "current": [
+    36,
+    1
+   ],
+   "tasks": [
+    55,
+    55
+   ]
+  }
+ },
+ "losses": [],
+ "gains": [
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-C-06",
+   "new_via": "neuro_c2",
+   "current_via": null
+  },
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-L2-02",
+   "new_via": "neuro_c2",
+   "current_via": null
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "new_via": "neuro_c2",
+   "current_via": null
+  }
+ ],
+ "nc2 answers": [
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-C-06",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 5940,
+    "exhausted": false,
+    "proposals": 397
+   }
+  },
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-L2-02",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 1977,
+    "exhausted": false,
+    "proposals": 606
+   }
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "hidden_valid": true,
+   "nc2": {
+    "pool": 400,
+    "found": "neuro_c2",
+    "proposals0": 2640,
+    "exhausted": false,
+    "proposals": 391
+   }
+  }
+ ],
+ "run 2 tasks recur": {
+  "S0-B-C-06": true,
+  "S0-B-L2-02": true,
+  "c174": true
+ },
+ "wall_dev83": {
+  "new": [
+   30,
+   11
+  ],
+  "current": [
+   31,
+   11
+  ]
+ },
+ "wrong fits (work, total)": {
+  "NEW+ALL+M2r+W2": 9,
+  "NEW+ALL+M2r+W2-preNC2": 9
+ },
+ "rule": {
+  "hidden-valid not lower on any work set": true,
+  "total wrong fits not higher": true,
+  "wall dev83 not lower": false
+ },
+ "verdict": "REMOVE NC2 FROM THE DEFAULT (DEFAULT_NC2 = ())"
+}

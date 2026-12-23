@@ -1,0 +1,40 @@
+{
+ "about": "Current integrity hashes of engine files that differ from the original import record (PROVENANCE.json, never rewritten). Written by tools/provenance.py engine; history in git and docs/engine-changes.md.",
+ "files": {
+  "engine/exnihilo/backward.py": {
+   "current_sha256": "96d5ef7fe3ed2774f557023ce8ddb34a8014d3c92d48db6433e8791dca66ade4",
+   "original_sha256": "fb298566b9f2eaa187a87a2798b6a7c776f087325b692946c06cd9069e14a11e",
+   "status": "modified"
+  },
+  "engine/exnihilo/concept_graph.py": {
+   "current_sha256": "d321c5d3ba8c9582b0e870dde5bf836e9d7b4e6b92bd81bc228d98712c581933",
+   "original_sha256": "3af3ad8915edb5c3ec8279192db804b8f30332bc3eb777f02815e9a2cee261c2",
+   "status": "modified"
+  },
+  "engine/exnihilo/cosmos.py": {
+   "current_sha256": "9cba919b95d3484ab74990a98c86402bdf1975e3f9932d763b3c9fa1228a86a3",
+   "original_sha256": "2883af15c12c71fdacd5d8f5a7d4cda1b3d0eb395f167b1eab3598080f70e0d3",
+   "status": "modified"
+  },
+  "engine/exnihilo/pulsar.py": {
+   "current_sha256": "3220083614b14fd5cf46bb55cf20c211adf7265ba78ac731ba758880d6e14383",
+   "original_sha256": "6ec4a46722495573b50ea2683bf20ca4fd1f7ca4973c6b0888e6dcb4755ccce0",
+   "status": "modified"
+  },
+  "engine/exnihilo/reasoning.py": {
+   "current_sha256": "ef86b122c82924da30fd0754abe5352ba6cf7befb1b9f64898dc9f1b435e0a4e",
+   "original_sha256": "0d4c720918fe7f8faeaa24fe0315753b4fca75ad107f76d5ad055d236761024b",
+   "status": "modified"
+  },
+  "engine/exnihilo/semantic_memory.py": {
+   "current_sha256": "aafb4c15629a34d3ece66bebc314dfd6119645c5e81f4ac0a662aa8cd7983289",
+   "original_sha256": "68d6e87da3f68e8a80f516e4a5a9678f0fb713ce5927a721edb45a14466abb56",
+   "status": "modified"
+  },
+  "engine/exnihilo/strict.py": {
+   "current_sha256": "c908711ad9e7a230e08633cf0ff63d8729dddeca15cf034c9080bdba664a12da",
+   "original_sha256": "3584b2ef8e68575f8dc943f86ace5a3921c9a5a72f3e3c9165aca9de8dd90a67",
+   "status": "modified"
+  }
+ }
+}

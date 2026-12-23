@@ -1,0 +1,79 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 592,
+   "visible_fit": 177,
+   "hidden_valid": 175,
+   "wrong_fit": 2,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 370.4,
+   "cpu_s": 370.4,
+   "units": 382562767659298,
+   "by_src": {
+    "S0A": 26,
+    "S0B": 23,
+    "S1A": 21,
+    "S1B": 19,
+    "S2A": 23,
+    "S2B": 20,
+    "S3A": 23,
+    "S3B": 20
+   },
+   "via": {
+    "bidir": 6,
+    "compose1": 96,
+    "conceptgraph-v1": 1,
+    "const1": 39,
+    "decompose-v1": 5,
+    "deduce": 23,
+    "macfac-v1": 5
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 74.7,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 73.4,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 78.4,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 77.0,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 77.1,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 78.3,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 74.7,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 76.8,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 57.4,
+ "energy_j": "not exposed"
+}

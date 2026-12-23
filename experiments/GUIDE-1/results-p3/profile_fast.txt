@@ -1,0 +1,46 @@
+dataset 480 records 0.3s
+trained 0.4s
+tasks 4.9s
+{
+ "impl": "fast",
+ "tasks": 12,
+ "budget": 20000,
+ "unguided_wall_s": 1.62,
+ "guided_wall_s": 6.64,
+ "self_time_s": {
+  "features (property signatures)": 0.0,
+  "inference (model)": 1.91,
+  "operator evaluation (cosmos / domains)": 0.55
+ },
+ "solved_guided": 7,
+ "values_scored": 33546,
+ "unprofiled_split": {
+  "total_s": 3.023,
+  "features_s": 1.27,
+  "prediction_s": 0.036,
+  "enumeration_and_rest_s": 1.717
+ }
+}
+         11426631 function calls (11418675 primitive calls) in 6.608 seconds
+
+   Ordered by: internal time
+   List reduced from 260 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       12    0.632    0.053    6.622    0.552 /root/exn/rei/guidance/search.py:134(run)
+   355772    0.482    0.000    0.482    0.000 /usr/lib/python3.12/json/encoder.py:205(iterencode)
+      122    0.472    0.004    2.236    0.018 /root/exn/rei/guidance/fast.py:112(batch_signatures)
+   355772    0.459    0.000    1.560    0.000 /usr/lib/python3.12/json/__init__.py:183(dumps)
+   625669    0.452    0.000    1.049    0.000 {built-in method builtins.all}
+   114604    0.411    0.000    0.977    0.000 /root/exn/rei/guidance/fast.py:46(__init__)
+   229016    0.378    0.000    0.766    0.000 /root/exn/rei/guidance/fast.py:96(codes)
+   355772    0.354    0.000    1.020    0.000 /usr/lib/python3.12/json/encoder.py:183(encode)
+    75974    0.306    0.000    1.397    0.000 /root/exn/rei/guidance/search.py:99(_add)
+   229016    0.270    0.000    0.388    0.000 /root/exn/rei/guidance/fast.py:69(relations)
+  1699005    0.259    0.000    0.259    0.000 {built-in method builtins.isinstance}
+   355405    0.244    0.000    0.725    0.000 /root/exn/rei/guidance/search.py:26(_kind)
+  1145903    0.228    0.000    0.228    0.000 /root/exn/rei/guidance/search.py:31(<genexpr>)
+   355772    0.160    0.000    1.719    0.000 /root/exn/engine/exnihilo/cosmos.py:40(dump)
+
+
+

@@ -1,0 +1,234 @@
+{
+ "identity: OFF vs bench_mode default": {
+  "compared": 592,
+  "missing in reference": 0,
+  "differing": 0,
+  "first differences": []
+ },
+ "OFF on all dev592 tasks (hidden-valid, wrong); scoreboard of record at main ee8d0e9: 182 / 2": [
+  182,
+  2,
+  592
+ ],
+ "OFF L2+L3": {
+  "tasks": 320,
+  "hidden_valid": 9,
+  "wrong": 1,
+  "units": 303326426334042,
+  "units outside solves (eligibility checks)": 0
+ },
+ "ON L2+L3": {
+  "tasks": 320,
+  "hidden_valid": 16,
+  "wrong": 1,
+  "units": 313275480832374,
+  "units outside solves (eligibility checks)": 1122383968544
+ },
+ "per family (OFF, ON hidden-valid on L2+L3)": {
+  "S0": [
+   7,
+   9
+  ],
+  "S1": [
+   0,
+   5
+  ],
+  "S2": [
+   0,
+   0
+  ],
+  "S3": [
+   2,
+   2
+  ]
+ },
+ "all levels (OFF, ON hidden-valid)": {
+  "0": [
+   96,
+   96
+  ],
+  "1": [
+   34,
+   33
+  ],
+  "2": [
+   9,
+   16
+  ],
+  "3": [
+   0,
+   0
+  ],
+  "control": [
+   43,
+   41
+  ]
+ },
+ "gains": [
+  {
+   "task": "S1A:S1-A-L2-02",
+   "offered": 8,
+   "used": [
+    "d_l30153c6d",
+    "d_l68205711"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S1A:S1-A-L2-05",
+   "offered": 8,
+   "used": [
+    "d_l6eb45b1d",
+    "d_l9200d731",
+    "d_lccedcd5d"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S1A:S1-A-L2-17",
+   "offered": 8,
+   "used": [
+    "d_l30153c6d",
+    "d_l35a43a15",
+    "d_l68205711",
+    "d_l930834ba"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S1B:S1-B-L2-11",
+   "offered": 8,
+   "used": [
+    "d_l35a43a15",
+    "d_l6eb45b1d",
+    "d_l930834ba"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S1B:S1-B-L2-17",
+   "offered": 8,
+   "used": [
+    "d_l30153c6d",
+    "d_l68205711",
+    "d_l6eb45b1d",
+    "d_l930834ba"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S0A:S0-A-L2-11",
+   "offered": 8,
+   "used": [
+    "d_l8bcb9be8",
+    "d_le9582b9b"
+   ],
+   "used_levels": [
+    1
+   ],
+   "via": "compose1",
+   "off_via": null
+  },
+  {
+   "task": "S0B:S0-B-L2-10",
+   "offered": 8,
+   "used": [
+    "d_l3ed5384d",
+    "d_le9582b9b"
+   ],
+   "used_levels": [
+    0,
+    1
+   ],
+   "via": "decompose-v1",
+   "off_via": null
+  }
+ ],
+ "losses": [],
+ "trace: ON solves that used a stored entry": {
+  "solves": 48,
+  "hidden-valid": 45,
+  "wrong": 3,
+  "by level of the entry": {
+   "0": 42,
+   "1": 14,
+   "2": 0,
+   "3": 0
+  },
+  "on L2+L3": 17
+ },
+ "offered vs used (ON)": {
+  "solves offered any entry": 496,
+  "entries offered (total)": 3968,
+  "solves that used one": 48,
+  "entries used (total)": 76,
+  "used by kind": {
+   "whole": 41,
+   "subtree": 15
+  }
+ },
+ "grouping and cap (ON solves with eligible entries)": {
+  "solves": 496,
+  "eligible entries (total)": 17288,
+  "distinct groups (total)": 16496,
+  "solves where the cap cut groups off": 496,
+  "groups cut off (total)": 12528
+ },
+ "entries stored per level and kind (ON, all families)": {
+  "L0 subtree": 46,
+  "L0 whole": 36,
+  "L1 subtree": 42,
+  "L1 whole": 7,
+  "L2 subtree": 29,
+  "L3 subtree": 24
+ },
+ "beside the rule, not deciding: L0 / L1 / controls (OFF, ON)": {
+  "0": [
+   96,
+   96
+  ],
+  "1": [
+   34,
+   33
+  ],
+  "control": [
+   43,
+   41
+  ]
+ },
+ "rule": {
+  "0 identity: learning OFF reproduces bench_mode rows exactly": true,
+  "1 ON - OFF hidden-valid on L2+L3 >= +20": false,
+  "2 wrong fits on L2+L3 up by at most 5": true
+ },
+ "ON - OFF (hidden-valid, wrong) on L2+L3": [
+  7,
+  0
+ ],
+ "verdict": "FAIL: 1 ON - OFF hidden-valid on L2+L3 >= +20"
+}

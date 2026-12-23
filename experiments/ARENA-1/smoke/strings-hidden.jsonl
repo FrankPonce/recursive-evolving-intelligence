@@ -1,0 +1,5 @@
+{"id": "smoke-strings-0", "set": "strings", "inputs": [["Ox"], ["copper kettle"], ["tin"]], "outputs": ["OX", "COPPER KETTLE", "TIN"]}
+{"id": "smoke-strings-1", "set": "strings", "inputs": [["Ox"], ["copper kettle"], ["tin"]], "outputs": ["Ox", "co", "ti"]}
+{"id": "smoke-strings-2", "set": "strings", "inputs": [["Ox"], ["copper kettle"], ["tin"]], "outputs": ["Ox!", "copper kettle!", "tin!"]}
+{"id": "smoke-strings-3", "set": "strings", "inputs": [["wet", "clay"], ["red", "kiln"]], "outputs": ["wet clay", "red kiln"]}
+{"id": "smoke-strings-4", "set": "strings", "inputs": [["Ox"], ["copper kettle"], ["tin"]], "outputs": ["qz881", "qz270", "qz189"]}

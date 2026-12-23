@@ -1,0 +1,57 @@
+{
+ "table": {
+  "H12": {
+   "n=8 b=10": 0,
+   "n=16 b=10": 0,
+   "n=32 b=10": 0,
+   "n=8 b=60": 3,
+   "n=16 b=60": 1,
+   "n=32 b=60": 0,
+   "n=8 b=180": 3,
+   "n=16 b=180": 3,
+   "n=32 b=180": 1,
+   "n=8 b=600": 4,
+   "n=16 b=600": 3,
+   "n=32 b=600": 3
+  },
+  "E12": {
+   "n=8 b=10": 12,
+   "n=16 b=10": 10,
+   "n=32 b=10": 9,
+   "n=8 b=60": 12,
+   "n=16 b=60": 12,
+   "n=32 b=60": 12,
+   "n=8 b=180": 12,
+   "n=16 b=180": 12,
+   "n=32 b=180": 12,
+   "n=8 b=600": 12,
+   "n=16 b=600": 12,
+   "n=32 b=600": 12
+  }
+ },
+ "acquired_any": {
+  "H12": 4,
+  "E12": 12
+ },
+ "best_H12_cell": 4,
+ "cheapest_go_cell": [
+  8,
+  600.0
+ ],
+ "wrong_fit_programs": {
+  "H12": 12,
+  "E12": 4
+ },
+ "wrong_fit_only_concepts": {
+  "H12": 2,
+  "E12": 0
+ },
+ "witnesses_verified": 12,
+ "forms": {
+  "element_body": 9,
+  "broadcast_whole_list_value": 3,
+  "paired_rows": 4,
+  "composed_constant": 6
+ },
+ "verdict": "GO: ASK-1 stage 1 with n=8 visible cases at 600 reference s"
+}

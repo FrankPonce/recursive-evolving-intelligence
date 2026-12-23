@@ -1,0 +1,73 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 55,
+   "visible_fit": 37,
+   "hidden_valid": 36,
+   "wrong_fit": 1,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 76.8,
+   "cpu_s": 76.8,
+   "units": 38258141646756,
+   "by_src": {
+    "SM0-D1": 4,
+    "SM0-D2": 6,
+    "SM0-D3": 9,
+    "SM0-D4": 1,
+    "SM0-D5": 5,
+    "SM0-D6": 11
+   },
+   "via": {
+    "const1": 4,
+    "deduce": 31,
+    "multihyp:deduce": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 79.3,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 78.6,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 78.0,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 76.2,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 76.8,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 76.6,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 77.1,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 76.6,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 18.8,
+ "energy_j": "not exposed"
+}

@@ -1,0 +1,28 @@
+{
+ "files": {
+  "teach_store_v1.json": {
+   "built_by": "experiments/TEACH/verda_teach.sh RESUME=1 at 27fac31 (CPU-TURIN.32V.128G, 2026-12-21)",
+   "entries": 64,
+   "evidence": "experiments/TEACH/RESULT.md",
+   "format": "JSON (UTF-8); programs are REI terms (nested lists, input [\"input\"]); no pickles",
+   "frozen_rule": "experiments/TEACH/PREREG.md (4f06a27; budgets amended before any number in f1b2768)",
+   "memories": 621,
+   "profile": "autonomous",
+   "schema": "teach-store-v1",
+   "sha256": "2db32f839d59f3aeb32bee7c5909563b85205b9eb91ac9e2037af0f5b695e017",
+   "used_by": "rei.teach.default_store via rei.defaults.teach_ctx (single-shot and lifelong; not legacy)",
+   "version": "teach-v1"
+  },
+  "textbook_v1.py": {
+   "built_by": "written by an author who saw no task material; byte-identical to experiments/TEXTBOOK-1/textbook.py",
+   "entries": 100,
+   "evidence": "experiments/TEXTBOOK-1/RESULT.md, experiments/TEXTBOOK-3/RESULT.md",
+   "format": "Python source (UTF-8), run only after its sha256 matches",
+   "profile": "taught",
+   "sha256": "d3d19578f4eb4ea808f5fa75f405c58c84b254a81c4e9d59670735cd92dbf3ee",
+   "used_by": "rei.textbook via rei.defaults.textbook_ctx",
+   "version": "textbook-v1"
+  }
+ },
+ "schema": "rei-knowledge-manifest-v1"
+}

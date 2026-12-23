@@ -1,0 +1,8 @@
+per arm (L1-L3 sessions 2-n, mean over stream x rep): {'FRESH': 0.0, 'LOCAL': 0.0, 'LOCAL+MEM': 0.0, 'LOCAL+MEM+ACT': 0.0, 'LOCAL+MEM+RAND': 0.0}
+  P - LOCAL        returning sum 0 W/L/T 0/0/16 se 0.0 fam+ 0/4 | new sum 0
+  P - RAND         returning sum 0 W/L/T 0/0/16 se 0.0 fam+ 0/4 | new sum 0
+  P - (LOCAL+MEM)  returning sum 0 W/L/T 0/0/16 se 0.0 fam+ 0/4 | new sum 0
+  P - FRESH        returning sum 0 W/L/T 0/0/16 se 0.0 fam+ 0/4 | new sum 0
+  LOCAL - FRESH    returning sum 0 W/L/T 0/0/16 se 0.0 fam+ 0/4 | new sum 0
+integrity: {"exam tasks (current trajectory)": 1120, "state changed during an exam, by component (current trajectory; must be 0)": {"witness statistics": 0, "other engine state": 0, "procedural store": 0, "vocabulary / library": 0, "other solver state": 0}, "state changed during an exam (all runs incl. superseded)": 0, "restore fingerprint mismatches (all runs)": 0, "task errors": 0, "soft errors (sessions with any)": 0, "trajectory inconsistencies (restored state is not the current previous session)": [], "lockstep violations (a wave started before the previous wave ended)": [], "validity flags": {"probe threshold": "this shard's own probe median (no --calib-thr given)", "sessions (current)": 160, "flagged (current)": 160, "flagged fraction (current)": 1.0, "flagged (all runs)": 160, "superseded session runs (kept)": 0, "flagged by arm (current)": {"FRESH": 32, "LOCAL": 32, "LOCAL+MEM": 32, "LOCAL+MEM+ACT": 32, "LOCAL+MEM+RAND": 32}, "reasons (current)": {"cpu/wall": 157, "probe_after": 40, "probe_before": 23}}}
+completeness: {'shards present': [0, 1], 'shards expected': 2, 'sessions expected': 160, 'sessions missing': 0, 'missing (first 20)': []}

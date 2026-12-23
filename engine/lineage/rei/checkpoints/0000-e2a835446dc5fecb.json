@@ -1,0 +1,2817 @@
+{
+ "history": [
+  {
+   "capability": "3f669eb8a82dc1f1be2cbbffe77f889c3d0c811c0540d216d114796f8290c14d",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "1d56d1dd4b4c46b1",
+   "time": 1796495107.5
+  },
+  {
+   "capability": "d5dc4212dc124102fd656e4abbeaf501d602ff9e4a4f4cf37137fe8aa2bb2daf",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "0a70c832eb13acb8",
+   "time": 1796495107.5
+  },
+  {
+   "capability": "4ff69550dfd389394587485ceacbfb1196ffff648517ad8b0ece647cbc2df88a",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "5f51d96daad54c85",
+   "time": 1796495107.6
+  },
+  {
+   "capability": "a7ed376bd2374669ce1a00f5f4a3676a53ccb0fd348e4319059c01154db00cb8",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "4e848b9c3f994ccf",
+   "time": 1796495107.6
+  },
+  {
+   "capability": "9a5aee9cf8f608acf7439b8408852b13290943a606f62baef1e22bfe653f4db5",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "d6ef123c7a402b15",
+   "time": 1796495107.6
+  },
+  {
+   "capability": "fda67163a87fe4261f2911ae3e0e5aa7c8734c0d71ce7cf3243f65d9329103e4",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "303d217b3713ebc8",
+   "time": 1796495107.6
+  },
+  {
+   "capability": "9c3f99790e381f33c9815564d1992edba2d30550dbe43a443ef22728055d8634",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "030ca98a2157d7e3",
+   "time": 1796495107.6
+  },
+  {
+   "capability": "817afa08d1431b7872c9975495f06f30801a1c6eec6f192cd1c39b1663b6b05a",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "17a28a06a6bb1601",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "1e4a22beca1cbd9af625c4a918b2d0fe65120ce064ddace87925a6467291dbf4",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "eb66c27618d43b26",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "dfaf61a388f22150e84ca7fa9594737f033dd5ff6b9165b08989ce29ef4c8332",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "d31fda87b1d271ac",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "0c40713af526041ac2af22aaf44720985b50a2a062763a130faf4a5e9f68b7bc",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "53d6b355df2994ab",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "ff53f02093de4ab3bbd7a09f5cbb0a106561211c06ce99fbdca2b63807f410bf",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "c51c594a061c0faf",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "3a7bd5e6ed2e6e41ba88e90fc5cf9adcf2433300b926af965057b152b366f70e",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "3d548922223c5b75",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "cbd1ac97daf14e33655962198696103b5aa3505c27606139f508216f134160fc",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "08cc41e21c013eb7",
+   "time": 1796495107.7
+  },
+  {
+   "capability": "5d758c6f3d9e32c5f7ee855f3977348b051034763f4405eeae109aff62205d51",
+   "event": "witness-admit",
+   "origin": "cosmos:prop1a-v2",
+   "state": "a952b3d9d79ff35a",
+   "time": 1796495107.7
+  }
+ ],
+ "library": [],
+ "library_size": 8,
+ "op_cost": {},
+ "rei": {
+  "architecture": [],
+  "experiences": {
+   "by_partition": {},
+   "count": 0,
+   "observations": []
+  },
+  "hypotheses": [],
+  "identity": {
+   "born": 1796495107.7,
+   "lineage_id": "43b5e0f1f3e9",
+   "name": "REI"
+  },
+  "migrations": [],
+  "resources": {},
+  "selfknowledge": {},
+  "version": 1,
+  "vocabulary": {}
+ },
+ "solved": {},
+ "substrate": {
+  "A3": true,
+  "higher": true
+ },
+ "version": 1,
+ "witnesses": {
+  "entries": {
+   "0c40713af526041ac2af22aaf44720985b50a2a062763a130faf4a5e9f68b7bc": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.88
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "2756e4bc80452640aa87d19abe64fa82bed7f84a78475d637e648e14772026b1",
+      "probes": [
+       [
+        0,
+        -4
+       ],
+       [
+        -7,
+        3
+       ],
+       [
+        -2,
+        -1
+       ],
+       [
+        -9,
+        6
+       ],
+       [
+        -4,
+        2
+       ],
+       [
+        1,
+        -2
+       ],
+       [
+        -6,
+        5
+       ],
+       [
+        -1,
+        1
+       ],
+       [
+        4,
+        -3
+       ],
+       [
+        -3,
+        4
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        7,
+        -4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        5,
+        -1
+       ],
+       [
+        -2,
+        6
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     "capability_id": "0c40713af526041ac2af22aaf44720985b50a2a062763a130faf4a5e9f68b7bc",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "subtract",
+      "out": "number",
+      "programs": [
+       [
+        "sum",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "number",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0021,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "1e4a22beca1cbd9af625c4a918b2d0fe65120ce064ddace87925a6467291dbf4": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.94
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "c21a4c3271b68e0201b4fa018eea3f39ed195bf20484dc5ecf886dba977c2204",
+      "probes": [
+       [
+        [
+         -4,
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         3
+        ],
+        -4
+       ],
+       [
+        [
+         -3,
+         -1
+        ],
+        -3
+       ],
+       [
+        [
+         -3,
+         6
+        ],
+        -3
+       ],
+       [
+        [
+         -2,
+         2
+        ],
+        -2
+       ],
+       [
+        [
+         -1,
+         -2
+        ],
+        -1
+       ],
+       [
+        [
+         -1,
+         5
+        ],
+        -1
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        0
+       ],
+       [
+        [
+         1,
+         -3
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         4
+        ],
+        1
+       ],
+       [
+        [
+         2,
+         0
+        ],
+        2
+       ],
+       [
+        [
+         3,
+         -4
+        ],
+        3
+       ],
+       [
+        [
+         3,
+         3
+        ],
+        3
+       ],
+       [
+        [
+         4,
+         -1
+        ],
+        4
+       ],
+       [
+        [
+         4,
+         6
+        ],
+        4
+       ],
+       [
+        [
+         5,
+         2
+        ],
+        5
+       ]
+      ]
+     },
+     "capability_id": "1e4a22beca1cbd9af625c4a918b2d0fe65120ce064ddace87925a6467291dbf4",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 1,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "pair",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "d_tail",
+         [
+          "flatten",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0034,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "3a7bd5e6ed2e6e41ba88e90fc5cf9adcf2433300b926af965057b152b366f70e": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 7.83
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "c08e8c210b78d4631aaa326faa89aad62dfa2dddf3d7b9a67cc65826d3e4197e",
+      "probes": [
+       [
+        -4
+       ],
+       [
+        -4,
+        -1,
+        1
+       ],
+       [
+        -4,
+        1,
+        0
+       ],
+       [
+        -4,
+        -1,
+        -1,
+        -1
+       ],
+       [
+        -4,
+        -1,
+        0,
+        2
+       ],
+       [
+        -4,
+        -1,
+        2,
+        1
+       ],
+       [
+        -4,
+        0,
+        0,
+        0
+       ],
+       [
+        -4,
+        0,
+        2,
+        -1
+       ],
+       [
+        -4,
+        1,
+        -1,
+        2
+       ],
+       [
+        -4,
+        1,
+        1,
+        1
+       ],
+       [
+        -4,
+        2,
+        -1,
+        0
+       ],
+       [
+        -4,
+        2,
+        1,
+        -1
+       ],
+       [
+        -4,
+        2,
+        2,
+        2
+       ],
+       [
+        -3,
+        -1,
+        0
+       ],
+       [
+        -3,
+        1,
+        -1
+       ],
+       [
+        -3,
+        2,
+        2
+       ]
+      ]
+     },
+     "capability_id": "3a7bd5e6ed2e6e41ba88e90fc5cf9adcf2433300b926af965057b152b366f70e",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": null,
+      "form": "decompose",
+      "ins": [
+       "number",
+       "list"
+      ],
+      "op": "d_cons",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_tail",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "list"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0242,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "3f669eb8a82dc1f1be2cbbffe77f889c3d0c811c0540d216d114796f8290c14d": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 3.92
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "2756e4bc80452640aa87d19abe64fa82bed7f84a78475d637e648e14772026b1",
+      "probes": [
+       [
+        -8,
+        -4
+       ],
+       [
+        -1,
+        3
+       ],
+       [
+        -4,
+        -1
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        -3,
+        -2
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        -2,
+        -3
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        -1,
+        -4
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        3,
+        -1
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        7,
+        2
+       ]
+      ]
+     },
+     "capability_id": "3f669eb8a82dc1f1be2cbbffe77f889c3d0c811c0540d216d114796f8290c14d",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "add",
+      "out": "number",
+      "programs": [
+       [
+        "d_head",
+        [
+         "delta",
+         [
+          "reverse",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "number",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0032,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "4ff69550dfd389394587485ceacbfb1196ffff648517ad8b0ece647cbc2df88a": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 3.98
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "4c7ae73ccff07dfef6f3185213059feb3186c6796d3d4b0844586709eb6d4fab",
+      "probes": [
+       [
+        [
+         -4
+        ],
+        []
+       ],
+       [
+        [
+         -4,
+         -1,
+         1
+        ],
+        [
+         -1,
+         1
+        ]
+       ],
+       [
+        [
+         -4,
+         1,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         -4,
+         -1,
+         -1,
+         -1
+        ],
+        [
+         -1,
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -4,
+         -1,
+         0,
+         2
+        ],
+        [
+         -1,
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         -4,
+         -1,
+         2,
+         1
+        ],
+        [
+         -1,
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         -4,
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         -4,
+         0,
+         2,
+         -1
+        ],
+        [
+         0,
+         2,
+         -1
+        ]
+       ],
+       [
+        [
+         -4,
+         1,
+         -1,
+         2
+        ],
+        [
+         1,
+         -1,
+         2
+        ]
+       ],
+       [
+        [
+         -4,
+         1,
+         1,
+         1
+        ],
+        [
+         1,
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         -4,
+         2,
+         -1,
+         0
+        ],
+        [
+         2,
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -4,
+         2,
+         1,
+         -1
+        ],
+        [
+         2,
+         1,
+         -1
+        ]
+       ],
+       [
+        [
+         -4,
+         2,
+         2,
+         2
+        ],
+        [
+         2,
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         -3,
+         -1,
+         0
+        ],
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -3,
+         1,
+         -1
+        ],
+        [
+         1,
+         -1
+        ]
+       ],
+       [
+        [
+         -3,
+         2,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ]
+      ]
+     },
+     "capability_id": "4ff69550dfd389394587485ceacbfb1196ffff648517ad8b0ece647cbc2df88a",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "list"
+      ],
+      "op": "d_cons",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "flatten",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "list"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0239,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "5d758c6f3d9e32c5f7ee855f3977348b051034763f4405eeae109aff62205d51": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 5.68
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "8df28e44d0e99eb2efe406d8f929f65ed7973b26aba542c7ebb1c9c62ea6071e",
+      "probes": [
+       [
+        -4,
+        -4
+       ],
+       [
+        -4,
+        3
+       ],
+       [
+        -3,
+        -1
+       ],
+       [
+        -3,
+        6
+       ],
+       [
+        -2,
+        2
+       ],
+       [
+        -1,
+        -2
+       ],
+       [
+        -1,
+        5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        -3
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        3,
+        -4
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        -1
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        5,
+        2
+       ]
+      ]
+     },
+     "capability_id": "5d758c6f3d9e32c5f7ee855f3977348b051034763f4405eeae109aff62205d51",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": null,
+      "form": "decompose",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "pair",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0034,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "817afa08d1431b7872c9975495f06f30801a1c6eec6f192cd1c39b1663b6b05a": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.88
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "2756e4bc80452640aa87d19abe64fa82bed7f84a78475d637e648e14772026b1",
+      "probes": [
+       [
+        [
+         -4,
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         3
+        ],
+        3
+       ],
+       [
+        [
+         -3,
+         -1
+        ],
+        -1
+       ],
+       [
+        [
+         -3,
+         6
+        ],
+        6
+       ],
+       [
+        [
+         -2,
+         2
+        ],
+        2
+       ],
+       [
+        [
+         -1,
+         -2
+        ],
+        -2
+       ],
+       [
+        [
+         -1,
+         5
+        ],
+        5
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         -3
+        ],
+        -3
+       ],
+       [
+        [
+         1,
+         4
+        ],
+        4
+       ],
+       [
+        [
+         2,
+         0
+        ],
+        0
+       ],
+       [
+        [
+         3,
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         3,
+         3
+        ],
+        3
+       ],
+       [
+        [
+         4,
+         -1
+        ],
+        -1
+       ],
+       [
+        [
+         4,
+         6
+        ],
+        6
+       ],
+       [
+        [
+         5,
+         2
+        ],
+        2
+       ]
+      ]
+     },
+     "capability_id": "817afa08d1431b7872c9975495f06f30801a1c6eec6f192cd1c39b1663b6b05a",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "pair",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "flatten",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0034,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "9a5aee9cf8f608acf7439b8408852b13290943a606f62baef1e22bfe653f4db5": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.95
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "f8619060dd2bcc6968bc8c2be336bef33a79a73781ea718a936b9caee18a4d62",
+      "probes": [
+       [
+        -4
+       ],
+       [
+        3
+       ]
+      ]
+     },
+     "capability_id": "9a5aee9cf8f608acf7439b8408852b13290943a606f62baef1e22bfe653f4db5",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "inverse",
+      "ins": [
+       "number"
+      ],
+      "op": "d_single",
+      "out": "list",
+      "programs": [
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 11
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0003,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "9c3f99790e381f33c9815564d1992edba2d30550dbe43a443ef22728055d8634": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 3.0
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "c21a4c3271b68e0201b4fa018eea3f39ed195bf20484dc5ecf886dba977c2204",
+      "probes": [
+       [
+        [
+         -4
+        ],
+        []
+       ],
+       [
+        [
+         3
+        ],
+        []
+       ],
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         6
+        ],
+        [
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ],
+        [
+         0
+        ]
+       ],
+       [
+        [
+         1,
+         -2
+        ],
+        [
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         5
+        ],
+        [
+         1
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       [
+        [
+         -1,
+         -1,
+         -3
+        ],
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1,
+         4
+        ],
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0,
+         0
+        ],
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         1,
+         -4
+        ],
+        [
+         -1,
+         1
+        ]
+       ],
+       [
+        [
+         -1,
+         1,
+         3
+        ],
+        [
+         -1,
+         1
+        ]
+       ],
+       [
+        [
+         -1,
+         2,
+         -1
+        ],
+        [
+         -1,
+         2
+        ]
+       ],
+       [
+        [
+         -1,
+         2,
+         6
+        ],
+        [
+         -1,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         2
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     },
+     "capability_id": "9c3f99790e381f33c9815564d1992edba2d30550dbe43a443ef22728055d8634",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 1,
+      "form": "one-sided",
+      "ins": [
+       "list",
+       "number"
+      ],
+      "op": "d_snoc",
+      "out": "list",
+      "programs": [
+       [
+        "d_last",
+        [
+         "flatten",
+         [
+          "d_init",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "list",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0294,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "a7ed376bd2374669ce1a00f5f4a3676a53ccb0fd348e4319059c01154db00cb8": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 4.0
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "ced29379be09a75a577affb698df9cf050294a9ebe03908d7a78b8fc3d155d26",
+      "probes": [
+       [
+        [
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         -1,
+         1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         1,
+         0
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         -1,
+         -1,
+         -1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         -1,
+         0,
+         2
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         -1,
+         2,
+         1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         0,
+         0,
+         0
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         0,
+         2,
+         -1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         1,
+         -1,
+         2
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         1,
+         1,
+         1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         2,
+         -1,
+         0
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         2,
+         1,
+         -1
+        ],
+        -4
+       ],
+       [
+        [
+         -4,
+         2,
+         2,
+         2
+        ],
+        -4
+       ],
+       [
+        [
+         -3,
+         -1,
+         0
+        ],
+        -3
+       ],
+       [
+        [
+         -3,
+         1,
+         -1
+        ],
+        -3
+       ],
+       [
+        [
+         -3,
+         2,
+         2
+        ],
+        -3
+       ]
+      ]
+     },
+     "capability_id": "a7ed376bd2374669ce1a00f5f4a3676a53ccb0fd348e4319059c01154db00cb8",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 1,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "list"
+      ],
+      "op": "d_cons",
+      "out": "list",
+      "programs": [
+       [
+        "d_init",
+        [
+         "d_tail",
+         [
+          "flatten",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "list"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0293,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "cbd1ac97daf14e33655962198696103b5aa3505c27606139f508216f134160fc": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 5.78
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "a45e0627cfa44f45c2255e95f7a44b1d3c0794a6becd0406f22cf91797d1a3e7",
+      "probes": [
+       [
+        -4
+       ],
+       [
+        3
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        -1,
+        6
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        -2
+       ],
+       [
+        1,
+        5
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        -1,
+        -1,
+        -3
+       ],
+       [
+        -1,
+        -1,
+        4
+       ],
+       [
+        -1,
+        0,
+        0
+       ],
+       [
+        -1,
+        1,
+        -4
+       ],
+       [
+        -1,
+        1,
+        3
+       ],
+       [
+        -1,
+        2,
+        -1
+       ],
+       [
+        -1,
+        2,
+        6
+       ],
+       [
+        0,
+        -1,
+        2
+       ]
+      ]
+     },
+     "capability_id": "cbd1ac97daf14e33655962198696103b5aa3505c27606139f508216f134160fc",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": null,
+      "form": "decompose",
+      "ins": [
+       "list",
+       "number"
+      ],
+      "op": "d_snoc",
+      "out": "list",
+      "programs": [
+       [
+        "d_init",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "list",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0241,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "d5dc4212dc124102fd656e4abbeaf501d602ff9e4a4f4cf37137fe8aa2bb2daf": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 3.94
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "c21a4c3271b68e0201b4fa018eea3f39ed195bf20484dc5ecf886dba977c2204",
+      "probes": [
+       [
+        -8,
+        -4
+       ],
+       [
+        -1,
+        -4
+       ],
+       [
+        -4,
+        -3
+       ],
+       [
+        3,
+        -3
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        -3,
+        -1
+       ],
+       [
+        4,
+        -1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        -2,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        -1,
+        3
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        10,
+        4
+       ],
+       [
+        7,
+        5
+       ]
+      ]
+     },
+     "capability_id": "d5dc4212dc124102fd656e4abbeaf501d602ff9e4a4f4cf37137fe8aa2bb2daf",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 1,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "add",
+      "out": "number",
+      "programs": [
+       [
+        "d_head",
+        [
+         "delta",
+         [
+          "reverse",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "number",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0032,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "dfaf61a388f22150e84ca7fa9594737f033dd5ff6b9165b08989ce29ef4c8332": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.92
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "b7ba2b5fe12bfb15e1097b0b27bfae2017c3d38861c0352b5924ef48ea3908b4",
+      "probes": [
+       [],
+       [
+        1,
+        -1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        -1,
+        -1,
+        -1
+       ],
+       [
+        2,
+        0,
+        -1
+       ],
+       [
+        1,
+        2,
+        -1
+       ],
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        -1,
+        2,
+        0
+       ],
+       [
+        2,
+        -1,
+        1
+       ],
+       [
+        1,
+        1,
+        1
+       ],
+       [
+        0,
+        -1,
+        2
+       ],
+       [
+        -1,
+        1,
+        2
+       ],
+       [
+        2,
+        2,
+        2
+       ]
+      ]
+     },
+     "capability_id": "dfaf61a388f22150e84ca7fa9594737f033dd5ff6b9165b08989ce29ef4c8332",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "inverse",
+      "ins": [
+       "list"
+      ],
+      "op": "reverse",
+      "out": "list",
+      "programs": [
+       [
+        "reverse",
+        [
+         "input"
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "list"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 85
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0017,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "fda67163a87fe4261f2911ae3e0e5aa7c8734c0d71ce7cf3243f65d9329103e4": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 3.02
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "7cef42571569dc0320076166619dc526cbe0efa6513caea114960b771746d420",
+      "probes": [
+       [
+        [
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         3
+        ],
+        3
+       ],
+       [
+        [
+         -1,
+         -1
+        ],
+        -1
+       ],
+       [
+        [
+         -1,
+         6
+        ],
+        6
+       ],
+       [
+        [
+         0,
+         2
+        ],
+        2
+       ],
+       [
+        [
+         1,
+         -2
+        ],
+        -2
+       ],
+       [
+        [
+         1,
+         5
+        ],
+        5
+       ],
+       [
+        [
+         2,
+         1
+        ],
+        1
+       ],
+       [
+        [
+         -1,
+         -1,
+         -3
+        ],
+        -3
+       ],
+       [
+        [
+         -1,
+         -1,
+         4
+        ],
+        4
+       ],
+       [
+        [
+         -1,
+         0,
+         0
+        ],
+        0
+       ],
+       [
+        [
+         -1,
+         1,
+         -4
+        ],
+        -4
+       ],
+       [
+        [
+         -1,
+         1,
+         3
+        ],
+        3
+       ],
+       [
+        [
+         -1,
+         2,
+         -1
+        ],
+        -1
+       ],
+       [
+        [
+         -1,
+         2,
+         6
+        ],
+        6
+       ],
+       [
+        [
+         0,
+         -1,
+         2
+        ],
+        2
+       ]
+      ]
+     },
+     "capability_id": "fda67163a87fe4261f2911ae3e0e5aa7c8734c0d71ce7cf3243f65d9329103e4",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 0,
+      "form": "one-sided",
+      "ins": [
+       "list",
+       "number"
+      ],
+      "op": "d_snoc",
+      "out": "list",
+      "programs": [
+       [
+        "d_init",
+        [
+         "d_init",
+         [
+          "flatten",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "list",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "list",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 935
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0309,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   },
+   "ff53f02093de4ab3bbd7a09f5cbb0a106561211c06ce99fbdca2b63807f410bf": {
+    "capability": {
+     "acquisition_cost": {
+      "cpu_seconds": 2.88
+     },
+     "behavioral_contract": {
+      "outputs_sha256": "c21a4c3271b68e0201b4fa018eea3f39ed195bf20484dc5ecf886dba977c2204",
+      "probes": [
+       [
+        0,
+        -4
+       ],
+       [
+        -7,
+        -4
+       ],
+       [
+        -2,
+        -3
+       ],
+       [
+        -9,
+        -3
+       ],
+       [
+        -4,
+        -2
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        -6,
+        -1
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        -3,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        7,
+        3
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        -2,
+        4
+       ],
+       [
+        3,
+        5
+       ]
+      ]
+     },
+     "capability_id": "ff53f02093de4ab3bbd7a09f5cbb0a106561211c06ce99fbdca2b63807f410bf",
+     "dependencies": [],
+     "execution_cost": {},
+     "implementation": {
+      "arg": 1,
+      "form": "one-sided",
+      "ins": [
+       "number",
+       "number"
+      ],
+      "op": "subtract",
+      "out": "number",
+      "programs": [
+       [
+        "d_head",
+        [
+         "delta",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     },
+     "input_types": [
+      "number",
+      "number"
+     ],
+     "kind": "witness",
+     "limitations": [
+      "certified on a bounded exhaustive domain only ({'number': 'all ints -4..6', 'list': 'all lists of length <= 3 over -1..2'})"
+     ],
+     "lineage": [
+      "archive:4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c"
+     ],
+     "origin": "cosmos:prop1a-v2",
+     "output_type": "number",
+     "preconditions": null,
+     "substrate": "base+A3",
+     "validation_evidence": [
+      {
+       "by": "producer certification",
+       "domain_fraction": 1.0,
+       "domain_points": 121
+      },
+      {
+       "by": "re-execution:genesis",
+       "result": "behaviour reproduced",
+       "scope": "producer probes + receiver tests",
+       "seconds": 0.0025,
+       "substrate": "base+A3"
+      }
+     ]
+    },
+    "origins": [
+     "cosmos:prop1a-v2"
+    ],
+    "provenance": "acquired",
+    "status": "active",
+    "utility": {
+     "accepted": 0,
+     "applied": 0,
+     "invalid": 0,
+     "on_solution_path": 0,
+     "reasoning_calls": 0,
+     "rejected": 0,
+     "valid": 0
+    }
+   }
+  },
+  "log": [
+   {
+    "capability": "3f669eb8a82dc1f1be2cbbffe77f889c3d0c811c0540d216d114796f8290c14d",
+    "event": "admit",
+    "info": 0.0032,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "d5dc4212dc124102fd656e4abbeaf501d602ff9e4a4f4cf37137fe8aa2bb2daf",
+    "event": "admit",
+    "info": 0.0032,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "4ff69550dfd389394587485ceacbfb1196ffff648517ad8b0ece647cbc2df88a",
+    "event": "admit",
+    "info": 0.0239,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "a7ed376bd2374669ce1a00f5f4a3676a53ccb0fd348e4319059c01154db00cb8",
+    "event": "admit",
+    "info": 0.0293,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "9a5aee9cf8f608acf7439b8408852b13290943a606f62baef1e22bfe653f4db5",
+    "event": "admit",
+    "info": 0.0003,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "fda67163a87fe4261f2911ae3e0e5aa7c8734c0d71ce7cf3243f65d9329103e4",
+    "event": "admit",
+    "info": 0.0309,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "9c3f99790e381f33c9815564d1992edba2d30550dbe43a443ef22728055d8634",
+    "event": "admit",
+    "info": 0.0294,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "817afa08d1431b7872c9975495f06f30801a1c6eec6f192cd1c39b1663b6b05a",
+    "event": "admit",
+    "info": 0.0034,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "1e4a22beca1cbd9af625c4a918b2d0fe65120ce064ddace87925a6467291dbf4",
+    "event": "admit",
+    "info": 0.0034,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "dfaf61a388f22150e84ca7fa9594737f033dd5ff6b9165b08989ce29ef4c8332",
+    "event": "admit",
+    "info": 0.0017,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "0c40713af526041ac2af22aaf44720985b50a2a062763a130faf4a5e9f68b7bc",
+    "event": "admit",
+    "info": 0.0021,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "ff53f02093de4ab3bbd7a09f5cbb0a106561211c06ce99fbdca2b63807f410bf",
+    "event": "admit",
+    "info": 0.0025,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "3a7bd5e6ed2e6e41ba88e90fc5cf9adcf2433300b926af965057b152b366f70e",
+    "event": "admit",
+    "info": 0.0242,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "cbd1ac97daf14e33655962198696103b5aa3505c27606139f508216f134160fc",
+    "event": "admit",
+    "info": 0.0241,
+    "origin": "cosmos:prop1a-v2"
+   },
+   {
+    "capability": "5d758c6f3d9e32c5f7ee855f3977348b051034763f4405eeae109aff62205d51",
+    "event": "admit",
+    "info": 0.0034,
+    "origin": "cosmos:prop1a-v2"
+   }
+  ],
+  "order": [
+   "3f669eb8a82dc1f1be2cbbffe77f889c3d0c811c0540d216d114796f8290c14d",
+   "d5dc4212dc124102fd656e4abbeaf501d602ff9e4a4f4cf37137fe8aa2bb2daf",
+   "4ff69550dfd389394587485ceacbfb1196ffff648517ad8b0ece647cbc2df88a",
+   "a7ed376bd2374669ce1a00f5f4a3676a53ccb0fd348e4319059c01154db00cb8",
+   "9a5aee9cf8f608acf7439b8408852b13290943a606f62baef1e22bfe653f4db5",
+   "fda67163a87fe4261f2911ae3e0e5aa7c8734c0d71ce7cf3243f65d9329103e4",
+   "9c3f99790e381f33c9815564d1992edba2d30550dbe43a443ef22728055d8634",
+   "817afa08d1431b7872c9975495f06f30801a1c6eec6f192cd1c39b1663b6b05a",
+   "1e4a22beca1cbd9af625c4a918b2d0fe65120ce064ddace87925a6467291dbf4",
+   "dfaf61a388f22150e84ca7fa9594737f033dd5ff6b9165b08989ce29ef4c8332",
+   "0c40713af526041ac2af22aaf44720985b50a2a062763a130faf4a5e9f68b7bc",
+   "ff53f02093de4ab3bbd7a09f5cbb0a106561211c06ce99fbdca2b63807f410bf",
+   "3a7bd5e6ed2e6e41ba88e90fc5cf9adcf2433300b926af965057b152b366f70e",
+   "cbd1ac97daf14e33655962198696103b5aa3505c27606139f508216f134160fc",
+   "5d758c6f3d9e32c5f7ee855f3977348b051034763f4405eeae109aff62205d51"
+  ],
+  "paths": {},
+  "snapshots": {}
+ }
+}

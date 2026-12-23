@@ -1,0 +1,20 @@
+{
+ "arms": [
+  "OFF",
+  "ON"
+ ],
+ "budget": [
+  "work",
+  10.0
+ ],
+ "backend": "native3",
+ "families": {
+  "S0": 148,
+  "S1": 148,
+  "S2": 148,
+  "S3": 148
+ },
+ "limit": null,
+ "accounting": "v7",
+ "started": 1797925883.6553383
+}

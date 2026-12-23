@@ -1,0 +1,312 @@
+{
+ "design": "docs/SEMANTIC_COGNITION.md",
+ "part": "development",
+ "tasks": 40,
+ "arms": {
+  "P": {
+   "hidden_valid": 11,
+   "hidden_valid_no_overlap": 10,
+   "visible_only": 5,
+   "gains_vs_P": [],
+   "losses_vs_P": [],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "plain": 11
+   },
+   "generated": 5707207,
+   "activation_execs": 0,
+   "storage_execs": 0,
+   "cpu": 638.6
+  },
+  "PR": {
+   "hidden_valid": 11,
+   "hidden_valid_no_overlap": 10,
+   "visible_only": 4,
+   "gains_vs_P": [],
+   "losses_vs_P": [],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "plain-first": 6,
+    "plain-reserve": 1,
+    "probe": 4
+   },
+   "generated": 5435830,
+   "activation_execs": 0,
+   "storage_execs": 0,
+   "cpu": 599.8
+  },
+  "PR-all": {
+   "hidden_valid": 11,
+   "hidden_valid_no_overlap": 10,
+   "visible_only": 5,
+   "gains_vs_P": [],
+   "losses_vs_P": [],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "plain-first": 6,
+    "plain-reserve": 1,
+    "probe": 4
+   },
+   "generated": 5307286,
+   "activation_execs": 0,
+   "storage_execs": 0,
+   "cpu": 614.2
+  },
+  "PR-sham": {
+   "hidden_valid": 11,
+   "hidden_valid_no_overlap": 10,
+   "visible_only": 3,
+   "gains_vs_P": [],
+   "losses_vs_P": [],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "plain-first": 6,
+    "plain-reserve": 1,
+    "probe": 4
+   },
+   "generated": 5692975,
+   "activation_execs": 0,
+   "storage_execs": 0,
+   "cpu": 607.2
+  },
+  "PR-ctx": {
+   "hidden_valid": 12,
+   "hidden_valid_no_overlap": 11,
+   "visible_only": 6,
+   "gains_vs_P": [
+    "f09"
+   ],
+   "losses_vs_P": [],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "plain-first": 6,
+    "plain-reserve": 2,
+    "probe": 4
+   },
+   "generated": 5116488,
+   "activation_execs": 0,
+   "storage_execs": 0,
+   "cpu": 637.5
+  },
+  "SG": {
+   "hidden_valid": 13,
+   "hidden_valid_no_overlap": 10,
+   "visible_only": 4,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f25",
+    "f26"
+   ],
+   "losses_vs_P": [
+    "f04",
+    "f37"
+   ],
+   "sign_p": 0.6875,
+   "via": {
+    "None": 0,
+    "compose": 1,
+    "guard": 6,
+    "plain-reserve": 2,
+    "recall": 4
+   },
+   "generated": 5282858,
+   "activation_execs": 361905,
+   "storage_execs": 0,
+   "cpu": 505.3
+  },
+  "MF": {
+   "hidden_valid": 12,
+   "hidden_valid_no_overlap": 9,
+   "visible_only": 5,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f25"
+   ],
+   "losses_vs_P": [
+    "f04",
+    "f37"
+   ],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "compose": 1,
+    "guard": 6,
+    "plain-reserve": 2,
+    "recall": 3
+   },
+   "generated": 5386692,
+   "activation_execs": 5142,
+   "storage_execs": 25092,
+   "cpu": 520.7
+  },
+  "MAC": {
+   "hidden_valid": 12,
+   "hidden_valid_no_overlap": 9,
+   "visible_only": 5,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f25"
+   ],
+   "losses_vs_P": [
+    "f04",
+    "f37"
+   ],
+   "sign_p": 1.0,
+   "via": {
+    "None": 0,
+    "compose": 1,
+    "guard": 6,
+    "plain-reserve": 2,
+    "recall": 3
+   },
+   "generated": 5323227,
+   "activation_execs": 0,
+   "storage_execs": 25092,
+   "cpu": 520.8
+  },
+  "RF": {
+   "hidden_valid": 9,
+   "hidden_valid_no_overlap": 8,
+   "visible_only": 5,
+   "gains_vs_P": [],
+   "losses_vs_P": [
+    "f04",
+    "f37"
+   ],
+   "sign_p": 0.5,
+   "via": {
+    "None": 0,
+    "compose": 1,
+    "guard": 6,
+    "plain-reserve": 2
+   },
+   "generated": 5939918,
+   "activation_execs": 4435,
+   "storage_execs": 24888,
+   "cpu": 583.5
+  },
+  "KG": {
+   "hidden_valid": 15,
+   "hidden_valid_no_overlap": 12,
+   "visible_only": 6,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f15",
+    "f25"
+   ],
+   "losses_vs_P": [],
+   "sign_p": 0.125,
+   "via": {
+    "None": 0,
+    "compose": 4,
+    "guard": 6,
+    "path": 4,
+    "plain-reserve": 1
+   },
+   "generated": 4371534,
+   "activation_execs": 0,
+   "storage_execs": 7560,
+   "cpu": 544.0
+  },
+  "KG-path": {
+   "hidden_valid": 15,
+   "hidden_valid_no_overlap": 12,
+   "visible_only": 7,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f15",
+    "f25"
+   ],
+   "losses_vs_P": [],
+   "sign_p": 0.125,
+   "via": {
+    "None": 0,
+    "guard": 2,
+    "path": 4,
+    "plain-reserve": 9
+   },
+   "generated": 4683222,
+   "activation_execs": 0,
+   "storage_execs": 7611,
+   "cpu": 542.5
+  },
+  "KG-rand": {
+   "hidden_valid": 14,
+   "hidden_valid_no_overlap": 11,
+   "visible_only": 5,
+   "gains_vs_P": [
+    "f03",
+    "f08",
+    "f15",
+    "f25"
+   ],
+   "losses_vs_P": [
+    "f37"
+   ],
+   "sign_p": 0.375,
+   "via": {
+    "None": 0,
+    "compose": 3,
+    "guard": 6,
+    "path": 4,
+    "plain-reserve": 1
+   },
+   "generated": 4943633,
+   "activation_execs": 0,
+   "storage_execs": 7458,
+   "cpu": 556.5
+  }
+ },
+ "overlap_with_lessons": {
+  "f03": [
+   "map.square"
+  ],
+  "f08": [
+   "scan.running_max"
+  ],
+  "f36": [
+   "dcalc.telescoping"
+  ]
+ },
+ "accessibility_4C": [],
+ "wall_s": 1731.7,
+ "stamp": {
+  "commit": "3ad989826dc2b2a842c33087bd2da4fbbef560a2",
+  "dirty": true,
+  "profile": "accelerated",
+  "mechanisms": {
+   "child_outputs": "M1.1",
+   "fast_dump": "M3.1",
+   "scalar_bounds": "M3b.1",
+   "sleep_corpus": "M5.1"
+  },
+  "pool": {
+   "mode": "count",
+   "cap": 1500,
+   "fingerprint": null
+  },
+  "seed": 7301,
+  "budget": {
+   "cands": 200000,
+   "guard": 20000,
+   "plain_share": 0.5,
+   "probe": {
+    "first": 0.1,
+    "tiers": 2
+   }
+  },
+  "python": "3.12.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "utc": "2026-12-17T02:51:44Z"
+ }
+}

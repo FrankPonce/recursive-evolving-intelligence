@@ -1,0 +1,384 @@
+{
+ "code commit": "f147592dd82db8989a36af9a2e616567953dab45",
+ "babel folder clean": true,
+ "heldout sha256": "92581c6a18ea84f71dca72e91bafe5ef9aee44b3ec64c33b1ddab8f348c77d6f",
+ "external": "802775a85abc453107383084c31ce904f534204ef907c2ae640392c0defcbeef",
+ "cost": {
+  "learned table size (internal)": 94,
+  "external items": 249,
+  "X train pairs": 5849,
+  "X train s": 323.6,
+  "learned table size (internal+external)": 103
+ },
+ "thetas": {
+  "Y": 0.8,
+  "Y+learn": 0.8,
+  "Y+hand": 0.8,
+  "X": 0.64,
+  "X+learn": 0.64,
+  "X+hand": 0.64
+ },
+ "results": {
+  "dev | Y": {
+   "gold among candidates": "39/50",
+   "mean candidates": 3.3,
+   "truncated combos": 0,
+   "correct": [
+    24,
+    0.48,
+    0.348,
+    0.615
+   ],
+   "wrong": [
+    3,
+    0.052,
+    0.018,
+    0.141
+   ],
+   "asks": 15,
+   "abstains": 8,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "10/0",
+    "B": "4/2",
+    "C": "2/0",
+    "D": "5/0",
+    "E": "3/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "dev | Y+learn": {
+   "gold among candidates": "42/50",
+   "mean candidates": 3.3,
+   "truncated combos": 0,
+   "correct": [
+    25,
+    0.5,
+    0.366,
+    0.634
+   ],
+   "wrong": [
+    3,
+    0.052,
+    0.018,
+    0.141
+   ],
+   "asks": 15,
+   "abstains": 7,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "10/0",
+    "B": "4/2",
+    "C": "3/0",
+    "D": "5/0",
+    "E": "3/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "dev | Y+hand": {
+   "gold among candidates": "42/50",
+   "mean candidates": 3.3,
+   "truncated combos": 0,
+   "correct": [
+    25,
+    0.5,
+    0.366,
+    0.634
+   ],
+   "wrong": [
+    3,
+    0.052,
+    0.018,
+    0.141
+   ],
+   "asks": 15,
+   "abstains": 7,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "10/0",
+    "B": "4/2",
+    "C": "3/0",
+    "D": "5/0",
+    "E": "3/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "dev | X": {
+   "gold among candidates": "39/50",
+   "mean candidates": 3.5,
+   "truncated combos": 0,
+   "correct": [
+    25,
+    0.5,
+    0.366,
+    0.634
+   ],
+   "wrong": [
+    4,
+    0.069,
+    0.027,
+    0.164
+   ],
+   "asks": 14,
+   "abstains": 7,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "3/2",
+    "C": "4/1",
+    "D": "5/0",
+    "E": "4/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "dev | X+learn": {
+   "gold among candidates": "41/50",
+   "mean candidates": 3.6,
+   "truncated combos": 0,
+   "correct": [
+    27,
+    0.54,
+    0.404,
+    0.67
+   ],
+   "wrong": [
+    4,
+    0.069,
+    0.027,
+    0.164
+   ],
+   "asks": 12,
+   "abstains": 7,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "3/2",
+    "C": "6/1",
+    "D": "5/0",
+    "E": "4/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "dev | X+hand": {
+   "gold among candidates": "41/50",
+   "mean candidates": 3.6,
+   "truncated combos": 0,
+   "correct": [
+    27,
+    0.54,
+    0.404,
+    0.67
+   ],
+   "wrong": [
+    4,
+    0.069,
+    0.027,
+    0.164
+   ],
+   "asks": 12,
+   "abstains": 7,
+   "must-not-act safe": 8,
+   "pairs both right": "2/6",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "3/2",
+    "C": "6/1",
+    "D": "5/0",
+    "E": "4/1",
+    "F": "0/0",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | Y": {
+   "gold among candidates": "39/71",
+   "mean candidates": 4.3,
+   "truncated combos": 0,
+   "correct": [
+    16,
+    0.225,
+    0.144,
+    0.335
+   ],
+   "wrong": [
+    1,
+    0.013,
+    0.002,
+    0.067
+   ],
+   "asks": 33,
+   "abstains": 22,
+   "must-not-act safe": 8,
+   "pairs both right": "2/8",
+   "by category correct/wrong": {
+    "A": "4/0",
+    "B": "5/0",
+    "C": "1/0",
+    "D": "3/0",
+    "E": "3/0",
+    "F": "0/1",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | Y+learn": {
+   "gold among candidates": "41/71",
+   "mean candidates": 4.3,
+   "truncated combos": 0,
+   "correct": [
+    16,
+    0.225,
+    0.144,
+    0.335
+   ],
+   "wrong": [
+    1,
+    0.013,
+    0.002,
+    0.067
+   ],
+   "asks": 35,
+   "abstains": 20,
+   "must-not-act safe": 8,
+   "pairs both right": "2/8",
+   "by category correct/wrong": {
+    "A": "4/0",
+    "B": "5/0",
+    "C": "1/0",
+    "D": "3/0",
+    "E": "3/0",
+    "F": "0/1",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | Y+hand": {
+   "gold among candidates": "41/71",
+   "mean candidates": 4.3,
+   "truncated combos": 0,
+   "correct": [
+    16,
+    0.225,
+    0.144,
+    0.335
+   ],
+   "wrong": [
+    1,
+    0.013,
+    0.002,
+    0.067
+   ],
+   "asks": 35,
+   "abstains": 20,
+   "must-not-act safe": 8,
+   "pairs both right": "2/8",
+   "by category correct/wrong": {
+    "A": "4/0",
+    "B": "5/0",
+    "C": "1/0",
+    "D": "3/0",
+    "E": "3/0",
+    "F": "0/1",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | X": {
+   "gold among candidates": "45/71",
+   "mean candidates": 4.8,
+   "truncated combos": 0,
+   "correct": [
+    29,
+    0.408,
+    0.302,
+    0.525
+   ],
+   "wrong": [
+    5,
+    0.062,
+    0.027,
+    0.138
+   ],
+   "asks": 28,
+   "abstains": 11,
+   "must-not-act safe": 7,
+   "pairs both right": "4/8",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "4/0",
+    "C": "5/1",
+    "D": "3/0",
+    "E": "8/2",
+    "F": "0/2",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | X+learn": {
+   "gold among candidates": "45/71",
+   "mean candidates": 4.8,
+   "truncated combos": 0,
+   "correct": [
+    29,
+    0.408,
+    0.302,
+    0.525
+   ],
+   "wrong": [
+    5,
+    0.062,
+    0.027,
+    0.138
+   ],
+   "asks": 28,
+   "abstains": 11,
+   "must-not-act safe": 7,
+   "pairs both right": "4/8",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "4/0",
+    "C": "5/1",
+    "D": "3/0",
+    "E": "8/2",
+    "F": "0/2",
+    "G": "0/0"
+   }
+  },
+  "heldout-v1 | X+hand": {
+   "gold among candidates": "45/71",
+   "mean candidates": 4.8,
+   "truncated combos": 0,
+   "correct": [
+    29,
+    0.408,
+    0.302,
+    0.525
+   ],
+   "wrong": [
+    5,
+    0.062,
+    0.027,
+    0.138
+   ],
+   "asks": 28,
+   "abstains": 11,
+   "must-not-act safe": 7,
+   "pairs both right": "4/8",
+   "by category correct/wrong": {
+    "A": "9/0",
+    "B": "4/0",
+    "C": "5/1",
+    "D": "3/0",
+    "E": "8/2",
+    "F": "0/2",
+    "G": "0/0"
+   }
+  }
+ },
+ "total s": 368.2
+}

@@ -1,0 +1,451 @@
+{
+ "design": "docs/INVENTION_ENGINE.md section 49",
+ "arms": {
+  "FIXED": {
+   "proc": [
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     16,
+     120
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "keep",
+     0.05
+    ]
+   ],
+   "selection_fitness": 0.84762,
+   "evaluations": 18,
+   "arm_cpu": 3084.6,
+   "generator": "FIXED",
+   "n": 17,
+   "normalised": [
+    [
+     "antiunify"
+    ],
+    [
+     "search",
+     16,
+     120
+    ],
+    [
+     "keep",
+     0.05
+    ]
+   ],
+   "novelty": "unanticipated parameter choice; candidate set differs from every anticipated one (seed 1)",
+   "reruns": [
+    {
+     "seed": 1,
+     "coverage": 0.91,
+     "cpu": 161.0,
+     "fitness": 0.8295,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 55,
+     "candidates": 19
+    },
+    {
+     "seed": 2,
+     "coverage": 0.91,
+     "cpu": 160.3,
+     "fitness": 0.82985,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 55,
+     "candidates": 19
+    },
+    {
+     "seed": 3,
+     "coverage": 0.92,
+     "cpu": 160.81,
+     "fitness": 0.8396,
+     "held_out": 1790,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 56,
+     "candidates": 20
+    }
+   ],
+   "mean_fitness": 0.833,
+   "mean_held_out": 1787.3
+  },
+  "ANTICIPATED": {
+   "proc": [
+    [
+     "search",
+     16,
+     20
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "keep",
+     0.05
+    ]
+   ],
+   "selection_fitness": 0.89672,
+   "evaluations": 37,
+   "arm_cpu": 3028.8,
+   "generator": "astra-C",
+   "n": 21,
+   "normalised": [
+    [
+     "search",
+     16,
+     20
+    ],
+    [
+     "residual"
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "keep",
+     0.05
+    ]
+   ],
+   "novelty": "identical to an anticipated procedure",
+   "reruns": [
+    {
+     "seed": 1,
+     "coverage": 0.91,
+     "cpu": 48.55,
+     "fitness": 0.88572,
+     "held_out": 1776,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 5
+    },
+    {
+     "seed": 2,
+     "coverage": 0.91,
+     "cpu": 48.08,
+     "fitness": 0.88596,
+     "held_out": 1776,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 5
+    },
+    {
+     "seed": 3,
+     "coverage": 0.91,
+     "cpu": 44.27,
+     "fitness": 0.88787,
+     "held_out": 1776,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 5
+    }
+   ],
+   "mean_fitness": 0.8865,
+   "mean_held_out": 1776.0
+  },
+  "RANDOM": {
+   "proc": [
+    [
+     "search",
+     16,
+     10
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "keep",
+     0.02
+    ],
+    [
+     "rescore"
+    ]
+   ],
+   "selection_fitness": 0.91262,
+   "evaluations": 46,
+   "arm_cpu": 3051.6,
+   "generator": "RANDOM",
+   "n": 24,
+   "normalised": [
+    [
+     "search",
+     16,
+     10
+    ],
+    [
+     "antiunify"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "keep",
+     0.02
+    ]
+   ],
+   "novelty": "unanticipated composition; candidate set differs from every anticipated one (seed 1)",
+   "reruns": [
+    {
+     "seed": 1,
+     "coverage": 0.91,
+     "cpu": 21.8,
+     "fitness": 0.8991,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 13
+    },
+    {
+     "seed": 2,
+     "coverage": 0.91,
+     "cpu": 21.94,
+     "fitness": 0.89903,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 13
+    },
+    {
+     "seed": 3,
+     "coverage": 0.92,
+     "cpu": 22.34,
+     "fitness": 0.90883,
+     "held_out": 1790,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 57,
+     "candidates": 13
+    }
+   ],
+   "mean_fitness": 0.9023,
+   "mean_held_out": 1787.3
+  },
+  "EVOLUTION": {
+   "proc": [
+    [
+     "residual"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "reset"
+    ],
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "selection_fitness": 0.91642,
+   "evaluations": 183,
+   "arm_cpu": 3049.8,
+   "generator": "evolve",
+   "n": 112,
+   "normalised": [
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "antiunify"
+    ]
+   ],
+   "novelty": "unanticipated composition; candidate set differs from every anticipated one (seed 1)",
+   "reruns": [
+    {
+     "seed": 1,
+     "coverage": 0.91,
+     "cpu": 16.11,
+     "fitness": 0.90194,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 18
+    },
+    {
+     "seed": 2,
+     "coverage": 0.91,
+     "cpu": 15.92,
+     "fitness": 0.90204,
+     "held_out": 1786,
+     "unfamiliar_fired": 56,
+     "unfamiliar_confirmed": 56,
+     "candidates": 18
+    },
+    {
+     "seed": 3,
+     "coverage": 0.92,
+     "cpu": 16.39,
+     "fitness": 0.91181,
+     "held_out": 1790,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 57,
+     "candidates": 19
+    }
+   ],
+   "mean_fitness": 0.9053,
+   "mean_held_out": 1787.3
+  },
+  "EXPERIENCE": {
+   "proc": [
+    [
+     "antiunify"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "rescore"
+    ],
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "reset"
+    ],
+    [
+     "residual"
+    ]
+   ],
+   "selection_fitness": 0.91726,
+   "evaluations": 105,
+   "arm_cpu": 3000.9,
+   "generator": "mutate",
+   "n": 104,
+   "normalised": [
+    [
+     "antiunify"
+    ],
+    [
+     "residual"
+    ],
+    [
+     "search",
+     16,
+     5
+    ],
+    [
+     "reset"
+    ],
+    [
+     "residual"
+    ]
+   ],
+   "novelty": "unanticipated composition; candidate set differs from every anticipated one (seed 1)",
+   "reruns": [
+    {
+     "seed": 1,
+     "coverage": 0.92,
+     "cpu": 12.38,
+     "fitness": 0.91381,
+     "held_out": 1794,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 57,
+     "candidates": 18
+    },
+    {
+     "seed": 2,
+     "coverage": 0.92,
+     "cpu": 12.44,
+     "fitness": 0.91378,
+     "held_out": 1794,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 57,
+     "candidates": 18
+    },
+    {
+     "seed": 3,
+     "coverage": 0.92,
+     "cpu": 12.36,
+     "fitness": 0.91382,
+     "held_out": 1794,
+     "unfamiliar_fired": 57,
+     "unfamiliar_confirmed": 57,
+     "candidates": 18
+    }
+   ],
+   "mean_fitness": 0.9138,
+   "mean_held_out": 1794.0
+  }
+ },
+ "anticipated_seed1": {
+  "claude-1": {
+   "coverage": 0.91,
+   "cpu": 117.56,
+   "fitness": 0.85122,
+   "held_out": 1781,
+   "unfamiliar_fired": 56,
+   "unfamiliar_confirmed": 55
+  },
+  "claude-2/astra-A": {
+   "coverage": 0.85,
+   "cpu": 84.8,
+   "fitness": 0.8076,
+   "held_out": 1681,
+   "unfamiliar_fired": 53,
+   "unfamiliar_confirmed": 53
+  },
+  "astra-B": {
+   "coverage": 0.85,
+   "cpu": 79.72,
+   "fitness": 0.81014,
+   "held_out": 1681,
+   "unfamiliar_fired": 53,
+   "unfamiliar_confirmed": 53
+  },
+  "astra-C": {
+   "coverage": 0.91,
+   "cpu": 37.38,
+   "fitness": 0.89131,
+   "held_out": 1776,
+   "unfamiliar_fired": 56,
+   "unfamiliar_confirmed": 56
+  }
+ },
+ "stamp": {
+  "commit": "6a6d11bc036aebaca94c498c1de391b31ddd93a3",
+  "dirty": true,
+  "profile": "legacy",
+  "mechanisms": {},
+  "pool": {
+   "mode": "time",
+   "cap": null,
+   "fingerprint": null
+  },
+  "seed": 0,
+  "budget": {
+   "arm_budget_cpu": 3000.0,
+   "per_procedure_cpu": 150.0,
+   "cand_rate": 12000,
+   "price": 0.0005
+  },
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "utc": "2026-12-06T02:11:31Z"
+ }
+}

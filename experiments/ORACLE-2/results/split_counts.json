@@ -1,0 +1,55 @@
+{
+ "D_solved": {
+  "only A-learnable": 43,
+  "mixed": 174,
+  "only A-unsolved": 83
+ },
+ "D_unsolved": {
+  "mixed": 56,
+  "no concepts": 37,
+  "only A-learnable": 9,
+  "only A-unsolved": 7
+ },
+ "D_solved_by_n_concepts": {
+  "1": {
+   "only A-unsolved": 47,
+   "only A-learnable": 11
+  },
+  "2": {
+   "only A-learnable": 24,
+   "mixed": 78,
+   "only A-unsolved": 30
+  },
+  "3": {
+   "mixed": 89,
+   "only A-learnable": 8,
+   "only A-unsolved": 6
+  },
+  "4": {
+   "mixed": 7
+  }
+ },
+ "D_unsolved_by_n_concepts": {
+  "0": {
+   "no concepts": 37
+  },
+  "1": {
+   "only A-unsolved": 1,
+   "only A-learnable": 2
+  },
+  "2": {
+   "mixed": 12,
+   "only A-learnable": 4,
+   "only A-unsolved": 3
+  },
+  "3": {
+   "only A-learnable": 2,
+   "mixed": 6,
+   "only A-unsolved": 3
+  },
+  "4": {
+   "mixed": 38,
+   "only A-learnable": 1
+  }
+ }
+}

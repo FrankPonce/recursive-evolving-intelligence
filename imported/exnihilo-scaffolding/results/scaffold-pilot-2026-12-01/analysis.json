@@ -1,0 +1,387 @@
+{
+ "means": {
+  "none": {
+   "deep@300": 0.05,
+   "deep@1000": 0.45,
+   "deep@3000": 1.75,
+   "named": 5.75
+  },
+  "random": {
+   "deep@300": 0.1,
+   "deep@1000": 0.7,
+   "deep@3000": 1.3,
+   "named": 6
+  },
+  "inert": {
+   "deep@300": 0.15,
+   "deep@1000": 0.5,
+   "deep@3000": 1.65,
+   "named": 6.15
+  },
+  "diverse": {
+   "deep@300": 0,
+   "deep@1000": 0.3,
+   "deep@3000": 1.7,
+   "named": 6.1
+  },
+  "distance": {
+   "deep@300": 0.2,
+   "deep@1000": 0.35,
+   "deep@3000": 1.05,
+   "named": 5.7
+  },
+  "experience": {
+   "deep@300": 0.3,
+   "deep@1000": 0.95,
+   "deep@3000": 2.2,
+   "named": 6.1
+  },
+  "causal": {
+   "deep@300": 0.5,
+   "deep@1000": 0.85,
+   "deep@3000": 2.15,
+   "named": 5.95
+  }
+ },
+ "contrasts": {
+  "inert-minus-none": {
+   "meaning": "altered sampling/branching alone",
+   "deep_equal_trials": {
+    "mean": -0.1,
+    "ci95": [
+     -0.9,
+     0.7
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 8
+   },
+   "deep_equal_seconds": {
+    "mean": -0.2,
+    "ci95": [
+     -0.95,
+     0.6
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 8
+   },
+   "deep_equal_work": {
+    "mean": -0.2,
+    "ci95": [
+     -0.95,
+     0.6
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 8
+   }
+  },
+  "random-minus-inert": {
+   "meaning": "new reachable functions (shortcuts)",
+   "deep_equal_trials": {
+    "mean": -0.35,
+    "ci95": [
+     -1.05,
+     0.35
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 9
+   },
+   "deep_equal_seconds": {
+    "mean": -0.45,
+    "ci95": [
+     -1.1,
+     0.2
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 10
+   },
+   "deep_equal_work": {
+    "mean": -0.35,
+    "ci95": [
+     -1,
+     0.3
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 8
+   }
+  },
+  "distance-minus-random": {
+   "meaning": "deliberate accessibility",
+   "deep_equal_trials": {
+    "mean": -0.25,
+    "ci95": [
+     -0.9,
+     0.45
+    ],
+    "n": 20,
+    "pos": 7,
+    "neg": 10
+   },
+   "deep_equal_seconds": {
+    "mean": -1,
+    "ci95": [
+     -1.5,
+     -0.55
+    ],
+    "n": 20,
+    "pos": 0,
+    "neg": 11
+   },
+   "deep_equal_work": {
+    "mean": -0.15,
+    "ci95": [
+     -0.8,
+     0.55
+    ],
+    "n": 20,
+    "pos": 7,
+    "neg": 9
+   }
+  },
+  "diverse-minus-random": {
+   "meaning": "structural diversity",
+   "deep_equal_trials": {
+    "mean": 0.4,
+    "ci95": [
+     -0.3,
+     1.05
+    ],
+    "n": 20,
+    "pos": 11,
+    "neg": 6
+   },
+   "deep_equal_seconds": {
+    "mean": 0.5,
+    "ci95": [
+     -0.2,
+     1.25
+    ],
+    "n": 20,
+    "pos": 11,
+    "neg": 6
+   },
+   "deep_equal_work": {
+    "mean": 0.5,
+    "ci95": [
+     -0.2,
+     1.2
+    ],
+    "n": 20,
+    "pos": 11,
+    "neg": 6
+   }
+  },
+  "experience-minus-random": {
+   "meaning": "acquired knowledge",
+   "deep_equal_trials": {
+    "mean": 0.9,
+    "ci95": [
+     0.15,
+     1.6
+    ],
+    "n": 20,
+    "pos": 15,
+    "neg": 4
+   },
+   "deep_equal_seconds": {
+    "mean": 0.9,
+    "ci95": [
+     0.15,
+     1.55
+    ],
+    "n": 20,
+    "pos": 15,
+    "neg": 4
+   },
+   "deep_equal_work": {
+    "mean": 0.8,
+    "ci95": [
+     0.05,
+     1.5
+    ],
+    "n": 20,
+    "pos": 14,
+    "neg": 4
+   }
+  },
+  "causal-minus-experience": {
+   "meaning": "causal valuation",
+   "deep_equal_trials": {
+    "mean": -0.05,
+    "ci95": [
+     -0.9,
+     0.85
+    ],
+    "n": 20,
+    "pos": 7,
+    "neg": 9
+   },
+   "deep_equal_seconds": {
+    "mean": 0.05,
+    "ci95": [
+     -0.8,
+     0.9
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 9
+   },
+   "deep_equal_work": {
+    "mean": 0.1,
+    "ci95": [
+     -0.8,
+     1
+    ],
+    "n": 20,
+    "pos": 9,
+    "neg": 8
+   }
+  },
+  "causal-minus-none": {
+   "meaning": "full memory effect",
+   "deep_equal_trials": {
+    "mean": 0.4,
+    "ci95": [
+     -0.5,
+     1.3
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 7
+   },
+   "deep_equal_seconds": {
+    "mean": 0.3,
+    "ci95": [
+     -0.6,
+     1.25
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 9
+   },
+   "deep_equal_work": {
+    "mean": 0.35,
+    "ci95": [
+     -0.55,
+     1.25
+    ],
+    "n": 20,
+    "pos": 8,
+    "neg": 8
+   }
+  },
+  "random-minus-none": {
+   "meaning": "random scaffolding effect",
+   "deep_equal_trials": {
+    "mean": -0.45,
+    "ci95": [
+     -1.25,
+     0.35
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 8
+   },
+   "deep_equal_seconds": {
+    "mean": -0.65,
+    "ci95": [
+     -1.5,
+     0.15
+    ],
+    "n": 20,
+    "pos": 6,
+    "neg": 9
+   },
+   "deep_equal_work": {
+    "mean": -0.55,
+    "ci95": [
+     -1.35,
+     0.25
+    ],
+    "n": 20,
+    "pos": 5,
+    "neg": 9
+   }
+  }
+ },
+ "diagnostics": {
+  "none": {
+   "library": 0,
+   "mean_size": 0.0,
+   "trials_using_library": 0.0,
+   "work_per_trial": 41.34961666666667,
+   "semantic_diversity": 0,
+   "accessibility_gain": 0,
+   "prep_seconds": 1.405001967214048e-06,
+   "seconds": 33.151120260001335
+  },
+  "random": {
+   "library": 11.85,
+   "mean_size": 4.28219696969697,
+   "trials_using_library": 0.046483333333333335,
+   "work_per_trial": 35.70265,
+   "semantic_diversity": 9.55,
+   "accessibility_gain": 7.65,
+   "prep_seconds": 0.011053410002205055,
+   "seconds": 31.909889340001975
+  },
+  "inert": {
+   "library": 11.95,
+   "mean_size": 4.28560606060606,
+   "trials_using_library": 0.09435,
+   "work_per_trial": 39.17443333333333,
+   "semantic_diversity": 6.1,
+   "accessibility_gain": 0,
+   "prep_seconds": 2.6276485199996387,
+   "seconds": 31.740294920007
+  },
+  "diverse": {
+   "library": 12,
+   "mean_size": 4.279166666666667,
+   "trials_using_library": 0.056016666666666666,
+   "work_per_trial": 37.70526666666667,
+   "semantic_diversity": 9.6,
+   "accessibility_gain": 10.5,
+   "prep_seconds": 0.4803878900012933,
+   "seconds": 31.101096659999165
+  },
+  "distance": {
+   "library": 12,
+   "mean_size": 4.279166666666667,
+   "trials_using_library": 0.07125,
+   "work_per_trial": 38.198816666666666,
+   "semantic_diversity": 10.8,
+   "accessibility_gain": 50,
+   "prep_seconds": 31.893222725001397,
+   "seconds": 29.717050255001233
+  },
+  "experience": {
+   "library": 12,
+   "mean_size": 4.279166666666667,
+   "trials_using_library": 0.07456666666666667,
+   "work_per_trial": 37.992983333333335,
+   "semantic_diversity": 9.6,
+   "accessibility_gain": 18,
+   "prep_seconds": 0.01840240500168875,
+   "seconds": 30.786923304997618
+  },
+  "causal": {
+   "library": 12,
+   "mean_size": 4.279166666666667,
+   "trials_using_library": 0.07491666666666667,
+   "work_per_trial": 36.66416666666667,
+   "semantic_diversity": 10.3,
+   "accessibility_gain": 35.1,
+   "prep_seconds": 0.0006222099982551299,
+   "seconds": 31.879184644996712
+  }
+ },
+ "accessibility_vs_deep_r": -0.020539576289916983,
+ "library_use_vs_deep_r": 0.06565872033611166,
+ "seconds": 654.1153892000148
+}

@@ -1,0 +1,25 @@
+{
+ "diagnostic": "FAIL-0 injection (Q5; LABELLED DIAGNOSTIC; development)",
+ "tasks": 184,
+ "errors": 0,
+ "contaminated": 0,
+ "hidden-valid": {
+  "NONE": 0,
+  "FRAG": 0,
+  "RAND": 2
+ },
+ "gained vs NONE": {
+  "FRAG": 0,
+  "RAND": 2
+ },
+ "lost vs NONE (interference)": {
+  "FRAG": 0,
+  "RAND": 0
+ },
+ "visible fit, hidden wrong": {
+  "NONE": 0,
+  "FRAG": 0,
+  "RAND": 0
+ },
+ "go rule (FRAG - NONE >= +5 and FRAG gain >= 2 x RAND gain)": false
+}

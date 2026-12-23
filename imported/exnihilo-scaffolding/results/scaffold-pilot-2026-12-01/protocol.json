@@ -1,0 +1,17 @@
+{
+ "status": "development pilot (exploratory branch)",
+ "arms": [
+  "none",
+  "random",
+  "inert",
+  "diverse",
+  "distance",
+  "experience",
+  "causal"
+ ],
+ "seeds": 20,
+ "episodes": 12,
+ "trials": 1500,
+ "test_trials": 3000,
+ "lineages": 3
+}

@@ -1,0 +1,18 @@
+{"config": "factorial", "secs": 1.0, "impl": "python", "generated": 13207, "executed": 12815, "levels_done": 2, "current_level": 3, "kept": 3349, "level_sizes": [1, 36, 420, 2892], "wall": 1.0}
+{"config": "factorial", "secs": 1.0, "impl": "native", "generated": 211145, "executed": 205890, "levels_done": 3, "current_level": 4, "kept": 38363, "level_sizes": [1, 36, 420, 7997, 29909], "wall": 1.001}
+{"config": "factorial", "secs": 3.0, "impl": "python", "generated": 45751, "executed": 44356, "levels_done": 3, "current_level": 4, "kept": 17356, "level_sizes": [1, 36, 420, 7997, 8902], "wall": 3.0}
+{"config": "factorial", "secs": 3.0, "impl": "native", "generated": 556424, "executed": 542027, "levels_done": 4, "current_level": 5, "kept": 208065, "level_sizes": [1, 36, 420, 7997, 140182, 59429], "wall": 3.001}
+{"config": "factorial", "secs": 10.0, "impl": "python", "generated": 148492, "executed": 143237, "levels_done": 3, "current_level": 4, "kept": 24723, "level_sizes": [1, 36, 420, 7997, 16269], "wall": 10.0}
+{"config": "factorial", "secs": 10.0, "impl": "native", "generated": 2560930, "executed": 2462812, "levels_done": 4, "current_level": 5, "kept": 374087, "level_sizes": [1, 36, 420, 7997, 140182, 225451], "wall": 10.001}
+{"config": "factorial-mac", "secs": 1.0, "impl": "python", "generated": 1802, "executed": 1784, "levels_done": 2, "current_level": 3, "kept": 730, "level_sizes": [1, 42, 590, 97], "wall": 1.0}
+{"config": "factorial-mac", "secs": 1.0, "impl": "native", "generated": 237458, "executed": 230193, "levels_done": 3, "current_level": 4, "kept": 39428, "level_sizes": [1, 42, 590, 12193, 26602], "wall": 1.002}
+{"config": "factorial-mac", "secs": 3.0, "impl": "python", "generated": 34258, "executed": 33235, "levels_done": 2, "current_level": 3, "kept": 10387, "level_sizes": [1, 42, 590, 9754], "wall": 3.0}
+{"config": "factorial-mac", "secs": 3.0, "impl": "native", "generated": 537450, "executed": 527212, "levels_done": 3, "current_level": 4, "kept": 122999, "level_sizes": [1, 42, 590, 12193, 110173], "wall": 3.001}
+{"config": "factorial-mac", "secs": 10.0, "impl": "python", "generated": 178419, "executed": 172816, "levels_done": 3, "current_level": 4, "kept": 30318, "level_sizes": [1, 42, 590, 12193, 17492], "wall": 10.0}
+{"config": "factorial-mac", "secs": 10.0, "impl": "native", "generated": 2366325, "executed": 2310260, "levels_done": 4, "current_level": 5, "kept": 586073, "level_sizes": [1, 42, 590, 12193, 239217, 334030], "wall": 10.002}
+{"config": "typed", "secs": 1.0, "impl": "python", "generated": 10591, "executed": 10591, "levels_done": 2, "current_level": 3, "kept": 2561, "level_sizes": [1, 36, 464, 2060], "wall": 1.0}
+{"config": "typed", "secs": 1.0, "impl": "native", "generated": 191245, "executed": 191245, "levels_done": 3, "current_level": 4, "kept": 34512, "level_sizes": [1, 36, 464, 9674, 24337], "wall": 1.002}
+{"config": "typed", "secs": 3.0, "impl": "python", "generated": 27352, "executed": 27352, "levels_done": 2, "current_level": 3, "kept": 9543, "level_sizes": [1, 36, 464, 9042], "wall": 3.0}
+{"config": "typed", "secs": 3.0, "impl": "native", "generated": 555057, "executed": 555057, "levels_done": 3, "current_level": 4, "kept": 182924, "level_sizes": [1, 36, 464, 9674, 172749], "wall": 3.002}
+{"config": "typed", "secs": 10.0, "impl": "python", "generated": 174057, "executed": 174057, "levels_done": 3, "current_level": 4, "kept": 28268, "level_sizes": [1, 36, 464, 9674, 18093], "wall": 10.0}
+{"config": "typed", "secs": 10.0, "impl": "native", "generated": 1705342, "executed": 1705342, "levels_done": 4, "current_level": 5, "kept": 469981, "level_sizes": [1, 36, 464, 9674, 181209, 278597], "wall": 10.002}

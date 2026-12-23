@@ -1,0 +1,235 @@
+{
+ "work": {
+  "dev592": {
+   "fixed (10 s)": {
+    "tasks": 592,
+    "hidden_valid": 182,
+    "wrong": 2,
+    "units": 483370958281976,
+    "wall_s": 808.788,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 183
+   },
+   "learned (B_L)": {
+    "tasks": 592,
+    "hidden_valid": 185,
+    "wrong": 2,
+    "units": 562514648251002,
+    "wall_s": 845.628,
+    "mh2 skipped by the policy": 119,
+    "mh2 ran": 67
+   }
+  },
+  "dev83": {
+   "fixed (10 s)": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong": 6,
+    "units": 53299434329684,
+    "wall_s": 100.681,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 35
+   },
+   "learned (B_L)": {
+    "tasks": 77,
+    "hidden_valid": 23,
+    "wrong": 9,
+    "units": 60418450079112,
+    "wall_s": 101.514,
+    "mh2 skipped by the policy": 21,
+    "mh2 ran": 15
+   }
+  },
+  "sm55": {
+   "fixed (10 s)": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong": 1,
+    "units": 38258141646756,
+    "wall_s": 72.116,
+    "mh2 skipped by the policy": 0,
+    "mh2 ran": 37
+   },
+   "learned (B_L)": {
+    "tasks": 55,
+    "hidden_valid": 37,
+    "wrong": 1,
+    "units": 28325411526458,
+    "wall_s": 50.941,
+    "mh2 skipped by the policy": 37,
+    "mh2 ran": 1
+   }
+  }
+ },
+ "diffs": [
+  {
+   "set": "dev592",
+   "task": "S0A:S0-A-L2-11",
+   "fixed": [
+    null,
+    false
+   ],
+   "learned": [
+    "conceptgraph-v1",
+    true
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev592",
+   "task": "S1B:S1-B-L1-12",
+   "fixed": [
+    null,
+    false
+   ],
+   "learned": [
+    "conceptgraph-v1",
+    true
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev592",
+   "task": "S1A:S1-A-L1-12",
+   "fixed": [
+    null,
+    false
+   ],
+   "learned": [
+    "conceptgraph-v1",
+    true
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c116",
+   "fixed": [
+    "multihyp:deduce",
+    true
+   ],
+   "learned": [
+    "compose1",
+    false
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c026",
+   "fixed": [
+    "multihyp:deduce",
+    true
+   ],
+   "learned": [
+    "compose1",
+    false
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c229",
+   "fixed": [
+    null,
+    false
+   ],
+   "learned": [
+    "conceptgraph-v1",
+    true
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c070",
+   "fixed": [
+    "multihyp:deduce",
+    true
+   ],
+   "learned": [
+    "compose1",
+    false
+   ],
+   "learned mh": "policy skip"
+  },
+  {
+   "set": "sm55",
+   "task": "SM0-D3:SM0-D3-satreset4-P",
+   "fixed": [
+    null,
+    false
+   ],
+   "learned": [
+    "deduce",
+    true
+   ],
+   "learned mh": "policy skip"
+  }
+ ],
+ "total (work)": {
+  "fixed": {
+   "hidden_valid": 243,
+   "wrong": 9,
+   "units": 574928534258416
+  },
+  "learned": {
+   "hidden_valid": 245,
+   "wrong": 12,
+   "units": 651258509856572
+  }
+ },
+ "wall_dev83 (3 interleaved runs each)": {
+  "fixed": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     30,
+     11,
+     479.506
+    ],
+    [
+     30,
+     11,
+     485.368
+    ],
+    [
+     30,
+     11,
+     483.646
+    ]
+   ],
+   "median total wall s": 483.646,
+   "median hidden-valid": 30
+  },
+  "learned": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     30,
+     12,
+     493.053
+    ],
+    [
+     30,
+     12,
+     494.578
+    ],
+    [
+     30,
+     12,
+     492.348
+    ]
+   ],
+   "median total wall s": 493.053,
+   "median hidden-valid": 30
+  }
+ },
+ "rule": {
+  "1 total work not above the fixed policy (matched work)": false,
+  "2 hidden-valid not lower on any set": false,
+  "3 hidden-valid higher in total": true,
+  "4 wrong fits not higher in total": false,
+  "5 median total wall not above the fixed policy (matched latency)": false,
+  "6 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP THE FIXED POLICY (opt-in META1); failed: 1 total work not above the fixed policy (matched work); 2 hidden-valid not lower on any set; 4 wrong fits not higher in total; 5 median total wall not above the fixed policy (matched latency)"
+}

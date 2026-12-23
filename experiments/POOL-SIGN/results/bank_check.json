@@ -1,0 +1,128 @@
+{
+ "shared": {
+  "dev592": {
+   "adjacent_rows_of_different_arms": 1176,
+   "balance_carried_over": 1176,
+   "of_these_nonzero": 1144,
+   "max_bonus_gap_between_arms_s": 0.222,
+   "same_program": 592,
+   "tasks": 592
+  },
+  "dev83": {
+   "adjacent_rows_of_different_arms": 146,
+   "balance_carried_over": 146,
+   "of_these_nonzero": 70,
+   "max_bonus_gap_between_arms_s": 0.196,
+   "same_program": 77,
+   "tasks": 77
+  },
+  "sm55": {
+   "adjacent_rows_of_different_arms": 102,
+   "balance_carried_over": 102,
+   "of_these_nonzero": 73,
+   "max_bonus_gap_between_arms_s": 0.191,
+   "same_program": 55,
+   "tasks": 55
+  },
+  "strings": {
+   "adjacent_rows_of_different_arms": 52,
+   "balance_carried_over": 52,
+   "of_these_nonzero": 8,
+   "max_bonus_gap_between_arms_s": 0.227,
+   "same_program": 30,
+   "tasks": 30
+  },
+  "signed": {
+   "adjacent_rows_of_different_arms": 16,
+   "balance_carried_over": 16,
+   "of_these_nonzero": 12,
+   "max_bonus_gap_between_arms_s": 0.071,
+   "same_program": 11,
+   "tasks": 12
+  }
+ },
+ "against_single_arm_run": {
+  "dev592": {
+   "hidden_valid_single_vs_shared": [
+    183,
+    183
+   ],
+   "bonus_total_s_single_vs_shared": [
+    92.01,
+    128.92
+   ],
+   "equal_bonus": {
+    "tasks": 67,
+    "same_units": 67,
+    "same_program": 67
+   },
+   "different_bonus": {
+    "tasks": 525,
+    "same_units": 17,
+    "same_program": 525
+   },
+   "outcome_differs": {}
+  },
+  "dev83": {
+   "hidden_valid_single_vs_shared": [
+    25,
+    25
+   ],
+   "bonus_total_s_single_vs_shared": [
+    1.09,
+    2.19
+   ],
+   "equal_bonus": {
+    "tasks": 66,
+    "same_units": 66,
+    "same_program": 66
+   },
+   "different_bonus": {
+    "tasks": 11,
+    "same_units": 0,
+    "same_program": 11
+   },
+   "outcome_differs": {}
+  },
+  "sm55": {
+   "hidden_valid_single_vs_shared": [
+    36,
+    37
+   ],
+   "bonus_total_s_single_vs_shared": [
+    3.07,
+    7.27
+   ],
+   "equal_bonus": {
+    "tasks": 38,
+    "same_units": 38,
+    "same_program": 38
+   },
+   "different_bonus": {
+    "tasks": 17,
+    "same_units": 1,
+    "same_program": 16
+   },
+   "outcome_differs": {
+    "SM0-D3:SM0-D3-satreset4-P": {
+     "single": {
+      "hidden_valid": false,
+      "via": null,
+      "units_s": 10.178,
+      "bank_before_s": 1.777277,
+      "bonus_s": 0.177728,
+      "deduce_cap_s": 1.872538627
+     },
+     "shared": {
+      "hidden_valid": true,
+      "via": "deduce",
+      "units_s": 2.718,
+      "bank_before_s": 3.603452,
+      "bonus_s": 0.360345,
+      "deduce_cap_s": 1.90349802
+     }
+    }
+   }
+  }
+ }
+}

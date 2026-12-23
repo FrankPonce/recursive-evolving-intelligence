@@ -1,0 +1,57 @@
+{
+ "w10": {
+  "tasks": 724,
+  "visible_fit": 260,
+  "hidden_valid": 246,
+  "wrong_fit": 9,
+  "compiled_disagree": 0,
+  "errors": 0,
+  "compile_errors": 0,
+  "wall_s": 1675.3,
+  "cpu_s": 1675.2,
+  "units": 529144288187422,
+  "via": {
+   "bidir": 8,
+   "compose1": 111,
+   "conceptgraph-v1": 2,
+   "const1": 39,
+   "decompose-v1": 7,
+   "deduce": 55,
+   "macfac-v1": 5,
+   "multihyp:bidir": 2,
+   "multihyp:compose1": 4,
+   "multihyp:conceptgraph-v1": 0,
+   "multihyp:decompose-v1": 0,
+   "multihyp:deduce": 11,
+   "neuro_c2": 2
+  }
+ },
+ "w60": {
+  "tasks": 724,
+  "visible_fit": 286,
+  "hidden_valid": 267,
+  "wrong_fit": 14,
+  "compiled_disagree": 0,
+  "errors": 0,
+  "compile_errors": 0,
+  "wall_s": 6834.9,
+  "cpu_s": 6834.6,
+  "units": 2887837543339368,
+  "via": {
+   "bidir": 7,
+   "compose1": 147,
+   "conceptgraph-v1": 2,
+   "const1": 25,
+   "decompose-v1": 3,
+   "deduce": 54,
+   "macfac-v1": 5,
+   "multihyp:bidir": 0,
+   "multihyp:compose1": 6,
+   "multihyp:conceptgraph-v1": 0,
+   "multihyp:decompose-v1": 1,
+   "multihyp:deduce": 16,
+   "multihyp:macfac-v1": 0,
+   "neuro_c2": 1
+  }
+ }
+}

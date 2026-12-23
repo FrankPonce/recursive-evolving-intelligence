@@ -1,0 +1,34 @@
+
+=== 2026-12-22T10:30:10Z [0 min] 1 native builds, then the unit gate (parallel processes; the kernel equality test is required)
+==> results/guide-2b/unit-guide2b.log <==
+OK
+
+==> results/guide-2b/unit-kernel.log <==
+OK
+
+==> results/guide-2b/unit-provenance.log <==
+OK
+
+==> results/guide-2b/unit-small-guide.log <==
+OK
+workers (one per physical core): 8
+
+=== 2026-12-22T10:31:10Z [1 min] 2 records (two vocabularies; g reported only)
+{"worlds": 300, "errors": 0, "first_error": [], "g_by_vocab": {"base": {"g": 16.65458362166783, "records": 157}, "taught": {"g": 41.732723621251594, "records": 143}}, "targets": {"test": 632, "new_ops": 316, "train": 1312, "val": 228}, "top_levels": {"base:4": 157, "taught:3": 143}, "flagged_share": 0.17169760338259052, "python_s_per_candidate": 9.81625598361042e-05}
+
+=== 2026-12-22T10:52:57Z [22 min] 3 operator cards
+{"cards": 134, "with_facts": 88}
+
+=== 2026-12-22T10:53:15Z [23 min] 4 train (train decisions, held-out operators dropped; z-scales, log Z; tree size on val decision ranking)
+{"decisions": 3000, "val_decisions": 679, "rows": 214538, "right": 5311, "train_s": {"PRE": 9.127478514000359, "VALUE": 1.7395809620002183, "LOGREG": 0.6981652679996841, "MLP": 17.445071156999802, "TREE1": 169.55175682199933, "TREE2": 26.135303602999556, "MB-random": 107.26872497399927, "MB-learned": 176.80127815099968, "MB-none": 23.0489207669998, "MB-dense": 1.0535108240001136}, "tree_n": {"TREE1": 200, "TREE2": 50}}
+
+=== 2026-12-22T12:29:54Z [119 min] 5 constants on this machine, W processes at once (the replay's load), median of 3 each (before any choice on val)
+{"t_native_us": 2.2412480406044395, "t_native_generated_us": 2.112419867721754, "us_per_value_bits": 0.07926470544636946, "us_per_value_all": 0.3223592574908019, "encode_us_per_value": 11.225266750216178, "python_us_per_value_bits": 5.8098429999517975, "python_us_per_value_all": 182.44100624997373, "us_per_choice": {"FREQ": 0.008769434851698274, "RANDOM": 0.009187289289849335, "PRE": 0.030144419702445885, "SOFT": 2.492085597761603, "TREE1": 6.053886854285069, "TREE2": 2.7327174948455015, "MB-random": 157.01390913865674, "MB-learned": 157.80420705971062, "MB-none": 3.1155824710341897, "MB-dense": 3.6058730096016616, "LOGREG": 2.4405005678866902, "MLP": 13.932216949411423, "SOFT+TASK": 2.492085597761603, "LIVE": 0.030144419702445885, "PRE+LIVE": 0.030144419702445885}, "fixed_us_per_target": {"FREQ": 11.610000456130365, "RANDOM": 2.615000084915664, "PRE": 23503.348500526045, "SOFT": 108.50999979084008, "TREE1": 3826.160500466358, "TREE2": 945.4140003981593, "MB-random": 292.3760002886411, "MB-learned": 240.66600008154637, "MB-none": 65.44049983858713, "MB-dense": 73.67049965978367, "LOGREG": 59.955499636998866, "MLP": 89.13099964047433, "SOFT+TASK": 108.50999979084008, "LIVE": 23503.348500526045, "PRE+LIVE": 23503.348500526045}, "record_rows": 222758.0, "processes": 8, "t_python_us": 98.16255983610421, "note": "gate: native kernel per encodable value, Python per flagged value, numpy scoring as intercept per target plus slope per choice, in-task time as measured, over t_native per executed candidate; all measured with W processes at once. Descriptive: Python per value, t_python, encode_us_per_value."}
+
+=== 2026-12-22T12:33:58Z [123 min] 6 val replay (every variant) and choices
+{"part": "val", "worlds": 300, "rows": 29868, "targets": 228, "errors": 0, "overlap": {"test_targets": 228, "same_program": 0.0, "same_up_to_constants": 0.0, "same_family": 0.0}, "cpu_s": 29200.5, "cpu_s_by_arm": {"FREQ": 156.7, "G2": 82.9, "LIVE": 1552.6, "LOGREG": 243.1, "MB-dense": 348.4, "MB-learned": 9208.8, "MB-none": 257.6, "MB-random": 9197.6, "MLP": 969.5, "PRE": 260.4, "PRE+LIVE": 251.6, "RANDOM": 18.9, "SOFT": 215.1, "SOFT+TASK": 4900.8, "TODAY": 931.3, "TREE1": 365.7, "TREE2": 229.4, "UNIFORM": 10.0}}
+{"chosen": {"PRE": ["PRE", "level", 2, false], "LIVE": ["LIVE", "level", 1, false], "SOFT": ["SOFT", "level", 16, false], "TREE": ["TREE1", "level", 4, false], "MB": ["MB-random", "level", 8, false], "_ref_FREQ": ["FREQ", "level", 1, false], "_ref_LOGREG": ["LOGREG", "level", 16, false], "_ref_MLP": ["MLP", "level", 16, false], "_ref_MB-none": ["MB-none", "level", 16, false], "_ref_MB-dense": ["MB-dense", "level", 16, false]}}
+
+=== 2026-12-22T13:40:14Z [190 min] 7 test and new_ops (opened once), then the realism set (opened once; not in the smoke)
+{"part": "test", "worlds": 300, "rows": 9480, "targets": 632, "errors": 0, "overlap": {"test_targets": 632, "same_program": 0.0, "same_up_to_constants": 0.006329113924050633, "same_family": 0.0}, "cpu_s": 33440.8, "cpu_s_by_arm": {"FREQ": 37.7, "G2": 229.4, "LIVE": 908.0, "LOGREG": 324.1, "MB-dense": 594.8, "MB-none": 361.8, "MB-random": 24851.3, "MLP": 2322.3, "PRE": 62.0, "PRE+LIVE": 658.3, "RANDOM": 51.7, "SOFT": 248.3, "TODAY": 2147.3, "TREE1": 615.9, "UNIFORM": 27.9}}
+overlap on test is not 0: the split is broken and the result does not count

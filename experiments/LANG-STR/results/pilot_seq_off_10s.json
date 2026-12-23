@@ -1,0 +1,1644 @@
+{
+ "config": {
+  "budget_reference_s": 10.0,
+  "accounting": "v7",
+  "rates": "rome-7b12-2",
+  "backend": "python-reference",
+  "lang_str": false,
+  "learning": "off (exam per task)",
+  "tasks_file": "dev_seq_nonlf.jsonl"
+ },
+ "summary": {
+  "tasks": 52,
+  "found_visible_fit": 30,
+  "hidden_pass_kernel": 7,
+  "hidden_pass_compiled": 7,
+  "agreement_failures": 0,
+  "compile_errors": 0,
+  "by_via": {
+   "bidir": 28,
+   "decompose-v1": 1,
+   "deduce": 1
+  },
+  "total_units": 23750734685806,
+  "total_wall_s": 114.83,
+  "peak_rss_mb": 64.3,
+  "setup_wall_s": null
+ },
+ "rows": [
+  {
+   "id": "mbppplus/7",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Seq[Str]"
+   },
+   "n_visible": 3,
+   "n_hidden": 102,
+   "via": null,
+   "found": false,
+   "units": 907456486822,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 7.215,
+   "cpu_s": 6.859
+  },
+  {
+   "id": "mbppplus/57",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 92,
+   "via": null,
+   "found": false,
+   "units": 1000004949436,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.025,
+   "cpu_s": 3.828
+  },
+  {
+   "id": "mbppplus/101",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 104,
+   "via": "bidir",
+   "found": true,
+   "units": 302544381900,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 1.103,
+   "cpu_s": 0.984,
+   "program": "[\"d_last\",[\"d_take\",[\"flatten\",[\"input\"]],[\"d_last\",[\"input\"]]]]",
+   "size": 6,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 4131,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.086,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/109",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 102,
+   "via": "bidir",
+   "found": true,
+   "units": 69634995316,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.332,
+   "cpu_s": 0.312,
+   "program": "[\"add\",[\"d_mod\",[\"d_k9\",[\"input\"]],[\"d_last\",[\"input\"]]],[\"d_fdiv\",[\"d_k4\",[\"input\"]],[\"d_last\",[\"input\"]]]]",
+   "size": 11,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 4377,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.103,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/131",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 102,
+   "via": "bidir",
+   "found": true,
+   "units": 269068850768,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 1.583,
+   "cpu_s": 1.469,
+   "program": "[\"reverse\",[\"d_cons\",[\"add\",[\"abs\",[\"sum\",[\"delta\",[\"input\"]]]],[\"d_min\",[\"input\"]]],[\"d_snoc\",[\"d_init\",[\"d_tail\",[\"reverse\",[\"input\"]]]],[\"d_min\",[\"input\"]]]]]",
+   "size": 16,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 5232,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.082,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/230",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "str"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Str]",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 104,
+   "via": null,
+   "found": false,
+   "units": 1000016374496,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.634,
+   "cpu_s": 4.469
+  },
+  {
+   "id": "mbppplus/239",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Int,Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 104,
+   "via": null,
+   "found": false,
+   "units": 1000001450038,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.126,
+   "cpu_s": 3.828
+  },
+  {
+   "id": "mbppplus/242",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 103,
+   "via": "bidir",
+   "found": true,
+   "units": 60552594986,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.23,
+   "cpu_s": 0.219,
+   "program": "[\"length\",[\"input\"]]",
+   "size": 2,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 3493,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.081,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/269",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 79,
+   "via": "bidir",
+   "found": true,
+   "units": 60198840222,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.182,
+   "cpu_s": 0.188,
+   "program": "[\"d_head\",[\"input\"]]",
+   "size": 2,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 3542,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.064,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/306",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 4,
+    "kinds": [
+     "list[int]",
+     "int",
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int,Int,Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 101,
+   "via": null,
+   "found": false,
+   "units": 1000003965116,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.405,
+   "cpu_s": 4.156
+  },
+  {
+   "id": "mbppplus/454",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 103,
+   "via": "bidir",
+   "found": true,
+   "units": 60511878628,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.175,
+   "cpu_s": 0.172,
+   "program": "[\"d_even\",[\"length\",[\"input\"]]]",
+   "size": 3,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3615,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.067,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/456",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Str]",
+    "out": "Seq[Str]"
+   },
+   "n_visible": 3,
+   "n_hidden": 106,
+   "via": "decompose-v1",
+   "found": true,
+   "units": 704120991620,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 3.613,
+   "cpu_s": 3.359,
+   "program": "[\"e_map\",[\"reverse\",[\"input\"]],[\"input\"]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 5863,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.07,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/463",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 105,
+   "via": null,
+   "found": false,
+   "units": 1000003098960,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.934,
+   "cpu_s": 4.625
+  },
+  {
+   "id": "mbppplus/476",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 101,
+   "via": "bidir",
+   "found": true,
+   "units": 65960146724,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.209,
+   "cpu_s": 0.203,
+   "program": "[\"add\",[\"d_head\",[\"input\"]],[\"d_last\",[\"input\"]]]",
+   "size": 5,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3839,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.104,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/559",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 109,
+   "via": null,
+   "found": false,
+   "units": 1000000944466,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.349,
+   "cpu_s": 4.031
+  },
+  {
+   "id": "mbppplus/604",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 113,
+   "via": null,
+   "found": false,
+   "units": 1000031856890,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 5.419,
+   "cpu_s": 5.031
+  },
+  {
+   "id": "mbppplus/620",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 106,
+   "via": "bidir",
+   "found": true,
+   "units": 65895572172,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.266,
+   "cpu_s": 0.25,
+   "program": "[\"length\",[\"adjacent\",[\"adjacent\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3780,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.074,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/635",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Seq[Int]"
+   },
+   "n_visible": 2,
+   "n_hidden": 2,
+   "via": "deduce",
+   "found": true,
+   "units": 251852108,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.003,
+   "cpu_s": 0.0,
+   "program": "[\"d_nsort\",[\"input\"]]",
+   "size": 2,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 3622,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.097,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/734",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 2,
+   "via": "bidir",
+   "found": true,
+   "units": 67984572712,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.298,
+   "cpu_s": 0.281,
+   "program": "[\"add\",[\"d_product\",[\"d_scan\",[\"input\"]]],[\"d_k2\",[\"input\"]]]",
+   "size": 6,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 4291,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.101,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/741",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 101,
+   "via": "bidir",
+   "found": true,
+   "units": 61427709316,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.229,
+   "cpu_s": 0.203,
+   "program": "[\"equal\",[\"input\"],[\"d_nsort\",[\"input\"]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3782,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.066,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/751",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 105,
+   "via": "bidir",
+   "found": true,
+   "units": 61372685696,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.184,
+   "cpu_s": 0.172,
+   "program": "[\"equal\",[\"input\"],[\"d_nsort\",[\"input\"]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3781,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.071,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/760",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 105,
+   "via": "bidir",
+   "found": true,
+   "units": 61065069088,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.176,
+   "cpu_s": 0.172,
+   "program": "[\"equal\",[\"input\"],[\"reverse\",[\"input\"]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 3676,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.068,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/777",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 110,
+   "via": "bidir",
+   "found": true,
+   "units": 60778736108,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.203,
+   "cpu_s": 0.203,
+   "program": "[\"sum\",[\"unique\",[\"input\"]]]",
+   "size": 3,
+   "visible_fit_kernel": true,
+   "hidden_kernel": true,
+   "compiled_bytes": 3802,
+   "visible_fit_compiled": true,
+   "hidden_compiled": true,
+   "sandbox_wall_s": 0.086,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "mbppplus/784",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 102,
+   "via": "bidir",
+   "found": true,
+   "units": 62838882130,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.25,
+   "cpu_s": 0.219,
+   "program": "[\"d_head\",[\"h_filter\",[\"d_even\",[\"input\"]],[\"input\"]]]",
+   "size": 5,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3912,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.069,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/1",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Seq[Str]"
+   },
+   "n_visible": 3,
+   "n_hidden": 84,
+   "via": null,
+   "found": false,
+   "units": 891890011102,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 5.418,
+   "cpu_s": 5.172
+  },
+  {
+   "id": "humanevalplus/HumanEval/11",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "str"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Str]",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 404,
+   "via": null,
+   "found": false,
+   "units": 1000004223376,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.457,
+   "cpu_s": 4.109
+  },
+  {
+   "id": "humanevalplus/HumanEval/25",
+   "tier": "kernel-scalar",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Int",
+    "out": "Seq[Int]"
+   },
+   "n_visible": 3,
+   "n_hidden": 142,
+   "via": null,
+   "found": false,
+   "units": 784238546656,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 3.194,
+   "cpu_s": 2.969
+  },
+  {
+   "id": "humanevalplus/HumanEval/51",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 1000,
+   "via": null,
+   "found": false,
+   "units": 1000007775474,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 5.141,
+   "cpu_s": 4.766
+  },
+  {
+   "id": "humanevalplus/HumanEval/69",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 1022,
+   "via": "bidir",
+   "found": true,
+   "units": 67509606274,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.304,
+   "cpu_s": 0.25,
+   "program": "[\"subtract\",[\"sum\",[\"d_every2\",[\"d_every2\",[\"input\"]]]],[\"d_max\",[\"d_snoc\",[\"input\"],[\"d_k4\",[\"input\"]]]]]",
+   "size": 10,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 4652,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.2,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/105",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Seq[Str]"
+   },
+   "n_visible": 3,
+   "n_hidden": 1000,
+   "via": null,
+   "found": false,
+   "units": 849249367368,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 4.215,
+   "cpu_s": 4.0
+  },
+  {
+   "id": "humanevalplus/HumanEval/120",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Seq[Int]"
+   },
+   "n_visible": 3,
+   "n_hidden": 1008,
+   "via": null,
+   "found": false,
+   "units": 786149693020,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 3.602,
+   "cpu_s": 3.438
+  },
+  {
+   "id": "humanevalplus/HumanEval/127",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "list[int]"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Seq[Int]]",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 584,
+   "via": null,
+   "found": false,
+   "units": 772979235036,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 3.446,
+   "cpu_s": 3.188
+  },
+  {
+   "id": "humanevalplus/HumanEval/134",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 996,
+   "via": "bidir",
+   "found": true,
+   "units": 60563142882,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.202,
+   "cpu_s": 0.188,
+   "program": "[\"d_even\",[\"d_min\",[\"input\"]]]",
+   "size": 3,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3905,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.147,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/138",
+   "tier": "kernel-scalar",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Int",
+    "out": "Bool"
+   },
+   "n_visible": 3,
+   "n_hidden": 110,
+   "via": "bidir",
+   "found": true,
+   "units": 60618858062,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.225,
+   "cpu_s": 0.234,
+   "program": "[\"d_gt\",[\"input\"],[\"d_k6\",[\"input\"]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3624,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.069,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/150",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 3,
+    "kinds": [
+     "int",
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Int,Int,Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 1005,
+   "via": "bidir",
+   "found": true,
+   "units": 61810884320,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.198,
+   "cpu_s": 0.203,
+   "program": "[\"d_head\",[\"d_tail\",[\"sort\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 3821,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.098,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/153",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "list[str]"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Seq[Str]]",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 200,
+   "via": null,
+   "found": false,
+   "units": 770076601470,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 4.853,
+   "cpu_s": 4.547
+  },
+  {
+   "id": "humanevalplus/HumanEval/159",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 3,
+    "kinds": [
+     "int",
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Int,Int,Int]",
+    "out": "Seq[Int]"
+   },
+   "n_visible": 3,
+   "n_hidden": 979,
+   "via": "bidir",
+   "found": true,
+   "units": 267239886158,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 1.642,
+   "cpu_s": 1.469,
+   "program": "[\"reverse\",[\"reverse\",[\"d_cons\",[\"sum\",[\"d_init\",[\"input\"]]],[\"d_tail\",[\"delta\",[\"input\"]]]]]]",
+   "size": 9,
+   "visible_fit_kernel": true,
+   "hidden_kernel": false,
+   "compiled_bytes": 4400,
+   "visible_fit_compiled": true,
+   "hidden_compiled": false,
+   "sandbox_wall_s": 0.136,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "humanevalplus/HumanEval/161",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 987,
+   "via": null,
+   "found": false,
+   "units": 1000013922836,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.834,
+   "cpu_s": 4.594
+  },
+  {
+   "id": "lcb_v6/3714",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 0,
+   "via": null,
+   "found": false,
+   "units": 1000002476030,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.208,
+   "cpu_s": 4.078
+  },
+  {
+   "id": "lcb_v6/3751",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 69247470690,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.432,
+   "cpu_s": 0.344,
+   "program": "[\"add\",[\"d_mod\",[\"d_last\",[\"input\"]],[\"d_k7\",[\"input\"]]],[\"d_k1\",[\"input\"]]]",
+   "size": 8,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4104,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.072,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3762",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 61405905412,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.228,
+   "cpu_s": 0.219,
+   "program": "[\"d_head\",[\"d_tail\",[\"flatten\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 3863,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.069,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3709",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Int]",
+    "out": "Bool"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 60983331314,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.235,
+   "cpu_s": 0.234,
+   "program": "[\"d_even\",[\"d_max\",[\"flatten\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4109,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.068,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3779",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 68469912938,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.399,
+   "cpu_s": 0.359,
+   "program": "[\"subtract\",[\"sum\",[\"d_every2\",[\"input\"]]],[\"d_k2\",[\"input\"]]]",
+   "size": 6,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4019,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.07,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3786",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "str",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Str,Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 69724070056,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.316,
+   "cpu_s": 0.312,
+   "program": "[\"subtract\",[\"d_k9\",[\"input\"]],[\"length\",[\"histogram\",[\"flatten\",[\"input\"]]]]]",
+   "size": 7,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4200,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.068,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3788",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 63241067258,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.201,
+   "cpu_s": 0.203,
+   "program": "[\"d_max\",[\"d_scan\",[\"unique\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4251,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.058,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3801",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Int,Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 68392774352,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.328,
+   "cpu_s": 0.312,
+   "program": "[\"add\",[\"d_fdiv\",[\"d_k8\",[\"input\"]],[\"d_head\",[\"input\"]]],[\"d_k2\",[\"input\"]]]",
+   "size": 8,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 4105,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.08,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3794",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 2,
+    "kinds": [
+     "list[int]",
+     "list[int]"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Seq[Int]]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 0,
+   "via": null,
+   "found": false,
+   "units": 1000002996694,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.191,
+   "cpu_s": 3.969
+  },
+  {
+   "id": "lcb_v6/3832",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Seq[Int]"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": null,
+   "found": false,
+   "units": 1000004463556,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 5.461,
+   "cpu_s": 5.141
+  },
+  {
+   "id": "lcb_v6/3773",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 61088304610,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.204,
+   "cpu_s": 0.203,
+   "program": "[\"abs\",[\"d_last\",[\"delta\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 3908,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.07,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3777",
+   "tier": "packed",
+   "packing": {
+    "scheme": "args-v2",
+    "arity": 3,
+    "kinds": [
+     "list[int]",
+     "int",
+     "int"
+    ]
+   },
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Pack[Seq[Int],Int,Int]",
+    "out": "Int"
+   },
+   "n_visible": 3,
+   "n_hidden": 0,
+   "via": null,
+   "found": false,
+   "units": 1000004535568,
+   "allowance_units": 1000000000000,
+   "exhausted": true,
+   "wall_s": 4.198,
+   "cpu_s": 3.859
+  },
+  {
+   "id": "lcb_v6/3747",
+   "tier": "native",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Seq[Int]",
+    "out": "Int"
+   },
+   "n_visible": 2,
+   "n_hidden": 0,
+   "via": "bidir",
+   "found": true,
+   "units": 65265844050,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 0.218,
+   "cpu_s": 0.219,
+   "program": "[\"sum\",[\"delta\",[\"d_nsort\",[\"input\"]]]]",
+   "size": 4,
+   "visible_fit_kernel": true,
+   "hidden_kernel": null,
+   "compiled_bytes": 3988,
+   "visible_fit_compiled": true,
+   "hidden_compiled": null,
+   "sandbox_wall_s": 0.076,
+   "sandbox_load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout"
+   ],
+   "kernel_compiled_agree": true
+  },
+  {
+   "id": "lcb_v6/3736",
+   "tier": "text",
+   "packing": null,
+   "types": {
+    "scheme": "seqtypes-v0",
+    "in": "Str",
+    "out": "Str"
+   },
+   "n_visible": 3,
+   "n_hidden": 0,
+   "via": null,
+   "found": false,
+   "units": 848822893526,
+   "allowance_units": 1000000000000,
+   "exhausted": false,
+   "wall_s": 4.332,
+   "cpu_s": 3.922
+  }
+ ],
+ "energy": "not measured (Windows laptop; RAPL/powercap only on Linux)"
+}

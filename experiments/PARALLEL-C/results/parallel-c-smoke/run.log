@@ -1,0 +1,73 @@
+
+=== 2026-12-20T23:30:04Z [0 min] 0 data
+
+=== 2026-12-20T23:30:04Z [0 min] 1 native build
+📦 Built wheel for abi3 Python ≥ 3.12 to dist/rei_native-0.0.1-cp312-abi3-manylinux_2_34_x86_64.whl
+
+=== 2026-12-20T23:30:48Z [0 min] 2 unit gate
+OK
+OK
+workers (one per physical core): 8; wall arm: 2 workers x 4 cores
+
+=== 2026-12-20T23:35:25Z [5 min] 3 Search equivalence (batched = unbatched)
+batches 1744, evaluated ahead 131447, committed 128728, discarded 2719, inputs evaluated at commit 8652
+TOTAL batched runs 224, mismatching 0
+batches 9916, evaluated ahead 507882, committed 449640, discarded 58242, inputs evaluated at commit 36126
+TOTAL batched runs 2736, mismatching 0; native vs Python mismatching 0
+batches 2470, evaluated ahead 124318, committed 98716, discarded 25602, inputs evaluated at commit 10840
+TOTAL batched runs 896, mismatching 0
+batches 15074, evaluated ahead 801276, committed 764298, discarded 36978, inputs evaluated at commit 60984
+TOTAL batched runs 2736, mismatching 0
+
+=== 2026-12-20T23:35:50Z [5 min] 4 throughput (candidates/s, alone)
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+  factorial    off 47,345/s, 1 thr 46,415/s (x0.98), 2 thr 50,101/s (x1.06), 4 thr 72,880/s (x1.54), 8 thr 92,675/s (x1.96)
+  contextual   off 24,390/s, 1 thr 24,372/s (x1.00), 2 thr 34,048/s (x1.40), 4 thr 50,988/s (x2.09), 8 thr 70,710/s (x2.90)
+  typed        off 23,486/s, 1 thr 23,628/s (x1.01), 2 thr 27,668/s (x1.18), 4 thr 34,642/s (x1.48), 8 thr 37,940/s (x1.62)
+SPEED threads 1: 28,599 candidates/s vs 28,653 off (x1.00)
+SPEED threads 2: 35,099 candidates/s vs 28,653 off (x1.22)
+SPEED threads 4: 48,231 candidates/s vs 28,653 off (x1.68)
+SPEED threads 8: 58,491 candidates/s vs 28,653 off (x2.04)
+speed runs mismatching: 0
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+  factorial    off 1,023,819/s, 1 thr 1,041,264/s (x1.02), 2 thr 521,568/s (x0.51), 4 thr 564,433/s (x0.55), 8 thr 577,516/s (x0.56)
+  contextual   off 458,256/s, 1 thr 460,287/s (x1.00), 2 thr 305,085/s (x0.67), 4 thr 388,045/s (x0.85), 8 thr 403,791/s (x0.88)
+  typed        off 657,518/s, 1 thr 659,216/s (x1.00), 2 thr 348,211/s (x0.53), 4 thr 374,300/s (x0.57), 8 thr 409,553/s (x0.62)
+SPEED threads 1: 645,177 candidates/s vs 641,054 off (x1.01)
+SPEED threads 2: 371,890 candidates/s vs 641,054 off (x0.58)
+SPEED threads 4: 427,328 candidates/s vs 641,054 off (x0.67)
+SPEED threads 8: 451,143 candidates/s vs 641,054 off (x0.70)
+speed runs mismatching: 0
+
+=== 2026-12-20T23:36:13Z [6 min] 5 per-task identity, work 1 s: batching on (256, 2 threads) vs off, 8 workers
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592 legacy-256: tasks 6 vs 6: ROWS IDENTICAL
+  batches during solves: 0 tasks with batches: 0 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev83 legacy-256: tasks 6 vs 6: ROWS IDENTICAL
+  batches during solves: 16 tasks with batches: 2 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592 seq-8192: tasks 6 vs 6: ROWS IDENTICAL
+  batches during solves: 0 tasks with batches: 0 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev83 seq-8192: tasks 6 vs 6: ROWS IDENTICAL
+  batches during solves: 16 tasks with batches: 2 / 6
+
+=== 2026-12-20T23:37:02Z [6 min] 6 wall 1 s on dev83: 2 workers x 4 cores, batching on (256, 4 threads) vs off
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-20T23:37:30Z [7 min] VERDICT
+work-budget rows identical (4 pairs): True
+wall legacy-256: hidden-valid off 1 on 1; wrong fits off 3 on 3; visible fit off 4 on 4 -> pass
+wall seq-8192: hidden-valid off 1 on 1; wrong fits off 3 on 3; visible fit off 4 on 4 -> pass
+VERDICT: TURN ON BY DEFAULT (rule met)
+PARALLEL-C DONE in 7 min

@@ -1,0 +1,841 @@
+{
+ "verdict": {
+  "harm check": "FAIL",
+  "benefit check": "FAIL"
+ },
+ "integrity": {
+  "complete": true,
+  "no errors": false,
+  "every row is single-shot": true
+ },
+ "checks": {
+  "dev592: BASE equals the scoreboard": true,
+  "dev592: nothing learned changes nothing": true,
+  "dev592: LESSONS loses at most 3": true,
+  "dev592: LESSONS scores at least -2": true,
+  "dev592: PLACEBO loses at most 3": true,
+  "dev592: PLACEBO scores at least -2": true,
+  "dev83: BASE equals the scoreboard": true,
+  "dev83: nothing learned changes nothing": true,
+  "dev83: LESSONS loses at most 3": true,
+  "dev83: LESSONS scores at least -2": true,
+  "dev83: PLACEBO loses at most 3": true,
+  "dev83: PLACEBO scores at least -2": true,
+  "sm55: BASE equals the scoreboard": true,
+  "sm55: nothing learned changes nothing": true,
+  "sm55: LESSONS loses at most 3": true,
+  "sm55: LESSONS scores at least -2": true,
+  "sm55: PLACEBO loses at most 3": true,
+  "sm55: PLACEBO scores at least -2": true,
+  "invented: REPAIR - BASE scores at least +5": false,
+  "invented compositions: REPAIR - TODAY scores at least -2": false
+ },
+ "comparisons": {
+  "dev592: LESSONS - BASE": {
+   "problems": 592,
+   "right": [
+    184,
+    182
+   ],
+   "wrong": [
+    2,
+    2
+   ],
+   "gained": 2,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 2
+  },
+  "dev592: PLACEBO - BASE": {
+   "problems": 592,
+   "right": [
+    182,
+    182
+   ],
+   "wrong": [
+    2,
+    2
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "dev83: LESSONS - BASE": {
+   "problems": 77,
+   "right": [
+    26,
+    25
+   ],
+   "wrong": [
+    6,
+    6
+   ],
+   "gained": 1,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 1
+  },
+  "dev83: PLACEBO - BASE": {
+   "problems": 77,
+   "right": [
+    25,
+    25
+   ],
+   "wrong": [
+    6,
+    6
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "sm55: LESSONS - BASE": {
+   "problems": 55,
+   "right": [
+    36,
+    36
+   ],
+   "wrong": [
+    1,
+    1
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "sm55: PLACEBO - BASE": {
+   "problems": 55,
+   "right": [
+    36,
+    36
+   ],
+   "wrong": [
+    1,
+    1
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "all three: LESSONS - BASE": {
+   "problems": 724,
+   "right": [
+    246,
+    243
+   ],
+   "wrong": [
+    9,
+    9
+   ],
+   "gained": 3,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 3
+  },
+  "all three: PLACEBO - BASE": {
+   "problems": 724,
+   "right": [
+    243,
+    243
+   ],
+   "wrong": [
+    9,
+    9
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "invented: REPAIR - BASE": {
+   "problems": 48,
+   "right": [
+    10,
+    4
+   ],
+   "wrong": [
+    6,
+    5
+   ],
+   "gained": 6,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": 4
+  },
+  "invented direct: REPAIR - BASE": {
+   "problems": 11,
+   "right": [
+    6,
+    1
+   ],
+   "wrong": [
+    1,
+    1
+   ],
+   "gained": 5,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 5
+  },
+  "invented twist: REPAIR - BASE": {
+   "problems": 11,
+   "right": [
+    0,
+    0
+   ],
+   "wrong": [
+    0,
+    0
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "invented composition: REPAIR - BASE": {
+   "problems": 14,
+   "right": [
+    1,
+    0
+   ],
+   "wrong": [
+    3,
+    2
+   ],
+   "gained": 1,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": -1
+  },
+  "invented control: REPAIR - BASE": {
+   "problems": 12,
+   "right": [
+    3,
+    3
+   ],
+   "wrong": [
+    2,
+    2
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 0
+  },
+  "invented: TODAY - BASE": {
+   "problems": 48,
+   "right": [
+    14,
+    4
+   ],
+   "wrong": [
+    5,
+    5
+   ],
+   "gained": 10,
+   "lost": 0,
+   "wrong_gained": 3,
+   "score": 10
+  },
+  "invented direct: TODAY - BASE": {
+   "problems": 11,
+   "right": [
+    7,
+    1
+   ],
+   "wrong": [
+    1,
+    1
+   ],
+   "gained": 6,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": 6
+  },
+  "invented twist: TODAY - BASE": {
+   "problems": 11,
+   "right": [
+    0,
+    0
+   ],
+   "wrong": [
+    1,
+    0
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": -2
+  },
+  "invented composition: TODAY - BASE": {
+   "problems": 14,
+   "right": [
+    4,
+    0
+   ],
+   "wrong": [
+    2,
+    2
+   ],
+   "gained": 4,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": 4
+  },
+  "invented control: TODAY - BASE": {
+   "problems": 12,
+   "right": [
+    3,
+    3
+   ],
+   "wrong": [
+    1,
+    2
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 2
+  },
+  "invented: REPAIR - TODAY": {
+   "problems": 48,
+   "right": [
+    10,
+    14
+   ],
+   "wrong": [
+    6,
+    5
+   ],
+   "gained": 0,
+   "lost": 4,
+   "wrong_gained": 3,
+   "score": -6
+  },
+  "invented direct: REPAIR - TODAY": {
+   "problems": 11,
+   "right": [
+    6,
+    7
+   ],
+   "wrong": [
+    1,
+    1
+   ],
+   "gained": 0,
+   "lost": 1,
+   "wrong_gained": 1,
+   "score": -1
+  },
+  "invented twist: REPAIR - TODAY": {
+   "problems": 11,
+   "right": [
+    0,
+    0
+   ],
+   "wrong": [
+    0,
+    1
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 0,
+   "score": 2
+  },
+  "invented composition: REPAIR - TODAY": {
+   "problems": 14,
+   "right": [
+    1,
+    4
+   ],
+   "wrong": [
+    3,
+    2
+   ],
+   "gained": 0,
+   "lost": 3,
+   "wrong_gained": 1,
+   "score": -5
+  },
+  "invented control: REPAIR - TODAY": {
+   "problems": 12,
+   "right": [
+    3,
+    3
+   ],
+   "wrong": [
+    2,
+    1
+   ],
+   "gained": 0,
+   "lost": 0,
+   "wrong_gained": 1,
+   "score": -2
+  }
+ },
+ "arms": {
+  "invented BASE": {
+   "problems": 48,
+   "right": 4,
+   "wrong": 5,
+   "wall_s": 53.8,
+   "right_by_kind": {
+    "control": 3,
+    "direct": 1
+   },
+   "right_by_via": {
+    "compose1": 2,
+    "bidir": 2
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "invented REPAIR": {
+   "problems": 48,
+   "right": 10,
+   "wrong": 6,
+   "wall_s": 46.9,
+   "right_by_kind": {
+    "direct": 6,
+    "control": 3,
+    "composition": 1
+   },
+   "right_by_via": {
+    "taught": 6,
+    "compose1": 2,
+    "bidir": 2
+   },
+   "right_calling_a_procedure": 6,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 41,
+   "stage_spent_s": {
+    "n": 41,
+    "median": 0.5002,
+    "p90": 0.8599,
+    "max": 1.0045
+   },
+   "stage_something_relevant": 5,
+   "relevant": {
+    "take-turns": 3,
+    "evens-then-odds": 1,
+    "clamped-walk": 1,
+    "weighted-places": 1
+   },
+   "stage_answers": {
+    "call": 4,
+    "compose": 3
+   },
+   "stage_answers_wrong": 1
+  },
+  "invented TODAY": {
+   "problems": 48,
+   "right": 14,
+   "wrong": 5,
+   "wall_s": 458.3,
+   "right_by_kind": {
+    "direct": 7,
+    "composition": 4,
+    "control": 3
+   },
+   "right_by_via": {
+    "taught": 6,
+    "compose1": 6,
+    "bidir": 1,
+    "multihyp:taught": 1
+   },
+   "right_calling_a_procedure": 11,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev592 BASE": {
+   "problems": 592,
+   "right": 182,
+   "wrong": 2,
+   "wall_s": 776.5,
+   "right_by_kind": {
+    "dev592": 182
+   },
+   "right_by_via": {
+    "compose1": 100,
+    "bidir": 5,
+    "const1": 35,
+    "deduce": 22,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "macfac-v1": 5,
+    "decompose-v1": 5,
+    "multihyp:bidir": 2,
+    "neuro_c2": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev592 BASE+STAGE": {
+   "problems": 592,
+   "right": 182,
+   "wrong": 2,
+   "wall_s": 775.2,
+   "right_by_kind": {
+    "dev592": 182
+   },
+   "right_by_via": {
+    "compose1": 100,
+    "bidir": 5,
+    "const1": 35,
+    "deduce": 22,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "macfac-v1": 5,
+    "decompose-v1": 5,
+    "multihyp:bidir": 2,
+    "neuro_c2": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev592 LESSONS": {
+   "problems": 592,
+   "right": 184,
+   "wrong": 2,
+   "wall_s": 894.7,
+   "right_by_kind": {
+    "dev592": 184
+   },
+   "right_by_via": {
+    "compose1": 100,
+    "bidir": 5,
+    "const1": 35,
+    "deduce": 22,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "macfac-v1": 5,
+    "decompose-v1": 5,
+    "taught": 2,
+    "multihyp:bidir": 2,
+    "neuro_c2": 1
+   },
+   "right_calling_a_procedure": 2,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 419,
+   "stage_spent_s": {
+    "n": 419,
+    "median": 0.5009,
+    "p90": 0.5015,
+    "max": 1.0017
+   },
+   "stage_something_relevant": 9,
+   "relevant": {
+    "window-totals": 6,
+    "max-with-position": 3
+   },
+   "stage_answers": {
+    "residual": 2
+   },
+   "stage_answers_wrong": 0
+  },
+  "dev592 PLACEBO": {
+   "problems": 592,
+   "right": 182,
+   "wrong": 2,
+   "wall_s": 881.7,
+   "right_by_kind": {
+    "dev592": 182
+   },
+   "right_by_via": {
+    "compose1": 100,
+    "bidir": 5,
+    "const1": 35,
+    "deduce": 22,
+    "multihyp:compose1": 3,
+    "multihyp:deduce": 4,
+    "macfac-v1": 5,
+    "decompose-v1": 5,
+    "multihyp:bidir": 2,
+    "neuro_c2": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 419,
+   "stage_spent_s": {
+    "n": 419,
+    "median": 0.5009,
+    "p90": 0.5021,
+    "max": 1.0021
+   },
+   "stage_something_relevant": 6,
+   "relevant": {
+    "back-to-front-scale": 5,
+    "lamp-and-dial": 1
+   },
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev83 BASE": {
+   "problems": 77,
+   "right": 25,
+   "wrong": 6,
+   "wall_s": 90.3,
+   "right_by_kind": {
+    "dev83": 25
+   },
+   "right_by_via": {
+    "bidir": 3,
+    "compose1": 11,
+    "multihyp:compose1": 1,
+    "decompose-v1": 1,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1,
+    "deduce": 2
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev83 BASE+STAGE": {
+   "problems": 77,
+   "right": 25,
+   "wrong": 6,
+   "wall_s": 88.1,
+   "right_by_kind": {
+    "dev83": 25
+   },
+   "right_by_via": {
+    "bidir": 3,
+    "compose1": 11,
+    "multihyp:compose1": 1,
+    "decompose-v1": 1,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1,
+    "deduce": 2
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "dev83 LESSONS": {
+   "problems": 77,
+   "right": 26,
+   "wrong": 6,
+   "wall_s": 96.6,
+   "right_by_kind": {
+    "dev83": 26
+   },
+   "right_by_via": {
+    "bidir": 3,
+    "compose1": 11,
+    "multihyp:compose1": 1,
+    "taught": 1,
+    "decompose-v1": 1,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1,
+    "deduce": 2
+   },
+   "right_calling_a_procedure": 1,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 43,
+   "stage_spent_s": {
+    "n": 43,
+    "median": 0.5009,
+    "p90": 1.0003,
+    "max": 1.0018
+   },
+   "stage_something_relevant": 6,
+   "relevant": {
+    "insert-sorted": 3,
+    "max-with-position": 1,
+    "window-totals": 1,
+    "remove-duplicates": 1
+   },
+   "stage_answers": {
+    "unary": 1
+   },
+   "stage_answers_wrong": 0
+  },
+  "dev83 PLACEBO": {
+   "problems": 77,
+   "right": 25,
+   "wrong": 6,
+   "wall_s": 99.0,
+   "right_by_kind": {
+    "dev83": 25
+   },
+   "right_by_via": {
+    "bidir": 3,
+    "compose1": 11,
+    "multihyp:compose1": 1,
+    "decompose-v1": 1,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1,
+    "deduce": 2
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 1,
+   "compiled_disagrees": 0,
+   "stage_ran": 43,
+   "stage_spent_s": {
+    "n": 43,
+    "median": 0.5006,
+    "p90": 0.5021,
+    "max": 0.5026
+   },
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "sm55 BASE": {
+   "problems": 55,
+   "right": 36,
+   "wrong": 1,
+   "wall_s": 58.8,
+   "right_by_kind": {
+    "sm55": 36
+   },
+   "right_by_via": {
+    "const1": 4,
+    "deduce": 31,
+    "multihyp:deduce": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "sm55 BASE+STAGE": {
+   "problems": 55,
+   "right": 36,
+   "wrong": 1,
+   "wall_s": 56.2,
+   "right_by_kind": {
+    "sm55": 36
+   },
+   "right_by_via": {
+    "const1": 4,
+    "deduce": 31,
+    "multihyp:deduce": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 0,
+   "stage_spent_s": null,
+   "stage_something_relevant": 0,
+   "relevant": {},
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "sm55 LESSONS": {
+   "problems": 55,
+   "right": 36,
+   "wrong": 1,
+   "wall_s": 59.2,
+   "right_by_kind": {
+    "sm55": 36
+   },
+   "right_by_via": {
+    "const1": 4,
+    "deduce": 31,
+    "multihyp:deduce": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 18,
+   "stage_spent_s": {
+    "n": 18,
+    "median": 0.5003,
+    "p90": 1.0001,
+    "max": 1.0003
+   },
+   "stage_something_relevant": 3,
+   "relevant": {
+    "window-totals": 3
+   },
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  },
+  "sm55 PLACEBO": {
+   "problems": 55,
+   "right": 36,
+   "wrong": 1,
+   "wall_s": 58.4,
+   "right_by_kind": {
+    "sm55": 36
+   },
+   "right_by_via": {
+    "const1": 4,
+    "deduce": 31,
+    "multihyp:deduce": 1
+   },
+   "right_calling_a_procedure": 0,
+   "compile_errors": 0,
+   "compiled_disagrees": 0,
+   "stage_ran": 18,
+   "stage_spent_s": {
+    "n": 18,
+    "median": 0.5005,
+    "p90": 0.5011,
+    "max": 1.0001
+   },
+   "stage_something_relevant": 1,
+   "relevant": {
+    "lamp-and-dial": 1,
+    "back-to-front-scale": 1
+   },
+   "stage_answers": {},
+   "stage_answers_wrong": 0
+  }
+ }
+}

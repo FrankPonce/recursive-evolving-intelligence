@@ -1,0 +1,79 @@
+[
+ {
+  "id": "home",
+  "kind": "path",
+  "label": "home",
+  "lat": 0.0,
+  "lon": 0.0
+ },
+ {
+  "id": "p2",
+  "kind": "panel",
+  "label": "p2",
+  "lat": 0.0,
+  "lon": 6.0
+ },
+ {
+  "id": "m2",
+  "kind": "mechanism",
+  "label": "m2",
+  "lat": 3.527,
+  "lon": 4.854
+ },
+ {
+  "id": "p5",
+  "kind": "panel",
+  "label": "p5",
+  "lat": 5.706,
+  "lon": 1.854
+ },
+ {
+  "id": "m1",
+  "kind": "mechanism",
+  "label": "m1",
+  "lat": 5.706,
+  "lon": -1.854
+ },
+ {
+  "id": "p4",
+  "kind": "panel",
+  "label": "p4",
+  "lat": 3.527,
+  "lon": -4.854
+ },
+ {
+  "id": "m0",
+  "kind": "mechanism",
+  "label": "m0",
+  "lat": 0.0,
+  "lon": -6.0
+ },
+ {
+  "id": "p3",
+  "kind": "panel",
+  "label": "p3",
+  "lat": -3.527,
+  "lon": -4.854
+ },
+ {
+  "id": "m3",
+  "kind": "mechanism",
+  "label": "m3",
+  "lat": -5.706,
+  "lon": -1.854
+ },
+ {
+  "id": "p1",
+  "kind": "panel",
+  "label": "p1",
+  "lat": -5.706,
+  "lon": 1.854
+ },
+ {
+  "id": "p0",
+  "kind": "panel",
+  "label": "p0",
+  "lat": -3.527,
+  "lon": 4.854
+ }
+]

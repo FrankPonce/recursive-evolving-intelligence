@@ -1,0 +1,1 @@
+{"arm": "NEW+ALL+M2r+W2", "id": "SM0-D1:SM0-D1-symparity2-T", "src": "SM0-D1", "level": 1, "worker": 3, "limits": "legacy-256", "accounting": "v7", "units": 100001760712, "exhausted": true, "wall_s": 0.762, "cpu_s": 0.762, "route": "trace", "par_batches": 0, "par_searches": [2, 0], "rss_peak_mb": 78.0, "found": false, "via": null}

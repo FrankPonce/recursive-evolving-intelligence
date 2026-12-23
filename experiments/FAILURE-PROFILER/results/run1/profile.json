@@ -1,0 +1,604 @@
+{
+ "c4_offered_and_fitting_all": 0,
+ "c5_kinds_dev": {
+  "fitting behaviour not returned": 2
+ },
+ "c5_kinds_rei": {
+  "fitting behaviour not returned": 2
+ },
+ "clusters": {
+  "largest": [
+   85,
+   37,
+   33,
+   31,
+   28,
+   25,
+   23,
+   18,
+   13,
+   11
+  ],
+  "signatures": 43,
+  "with_3_or_more": 22
+ },
+ "developer": {
+  "coverage": {
+   "C1 duplicate candidates": {
+    "sees": "stages that report new behaviours (enumerating stages; not deduce, const1, conceptgraph)",
+    "work_share": 0.7041
+   },
+   "C2 search ran out (work-bound)": {
+    "sees": "every stage with search statistics plus the row; specialists, portfolio and MH2 have no stop reason",
+    "work_share": 0.8987
+   },
+   "C3 useful partial solution": {
+    "sees": "stages whose enumerators keep behaviour keys: Python enumerators and native REI-best wrappers; NOT native bidir (no keys), deduce, const1",
+    "work_share": 0.5047
+   },
+   "C4 relevant knowledge not activated": {
+    "sees": "tasks whose solve recorded the offer and the library; single entries alone (not entries inside programs)",
+    "task_share": 1.0
+   },
+   "C5 correct candidate discarded": {
+    "sees": "acceptance guard (all traced tasks), fitting behaviours (where C3 is measured), MH2 (developer: hidden)",
+    "task_share": 1.0
+   },
+   "C6 missing operator or abstraction": {
+    "sees": "as C2: stop reasons of stages with search statistics",
+    "work_share": 0.8987
+   },
+   "C7 repeated structure": {
+    "sees": "tasks with a visible signature",
+    "task_share": 1.0
+   },
+   "C8 cost misprediction": {
+    "sees": "stages with scheduler caps (deduce, bidir and the REI-best plan) and skipped stages",
+    "work_share": 0.3927
+   }
+  },
+  "table": [
+   {
+    "cause": "C2 search ran out (work-bound)",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 410,
+    "unknown": 0,
+    "values": {
+     "present": 410
+    }
+   },
+   {
+    "cause": "C8 cost misprediction",
+    "only_label": 0,
+    "primary": 345,
+    "tasks": 410,
+    "unknown": 0,
+    "values": {
+     "present": 410
+    }
+   },
+   {
+    "cause": "C7 repeated structure",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 383,
+    "unknown": 0,
+    "values": {
+     "absent": 27,
+     "present": 383
+    }
+   },
+   {
+    "cause": "C3 useful partial solution",
+    "only_label": 0,
+    "primary": 39,
+    "tasks": 40,
+    "unknown": 0,
+    "values": {
+     "absent": 370,
+     "present": 40
+    }
+   },
+   {
+    "cause": "C1 duplicate candidates",
+    "only_label": 0,
+    "primary": 24,
+    "tasks": 29,
+    "unknown": 0,
+    "values": {
+     "absent": 381,
+     "present": 29
+    }
+   },
+   {
+    "cause": "C5 correct candidate discarded",
+    "only_label": 0,
+    "primary": 2,
+    "tasks": 2,
+    "unknown": 0,
+    "values": {
+     "absent": 408,
+     "present": 2
+    }
+   },
+   {
+    "cause": "C4 relevant knowledge not activated",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": 0,
+    "values": {
+     "absent": 410
+    }
+   },
+   {
+    "cause": "C6 missing operator or abstraction",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": 0,
+    "values": {
+     "search ran out": 410
+    }
+   },
+   {
+    "cause": "no cause present (unknown)",
+    "only_label": null,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": null,
+    "values": null
+   }
+  ]
+ },
+ "integrity": {
+  "episodes_per_failed_task_max": 1,
+  "failed": 410,
+  "failed_no_program": 408,
+  "failed_traced": 410,
+  "hidden_valid": 182,
+  "libraries": 1,
+  "rows": 592,
+  "stats_errors": 0,
+  "truncated_episodes": 0,
+  "wrong_fit": 2
+ },
+ "novel_ratio_quantiles": {
+  "n": 410,
+  "q10": 0.1381,
+  "q25": 0.209,
+  "q50": 0.2285,
+  "q75": 0.2508,
+  "q90": 0.3201
+ },
+ "novel_share_median_by_stage": {
+  "bidir": 0.2265,
+  "compose1": 0.2541,
+  "conceptgraph-v1": 0.3422,
+  "decompose-v1": 0.2115,
+  "macfac-v1": 0.2583
+ },
+ "overran_failed_tasks": {
+  "conceptgraph-v1": 409,
+  "macfac-v1": 409
+ },
+ "partial_share_quantiles": {
+  "n": 410,
+  "q10": 0.0,
+  "q25": 0.0,
+  "q50": 0.0,
+  "q75": 0.25,
+  "q90": 0.5
+ },
+ "primary_order": [
+  "C5 correct candidate discarded",
+  "C4 relevant knowledge not activated",
+  "C3 useful partial solution",
+  "C6 missing operator or abstraction",
+  "C1 duplicate candidates",
+  "C8 cost misprediction",
+  "C2 search ran out (work-bound)",
+  "C7 repeated structure"
+ ],
+ "rei_view": {
+  "coverage": {
+   "C1 duplicate candidates": {
+    "sees": "stages that report new behaviours (enumerating stages; not deduce, const1, conceptgraph)",
+    "work_share": 0.7041
+   },
+   "C2 search ran out (work-bound)": {
+    "sees": "every stage with search statistics plus the row; specialists, portfolio and MH2 have no stop reason",
+    "work_share": 0.8987
+   },
+   "C3 useful partial solution": {
+    "sees": "stages whose enumerators keep behaviour keys: Python enumerators and native REI-best wrappers; NOT native bidir (no keys), deduce, const1",
+    "work_share": 0.5047
+   },
+   "C4 relevant knowledge not activated": {
+    "sees": "tasks whose solve recorded the offer and the library; single entries alone (not entries inside programs)",
+    "task_share": 1.0
+   },
+   "C5 correct candidate discarded": {
+    "sees": "acceptance guard (all traced tasks), fitting behaviours (where C3 is measured), MH2 (developer: hidden)",
+    "task_share": 1.0
+   },
+   "C6 missing operator or abstraction": {
+    "sees": "as C2: stop reasons of stages with search statistics",
+    "work_share": 0.8987
+   },
+   "C7 repeated structure": {
+    "sees": "tasks with a visible signature",
+    "task_share": 1.0
+   },
+   "C8 cost misprediction": {
+    "sees": "stages with scheduler caps (deduce, bidir and the REI-best plan) and skipped stages",
+    "work_share": 0.3927
+   }
+  },
+  "table": [
+   {
+    "cause": "C2 search ran out (work-bound)",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 410,
+    "unknown": 0,
+    "values": {
+     "present": 410
+    }
+   },
+   {
+    "cause": "C8 cost misprediction",
+    "only_label": 0,
+    "primary": 345,
+    "tasks": 410,
+    "unknown": 0,
+    "values": {
+     "present": 410
+    }
+   },
+   {
+    "cause": "C7 repeated structure",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 383,
+    "unknown": 0,
+    "values": {
+     "absent": 27,
+     "present": 383
+    }
+   },
+   {
+    "cause": "C3 useful partial solution",
+    "only_label": 0,
+    "primary": 39,
+    "tasks": 40,
+    "unknown": 0,
+    "values": {
+     "absent": 370,
+     "present": 40
+    }
+   },
+   {
+    "cause": "C1 duplicate candidates",
+    "only_label": 0,
+    "primary": 24,
+    "tasks": 29,
+    "unknown": 0,
+    "values": {
+     "absent": 381,
+     "present": 29
+    }
+   },
+   {
+    "cause": "C5 correct candidate discarded",
+    "only_label": 0,
+    "primary": 2,
+    "tasks": 2,
+    "unknown": 0,
+    "values": {
+     "absent": 408,
+     "present": 2
+    }
+   },
+   {
+    "cause": "C4 relevant knowledge not activated",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": 0,
+    "values": {
+     "absent": 410
+    }
+   },
+   {
+    "cause": "C6 missing operator or abstraction",
+    "only_label": 0,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": 0,
+    "values": {
+     "search ran out": 410
+    }
+   },
+   {
+    "cause": "no cause present (unknown)",
+    "only_label": null,
+    "primary": 0,
+    "tasks": 0,
+    "unknown": null,
+    "values": null
+   }
+  ]
+ },
+ "repeated_share": {
+  "all": 0.7493,
+  "failed": 0.7504
+ },
+ "stage_profile_failed": {
+  "bidir": {
+   "runs": 410,
+   "stops": {
+    "allowance": 408,
+    "found": 2
+   },
+   "work_s": 786.03
+  },
+  "compose1": {
+   "runs": 414,
+   "stops": {
+    "allowance": 99,
+    "found": 6,
+    "space": 309
+   },
+   "work_s": 293.276
+  },
+  "conceptgraph-v1": {
+   "runs": 409,
+   "stops": {
+    "allowance": 406,
+    "exhausted": 3
+   },
+   "work_s": 688.811
+  },
+  "const1": {
+   "runs": 410,
+   "stops": {
+    "space": 410
+   },
+   "work_s": 4.363
+  },
+  "decompose-v1": {
+   "runs": 406,
+   "stops": {
+    "exhausted": 94,
+    "space": 312
+   },
+   "work_s": 513.268
+  },
+  "deduce": {
+   "runs": 414,
+   "stops": {
+    "allowance": 412,
+    "found": 2
+   },
+   "work_s": 762.907
+  },
+  "macfac-v1": {
+   "runs": 410,
+   "stops": {
+    "allowance": 409,
+    "found": 1
+   },
+   "work_s": 495.973
+  }
+ },
+ "stage_report_all": {
+  "bidir": {
+   "allotted_s": 1016.901,
+   "finds": 81,
+   "finds_per_ref_s": 0.08462,
+   "overran_runs": 0,
+   "runs": 580,
+   "spent_over_allotted": 0.941,
+   "spent_s": 957.214,
+   "stops": {
+    "allowance": 499,
+    "found": 81
+   }
+  },
+  "compose1": {
+   "allotted_s": 877.828,
+   "finds": 324,
+   "finds_per_ref_s": 0.55731,
+   "overran_runs": 0,
+   "runs": 859,
+   "spent_over_allotted": 0.662,
+   "spent_s": 581.362,
+   "stops": {
+    "allowance": 161,
+    "found": 324,
+    "space": 374
+   }
+  },
+  "conceptgraph-v1": {
+   "allotted_s": 273.652,
+   "finds": 3,
+   "finds_per_ref_s": 0.00393,
+   "overran_runs": 508,
+   "runs": 508,
+   "spent_over_allotted": 2.787,
+   "spent_s": 762.732,
+   "stops": {
+    "allowance": 502,
+    "exhausted": 3,
+    "found": 3
+   }
+  },
+  "const1": {
+   "allotted_s": 426.762,
+   "finds": 96,
+   "finds_per_ref_s": 14.16126,
+   "overran_runs": 0,
+   "runs": 637,
+   "spent_over_allotted": 0.016,
+   "spent_s": 6.779,
+   "stops": {
+    "found": 96,
+    "space": 541
+   }
+  },
+  "decompose-v1": {
+   "allotted_s": 1075.293,
+   "finds": 5,
+   "finds_per_ref_s": 0.00968,
+   "overran_runs": 1,
+   "runs": 454,
+   "spent_over_allotted": 0.48,
+   "spent_s": 516.317,
+   "stops": {
+    "allowance": 18,
+    "exhausted": 94,
+    "found": 5,
+    "space": 337
+   }
+  },
+  "deduce": {
+   "allotted_s": 1226.351,
+   "finds": 343,
+   "finds_per_ref_s": 0.35388,
+   "overran_runs": 0,
+   "runs": 914,
+   "spent_over_allotted": 0.79,
+   "spent_s": 969.25,
+   "stops": {
+    "allowance": 571,
+    "found": 343
+   }
+  },
+  "macfac-v1": {
+   "allotted_s": 283.044,
+   "finds": 67,
+   "finds_per_ref_s": 0.12498,
+   "overran_runs": 477,
+   "runs": 575,
+   "spent_over_allotted": 1.894,
+   "spent_s": 536.088,
+   "stops": {
+    "allowance": 508,
+    "found": 67
+   }
+  }
+ },
+ "stage_report_failed": {
+  "bidir": {
+   "allotted_s": 760.189,
+   "finds": 2,
+   "finds_per_ref_s": 0.00254,
+   "overran_runs": 0,
+   "runs": 410,
+   "spent_over_allotted": 1.034,
+   "spent_s": 786.03,
+   "stops": {
+    "allowance": 408,
+    "found": 2
+   }
+  },
+  "compose1": {
+   "allotted_s": 413.609,
+   "finds": 6,
+   "finds_per_ref_s": 0.02046,
+   "overran_runs": 0,
+   "runs": 414,
+   "spent_over_allotted": 0.709,
+   "spent_s": 293.276,
+   "stops": {
+    "allowance": 99,
+    "found": 6,
+    "space": 309
+   }
+  },
+  "conceptgraph-v1": {
+   "allotted_s": 261.807,
+   "finds": 0,
+   "finds_per_ref_s": 0.0,
+   "overran_runs": 409,
+   "runs": 409,
+   "spent_over_allotted": 2.631,
+   "spent_s": 688.811,
+   "stops": {
+    "allowance": 406,
+    "exhausted": 3
+   }
+  },
+  "const1": {
+   "allotted_s": 191.61,
+   "finds": 0,
+   "finds_per_ref_s": 0.0,
+   "overran_runs": 0,
+   "runs": 410,
+   "spent_over_allotted": 0.023,
+   "spent_s": 4.363,
+   "stops": {
+    "space": 410
+   }
+  },
+  "decompose-v1": {
+   "allotted_s": 1059.117,
+   "finds": 0,
+   "finds_per_ref_s": 0.0,
+   "overran_runs": 0,
+   "runs": 406,
+   "spent_over_allotted": 0.485,
+   "spent_s": 513.268,
+   "stops": {
+    "exhausted": 94,
+    "space": 312
+   }
+  },
+  "deduce": {
+   "allotted_s": 762.557,
+   "finds": 2,
+   "finds_per_ref_s": 0.00262,
+   "overran_runs": 0,
+   "runs": 414,
+   "spent_over_allotted": 1.0,
+   "spent_s": 762.907,
+   "stops": {
+    "allowance": 412,
+    "found": 2
+   }
+  },
+  "macfac-v1": {
+   "allotted_s": 261.908,
+   "finds": 1,
+   "finds_per_ref_s": 0.00202,
+   "overran_runs": 409,
+   "runs": 410,
+   "spent_over_allotted": 1.894,
+   "spent_s": 495.973,
+   "stops": {
+    "allowance": 409,
+    "found": 1
+   }
+  }
+ },
+ "unspent_share_quantiles": {
+  "n": 410,
+  "q10": -0.0,
+  "q25": 0.0161,
+  "q50": 0.0392,
+  "q75": 0.0577,
+  "q90": 0.0653
+ },
+ "views_agree": {
+  "C1 duplicate candidates": 410,
+  "C2 search ran out (work-bound)": 410,
+  "C3 useful partial solution": 410,
+  "C4 relevant knowledge not activated": 410,
+  "C5 correct candidate discarded": 410,
+  "C6 missing operator or abstraction": 410,
+  "C7 repeated structure": 410,
+  "C8 cost misprediction": 410
+ }
+}

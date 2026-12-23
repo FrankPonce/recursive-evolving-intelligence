@@ -1,0 +1,194 @@
+
+=== 2026-12-21T10:39:51Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T10:39:51Z [0 min] 1 native build and unit gate
+rei_native ok
+}
+workers (one per physical core): 8
+
+=== 2026-12-21T10:40:12Z [0 min] 2 skills
+{"entries": 64, "memories": 621, "underused": 584}
+
+=== 2026-12-21T10:40:32Z [0 min] 3a study L1 replay (box 15 min)
+{"candidates": 648, "rejected": {"near_constant": 7, "cases": 13}, "dev_match": 7, "duplicate": 0, "kept": 621, "level": "L1", "skills": {"list": 648, "number": 0, "bool": 0}, "dev_visible_tasks": 724}
+{"exercises": 621, "attempted": 621, "not_attempted": 0, "outcome": {"fast": 103, "slow": 153, "failed": 365}, "alternatives": 40, "errors": 0, "wall_s": 89.3}
+
+=== 2026-12-21T10:43:04Z [3 min] 3b study L2 compositions (box 25 min)
+{"candidates": 12000, "rejected": {"type": 496, "constant": 204, "near_constant": 230, "exec_error": 14, "cases": 29, "too_few_valid": 13, "size": 8391}, "dev_match": 11, "duplicate": 249, "kept": 2363, "level": "L2", "skills": {"list": 728, "number": 0, "bool": 0}, "dev_visible_tasks": 724}
+{"exercises": 2363, "attempted": 2363, "not_attempted": 0, "outcome": {"fast": 41, "slow": 257, "failed": 2065}, "alternatives": 44, "errors": 0, "wall_s": 291.3}
+
+=== 2026-12-21T10:53:39Z [13 min] 3c study L3 NEURO-C2 combinations (box 25 min)
+{"candidates": 4827, "rejected": {"constant": 437, "cases": 64, "near_constant": 468, "exec_error": 7, "identity": 7}, "dev_match": 39, "duplicate": 805, "kept": 3000, "level": "L3", "skills": {"list": 964, "number": 0, "bool": 0}, "dev_visible_tasks": 724}
+{"exercises": 3000, "attempted": 3000, "not_attempted": 0, "outcome": {"fast": 197, "slow": 571, "failed": 2232}, "alternatives": 188, "errors": 0, "wall_s": 352.4}
+
+=== 2026-12-21T11:03:29Z [23 min] 4 missed-step traces for NEURO-C2
+{"nc2_tasks": 5255, "from_rows": 5984, "samples": "rei.neuro_c2 not importable here: tasks exported, samples left to NEURO-C2"}
+
+=== 2026-12-21T11:03:35Z [23 min] 5 distill teach_store_v2
+{"store": "results/dream2b/teach_store_v2.json", "sha256": "e06dcf8d896f5878212b9c903cef9f1395e34eb8374350f39d0c73ac8d3178df", "v1_entries": 64, "new_entries": 32, "entries": 96, "memories": 6072, "items": 7237, "candidate_entries": 10000, "rejected": {"base_language": 242, "stage_only": 2, "size": 1, "identity": 2}, "rows": 5984, "reconstructed": 1322, "missed_programs": 5643, "alternatives": 272, "bad": 0}
+
+=== 2026-12-21T11:04:22Z [24 min] 6 single-shot: BASE (default, TEACH v1) vs D2 (teach_store_v2): work 10 s x3 sets, wall 10 s dev83
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 183, "hidden_valid": 181, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2-noTEACH": {"tasks": 592, "visible_fit": 187, "hidden_valid": 185, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2-noTEACH": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2-noTEACH": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2-noTEACH": {"tasks": 77, "visible_fit": 46, "hidden_valid": 29, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T11:10:19Z [30 min] 7 lifelong work 10 s: BASE (default) and D2, 8 dev592 streams each (concurrent)
+{"arm": "BASE", "tasks": 592, "fit": 142, "hidden_valid": 134, "wrong_fit": 8, "by_group": {"S0": {"tasks": 148, "hidden_valid": 38, "wrong_fit": 3}, "S1": {"tasks": 148, "hidden_valid": 27, "wrong_fit": 2}, "S2": {"tasks": 148, "hidden_valid": 34, "wrong_fit": 2}, "S3": {"tasks": 148, "hidden_valid": 35, "wrong_fit": 1}}, "errors": 0, "wall_s": 99.3}
+{"arm": "D2", "tasks": 592, "fit": 143, "hidden_valid": 135, "wrong_fit": 8, "by_group": {"S0": {"tasks": 148, "hidden_valid": 38, "wrong_fit": 3}, "S1": {"tasks": 148, "hidden_valid": 27, "wrong_fit": 2}, "S2": {"tasks": 148, "hidden_valid": 34, "wrong_fit": 2}, "S3": {"tasks": 148, "hidden_valid": 36, "wrong_fit": 1}}, "errors": 0, "wall_s": 100.9}
+
+=== 2026-12-21T11:12:00Z [32 min] 8 verdict (PREREG2 decision order: D2b, else D2a)
+{
+ "D2a_met": false,
+ "D2b_met": false,
+ "base": {
+  "dev592": {
+   "errors": 0,
+   "hidden_valid": 181,
+   "tasks": 592,
+   "wrong_fit": 2
+  },
+  "dev83": {
+   "errors": 0,
+   "hidden_valid": 24,
+   "tasks": 77,
+   "wrong_fit": 6
+  },
+  "lifelong": [
+   134,
+   8,
+   {
+    "S0": {
+     "hidden_valid": 38,
+     "tasks": 148,
+     "wrong_fit": 3
+    },
+    "S1": {
+     "hidden_valid": 27,
+     "tasks": 148,
+     "wrong_fit": 2
+    },
+    "S2": {
+     "hidden_valid": 34,
+     "tasks": 148,
+     "wrong_fit": 2
+    },
+    "S3": {
+     "hidden_valid": 35,
+     "tasks": 148,
+     "wrong_fit": 1
+    }
+   }
+  ],
+  "sm55": {
+   "errors": 0,
+   "hidden_valid": 36,
+   "tasks": 55,
+   "wrong_fit": 1
+  },
+  "wall_dev83": {
+   "errors": 0,
+   "hidden_valid": 30,
+   "tasks": 77,
+   "wrong_fit": 11
+  }
+ },
+ "complete": true,
+ "d2": {
+  "dev592": {
+   "errors": 0,
+   "hidden_valid": 185,
+   "tasks": 592,
+   "wrong_fit": 2
+  },
+  "dev83": {
+   "errors": 0,
+   "hidden_valid": 24,
+   "tasks": 77,
+   "wrong_fit": 6
+  },
+  "lifelong": [
+   135,
+   8,
+   {
+    "S0": {
+     "hidden_valid": 38,
+     "tasks": 148,
+     "wrong_fit": 3
+    },
+    "S1": {
+     "hidden_valid": 27,
+     "tasks": 148,
+     "wrong_fit": 2
+    },
+    "S2": {
+     "hidden_valid": 34,
+     "tasks": 148,
+     "wrong_fit": 2
+    },
+    "S3": {
+     "hidden_valid": 36,
+     "tasks": 148,
+     "wrong_fit": 1
+    }
+   }
+  ],
+  "sm55": {
+   "errors": 0,
+   "hidden_valid": 36,
+   "tasks": 55,
+   "wrong_fit": 1
+  },
+  "wall_dev83": {
+   "errors": 0,
+   "hidden_valid": 29,
+   "tasks": 77,
+   "wrong_fit": 12
+  }
+ },
+ "lifelong_groups_not_lower": {
+  "S0": true,
+  "S1": true,
+  "S2": true,
+  "S3": true
+ },
+ "ships": null,
+ "single_shot_not_lower": {
+  "dev592": true,
+  "dev83": true,
+  "sm55": true,
+  "wall_dev83": false
+ },
+ "single_shot_total": [
+  271,
+  274
+ ],
+ "total": [
+  405,
+  409
+ ],
+ "unit": true,
+ "wrong_fit_lifelong": [
+  8,
+  8
+ ],
+ "wrong_fit_single_shot": [
+  20,
+  21
+ ]
+}
+
+=== 2026-12-21T11:12:00Z [32 min] done

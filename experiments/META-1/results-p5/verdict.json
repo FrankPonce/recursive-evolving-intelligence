@@ -1,0 +1,34 @@
+{
+ "families": {
+  "S3": {
+   "BASE": 324,
+   "REFLEX": 324
+  },
+  "S0": {
+   "BASE": 419,
+   "REFLEX": 419
+  },
+  "S1": {
+   "BASE": 262,
+   "REFLEX": 262
+  },
+  "S2": {
+   "BASE": 319,
+   "REFLEX": 319
+  }
+ },
+ "checks": {
+  "hidden-valid not lower in total": true,
+  "no family group lower": true,
+  "lifelong wrong fits not higher": true,
+  "work on commonly hidden-valid solves >= 5 % lower": false,
+  "incorrect activations <= 5 % of activations": true,
+  "single shot complete": true,
+  "single shot not lower on any set": true,
+  "single shot wrong fits not higher": true,
+  "unit gate": true
+ },
+ "activations": 2,
+ "incorrect_activations": 0,
+ "verdict": "KEEP OFF"
+}

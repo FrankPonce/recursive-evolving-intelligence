@@ -1,0 +1,10788 @@
+{
+ "summary": {
+  "C-G": {
+   "L1-L3 per family": {
+    "R0": 23,
+    "R1": 8,
+    "R2": 10,
+    "R3": 3
+   },
+   "minus fresh": {
+    "R0": -14,
+    "R1": -7,
+    "R2": 0,
+    "R3": 0
+   },
+   "transfer (families after the first)": -7,
+   "controls": 17,
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2436.1,
+    "consolidation": 1.5
+   }
+  },
+  "C-D": {
+   "L1-L3 per family": {
+    "R0": 23,
+    "R1": 8,
+    "R2": 10,
+    "R3": 3
+   },
+   "minus fresh": {
+    "R0": -14,
+    "R1": -7,
+    "R2": 0,
+    "R3": 0
+   },
+   "transfer (families after the first)": -7,
+   "controls": 17,
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2436.6,
+    "consolidation": 1.5
+   }
+  },
+  "C-H": {
+   "L1-L3 per family": {
+    "R0": 23,
+    "R1": 8,
+    "R2": 10,
+    "R3": 3
+   },
+   "minus fresh": {
+    "R0": -14,
+    "R1": -7,
+    "R2": 0,
+    "R3": 0
+   },
+   "transfer (families after the first)": -7,
+   "controls": 17,
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2458.1,
+    "consolidation": 1.6
+   }
+  },
+  "C-A": {
+   "L1-L3 per family": {
+    "R0": 37,
+    "R1": 5,
+    "R2": 6,
+    "R3": 1
+   },
+   "minus fresh": {
+    "R0": 0,
+    "R1": -10,
+    "R2": -4,
+    "R3": -2
+   },
+   "transfer (families after the first)": -16,
+   "controls": 13,
+   "tiers": [
+    {
+     "family": "R0",
+     "library": 30,
+     "promoted": 0
+    },
+    {
+     "family": "R1",
+     "library": 53,
+     "promoted": 0
+    },
+    {
+     "family": "R2",
+     "library": 60,
+     "promoted": 0
+    },
+    {
+     "family": "R3",
+     "library": 67,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 2759.3,
+    "consolidation": 0.1
+   }
+  },
+  "FRESH": {
+   "L1-L3 per family": {
+    "R0": 37,
+    "R1": 15,
+    "R2": 10,
+    "R3": 3
+   },
+   "controls": 15
+  }
+ },
+ "jobs": [
+  {
+   "arm": "FRESH:0",
+   "rows": [
+    {
+     "family": "R0",
+     "task": "R0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-02",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-08",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-09",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-10",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-14",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-15",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-16",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-02",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-03",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-04",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-06",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-09",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-12",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-13",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-16",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-17",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-04",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R0",
+     "library": 30,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 353.5,
+    "consolidation": 0.0
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "FRESH:1",
+   "rows": [
+    {
+     "family": "R1",
+     "task": "R1-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-04",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-11",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-08",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-14",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R1",
+     "library": 23,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 530.3,
+    "consolidation": 0.0
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "FRESH:2",
+   "rows": [
+    {
+     "family": "R2",
+     "task": "R2-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-09",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-01",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-06",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R2",
+     "library": 15,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 575.6,
+    "consolidation": 0.0
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "FRESH:3",
+   "rows": [
+    {
+     "family": "R3",
+     "task": "R3-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-06",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-01",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R3",
+     "library": 9,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 633.8,
+    "consolidation": 0.0
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "C-G",
+   "rows": [
+    {
+     "family": "R0",
+     "task": "R0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-02",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-09",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-10",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-14",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-03",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-06",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-04",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-04",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-08",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-14",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-09",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-11",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-01",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-06",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-06",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-01",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2436.1,
+    "consolidation": 1.5
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "C-D",
+   "rows": [
+    {
+     "family": "R0",
+     "task": "R0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-02",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-09",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-10",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-14",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-03",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-06",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-04",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-04",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-08",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-14",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-09",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-11",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-01",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-06",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-06",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-01",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2436.6,
+    "consolidation": 1.5
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "C-H",
+   "rows": [
+    {
+     "family": "R0",
+     "task": "R0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-02",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-09",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-10",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-14",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-03",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-06",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-04",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-04",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-08",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-14",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-09",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-11",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-01",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-12",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-06",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-06",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-01",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-05",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R0",
+     "probation": 16,
+     "concept": 6,
+     "quarantine": 0,
+     "promoted": 6
+    },
+    {
+     "family": "R1",
+     "probation": 19,
+     "concept": 11,
+     "quarantine": 13,
+     "promoted": 11
+    },
+    {
+     "family": "R2",
+     "probation": 18,
+     "concept": 14,
+     "quarantine": 28,
+     "promoted": 14
+    },
+    {
+     "family": "R3",
+     "probation": 17,
+     "concept": 14,
+     "quarantine": 39,
+     "promoted": 14
+    }
+   ],
+   "compute s": {
+    "reasoning": 2458.1,
+    "consolidation": 1.6
+   },
+   "soft errors": {}
+  },
+  {
+   "arm": "C-A",
+   "rows": [
+    {
+     "family": "R0",
+     "task": "R0-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-01",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-02",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-03",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-04",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L1-12",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-02",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-03",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-04",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-07",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-08",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-09",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-10",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-14",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-15",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-16",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-17",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-02",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-03",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-04",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-05",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-06",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-09",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-10",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-12",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-13",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-16",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-17",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-04",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R0",
+     "task": "R0-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-04",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-08",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-11",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-05",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-06",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-18",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-14",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-03",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R1",
+     "task": "R1-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-06",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-09",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-11",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L0-12",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-05",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-06",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-07",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-09",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-10",
+     "level": 1,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-19",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L2-20",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-07",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-15",
+     "level": 3,
+     "fit": true,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-01",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-06",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-07",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-08",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R2",
+     "task": "R2-C-10",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-01",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-02",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-03",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-04",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-05",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-06",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-07",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-08",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-09",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-10",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-11",
+     "level": 0,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L0-12",
+     "level": 0,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-01",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-02",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-03",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-04",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-05",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-06",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-07",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-08",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-09",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-10",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-11",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L1-12",
+     "level": 1,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-01",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-02",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-03",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-04",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-05",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-06",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-07",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-08",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-09",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-10",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-11",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-12",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-13",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-14",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-15",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-16",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-17",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-18",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-19",
+     "level": 2,
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-L2-20",
+     "level": 2,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-01",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-02",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-03",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-04",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-05",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-06",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-07",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-08",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-09",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-10",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-11",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-12",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-13",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-14",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-15",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-16",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-17",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-18",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-19",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-L3-20",
+     "level": 3,
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-01",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-02",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-03",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-04",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-05",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-06",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-07",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-08",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-09",
+     "level": "control",
+     "fit": false,
+     "hidden_ok": false
+    },
+    {
+     "family": "R3",
+     "task": "R3-C-10",
+     "level": "control",
+     "fit": true,
+     "hidden_ok": true
+    }
+   ],
+   "tiers": [
+    {
+     "family": "R0",
+     "library": 30,
+     "promoted": 0
+    },
+    {
+     "family": "R1",
+     "library": 53,
+     "promoted": 0
+    },
+    {
+     "family": "R2",
+     "library": 60,
+     "promoted": 0
+    },
+    {
+     "family": "R3",
+     "library": 67,
+     "promoted": 0
+    }
+   ],
+   "compute s": {
+    "reasoning": 2759.3,
+    "consolidation": 0.1
+   },
+   "soft errors": {}
+  }
+ ],
+ "total s": 2761.8
+}

@@ -1,0 +1,3282 @@
+{
+ "config": {
+  "backend": "openai",
+  "model": "Qwen/Qwen3.5-2B",
+  "think": "off",
+  "mode": "program",
+  "track": "examples",
+  "policy": "visible-3",
+  "max_tokens": 4096,
+  "ctx": 16384,
+  "seed": 20261220,
+  "workers": 16,
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 2.0
+  }
+ },
+ "summary": {
+  "tasks": 77,
+  "hidden_scored": 72,
+  "hidden_pass": 6,
+  "visible_pass": 7,
+  "errors": 0,
+  "calls": 231,
+  "completion_tokens": 423894,
+  "prompt_tokens": 420450,
+  "truncated_calls": 76,
+  "no_answer_calls": 0,
+  "latency_s_sum": 3601.35,
+  "wall_s": 261.63,
+  "workers": 16,
+  "gpu": {
+   "available": true,
+   "samples": 262,
+   "seconds": 261.0,
+   "energy_j": 74409.0,
+   "mean_w": 285.0,
+   "max_w": 299.41,
+   "peak_mem_mib": 42241.0,
+   "method": "nvidia-smi power.draw, 1 s, trapezoid"
+  }
+ },
+ "rows": [
+  {
+   "id": "mbppplus/57",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 140,
+     "completion_tokens": 60,
+     "latency_s": 4.243781598999931,
+     "finish_reason": "stop",
+     "response_sha256": "b9b3a608277c3482",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 254,
+     "completion_tokens": 712,
+     "latency_s": 5.570167631999993,
+     "finish_reason": "stop",
+     "response_sha256": "d3931ce354eb5374",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1030,
+     "completion_tokens": 1698,
+     "latency_s": 12.731905960000063,
+     "finish_reason": "stop",
+     "response_sha256": "093759205ea9d3b9",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/463",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 157,
+     "completion_tokens": 4096,
+     "latency_s": 35.49107815700006,
+     "finish_reason": "length",
+     "response_sha256": "9677dc1d643730fe",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4304,
+     "completion_tokens": 4096,
+     "latency_s": 35.603340927999966,
+     "finish_reason": "length",
+     "response_sha256": "61c58d2c501dfdda",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8439,
+     "completion_tokens": 4096,
+     "latency_s": 34.88462377899998,
+     "finish_reason": "length",
+     "response_sha256": "75ae9c8469d4d4d2",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 233) (candidate.py, line 233)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/476",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 129,
+     "completion_tokens": 68,
+     "latency_s": 4.323452784999972,
+     "finish_reason": "stop",
+     "response_sha256": "62cec4f1782d2427",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 241,
+     "completion_tokens": 129,
+     "latency_s": 1.0482118410000112,
+     "finish_reason": "stop",
+     "response_sha256": "45a2d9d0c9707632",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 416,
+     "completion_tokens": 68,
+     "latency_s": 0.6198482539999759,
+     "finish_reason": "stop",
+     "response_sha256": "62cec4f1782d2427",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/620",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 159,
+     "completion_tokens": 3777,
+     "latency_s": 32.700819987000045,
+     "finish_reason": "stop",
+     "response_sha256": "09bbda9c37ea1d01",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3975,
+     "completion_tokens": 2735,
+     "latency_s": 24.062740136000002,
+     "finish_reason": "stop",
+     "response_sha256": "3c513b78060a223d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 6762,
+     "completion_tokens": 1000,
+     "latency_s": 8.521057926000026,
+     "finish_reason": "stop",
+     "response_sha256": "30f62dda3337cf21",
+     "answer": true
+    }
+   ],
+   "load_error": "NameError: name 'List' is not defined",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/635",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 222,
+     "completion_tokens": 239,
+     "latency_s": 5.718938973000036,
+     "finish_reason": "stop",
+     "response_sha256": "01b45d5bac5bedfe",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 558,
+     "completion_tokens": 3443,
+     "latency_s": 26.114988322000045,
+     "finish_reason": "stop",
+     "response_sha256": "e2baaede9bd8ba44",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4044,
+     "completion_tokens": 183,
+     "latency_s": 1.7262091169999394,
+     "finish_reason": "stop",
+     "response_sha256": "b4d3b14a93d8fbea",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/734",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 110,
+     "completion_tokens": 153,
+     "latency_s": 4.998646908999945,
+     "finish_reason": "stop",
+     "response_sha256": "ed59f64da37cae42",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 317,
+     "completion_tokens": 285,
+     "latency_s": 2.362789421000002,
+     "finish_reason": "stop",
+     "response_sha256": "7f099c1748fac1bd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 660,
+     "completion_tokens": 492,
+     "latency_s": 3.6798647189999656,
+     "finish_reason": "stop",
+     "response_sha256": "e949d13281ce5ce3",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/751",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 52,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 154,
+     "completion_tokens": 165,
+     "latency_s": 5.114254838000079,
+     "finish_reason": "stop",
+     "response_sha256": "4e0bf2824ca5132b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 370,
+     "completion_tokens": 88,
+     "latency_s": 0.746037752999996,
+     "finish_reason": "stop",
+     "response_sha256": "6107cb3b534e1d7a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 525,
+     "completion_tokens": 96,
+     "latency_s": 0.7670790150000357,
+     "finish_reason": "stop",
+     "response_sha256": "fb9c960c9bcc3dd7",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/760",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 132,
+     "completion_tokens": 95,
+     "latency_s": 4.554901792999999,
+     "finish_reason": "stop",
+     "response_sha256": "6221943b9265aca5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 277,
+     "completion_tokens": 113,
+     "latency_s": 0.923781100000042,
+     "finish_reason": "stop",
+     "response_sha256": "dd96974406616adb",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 440,
+     "completion_tokens": 90,
+     "latency_s": 0.7610498380000763,
+     "finish_reason": "stop",
+     "response_sha256": "228429db68fa4f20",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/777",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 191,
+     "completion_tokens": 399,
+     "latency_s": 6.96620542800008,
+     "finish_reason": "stop",
+     "response_sha256": "1df79af94b226bfb",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 630,
+     "completion_tokens": 4096,
+     "latency_s": 32.508541911000066,
+     "finish_reason": "length",
+     "response_sha256": "32cde8ee9be0b50c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4765,
+     "completion_tokens": 3026,
+     "latency_s": 25.86063121399991,
+     "finish_reason": "stop",
+     "response_sha256": "1f963389fdc4ca1a",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "mbppplus/784",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 171,
+     "completion_tokens": 212,
+     "latency_s": 5.478980207999939,
+     "finish_reason": "stop",
+     "response_sha256": "ed70d23d9189ce92",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 453,
+     "completion_tokens": 4096,
+     "latency_s": 32.35807620200001,
+     "finish_reason": "length",
+     "response_sha256": "600c924dda99838f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4588,
+     "completion_tokens": 2178,
+     "latency_s": 18.726462186999925,
+     "finish_reason": "stop",
+     "response_sha256": "93ccc95f4ad869f5",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "humanevalplus/HumanEval/69",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 138,
+     "completion_tokens": 4096,
+     "latency_s": 35.48319885900003,
+     "finish_reason": "length",
+     "response_sha256": "d1515762c449e226",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4273,
+     "completion_tokens": 4096,
+     "latency_s": 35.63440795899999,
+     "finish_reason": "length",
+     "response_sha256": "36fb61dae1299095",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8419,
+     "completion_tokens": 2333,
+     "latency_s": 20.449951937999913,
+     "finish_reason": "stop",
+     "response_sha256": "f7201a475649cd1c",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 82) (candidate.py, line 82)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3779",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 143,
+     "completion_tokens": 156,
+     "latency_s": 5.0091099249999615,
+     "finish_reason": "stop",
+     "response_sha256": "b887ab5652144e5d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 369,
+     "completion_tokens": 678,
+     "latency_s": 5.270921207000015,
+     "finish_reason": "stop",
+     "response_sha256": "076217a269632693",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1106,
+     "completion_tokens": 4096,
+     "latency_s": 32.90129180600002,
+     "finish_reason": "length",
+     "response_sha256": "20725f3654f08328",
+     "answer": true
+    }
+   ],
+   "load_error": "IndentationError: unexpected indent (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3788",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 151,
+     "completion_tokens": 3993,
+     "latency_s": 34.51893939399997,
+     "finish_reason": "stop",
+     "response_sha256": "2d81792335ca6eec",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4192,
+     "completion_tokens": 128,
+     "latency_s": 1.6527263710000852,
+     "finish_reason": "stop",
+     "response_sha256": "8d4b12d1f75f2eae",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4376,
+     "completion_tokens": 4096,
+     "latency_s": 35.828640252000014,
+     "finish_reason": "length",
+     "response_sha256": "2c923c0b10b74d00",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 168) (candidate.py, line 168)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3832",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 156,
+     "completion_tokens": 4096,
+     "latency_s": 35.47548343599999,
+     "finish_reason": "length",
+     "response_sha256": "dd6a159a0e596686",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4291,
+     "completion_tokens": 4096,
+     "latency_s": 35.58790986600002,
+     "finish_reason": "length",
+     "response_sha256": "09fa10a264869952",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8428,
+     "completion_tokens": 4096,
+     "latency_s": 34.868740025999955,
+     "finish_reason": "length",
+     "response_sha256": "8e3acbb38a472d0b",
+     "answer": true
+    }
+   ],
+   "load_error": "KeyError: 'f'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3773",
+   "visible_pass": true,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 115,
+     "completion_tokens": 4096,
+     "latency_s": 35.47277994399997,
+     "finish_reason": "length",
+     "response_sha256": "908cdb8bde6654c4",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4257,
+     "completion_tokens": 1939,
+     "latency_s": 17.005093827999985,
+     "finish_reason": "stop",
+     "response_sha256": "dd5bb2dc5c5c7c9c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 6251,
+     "completion_tokens": 55,
+     "latency_s": 0.6822759030000043,
+     "finish_reason": "stop",
+     "response_sha256": "322773a8cd427eaa",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "lcb_v6/3747",
+   "visible_pass": false,
+   "hidden_pass": null,
+   "hidden_passed_tests": null,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 113,
+     "completion_tokens": 29,
+     "latency_s": 2.206923188000019,
+     "finish_reason": "stop",
+     "response_sha256": "e0bc9d57e2310da3",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 194,
+     "completion_tokens": 34,
+     "latency_s": 2.0572880659999555,
+     "finish_reason": "stop",
+     "response_sha256": "bc3ecbad5835807f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 280,
+     "completion_tokens": 65,
+     "latency_s": 0.5292637649999961,
+     "finish_reason": "stop",
+     "response_sha256": "2b0a3f3489facfee",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 2)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c002",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 216,
+     "completion_tokens": 1252,
+     "latency_s": 9.53485862399998,
+     "finish_reason": "stop",
+     "response_sha256": "5a523b64490bf0fd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1509,
+     "completion_tokens": 4096,
+     "latency_s": 33.43310968200001,
+     "finish_reason": "length",
+     "response_sha256": "9c9e0dff6a8a1cf4",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5641,
+     "completion_tokens": 2728,
+     "latency_s": 24.161283827000034,
+     "finish_reason": "stop",
+     "response_sha256": "231e53b1dd888bfb",
+     "answer": true
+    }
+   ],
+   "load_error": "TypeError: unhashable type: 'list'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c008",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 420,
+     "completion_tokens": 129,
+     "latency_s": 1.0216219100000217,
+     "finish_reason": "stop",
+     "response_sha256": "a83d5498a511b9c3",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 636,
+     "completion_tokens": 23,
+     "latency_s": 0.24655925000001844,
+     "finish_reason": "stop",
+     "response_sha256": "1c94efd783d0a6c4",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 757,
+     "completion_tokens": 271,
+     "latency_s": 2.015538149000008,
+     "finish_reason": "stop",
+     "response_sha256": "f4cad1e0834fa7df",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c009",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 327,
+     "completion_tokens": 118,
+     "latency_s": 0.9563381029998936,
+     "finish_reason": "stop",
+     "response_sha256": "3f975102105c874b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 532,
+     "completion_tokens": 4096,
+     "latency_s": 32.60607831100003,
+     "finish_reason": "length",
+     "response_sha256": "5dab8f8718961582",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4680,
+     "completion_tokens": 4096,
+     "latency_s": 35.65656834099991,
+     "finish_reason": "length",
+     "response_sha256": "9cc6e754b1a86484",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 45)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c017",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 336,
+     "completion_tokens": 3998,
+     "latency_s": 31.69708299499996,
+     "finish_reason": "stop",
+     "response_sha256": "75981c1ef1048626",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 516,
+     "completion_tokens": 4096,
+     "latency_s": 35.613879406000024,
+     "finish_reason": "length",
+     "response_sha256": "7218c6860a679d12",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4648,
+     "completion_tokens": 4096,
+     "latency_s": 34.36047171500002,
+     "finish_reason": "length",
+     "response_sha256": "aa07c5bbe81c65cf",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 107) (candidate.py, line 107)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c019",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 261,
+     "completion_tokens": 1434,
+     "latency_s": 10.666584005999994,
+     "finish_reason": "stop",
+     "response_sha256": "3476885f75387f36",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1734,
+     "completion_tokens": 4096,
+     "latency_s": 34.29998343600005,
+     "finish_reason": "length",
+     "response_sha256": "a20a3d1f44678bff",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5883,
+     "completion_tokens": 4096,
+     "latency_s": 35.49223524499996,
+     "finish_reason": "length",
+     "response_sha256": "bd378b8c30ab2bf4",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c024",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 468,
+     "completion_tokens": 111,
+     "latency_s": 0.8363037580000992,
+     "finish_reason": "stop",
+     "response_sha256": "cbee0c05be649360",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 625,
+     "completion_tokens": 1258,
+     "latency_s": 9.398785499000041,
+     "finish_reason": "stop",
+     "response_sha256": "22f7708ae5c8cccc",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 798,
+     "completion_tokens": 4096,
+     "latency_s": 34.548725622999996,
+     "finish_reason": "length",
+     "response_sha256": "c1230a0e81862a55",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c025",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 288,
+     "completion_tokens": 1211,
+     "latency_s": 9.411451042000067,
+     "finish_reason": "stop",
+     "response_sha256": "f9a0c96fedbe4705",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1548,
+     "completion_tokens": 2721,
+     "latency_s": 23.885209967000037,
+     "finish_reason": "stop",
+     "response_sha256": "cbf902f9c65c20b0",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1626,
+     "completion_tokens": 4096,
+     "latency_s": 35.28097240300008,
+     "finish_reason": "length",
+     "response_sha256": "cd1754ace347709a",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c026",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 342,
+     "completion_tokens": 82,
+     "latency_s": 0.6791286530000207,
+     "finish_reason": "stop",
+     "response_sha256": "47ce3e22fcf13eaf",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 483,
+     "completion_tokens": 93,
+     "latency_s": 0.8809172029999672,
+     "finish_reason": "stop",
+     "response_sha256": "c027a7ad069738a7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 643,
+     "completion_tokens": 86,
+     "latency_s": 1.3082086839999647,
+     "finish_reason": "stop",
+     "response_sha256": "1981b5add36c2252",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c030",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 367,
+     "completion_tokens": 78,
+     "latency_s": 0.6475047799999629,
+     "finish_reason": "stop",
+     "response_sha256": "719b7c843510d0f7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 501,
+     "completion_tokens": 54,
+     "latency_s": 0.47498657999994975,
+     "finish_reason": "stop",
+     "response_sha256": "d6c93d4d6551e636",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 609,
+     "completion_tokens": 658,
+     "latency_s": 5.69345914500002,
+     "finish_reason": "stop",
+     "response_sha256": "e556181edb120ec6",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c033",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 468,
+     "completion_tokens": 52,
+     "latency_s": 0.4637777020000158,
+     "finish_reason": "stop",
+     "response_sha256": "7cfda1dba8b08fdb",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 630,
+     "completion_tokens": 205,
+     "latency_s": 1.7590909680000095,
+     "finish_reason": "stop",
+     "response_sha256": "1d38279c4c50a823",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 945,
+     "completion_tokens": 4096,
+     "latency_s": 35.620801189000076,
+     "finish_reason": "length",
+     "response_sha256": "17ca5ccd90e0bfca",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 133) (candidate.py, line 133)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c034",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 408,
+     "completion_tokens": 17,
+     "latency_s": 0.175434909000046,
+     "finish_reason": "stop",
+     "response_sha256": "1baccf1170043baa",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 535,
+     "completion_tokens": 16,
+     "latency_s": 0.20992468999997982,
+     "finish_reason": "stop",
+     "response_sha256": "b53923617c33383e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 646,
+     "completion_tokens": 99,
+     "latency_s": 0.8337830860000395,
+     "finish_reason": "stop",
+     "response_sha256": "d6a9eb2510230e3c",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 5)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c040",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 366,
+     "completion_tokens": 108,
+     "latency_s": 0.9271261719999302,
+     "finish_reason": "stop",
+     "response_sha256": "524d54392e51843f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 555,
+     "completion_tokens": 1427,
+     "latency_s": 12.458716349999918,
+     "finish_reason": "stop",
+     "response_sha256": "c9bf2e71bc5dde3e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 2030,
+     "completion_tokens": 4096,
+     "latency_s": 35.05822080500002,
+     "finish_reason": "length",
+     "response_sha256": "3b86293a36fed4b1",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c044",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 443,
+     "completion_tokens": 269,
+     "latency_s": 2.3819513899999265,
+     "finish_reason": "stop",
+     "response_sha256": "6579148fbf336073",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 788,
+     "completion_tokens": 1554,
+     "latency_s": 13.215171080000005,
+     "finish_reason": "stop",
+     "response_sha256": "df11fc5f0238c6be",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 2395,
+     "completion_tokens": 341,
+     "latency_s": 3.717415157000005,
+     "finish_reason": "stop",
+     "response_sha256": "580ab5004f9f7b52",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c047",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 426,
+     "completion_tokens": 4096,
+     "latency_s": 35.260924554999974,
+     "finish_reason": "length",
+     "response_sha256": "fc656bf5bcecabc1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4638,
+     "completion_tokens": 4096,
+     "latency_s": 34.05911459399999,
+     "finish_reason": "length",
+     "response_sha256": "5af7f80d18fe48af",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8784,
+     "completion_tokens": 2323,
+     "latency_s": 20.72812048200001,
+     "finish_reason": "stop",
+     "response_sha256": "33ddc0a399e0451b",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: closing parenthesis '}' does not match opening parenthesis '(' (candidate.py, line 25)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c052",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 423,
+     "completion_tokens": 38,
+     "latency_s": 0.5298525900000186,
+     "finish_reason": "stop",
+     "response_sha256": "72ddffc49629f7cd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 556,
+     "completion_tokens": 59,
+     "latency_s": 0.522175127999958,
+     "finish_reason": "stop",
+     "response_sha256": "223beabc0075f589",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 661,
+     "completion_tokens": 25,
+     "latency_s": 0.25108744399994976,
+     "finish_reason": "stop",
+     "response_sha256": "ef6d3dcf0122b70c",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c055",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 375,
+     "completion_tokens": 64,
+     "latency_s": 0.5917684319999807,
+     "finish_reason": "stop",
+     "response_sha256": "7a2d0f0f7824475d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 492,
+     "completion_tokens": 141,
+     "latency_s": 1.1698725380000496,
+     "finish_reason": "stop",
+     "response_sha256": "1fc538fc0075ecbb",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 677,
+     "completion_tokens": 964,
+     "latency_s": 7.973422142000004,
+     "finish_reason": "stop",
+     "response_sha256": "87eeb8c4c6b2cdef",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c056",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 453,
+     "completion_tokens": 4096,
+     "latency_s": 34.89944976100003,
+     "finish_reason": "length",
+     "response_sha256": "e3ec4302f680fad0",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4587,
+     "completion_tokens": 4096,
+     "latency_s": 34.384135091000076,
+     "finish_reason": "length",
+     "response_sha256": "a47c24e659d0ab2c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8722,
+     "completion_tokens": 3135,
+     "latency_s": 28.285101761999954,
+     "finish_reason": "stop",
+     "response_sha256": "0d94b3be3d6ad23c",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c062",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 5,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 354,
+     "completion_tokens": 50,
+     "latency_s": 0.4405625960000634,
+     "finish_reason": "stop",
+     "response_sha256": "0f89638bbb07976d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 463,
+     "completion_tokens": 75,
+     "latency_s": 0.639353566000068,
+     "finish_reason": "stop",
+     "response_sha256": "5f849632f77675d0",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 589,
+     "completion_tokens": 75,
+     "latency_s": 0.6536746759999232,
+     "finish_reason": "stop",
+     "response_sha256": "3ad5e85e5ce9fecf",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c063",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 304,
+     "completion_tokens": 143,
+     "latency_s": 1.2094493619999866,
+     "finish_reason": "stop",
+     "response_sha256": "fba3897ea2d1f29a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 486,
+     "completion_tokens": 74,
+     "latency_s": 0.7073521080000091,
+     "finish_reason": "stop",
+     "response_sha256": "55fafd22f0e133a9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 602,
+     "completion_tokens": 69,
+     "latency_s": 0.60921479000001,
+     "finish_reason": "stop",
+     "response_sha256": "2200c7947e658bde",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c069",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 494,
+     "completion_tokens": 284,
+     "latency_s": 2.4987320970000155,
+     "finish_reason": "stop",
+     "response_sha256": "8451708ab38c57e9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 873,
+     "completion_tokens": 313,
+     "latency_s": 3.3619294789999685,
+     "finish_reason": "stop",
+     "response_sha256": "c87584c55baaacb3",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1220,
+     "completion_tokens": 4096,
+     "latency_s": 34.36541280000006,
+     "finish_reason": "length",
+     "response_sha256": "2b865612a626f657",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c070",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 522,
+     "completion_tokens": 692,
+     "latency_s": 6.660338296999953,
+     "finish_reason": "stop",
+     "response_sha256": "e4d9bba4bd60fee9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1256,
+     "completion_tokens": 477,
+     "latency_s": 3.932224409000014,
+     "finish_reason": "stop",
+     "response_sha256": "12a77d23c1c99514",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1775,
+     "completion_tokens": 109,
+     "latency_s": 1.0669233630000008,
+     "finish_reason": "stop",
+     "response_sha256": "d161ac9f9ecaca80",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c075",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 279,
+     "completion_tokens": 144,
+     "latency_s": 1.2287761210000099,
+     "finish_reason": "stop",
+     "response_sha256": "2be8e3258287af46",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 476,
+     "completion_tokens": 197,
+     "latency_s": 1.7871397549999983,
+     "finish_reason": "stop",
+     "response_sha256": "60912f1e7cb4d8fc",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 732,
+     "completion_tokens": 4096,
+     "latency_s": 34.188315662000036,
+     "finish_reason": "length",
+     "response_sha256": "698ade6149a33a40",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 150) (candidate.py, line 150)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c082",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 247,
+     "completion_tokens": 4096,
+     "latency_s": 34.125447455000085,
+     "finish_reason": "length",
+     "response_sha256": "28e4c44453496570",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4392,
+     "completion_tokens": 4096,
+     "latency_s": 34.825952551,
+     "finish_reason": "length",
+     "response_sha256": "e95a31dddbe75ab2",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8527,
+     "completion_tokens": 4096,
+     "latency_s": 36.107184896000035,
+     "finish_reason": "length",
+     "response_sha256": "bc2472c3834df2fa",
+     "answer": true
+    }
+   ],
+   "load_error": "IndentationError: unexpected indent (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c094",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 495,
+     "completion_tokens": 4096,
+     "latency_s": 34.24216839500002,
+     "finish_reason": "length",
+     "response_sha256": "fc5343f3713897fe",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4629,
+     "completion_tokens": 4096,
+     "latency_s": 34.93440694100002,
+     "finish_reason": "length",
+     "response_sha256": "fac7478b939e3726",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8764,
+     "completion_tokens": 4096,
+     "latency_s": 35.913364641000044,
+     "finish_reason": "length",
+     "response_sha256": "6749a86f1dcb2af1",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c096",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 570,
+     "completion_tokens": 169,
+     "latency_s": 1.4228152580000142,
+     "finish_reason": "stop",
+     "response_sha256": "ef2a55d552b7c4f4",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 801,
+     "completion_tokens": 230,
+     "latency_s": 1.8790323480000097,
+     "finish_reason": "stop",
+     "response_sha256": "65e6775ea9a24302",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1103,
+     "completion_tokens": 183,
+     "latency_s": 1.522516163999967,
+     "finish_reason": "stop",
+     "response_sha256": "27ae0cb835db1cca",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c098",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 1,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 489,
+     "completion_tokens": 30,
+     "latency_s": 0.28584963500009053,
+     "finish_reason": "stop",
+     "response_sha256": "f902e03f85eef8b9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 646,
+     "completion_tokens": 36,
+     "latency_s": 0.33903993399997034,
+     "finish_reason": "stop",
+     "response_sha256": "753de29be0f0151b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 787,
+     "completion_tokens": 32,
+     "latency_s": 0.32019968099996277,
+     "finish_reason": "stop",
+     "response_sha256": "9da61d73431f1d85",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c101",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 4,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 602,
+     "completion_tokens": 198,
+     "latency_s": 1.704736808000007,
+     "finish_reason": "stop",
+     "response_sha256": "29fe69f41c836740",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 907,
+     "completion_tokens": 4096,
+     "latency_s": 33.846811119999984,
+     "finish_reason": "length",
+     "response_sha256": "b5d6e005905ec343",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5042,
+     "completion_tokens": 196,
+     "latency_s": 1.7203510269999924,
+     "finish_reason": "stop",
+     "response_sha256": "a7f37d725ea8350b",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c107",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 482,
+     "completion_tokens": 959,
+     "latency_s": 7.896561192000036,
+     "finish_reason": "stop",
+     "response_sha256": "312cd465473ca36a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1480,
+     "completion_tokens": 4096,
+     "latency_s": 33.79871807299992,
+     "finish_reason": "length",
+     "response_sha256": "a21d51b6f6d5b8cd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5613,
+     "completion_tokens": 137,
+     "latency_s": 1.4024284990000524,
+     "finish_reason": "stop",
+     "response_sha256": "985731a5bdb5a36d",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c111",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 364,
+     "completion_tokens": 213,
+     "latency_s": 1.769157363999966,
+     "finish_reason": "stop",
+     "response_sha256": "ba2387e4cd9eb250",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 657,
+     "completion_tokens": 304,
+     "latency_s": 2.4937115779999885,
+     "finish_reason": "stop",
+     "response_sha256": "89c22a10d60cd9ad",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1031,
+     "completion_tokens": 4096,
+     "latency_s": 33.90250025399996,
+     "finish_reason": "length",
+     "response_sha256": "fe8fb8eb9725890a",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c114",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 367,
+     "completion_tokens": 4096,
+     "latency_s": 33.89725217800003,
+     "finish_reason": "length",
+     "response_sha256": "675d57b1e8538cd9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4501,
+     "completion_tokens": 4096,
+     "latency_s": 36.22477439700003,
+     "finish_reason": "length",
+     "response_sha256": "6a1961d91cd90a95",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8636,
+     "completion_tokens": 529,
+     "latency_s": 4.8501522589999695,
+     "finish_reason": "stop",
+     "response_sha256": "e578a593c45bb33b",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c116",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 418,
+     "completion_tokens": 1108,
+     "latency_s": 9.198572657,
+     "finish_reason": "stop",
+     "response_sha256": "12167f5db3d6baf1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1602,
+     "completion_tokens": 4096,
+     "latency_s": 34.339253394000025,
+     "finish_reason": "length",
+     "response_sha256": "1b97d682fdad02a7",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5751,
+     "completion_tokens": 4096,
+     "latency_s": 36.54105642899992,
+     "finish_reason": "length",
+     "response_sha256": "a9075a618cf7cebd",
+     "answer": true
+    }
+   ],
+   "load_error": "IndentationError: unexpected indent (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c118",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 348,
+     "completion_tokens": 376,
+     "latency_s": 3.0204950649999773,
+     "finish_reason": "stop",
+     "response_sha256": "6be1bab704ba280b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 816,
+     "completion_tokens": 4096,
+     "latency_s": 34.180107229999976,
+     "finish_reason": "length",
+     "response_sha256": "71152f856f4cdcfb",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4950,
+     "completion_tokens": 4096,
+     "latency_s": 36.39505973100006,
+     "finish_reason": "length",
+     "response_sha256": "06e1a95a47bab17b",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c123",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 300,
+     "completion_tokens": 733,
+     "latency_s": 5.878388599999994,
+     "finish_reason": "stop",
+     "response_sha256": "3943f5fed525519f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1087,
+     "completion_tokens": 309,
+     "latency_s": 2.722083755999961,
+     "finish_reason": "stop",
+     "response_sha256": "3a0eb12735739a32",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1443,
+     "completion_tokens": 4096,
+     "latency_s": 34.622066432,
+     "finish_reason": "length",
+     "response_sha256": "404221eaafb5edac",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 26) (candidate.py, line 26)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c125",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 379,
+     "completion_tokens": 4096,
+     "latency_s": 34.71197452000001,
+     "finish_reason": "length",
+     "response_sha256": "521d7111d8000426",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4510,
+     "completion_tokens": 515,
+     "latency_s": 4.937806859000034,
+     "finish_reason": "stop",
+     "response_sha256": "25f9c550cdb3db3d",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5075,
+     "completion_tokens": 4096,
+     "latency_s": 35.55476355899998,
+     "finish_reason": "length",
+     "response_sha256": "e48c619c406dfab6",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c130",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 417,
+     "completion_tokens": 61,
+     "latency_s": 0.6389624649999632,
+     "finish_reason": "stop",
+     "response_sha256": "b959d8a20c21205f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 571,
+     "completion_tokens": 120,
+     "latency_s": 1.128365277999933,
+     "finish_reason": "stop",
+     "response_sha256": "414b151bec73e2db",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 774,
+     "completion_tokens": 516,
+     "latency_s": 4.206520374999968,
+     "finish_reason": "stop",
+     "response_sha256": "48b5a12c159fd2ef",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c132",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 459,
+     "completion_tokens": 891,
+     "latency_s": 7.146171854000045,
+     "finish_reason": "stop",
+     "response_sha256": "9bb8fc6ff1439c9a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1428,
+     "completion_tokens": 4096,
+     "latency_s": 35.781575481000004,
+     "finish_reason": "length",
+     "response_sha256": "91d2218ebb96276b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5561,
+     "completion_tokens": 80,
+     "latency_s": 0.868039696999972,
+     "finish_reason": "stop",
+     "response_sha256": "9e92dca8d6438c75",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c135",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 458,
+     "completion_tokens": 330,
+     "latency_s": 2.682286000999966,
+     "finish_reason": "stop",
+     "response_sha256": "14186a89c6449fd5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 718,
+     "completion_tokens": 4096,
+     "latency_s": 35.30367599600004,
+     "finish_reason": "length",
+     "response_sha256": "74beeeb568825808",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4853,
+     "completion_tokens": 3774,
+     "latency_s": 32.782965589000014,
+     "finish_reason": "stop",
+     "response_sha256": "990fc2575199997a",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 152) (candidate.py, line 152)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c141",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 511,
+     "completion_tokens": 44,
+     "latency_s": 0.3973317469999529,
+     "finish_reason": "stop",
+     "response_sha256": "99187ab703ddfea9",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 659,
+     "completion_tokens": 66,
+     "latency_s": 0.562277745000074,
+     "finish_reason": "stop",
+     "response_sha256": "b17c235646efc13c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 824,
+     "completion_tokens": 4096,
+     "latency_s": 35.084537349000016,
+     "finish_reason": "length",
+     "response_sha256": "baccf81d2fcae04d",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 12) (candidate.py, line 12)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c146",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 530,
+     "completion_tokens": 353,
+     "latency_s": 2.7852906540000504,
+     "finish_reason": "stop",
+     "response_sha256": "055eee1bdf65f722",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 929,
+     "completion_tokens": 4096,
+     "latency_s": 35.65049172499994,
+     "finish_reason": "length",
+     "response_sha256": "5aed834e5029256f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5123,
+     "completion_tokens": 3802,
+     "latency_s": 33.004143795999994,
+     "finish_reason": "stop",
+     "response_sha256": "334bb4a396093762",
+     "answer": true
+    }
+   ],
+   "load_error": "IndentationError: expected an indented block after function definition on line 1 (candidate.py, line 188)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c148",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 393,
+     "completion_tokens": 105,
+     "latency_s": 0.8617056159999947,
+     "finish_reason": "stop",
+     "response_sha256": "c7f5f33ecedffe4c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 573,
+     "completion_tokens": 378,
+     "latency_s": 3.0291106700000228,
+     "finish_reason": "stop",
+     "response_sha256": "b496e63c01f9b01f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 988,
+     "completion_tokens": 1034,
+     "latency_s": 9.081774403000054,
+     "finish_reason": "stop",
+     "response_sha256": "00860149ce86e138",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c149",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 275,
+     "completion_tokens": 4096,
+     "latency_s": 36.013386799000045,
+     "finish_reason": "length",
+     "response_sha256": "4dc9ab6ff60b4ef4",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4424,
+     "completion_tokens": 4096,
+     "latency_s": 34.772906932999945,
+     "finish_reason": "length",
+     "response_sha256": "bc1e3d2c722b0228",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8573,
+     "completion_tokens": 3336,
+     "latency_s": 28.24281775700001,
+     "finish_reason": "stop",
+     "response_sha256": "65f8f0cc5c64d726",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated triple-quoted string literal (detected at line 130) (candidate.py, line 4)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c156",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 574,
+     "completion_tokens": 47,
+     "latency_s": 0.4253817510000317,
+     "finish_reason": "stop",
+     "response_sha256": "30a3fbf32cb2744f",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 829,
+     "completion_tokens": 303,
+     "latency_s": 2.717545165000047,
+     "finish_reason": "stop",
+     "response_sha256": "1e62e1bf2d34b879",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1240,
+     "completion_tokens": 4096,
+     "latency_s": 36.259846689999904,
+     "finish_reason": "length",
+     "response_sha256": "fdd8c94fceafaf32",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c159",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 447,
+     "completion_tokens": 4096,
+     "latency_s": 36.416727105000064,
+     "finish_reason": "length",
+     "response_sha256": "aa02783fd65a0859",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4581,
+     "completion_tokens": 4096,
+     "latency_s": 34.181830676999994,
+     "finish_reason": "length",
+     "response_sha256": "ab72f38d74265363",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8715,
+     "completion_tokens": 1669,
+     "latency_s": 14.362037740999995,
+     "finish_reason": "stop",
+     "response_sha256": "8e7ab59adeda89dd",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c168",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 512,
+     "completion_tokens": 346,
+     "latency_s": 2.877693493000038,
+     "finish_reason": "stop",
+     "response_sha256": "6094fb6c318e9705",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 959,
+     "completion_tokens": 101,
+     "latency_s": 0.9010049459999436,
+     "finish_reason": "stop",
+     "response_sha256": "185c07935ebf211c",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1152,
+     "completion_tokens": 4096,
+     "latency_s": 36.16043321300003,
+     "finish_reason": "length",
+     "response_sha256": "864647d9c3e932f8",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated triple-quoted string literal (detected at line 170) (candidate.py, line 5)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c174",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 540,
+     "completion_tokens": 712,
+     "latency_s": 6.559981195999967,
+     "finish_reason": "stop",
+     "response_sha256": "cbafdad4462db17b",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1344,
+     "completion_tokens": 4096,
+     "latency_s": 34.890621370000076,
+     "finish_reason": "length",
+     "response_sha256": "8b65aa533cef56e1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5496,
+     "completion_tokens": 4096,
+     "latency_s": 34.04247120000002,
+     "finish_reason": "length",
+     "response_sha256": "7d825e84d48324f1",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c179",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 570,
+     "completion_tokens": 119,
+     "latency_s": 1.1622058529999322,
+     "finish_reason": "stop",
+     "response_sha256": "dea9ff5109e51491",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 804,
+     "completion_tokens": 4096,
+     "latency_s": 35.27889380600004,
+     "finish_reason": "length",
+     "response_sha256": "e80a4824f0abf218",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4950,
+     "completion_tokens": 4096,
+     "latency_s": 34.44610541399993,
+     "finish_reason": "length",
+     "response_sha256": "02a3fa4437c59d4d",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 29) (candidate.py, line 29)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c195",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 506,
+     "completion_tokens": 4096,
+     "latency_s": 34.88930083299999,
+     "finish_reason": "length",
+     "response_sha256": "1c0e3a1814d4b837",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1042,
+     "completion_tokens": 4096,
+     "latency_s": 34.04155696099997,
+     "finish_reason": "length",
+     "response_sha256": "ad28a4b2b9252e36",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5188,
+     "completion_tokens": 3589,
+     "latency_s": 24.076929113000006,
+     "finish_reason": "stop",
+     "response_sha256": "2c995bef6f3aaa5f",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 86) (candidate.py, line 86)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c201",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 388,
+     "completion_tokens": 136,
+     "latency_s": 1.1798377869999968,
+     "finish_reason": "stop",
+     "response_sha256": "495f51d9eeabfb96",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 648,
+     "completion_tokens": 98,
+     "latency_s": 0.9094349210000701,
+     "finish_reason": "stop",
+     "response_sha256": "ce1b5f4602995fc8",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 870,
+     "completion_tokens": 68,
+     "latency_s": 0.6227519489999622,
+     "finish_reason": "stop",
+     "response_sha256": "8f38708425d173f8",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 5)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c204",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 2,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 346,
+     "completion_tokens": 365,
+     "latency_s": 3.204444241000033,
+     "finish_reason": "stop",
+     "response_sha256": "51750457ebb79533",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 776,
+     "completion_tokens": 42,
+     "latency_s": 0.3936482630000455,
+     "finish_reason": "stop",
+     "response_sha256": "897b1108aa55065a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 883,
+     "completion_tokens": 43,
+     "latency_s": 0.5339329879999468,
+     "finish_reason": "stop",
+     "response_sha256": "db993b67ed040068",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c205",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 328,
+     "completion_tokens": 247,
+     "latency_s": 2.1309360280000647,
+     "finish_reason": "stop",
+     "response_sha256": "8065da83397eef19",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 655,
+     "completion_tokens": 4096,
+     "latency_s": 34.15529969299996,
+     "finish_reason": "length",
+     "response_sha256": "d7fd05ea80485a73",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4800,
+     "completion_tokens": 3665,
+     "latency_s": 28.533838697999954,
+     "finish_reason": "stop",
+     "response_sha256": "9f706ab398cc8e15",
+     "answer": true
+    }
+   ],
+   "load_error": "IndentationError: unexpected indent (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c209",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 420,
+     "completion_tokens": 4096,
+     "latency_s": 34.08621259400002,
+     "finish_reason": "length",
+     "response_sha256": "ed5f85e322bf1e01",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4582,
+     "completion_tokens": 4096,
+     "latency_s": 31.80780384100001,
+     "finish_reason": "length",
+     "response_sha256": "829237d3891ed042",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8719,
+     "completion_tokens": 4096,
+     "latency_s": 26.387327988000038,
+     "finish_reason": "length",
+     "response_sha256": "167e5fb9b4408bd0",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated string literal (detected at line 34) (candidate.py, line 34)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c210",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 520,
+     "completion_tokens": 175,
+     "latency_s": 1.5047705999999152,
+     "finish_reason": "stop",
+     "response_sha256": "b86de896528682e3",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 800,
+     "completion_tokens": 215,
+     "latency_s": 2.0265774309999642,
+     "finish_reason": "stop",
+     "response_sha256": "42bb382f72c0d226",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1063,
+     "completion_tokens": 4096,
+     "latency_s": 34.34491995199994,
+     "finish_reason": "length",
+     "response_sha256": "97ba48bb2ef7c926",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c215",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 474,
+     "completion_tokens": 1039,
+     "latency_s": 8.624414118000004,
+     "finish_reason": "stop",
+     "response_sha256": "c4a3d173df6cea40",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1589,
+     "completion_tokens": 4096,
+     "latency_s": 34.44212225299998,
+     "finish_reason": "length",
+     "response_sha256": "7d87f60d6655df9a",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 5722,
+     "completion_tokens": 3595,
+     "latency_s": 25.954073575000052,
+     "finish_reason": "stop",
+     "response_sha256": "cad357284b9bc740",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: unterminated triple-quoted string literal (detected at line 166) (candidate.py, line 126)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c219",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 471,
+     "completion_tokens": 4096,
+     "latency_s": 34.253752655000085,
+     "finish_reason": "length",
+     "response_sha256": "86f643cd49426424",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4617,
+     "completion_tokens": 4096,
+     "latency_s": 30.325849700999925,
+     "finish_reason": "length",
+     "response_sha256": "0cd86dddffbbf6d5",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 8752,
+     "completion_tokens": 4096,
+     "latency_s": 25.47458158699999,
+     "finish_reason": "length",
+     "response_sha256": "609241715b3b1172",
+     "answer": true
+    }
+   ],
+   "load_error": "KeyError: 'f'",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c222",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 445,
+     "completion_tokens": 57,
+     "latency_s": 0.5601442910000287,
+     "finish_reason": "stop",
+     "response_sha256": "81d3c1d71fa10ee1",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 568,
+     "completion_tokens": 2158,
+     "latency_s": 17.78935125499993,
+     "finish_reason": "stop",
+     "response_sha256": "3483af3e1620ee08",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 2772,
+     "completion_tokens": 2706,
+     "latency_s": 23.062552077999953,
+     "finish_reason": "stop",
+     "response_sha256": "5d2ced0b7c504387",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 78)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c229",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 469,
+     "completion_tokens": 574,
+     "latency_s": 4.793470182999954,
+     "finish_reason": "stop",
+     "response_sha256": "cd90da534b34b1bd",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1079,
+     "completion_tokens": 98,
+     "latency_s": 0.9830529430000752,
+     "finish_reason": "stop",
+     "response_sha256": "c7cf64f861447336",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 1243,
+     "completion_tokens": 4096,
+     "latency_s": 34.371339759999955,
+     "finish_reason": "length",
+     "response_sha256": "bfe74ce217db1bd4",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c232",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 253,
+     "completion_tokens": 42,
+     "latency_s": 0.3645750959999532,
+     "finish_reason": "stop",
+     "response_sha256": "70f79de9aeb72421",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 348,
+     "completion_tokens": 46,
+     "latency_s": 0.3966576249999889,
+     "finish_reason": "stop",
+     "response_sha256": "45de94d14f80af0e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 447,
+     "completion_tokens": 52,
+     "latency_s": 0.4456578870000385,
+     "finish_reason": "stop",
+     "response_sha256": "42145f0a4857a5f2",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c238",
+   "visible_pass": true,
+   "hidden_pass": true,
+   "hidden_passed_tests": 24,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 396,
+     "completion_tokens": 264,
+     "latency_s": 2.219410400000015,
+     "finish_reason": "stop",
+     "response_sha256": "6adcafcf2fd6e291",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 734,
+     "completion_tokens": 2572,
+     "latency_s": 21.582762702999958,
+     "finish_reason": "stop",
+     "response_sha256": "ac80a58289da2c8e",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3383,
+     "completion_tokens": 480,
+     "latency_s": 4.219792237999968,
+     "finish_reason": "stop",
+     "response_sha256": "43ed0c2fbd2dcf81",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c243",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 388,
+     "completion_tokens": 75,
+     "latency_s": 0.6190216060000466,
+     "finish_reason": "stop",
+     "response_sha256": "97acfdcb207b35ed",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 530,
+     "completion_tokens": 153,
+     "latency_s": 1.2534745709999697,
+     "finish_reason": "stop",
+     "response_sha256": "072fd2ebcd80b396",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 759,
+     "completion_tokens": 4096,
+     "latency_s": 34.50583244200004,
+     "finish_reason": "length",
+     "response_sha256": "2e4aa9d0bdd1ba18",
+     "answer": true
+    }
+   ],
+   "load_error": "SyntaxError: invalid syntax (candidate.py, line 1)",
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c244",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 369,
+     "completion_tokens": 180,
+     "latency_s": 1.6460193949999393,
+     "finish_reason": "stop",
+     "response_sha256": "21c3dcff1c096156",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 626,
+     "completion_tokens": 4096,
+     "latency_s": 34.27717549099998,
+     "finish_reason": "length",
+     "response_sha256": "b58ee3d9724a8470",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 4761,
+     "completion_tokens": 58,
+     "latency_s": 0.6196611789999906,
+     "finish_reason": "stop",
+     "response_sha256": "f96d9356bf997b87",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  },
+  {
+   "id": "list_functions/c250",
+   "visible_pass": false,
+   "hidden_pass": false,
+   "hidden_passed_tests": 0,
+   "attempts": 3,
+   "calls": [
+    {
+     "prompt_tokens": 572,
+     "completion_tokens": 2696,
+     "latency_s": 22.61331778100009,
+     "finish_reason": "stop",
+     "response_sha256": "7926975942a52743",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3299,
+     "completion_tokens": 269,
+     "latency_s": 2.2821562740000445,
+     "finish_reason": "stop",
+     "response_sha256": "c71b8e0b57eb10db",
+     "answer": true
+    },
+    {
+     "prompt_tokens": 3598,
+     "completion_tokens": 1639,
+     "latency_s": 13.172665317999986,
+     "finish_reason": "stop",
+     "response_sha256": "e279be455c57aba1",
+     "answer": true
+    }
+   ],
+   "load_error": null,
+   "isolation": [
+    "fresh-process",
+    "isolated-mode",
+    "empty-cwd",
+    "timeout",
+    "rlimits",
+    "no-network"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "work": {
+  "dev592": {
+   "new default": {
+    "tasks": 592,
+    "hidden_valid": 183,
+    "wrong": 2,
+    "units": 481980108635746,
+    "wall_s": 769.121,
+    "mh2 skipped": 28,
+    "bank: deposited": 3420336077576.948,
+    "bank: bonus paid": 92.009,
+    "bank: solves with a bonus": 525,
+    "bank: withdrawn": 16.207
+   },
+   "current default": {
+    "tasks": 592,
+    "hidden_valid": 182,
+    "wrong": 2,
+    "units": 483359172545016,
+    "wall_s": 775.318,
+    "mh2 skipped": 0,
+    "bank: deposited": 0,
+    "bank: bonus paid": 0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0
+   }
+  },
+  "dev83": {
+   "new default": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong": 6,
+    "units": 52545548414850,
+    "wall_s": 88.829,
+    "mh2 skipped": 3,
+    "bank: deposited": 338228483029.0,
+    "bank: bonus paid": 1.086,
+    "bank: solves with a bonus": 11,
+    "bank: withdrawn": 0.339
+   },
+   "current default": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong": 6,
+    "units": 53285320092438,
+    "wall_s": 90.854,
+    "mh2 skipped": 0,
+    "bank: deposited": 0,
+    "bank: bonus paid": 0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0
+   }
+  },
+  "sm55": {
+   "new default": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong": 1,
+    "units": 35288292616026,
+    "wall_s": 58.229,
+    "mh2 skipped": 7,
+    "bank: deposited": 1249648883011.456,
+    "bank: bonus paid": 3.081,
+    "bank: solves with a bonus": 17,
+    "bank: withdrawn": 0.87
+   },
+   "current default": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong": 1,
+    "units": 38245940069620,
+    "wall_s": 64.458,
+    "mh2 skipped": 0,
+    "bank: deposited": 0,
+    "bank: bonus paid": 0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0
+   }
+  }
+ },
+ "diffs": [
+  {
+   "set": "dev592",
+   "task": "S1A:S1-A-L1-12",
+   "new": [
+    "conceptgraph-v1",
+    true,
+    false
+   ],
+   "current": [
+    null,
+    false,
+    false
+   ],
+   "new mh": "policy skip",
+   "bank": {
+    "bonus": 0.133003,
+    "bank_before": 1.330034,
+    "unit": "units",
+    "deposited": 0.0,
+    "withdrawn": 0.128067,
+    "bank_after": 1.201968
+   }
+  }
+ ],
+ "total (work): hidden-valid, wrong, units": {
+  "new": [
+   244,
+   9,
+   569813949666622
+  ],
+  "current": [
+   243,
+   9,
+   574890432707074
+  ]
+ },
+ "wall_dev83 (3 runs, arms rotated)": {
+  "new": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     31,
+     11,
+     456.503
+    ],
+    [
+     31,
+     11,
+     456.823
+    ],
+    [
+     31,
+     11,
+     457.299
+    ]
+   ],
+   "median total wall s": 456.823,
+   "median hidden-valid": 31
+  },
+  "current": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     30,
+     11,
+     470.74
+    ],
+    [
+     30,
+     11,
+     471.013
+    ],
+    [
+     30,
+     11,
+     471.837
+    ]
+   ],
+   "median total wall s": 471.013,
+   "median hidden-valid": 30
+  }
+ },
+ "rule": {
+  "1 total work units not higher": true,
+  "2 hidden-valid not lower on any set": true,
+  "3 total wrong fits not higher": true,
+  "4 median total wall not higher": true,
+  "5 median wall hidden-valid not lower": true
+ },
+ "verdict": "KEEP META1V2 IN THE DEFAULT"
+}

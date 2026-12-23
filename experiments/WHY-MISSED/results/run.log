@@ -1,0 +1,131 @@
+
+=== 2026-12-22T13:25:28Z [0 min] 0 data (hashes only)
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+cff1f55b0b07a82edc1e28ab92729461dd43ac22377100f45e2d5dd6b16a7445  /root/exn/data/oracle2/families/S0.json
+7f854501ec8417294c9d583404ede5229a5346871a0b5ab2b7f3b422832f2d2b  /root/exn/data/oracle2/families/S1.json
+462a19cb37edfaa19ad1438dddc024c8d22e57198ad42f78ac3f76b34af6c83e  /root/exn/data/oracle2/families/S2.json
+a536d66c5eb4201f8c69b7d1d974588fccdfd588fa67e5c5a71b6808942571dd  /root/exn/data/oracle2/families/S3.json
+no witness file
+
+=== 2026-12-22T13:25:28Z [0 min] 1 build, unit gate, made-up control under python and native3
+OK
+WHY-MISSED CONTROL PASSED python
+WHY-MISSED CONTROL PASSED native3
+repo_commit: archive
+Model name:                              AMD EPYC 9655 96-Core Processor
+BIOS Model name:                         pc-q35-10.2  CPU @ 2.0GHz
+Python 3.12.3
+workers 8
+
+=== 2026-12-22T13:29:56Z [4 min] 2 identity, tool off and on
+ "rows_differing": 0,
+
+=== 2026-12-22T13:36:20Z [10 min] 3 default single shot, work 10 s, then asking
+tasks: 592
+
+=== 2026-12-22T14:29:05Z [63 min] 4 learning run (ONE REI ON), without and with the tool
+ "rows_differing": 0,
+tasks: 592
+
+=== 2026-12-22T15:12:59Z [107 min] 5 reports
+WHY MISSED  first step of the known solution she did not produce, by cause (failures)
+cause                                         run
+a  form: outside what her search builds         0
+b  level or budget not reached                111
+c  built, but dropped                           0
+d  in her library, not offered                 15
+e  parts there, never combined                  3
+f  a wrong program was returned                 1
+?  cannot tell                                278
+failures                                      408
+-- run: reasons
+     260  ?: not built when asked (form or depth)
+       1  ?: tool error
+      17  ?: within the completed levels, yet not kept
+     102  b: a stage builds it when given its whole budget
+       3  b: its input was produced by another stage only
+       6  b: needs a higher level than was completed
+      15  d: owned, not offered: not a learned entry
+       3  e: a stage builds it when given its whole budget
+       1  f: a wrong program was returned
+   first missed: {'earlier step': 335, 'kind concept': 362, 'last step': 71, 'kind join': 44}   concept steps (all / produced / owned / offered): solved 55/29/7/7; failed 886/88/43/0
+   tool errors 1, observer errors 0, valid True; cannot tell 0.6814 of failures, informative False
+WHY MISSED  first step of the known solution she did not produce, by cause (failures)
+cause                                         run
+a  form: outside what her search builds         0
+b  level or budget not reached                 51
+c  built, but dropped                           0
+d  in her library, not offered                 29
+e  parts there, never combined                  9
+f  a wrong program was returned                 2
+?  cannot tell                                311
+failures                                      402
+-- run: reasons
+     250  ?: not built when asked (form or depth)
+       2  ?: tool error
+      59  ?: within the completed levels, yet not kept
+      34  b: a stage builds it when given its whole budget
+       8  b: its input was produced by another stage only
+       9  b: needs a higher level than was completed
+       4  d: owned, not offered: cut by the cap
+      25  d: owned, not offered: demoted
+       3  e: a stage builds it when given its whole budget
+       1  e: its input was produced by another stage only
+       5  e: needs a higher level than was completed
+       2  f: a wrong program was returned
+   first missed: {'earlier step': 323, 'kind concept': 352, 'last step': 76, 'kind join': 47}   concept steps (all / produced / owned / offered): solved 72/36/19/13; failed 867/114/197/57
+   tool errors 2, observer errors 0, valid True; cannot tell 0.7736 of failures, informative False
+-- run: FIVE STEPS (learning run; failed level 2 and 3 tasks: 299, with every needed concept right before: 28)
+   needed concept got as far as             tasks concepts
+   never solved alone                         270      410
+   solved alone, wrongly                        0        0
+   right, not kept as an entry                 24      197
+   an entry, not offered                        4      140
+   offered, not used                            1       56
+   every part used, still failed                0        0
+   not offered because: {'demoted': 130, 'an equal entry was offered': 1, 'cut by the cap': 8, 'not a learned entry': 1}; right before but not produced now: 278 concepts; single-concept tasks right 34 of 96, kept: {'stored': 6, 'already an entry': 20, 'unknown operator': 8}
+moves: {'? -> b': 6, '? -> e': 1, 'b -> ?': 37, 'b -> d': 18, 'b -> e': 5, 'b -> solved': 8, 'd -> b': 2, 'd -> e': 1, 'd -> solved': 1, 'e -> ?': 1, 'solved -> ?': 2, 'solved -> f': 1}
+
+=== 2026-12-22T15:13:00Z [107 min] 6 kill test of step replay (counts only)
+{
+ "n": 100,
+ "claim_opens": 92,
+ "random_opens": 67,
+ "concepts": 218,
+ "claimed": 145,
+ "conditions": {
+  "opens": true,
+  "cover": true,
+  "lead": true
+ },
+ "verdict": "SURVIVES",
+ "claim_empty": 5,
+ "claim_complete": 42,
+ "partial": {
+  "n": 53,
+  "claim_opens": 45,
+  "random_opens": 20
+ },
+ "self_solved": 73,
+ "self_solved_right": 57,
+ "self_solved_not_storable": 34,
+ "failures": 408,
+ "eligible": 295,
+ "drawn": 100,
+ "errors": 0,
+ "skipped": 37,
+ "drawn_by_missing": {
+  "1": 20,
+  "2": 44,
+  "3": 34,
+  "4": 2
+ }
+}
+WHY-MISSED DONE in 109 min

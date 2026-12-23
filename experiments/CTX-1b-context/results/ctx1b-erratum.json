@@ -1,0 +1,119 @@
+{
+ "note": "Frozen summary per-arm cold-start, control, realized-computation and mechanism totals included the determinism replicate. Corrected values below use the primary replicate only. Paired analyses, the rule evaluation and the manipulation check were already primary-only and are unchanged.",
+ "primary only (corrected)": {
+  "FRESH": {
+   "sessions": 32,
+   "cold starts (total)": 10,
+   "controls (total)": 140,
+   "task CPU s": 16464.9,
+   "candidates tried": 46488881,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL": {
+   "sessions": 32,
+   "cold starts (total)": 10,
+   "controls (total)": 140,
+   "task CPU s": 16762.4,
+   "candidates tried": 46512009,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL+MEM": {
+   "sessions": 32,
+   "cold starts (total)": 10,
+   "controls (total)": 144,
+   "task CPU s": 16774.9,
+   "candidates tried": 46281635,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL+MEM+ACT": {
+   "sessions": 32,
+   "cold starts (total)": 23,
+   "controls (total)": 147,
+   "task CPU s": 18822.4,
+   "candidates tried": 42539258,
+   "solutions using an activated memory": 118
+  },
+  "LOCAL+MEM+RAND": {
+   "sessions": 32,
+   "cold starts (total)": 13,
+   "controls (total)": 134,
+   "task CPU s": 19245.0,
+   "candidates tried": 43056458,
+   "solutions using an activated memory": 23
+  }
+ },
+ "as reported (all records incl. determinism replicate)": {
+  "FRESH": {
+   "sessions": 40,
+   "cold starts (total)": 12,
+   "controls (total)": 180,
+   "task CPU s": 20642.5,
+   "candidates tried": 58024923,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL": {
+   "sessions": 40,
+   "cold starts (total)": 12,
+   "controls (total)": 180,
+   "task CPU s": 20968.2,
+   "candidates tried": 58050246,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL+MEM": {
+   "sessions": 40,
+   "cold starts (total)": 12,
+   "controls (total)": 186,
+   "task CPU s": 20978.5,
+   "candidates tried": 57742755,
+   "solutions using an activated memory": 0
+  },
+  "LOCAL+MEM+ACT": {
+   "sessions": 40,
+   "cold starts (total)": 31,
+   "controls (total)": 190,
+   "task CPU s": 23613.6,
+   "candidates tried": 52774005,
+   "solutions using an activated memory": 153
+  },
+  "LOCAL+MEM+RAND": {
+   "sessions": 40,
+   "cold starts (total)": 16,
+   "controls (total)": 173,
+   "task CPU s": 24140.1,
+   "candidates tried": 53598606,
+   "solutions using an activated memory": 31
+  }
+ },
+ "L1-L3 sessions 2-8 per stream (primary)": {
+  "FRESH": {
+   "F0-F3:XYZW": 7,
+   "F0-F3:ZWXY": 11,
+   "F4-F7:XYZW": 10,
+   "F4-F7:ZWXY": 9
+  },
+  "LOCAL": {
+   "F0-F3:XYZW": 7,
+   "F0-F3:ZWXY": 11,
+   "F4-F7:XYZW": 10,
+   "F4-F7:ZWXY": 9
+  },
+  "LOCAL+MEM": {
+   "F0-F3:XYZW": 7,
+   "F0-F3:ZWXY": 11,
+   "F4-F7:XYZW": 10,
+   "F4-F7:ZWXY": 9
+  },
+  "LOCAL+MEM+ACT": {
+   "F0-F3:XYZW": 14,
+   "F0-F3:ZWXY": 18,
+   "F4-F7:XYZW": 11,
+   "F4-F7:ZWXY": 10
+  },
+  "LOCAL+MEM+RAND": {
+   "F0-F3:XYZW": 7,
+   "F0-F3:ZWXY": 12,
+   "F4-F7:XYZW": 8,
+   "F4-F7:ZWXY": 10
+  }
+ }
+}

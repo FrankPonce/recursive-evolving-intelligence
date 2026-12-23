@@ -1,0 +1,9595 @@
+[
+ {
+  "id": "SM0-D1-parity-T",
+  "format": "T",
+  "level": 0,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 13,
+  "depth": 5,
+  "fuel_max": 101,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 178,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 11,
+   "depth": 5,
+   "fuel_max": 83,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0110"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D1-parity-P",
+  "format": "P",
+  "level": 1,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 15,
+  "depth": 7,
+  "fuel_max": 103,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 180,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 7,
+   "fuel_max": 85,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_0110"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_2"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D1-parity-C1",
+  "format": "C1",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 15,
+  "depth": 6,
+  "fuel_max": 119,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 210,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0110"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D1-symparity2-T",
+  "format": "T",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_fdiv",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 16,
+  "depth": 6,
+  "fuel_max": 128,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 226,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_001110"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D1-symparity2-P",
+  "format": "P",
+  "level": 2,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_fdiv",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 18,
+  "depth": 8,
+  "fuel_max": 130,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 228,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_001110"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D1-symparity2-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mul",
+     [
+      "d_mod",
+      [
+       "subtract",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 18,
+  "depth": 7,
+  "fuel_max": 146,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 258,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 15,
+   "depth": 6,
+   "fuel_max": 119,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0220"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-T",
+  "format": "T",
+  "level": 0,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 13,
+  "depth": 5,
+  "fuel_max": 101,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 178,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 11,
+   "depth": 5,
+   "fuel_max": 83,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_011220"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-P",
+  "format": "P",
+  "level": 1,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 15,
+  "depth": 7,
+  "fuel_max": 103,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 180,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 7,
+   "fuel_max": 85,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_011220"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_2"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_mod",
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 23,
+  "depth": 6,
+  "fuel_max": 183,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 323,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 18,
+   "depth": 6,
+   "fuel_max": 138,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_100"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_011220"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_2"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk32-C1",
+  "format": "C1",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 15,
+  "depth": 6,
+  "fuel_max": 119,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 210,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010001100"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-T",
+  "format": "T",
+  "level": 0,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 13,
+  "depth": 5,
+  "fuel_max": 101,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 178,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 11,
+   "depth": 5,
+   "fuel_max": 83,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_012123234340401"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-P",
+  "format": "P",
+  "level": 1,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 15,
+  "depth": 7,
+  "fuel_max": 103,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 180,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 7,
+   "fuel_max": 85,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_012123234340401"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_mod",
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k5",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 23,
+  "depth": 6,
+  "fuel_max": 183,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 323,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 18,
+   "depth": 6,
+   "fuel_max": 138,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_10000"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_012123234340401"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-C1",
+  "format": "C1",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_mod",
+     [
+      "subtract",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 15,
+  "depth": 6,
+  "fuel_max": 119,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 210,
+  "long_within_caps": true,
+  "with_literals": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0120000120000122000112000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_5"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D2-modk53-C2",
+  "format": "C2",
+  "level": 3,
+  "program": [
+   "e_bfs",
+   [
+    "d_mod",
+    [
+     "add",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k5",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "d_k3",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 13,
+  "depth": 4,
+  "fuel_max": 77,
+  "binding": [],
+  "within_caps": true,
+  "needs": "e_bfs",
+  "long_correct": null,
+  "long_fuel_max": null,
+  "long_within_caps": null,
+  "with_literals": {
+   "nodes": 11,
+   "depth": 4,
+   "fuel_max": 67,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 85,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null,
+   "program": [
+    "e_bfs",
+    [
+     "d_nth",
+     [
+      "t_012123234340401"
+     ],
+     [
+      "add",
+      [
+       "d_mul",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "c_3"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_snoc",
+     [
+      "input"
+     ],
+     [
+      "c_3"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-T",
+  "format": "T",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_mod",
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 21,
+  "depth": 6,
+  "fuel_max": 173,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 306,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 17,
+   "depth": 6,
+   "fuel_max": 137,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010120200"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-P",
+  "format": "P",
+  "level": 2,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "equal",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_mod",
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 23,
+  "depth": 8,
+  "fuel_max": 175,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 308,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 19,
+   "depth": 8,
+   "fuel_max": 139,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_010120200"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 31,
+  "depth": 7,
+  "fuel_max": 255,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 451,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 24,
+   "depth": 7,
+   "fuel_max": 192,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_010120200"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset3-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_mod",
+        [
+         "add",
+         [
+          "d_nth",
+          [
+           "input"
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 33,
+  "depth": 9,
+  "fuel_max": 281,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 498,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 26,
+   "depth": 8,
+   "fuel_max": 218,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010201100"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-T",
+  "format": "T",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_mod",
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k5",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 21,
+  "depth": 6,
+  "fuel_max": 173,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 306,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 17,
+   "depth": 6,
+   "fuel_max": 137,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010120230340400"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-P",
+  "format": "P",
+  "level": 2,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "equal",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_mod",
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k5",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 23,
+  "depth": 8,
+  "fuel_max": 175,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 308,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 19,
+   "depth": 8,
+   "fuel_max": 139,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_010120230340400"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k4",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_mod",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 31,
+  "depth": 7,
+  "fuel_max": 255,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 451,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 24,
+   "depth": 7,
+   "fuel_max": 192,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_00001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_010120230340400"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_mod",
+        [
+         "add",
+         [
+          "d_nth",
+          [
+           "input"
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k5",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 33,
+  "depth": 9,
+  "fuel_max": 281,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 498,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 26,
+   "depth": 8,
+   "fuel_max": 218,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0100020100200102000110000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_5"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-reset5-C2",
+  "format": "C2",
+  "level": 3,
+  "program": [
+   "e_bfs",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_mod",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "d_k3",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 21,
+  "depth": 5,
+  "fuel_max": 181,
+  "binding": [],
+  "within_caps": true,
+  "needs": "e_bfs",
+  "long_correct": null,
+  "long_fuel_max": null,
+  "long_within_caps": null,
+  "with_literals": {
+   "nodes": 17,
+   "depth": 5,
+   "fuel_max": 147,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null,
+   "program": [
+    "e_bfs",
+    [
+     "d_nth",
+     [
+      "t_010120230340400"
+     ],
+     [
+      "add",
+      [
+       "d_mul",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "c_3"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_snoc",
+     [
+      "input"
+     ],
+     [
+      "c_3"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-T",
+  "format": "T",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_min",
+      [
+       "pair",
+       [
+        "add",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 22,
+  "depth": 7,
+  "fuel_max": 182,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 322,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 18,
+   "depth": 7,
+   "fuel_max": 146,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010120230330"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-P",
+  "format": "P",
+  "level": 2,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "equal",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_min",
+        [
+         "pair",
+         [
+          "add",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 24,
+  "depth": 9,
+  "fuel_max": 184,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 324,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 20,
+   "depth": 9,
+   "fuel_max": 148,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_010120230330"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_min",
+       [
+        "pair",
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 32,
+  "depth": 8,
+  "fuel_max": 264,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 467,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 25,
+   "depth": 8,
+   "fuel_max": 201,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_0001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_010120230330"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "equal",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "equal",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "add",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 30,
+  "depth": 8,
+  "fuel_max": 254,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 450,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 24,
+   "depth": 7,
+   "fuel_max": 200,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0100201020012000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_4"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D3-satreset4-C2",
+  "format": "C2",
+  "level": 3,
+  "program": [
+   "e_bfs",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k2",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_min",
+     [
+      "pair",
+      [
+       "add",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "d_k3",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 22,
+  "depth": 6,
+  "fuel_max": 141,
+  "binding": [],
+  "within_caps": true,
+  "needs": "e_bfs",
+  "long_correct": null,
+  "long_fuel_max": null,
+  "long_within_caps": null,
+  "with_literals": {
+   "nodes": 18,
+   "depth": 6,
+   "fuel_max": 116,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 76,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null,
+   "program": [
+    "e_bfs",
+    [
+     "d_nth",
+     [
+      "t_010120230330"
+     ],
+     [
+      "add",
+      [
+       "d_mul",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "c_3"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_snoc",
+     [
+      "input"
+     ],
+     [
+      "c_3"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D4-track6-T",
+  "format": "T",
+  "level": 1,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_max",
+     [
+      "pair",
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_min",
+       [
+        "pair",
+        [
+         "subtract",
+         [
+          "add",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k5",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 21,
+  "depth": 9,
+  "fuel_max": 173,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 306,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 17,
+   "depth": 9,
+   "fuel_max": 137,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_001012123234345455"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D4-track6-P",
+  "format": "P",
+  "level": 2,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_max",
+       [
+        "pair",
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_min",
+         [
+          "pair",
+          [
+           "subtract",
+           [
+            "add",
+            [
+             "d_head",
+             [
+              "input"
+             ]
+            ],
+            [
+             "d_last",
+             [
+              "input"
+             ]
+            ]
+           ],
+           [
+            "d_k1",
+            [
+             "input"
+            ]
+           ]
+          ],
+          [
+           "d_k5",
+           [
+            "input"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 23,
+  "depth": 11,
+  "fuel_max": 175,
+  "binding": [
+   "depth"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 308,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 19,
+   "depth": 11,
+   "fuel_max": 139,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_001012123234345455"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D4-track6-O",
+  "format": "O",
+  "level": 2,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_max",
+      [
+       "pair",
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_min",
+        [
+         "pair",
+         [
+          "subtract",
+          [
+           "add",
+           [
+            "d_head",
+            [
+             "input"
+            ]
+           ],
+           [
+            "d_last",
+            [
+             "input"
+            ]
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k5",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 31,
+  "depth": 10,
+  "fuel_max": 255,
+  "binding": [
+   "depth"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 451,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 24,
+   "depth": 10,
+   "fuel_max": 192,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_000001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_001012123234345455"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D4-track6-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "add",
+      [
+       "subtract",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 23,
+  "depth": 7,
+  "fuel_max": 191,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 338,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 19,
+   "depth": 6,
+   "fuel_max": 155,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_020000012000001200000120000012000001"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_6"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D4-track6-C2",
+  "format": "C2",
+  "level": 3,
+  "program": [
+   "e_bfs",
+   [
+    "d_max",
+    [
+     "pair",
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_min",
+      [
+       "pair",
+       [
+        "subtract",
+        [
+         "add",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k5",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "d_k3",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 21,
+  "depth": 8,
+  "fuel_max": 245,
+  "binding": [],
+  "within_caps": true,
+  "needs": "e_bfs",
+  "long_correct": null,
+  "long_fuel_max": null,
+  "long_within_caps": null,
+  "with_literals": {
+   "nodes": 17,
+   "depth": 8,
+   "fuel_max": 199,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 139,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null,
+   "program": [
+    "e_bfs",
+    [
+     "d_nth",
+     [
+      "t_001012123234345455"
+     ],
+     [
+      "add",
+      [
+       "d_mul",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "c_3"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_snoc",
+     [
+      "input"
+     ],
+     [
+      "c_3"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-T",
+  "format": "T",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 47,
+  "depth": 7,
+  "fuel_max": 407,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 722,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 35,
+   "depth": 7,
+   "fuel_max": 299,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_10200333"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-P",
+  "format": "P",
+  "level": 3,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 49,
+  "depth": 9,
+  "fuel_max": 409,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 724,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 37,
+   "depth": 9,
+   "fuel_max": 301,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_10200333"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_2"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-O",
+  "format": "O",
+  "level": 3,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 57,
+  "depth": 8,
+  "fuel_max": 489,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 867,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 42,
+   "depth": 8,
+   "fuel_max": 354,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_0001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_10200333"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_2"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a2-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 43,
+  "depth": 7,
+  "fuel_max": 371,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 658,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 32,
+   "depth": 7,
+   "fuel_max": 272,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_1000100000010000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_4"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-T",
+  "format": "T",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 63,
+  "depth": 8,
+  "fuel_max": 551,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 978,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 48,
+   "depth": 8,
+   "fuel_max": 416,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_010002030333"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-P",
+  "format": "P",
+  "level": 3,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_ifn",
+          [
+           "d_gt",
+           [
+            "d_last",
+            [
+             "input"
+            ]
+           ],
+           [
+            "d_k1",
+            [
+             "input"
+            ]
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k3",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 65,
+  "depth": 10,
+  "fuel_max": 553,
+  "binding": [
+   "nodes",
+   "depth",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 980,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 50,
+   "depth": 10,
+   "fuel_max": 418,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_010002030333"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-O",
+  "format": "O",
+  "level": 3,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k3",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 73,
+  "depth": 9,
+  "fuel_max": 633,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 1123,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 55,
+   "depth": 9,
+   "fuel_max": 471,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_0001"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_010002030333"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D5-lock3a3-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 25,
+  "depth": 6,
+  "fuel_max": 209,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 370,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 20,
+   "depth": 6,
+   "fuel_max": 164,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0100002000010000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_4"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-T",
+  "format": "T",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 31,
+  "depth": 7,
+  "fuel_max": 263,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 466,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 23,
+   "depth": 7,
+   "fuel_max": 191,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_101210"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-P",
+  "format": "P",
+  "level": 3,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 33,
+  "depth": 9,
+  "fuel_max": 265,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 468,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 25,
+   "depth": 9,
+   "fuel_max": 193,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_101210"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_2"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-O",
+  "format": "O",
+  "level": 3,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 41,
+  "depth": 8,
+  "fuel_max": 345,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 611,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 30,
+   "depth": 8,
+   "fuel_max": 246,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_100"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_101210"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_2"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x2s11-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 23,
+  "depth": 6,
+  "fuel_max": 191,
+  "binding": [],
+  "within_caps": true,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 338,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 18,
+   "depth": 6,
+   "fuel_max": 146,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_100001100"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-T",
+  "format": "T",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 47,
+  "depth": 8,
+  "fuel_max": 407,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 722,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 36,
+   "depth": 8,
+   "fuel_max": 308,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_121011101"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-P",
+  "format": "P",
+  "level": 3,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_ifn",
+          [
+           "d_gt",
+           [
+            "d_last",
+            [
+             "input"
+            ]
+           ],
+           [
+            "d_k0",
+            [
+             "input"
+            ]
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k1",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 49,
+  "depth": 10,
+  "fuel_max": 409,
+  "binding": [
+   "nodes",
+   "depth",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 724,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 38,
+   "depth": 10,
+   "fuel_max": 310,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_121011101"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_3"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-O",
+  "format": "O",
+  "level": 3,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "d_gt",
+     [
+      "input"
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 56,
+  "depth": 9,
+  "fuel_max": 480,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 851,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 43,
+   "depth": 9,
+   "fuel_max": 363,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_011"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_121011101"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_3"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random3x3s12-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 43,
+  "depth": 7,
+  "fuel_max": 371,
+  "binding": [
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 658,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 33,
+   "depth": 7,
+   "fuel_max": 281,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_001010100"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_3"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-T",
+  "format": "T",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k3",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_k0",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 63,
+  "depth": 7,
+  "fuel_max": 551,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 978,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 47,
+   "depth": 7,
+   "fuel_max": 407,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 6,
+   "fuel_max": 101,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_12310320"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "c_2"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "c_0"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-P",
+  "format": "P",
+  "level": 3,
+  "program": [
+   "d_single",
+   [
+    "d_last",
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k3",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_ifn",
+         [
+          "d_gt",
+          [
+           "d_last",
+           [
+            "input"
+           ]
+          ],
+          [
+           "d_k0",
+           [
+            "input"
+           ]
+          ]
+         ],
+         [
+          "d_k2",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 65,
+  "depth": 9,
+  "fuel_max": 553,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 980,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 49,
+   "depth": 9,
+   "fuel_max": 409,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 15,
+   "depth": 8,
+   "fuel_max": 103,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "d_single",
+    [
+     "d_last",
+     [
+      "e_scan2",
+      [
+       "pair",
+       [
+        "d_nth",
+        [
+         "t_12310320"
+        ],
+        [
+         "add",
+         [
+          "d_mul",
+          [
+           "d_head",
+           [
+            "input"
+           ]
+          ],
+          [
+           "c_2"
+          ]
+         ],
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ]
+        ]
+       ],
+       [
+        "c_0"
+       ]
+      ],
+      [
+       "input"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-O",
+  "format": "O",
+  "level": 3,
+  "program": [
+   "h_map",
+   [
+    "d_ifn",
+    [
+     "d_gt",
+     [
+      "input"
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "input"
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_head",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k3",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_ifn",
+        [
+         "d_gt",
+         [
+          "d_last",
+          [
+           "input"
+          ]
+         ],
+         [
+          "d_k0",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  ],
+  "nodes": 80,
+  "depth": 8,
+  "fuel_max": 696,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 1235,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 59,
+   "depth": 8,
+   "fuel_max": 507,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 17,
+   "depth": 7,
+   "fuel_max": 129,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "h_map",
+    [
+     "d_nth",
+     [
+      "t_1101"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "e_scan2",
+     [
+      "pair",
+      [
+       "d_nth",
+       [
+        "t_12310320"
+       ],
+       [
+        "add",
+        [
+         "d_mul",
+         [
+          "d_head",
+          [
+           "input"
+          ]
+         ],
+         [
+          "c_2"
+         ]
+        ],
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ]
+      ],
+      [
+       "c_0"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-C1",
+  "format": "C1",
+  "level": 2,
+  "program": [
+   "e_scan2",
+   [
+    "pair",
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_nth",
+        [
+         "input"
+        ],
+        [
+         "d_k1",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k2",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k0",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_gt",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ],
+        [
+         "d_k2",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "input"
+   ]
+  ],
+  "nodes": 61,
+  "depth": 7,
+  "fuel_max": 533,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": null,
+  "long_correct": true,
+  "long_fuel_max": 946,
+  "long_within_caps": false,
+  "with_literals": {
+   "nodes": 46,
+   "depth": 7,
+   "fuel_max": 398,
+   "correct": true,
+   "within_caps": false,
+   "long_within_caps": false
+  },
+  "with_table": {
+   "nodes": 16,
+   "depth": 7,
+   "fuel_max": 128,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": true,
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "d_nth",
+      [
+       "t_0010010000011000"
+      ],
+      [
+       "add",
+       [
+        "d_mul",
+        [
+         "d_nth",
+         [
+          "input"
+         ],
+         [
+          "d_k1",
+          [
+           "input"
+          ]
+         ]
+        ],
+        [
+         "c_4"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "SM0-D6-random4x2s13-C2",
+  "format": "C2",
+  "level": 3,
+  "program": [
+   "e_bfs",
+   [
+    "d_ifn",
+    [
+     "d_gt",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k1",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_ifn",
+     [
+      "d_gt",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k3",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_ifn",
+      [
+       "d_gt",
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "d_k2",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  "nodes": 63,
+  "depth": 6,
+  "fuel_max": 295,
+  "binding": [
+   "nodes",
+   "fuel"
+  ],
+  "within_caps": false,
+  "needs": "e_bfs",
+  "long_correct": null,
+  "long_fuel_max": null,
+  "long_within_caps": null,
+  "with_literals": {
+   "nodes": 47,
+   "depth": 6,
+   "fuel_max": 219,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null
+  },
+  "with_table": {
+   "nodes": 13,
+   "depth": 5,
+   "fuel_max": 49,
+   "correct": true,
+   "within_caps": true,
+   "long_within_caps": null,
+   "program": [
+    "e_bfs",
+    [
+     "d_nth",
+     [
+      "t_12310320"
+     ],
+     [
+      "add",
+      [
+       "d_mul",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "c_2"
+       ]
+      ],
+      [
+       "d_last",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "d_snoc",
+     [
+      "input"
+     ],
+     [
+      "c_2"
+     ]
+    ]
+   ]
+  }
+ }
+]

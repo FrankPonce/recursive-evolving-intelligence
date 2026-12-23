@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Roadmap to the long-term goals</title><desc id="d">Roadmap. Built and measured: example-driven synthesis on one core, exact work accounting, a recursive named library, memory of solved programs, a write-once lineage, pre-registered experiments. In progress: procedural memory inside the learning loop, choosing which learned pieces to offer, text tasks. Planned: repeating the compounding result on fresh sealed tasks with today's system. Long-term goals, not built: a generalist learner across kinds of tasks, learning that makes later learning cheaper, and a body in the EDEN world whose learning reaches the solver.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5c6673"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="0" y="0" width="1200" height="520" rx="18" fill="#fbfaf7" stroke="#cdd3da"/>
+<text x="30" y="44" font-size="24" fill="#1c2430" font-weight="800" text-anchor="start">Where it is going</text>
+<text x="30" y="68" font-size="13" fill="#5c6673" font-weight="400" text-anchor="start">Built, in progress and planned work on the top row; the long-term goals below are not built or demonstrated.</text>
+<rect x="30" y="90" width="360" height="210" rx="10" fill="none" stroke="#b45309" stroke-width="2"/>
+<text x="48" y="120" font-size="16.5" fill="#b45309" font-weight="800" text-anchor="start">Built and measured</text>
+<text x="48" y="150" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">synthesis from examples on one core</text>
+<text x="48" y="172" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">exact work accounting, Python = Rust</text>
+<text x="48" y="194" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">a recursive library of named entries</text>
+<text x="48" y="216" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">memory of solved programs</text>
+<text x="48" y="238" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">pre-registered experiments,</text>
+<text x="48" y="260" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">negatives kept</text>
+<rect x="420" y="90" width="360" height="210" rx="10" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="438" y="120" font-size="16.5" fill="#0f766e" font-weight="800" text-anchor="start">In progress</text>
+<text x="438" y="150" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">procedural memory inside the</text>
+<text x="438" y="172" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">learning loop</text>
+<text x="438" y="194" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">choosing which pieces to offer</text>
+<text x="438" y="216" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">text tasks</text>
+<rect x="810" y="90" width="360" height="210" rx="10" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="828" y="120" font-size="16.5" fill="#334155" font-weight="800" text-anchor="start">Planned</text>
+<text x="828" y="150" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">repeat the compounding result</text>
+<text x="828" y="172" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">on fresh sealed tasks, with</text>
+<text x="828" y="194" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">today's system</text>
+<text x="828" y="216" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">a confirmatory run on material</text>
+<text x="828" y="238" font-size="13.5" fill="#1c2430" font-weight="400" text-anchor="start">REI has never seen</text>
+<path d="M392,195 L418,195" fill="none" stroke="#5c6673" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M782,195 L808,195" fill="none" stroke="#5c6673" stroke-width="1.6" stroke-dasharray="3 4" marker-end="url(#ah)"/>
+<rect x="30" y="324" width="1140" height="170" rx="16" fill="#f1ebfd" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="1 5"/>
+<text x="50" y="356" font-size="20" fill="#6d28d9" font-weight="800" text-anchor="start">Long-term goals (not built)</text>
+<text x="50" y="398" font-size="18.5" fill="#1c2430" font-weight="800" text-anchor="start" font-style="italic">A generalist learner</text>
+<text x="50" y="426" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">one REI that learns many kinds</text>
+<text x="50" y="447" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">of tasks, not one benchmark</text>
+<text x="425" y="398" font-size="18.5" fill="#1c2430" font-weight="800" text-anchor="start" font-style="italic">Learning that improves learning</text>
+<text x="425" y="426" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">what REI learns makes later</text>
+<text x="425" y="447" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">learning cheaper (not yet tested)</text>
+<text x="800" y="398" font-size="18.5" fill="#1c2430" font-weight="800" text-anchor="start" font-style="italic">A body in EDEN</text>
+<text x="800" y="426" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">learning in a world, with what is</text>
+<text x="800" y="447" font-size="14" fill="#5c6673" font-weight="400" text-anchor="start">learned there reaching the solver</text>
+<path d="M600,300 L600,322" fill="none" stroke="#5c6673" stroke-width="1.6" stroke-dasharray="1 4" marker-end="url(#ah)"/>
+</svg>

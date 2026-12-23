@@ -1,0 +1,83 @@
+
+=== 2026-12-21T02:11:00Z [0 min] 0 data
+
+=== 2026-12-21T02:11:00Z [0 min] 1 native build
+📦 Built wheel for abi3 Python ≥ 3.12 to dist/rei_native-0.0.1-cp312-abi3-manylinux_2_34_x86_64.whl
+
+=== 2026-12-21T02:11:38Z [0 min] 2 unit gate
+OK
+OK
+workers (one per physical core): 8; wall arm: 2 workers x 4 cores
+
+=== 2026-12-21T02:16:37Z [5 min] 3 Search equivalence (adaptive / forced batching = unbatched)
+batches 32, evaluated ahead 7776, committed 7776, discarded 0, inputs evaluated at commit 150
+TOTAL batched runs 480, mismatching 0
+batches 2660, evaluated ahead 203468, committed 181432, discarded 22036, inputs evaluated at commit 13572
+TOTAL batched runs 1920, mismatching 0; native vs Python mismatching 0
+batches 1708, evaluated ahead 88894, committed 61508, discarded 27386, inputs evaluated at commit 6670
+TOTAL batched runs 960, mismatching 0
+batches 3606, evaluated ahead 268714, committed 254976, discarded 13738, inputs evaluated at commit 20328
+TOTAL batched runs 1920, mismatching 0
+
+=== 2026-12-21T02:17:00Z [6 min] 4 throughput (candidates/s, alone)
+speed-short.txt:
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+speed: 6 deep tasks x factorial / contextual / typed, 4000 candidates per search, batch 256; elements per input 2.2-4.5 (adaptive threshold 16)
+  factorial    off 840,160/s, 2 thr 561,296/s (x0.67), 4 thr 589,205/s (x0.70), 8 thr 681,239/s (x0.81)
+  contextual   off 511,319/s, 2 thr 443,147/s (x0.87), 4 thr 544,791/s (x1.07), 8 thr 575,232/s (x1.12)
+  typed        off 532,473/s, 2 thr 368,778/s (x0.69), 4 thr 392,230/s (x0.74), 8 thr 403,987/s (x0.76)
+SPEED threads 2: 444,455 candidates/s vs 597,133 off (x0.74)
+SPEED threads 4: 493,235 candidates/s vs 597,133 off (x0.83)
+SPEED threads 8: 528,013 candidates/s vs 597,133 off (x0.88)
+SPEED-AUTO threads 2: 605,288 candidates/s vs 597,133 off (x1.014)
+SPEED-AUTO threads 4: 604,853 candidates/s vs 597,133 off (x1.013)
+SPEED-AUTO threads 8: 605,401 candidates/s vs 597,133 off (x1.014)
+speed runs mismatching: 0
+speed-long.txt:
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+speed: 6 deep tasks x factorial / contextual / typed, 2000 candidates per search, batch 256; elements per input 110.0-230.0 (adaptive threshold 16)
+  factorial    off 41,796/s, 2 thr 56,693/s (x1.36), 4 thr 81,844/s (x1.96), 8 thr 104,120/s (x2.49)
+  contextual   off 19,639/s, 2 thr 30,279/s (x1.54), 4 thr 46,058/s (x2.35), 8 thr 60,611/s (x3.09)
+  typed        off 18,814/s, 2 thr 24,671/s (x1.31), 4 thr 30,226/s (x1.61), 8 thr 31,900/s (x1.70)
+SPEED threads 2: 32,896 candidates/s vs 23,438 off (x1.40)
+SPEED threads 4: 44,766 candidates/s vs 23,438 off (x1.91)
+SPEED threads 8: 52,219 candidates/s vs 23,438 off (x2.23)
+SPEED-AUTO threads 2: 31,454 candidates/s vs 23,438 off (x1.342)
+SPEED-AUTO threads 4: 43,314 candidates/s vs 23,438 off (x1.848)
+SPEED-AUTO threads 8: 52,553 candidates/s vs 23,438 off (x2.242)
+speed runs mismatching: 0
+
+=== 2026-12-21T02:17:33Z [6 min] 5 per-task identity, work 1 s: adaptive (2 threads forced) vs off, 8 workers
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592 legacy-256: tasks 6 vs 6: ROWS IDENTICAL
+  batches: 0 ; native searches 0 batched 0 ; tasks with a batched search 0 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev83 legacy-256: tasks 6 vs 6: ROWS IDENTICAL
+  batches: 0 ; native searches 10 batched 0 ; tasks with a batched search 0 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592 seq-8192: tasks 6 vs 6: ROWS IDENTICAL
+  batches: 0 ; native searches 0 batched 0 ; tasks with a batched search 0 / 6
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+dev83 seq-8192: tasks 6 vs 6: ROWS IDENTICAL
+  batches: 0 ; native searches 10 batched 0 ; tasks with a batched search 0 / 6
+
+=== 2026-12-21T02:18:29Z [7 min] 6 wall 1 s on dev83: 2 workers x 4 cores, adaptive (default threads) vs off
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T02:18:59Z [7 min] VERDICT
+(a) equivalence 0 mismatches: True; work-10 s rows identical (4 pairs): True -> pass
+(b) short inputs, adaptive / off at 4 threads: x1.013 (>= 0.97) -> pass
+(c) long inputs, adaptive / off at 4 threads: x1.848 (>= 1.5) -> pass
+(d) wall legacy-256: hidden-valid off 1 adaptive 1; wrong fits off 3 adaptive 3 -> pass
+(d) wall seq-8192: hidden-valid off 1 adaptive 1; wrong fits off 3 adaptive 3 -> pass
+VERDICT: MAKE ADAPTIVE THE DEFAULT (rule met)
+PARALLEL-ADAPTIVE DONE in 7 min

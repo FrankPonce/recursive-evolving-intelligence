@@ -1,0 +1,36 @@
+{
+ "failed": 410,
+ "derived": 410,
+ "errors": 0,
+ "with_counted_spec": 348,
+ "with_owned_spec_only": 0,
+ "with_counted_by_kind": {
+  "map": 205,
+  "filter": 7,
+  "branch": 345
+ },
+ "with_owned_by_kind": {
+  "map": 3,
+  "filter": 1,
+  "branch": 8
+ },
+ "by_family": {
+  "S0": {
+   "tasks": 98,
+   "with_counted_spec": 92
+  },
+  "S1": {
+   "tasks": 108,
+   "with_counted_spec": 99
+  },
+  "S2": {
+   "tasks": 105,
+   "with_counted_spec": 84
+  },
+  "S3": {
+   "tasks": 99,
+   "with_counted_spec": 73
+  }
+ },
+ "mean_pool": 3998.8
+}

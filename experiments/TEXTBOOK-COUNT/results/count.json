@@ -1,0 +1,126 @@
+{
+ "textbook_sha256": "d3d19578f4eb4ea808f5fa75f405c58c84b254a81c4e9d59670735cd92dbf3ee",
+ "functions": 100,
+ "of them with k": 29,
+ "material": {
+  "concepts": 24,
+  "inputs": 40,
+  "solved alone": 12,
+  "fewest inputs left": 40,
+  "concepts with fewer than 30 inputs left": 0,
+  "constant": 0,
+  "identity": 0,
+  "distinct behaviors": 21,
+  "output is a list of numbers": 24
+ },
+ "concepts": {
+  "all": 24,
+  "she solves alone": 12,
+  "she does not": 12
+ },
+ "already hers": {
+  "all": 7,
+  "she solves alone": 6,
+  "she does not": 1
+ },
+ "chance control (up to two steps, no textbook)": {
+  "all": 3,
+  "she solves alone": 3,
+  "she does not": 0
+ },
+ "first 50": {
+  "equal": {
+   "all": 8,
+   "she solves alone": 4,
+   "she does not": 4
+  },
+  "one step (not equal)": {
+   "all": 3,
+   "she solves alone": 2,
+   "she does not": 1
+  },
+  "equal or one step": {
+   "all": 11,
+   "she solves alone": 6,
+   "she does not": 5
+  },
+  "of these already hers": {
+   "all": 4,
+   "she solves alone": 3,
+   "she does not": 1
+  },
+  "of these not already hers": {
+   "all": 7,
+   "she solves alone": 3,
+   "she does not": 4
+  },
+  "descriptive": {
+   "also agree on 400 further inputs": 11,
+   "also agree on 6 lists of 0 to 2 numbers": 11,
+   "equal or one step, element steps allowed": {
+    "all": 14,
+    "she solves alone": 9,
+    "she does not": 5
+   },
+   "of these not already hers": {
+    "all": 8,
+    "she solves alone": 4,
+    "she does not": 4
+   }
+  }
+ },
+ "all 100": {
+  "equal": {
+   "all": 8,
+   "she solves alone": 4,
+   "she does not": 4
+  },
+  "one step (not equal)": {
+   "all": 5,
+   "she solves alone": 4,
+   "she does not": 1
+  },
+  "equal or one step": {
+   "all": 13,
+   "she solves alone": 8,
+   "she does not": 5
+  },
+  "of these already hers": {
+   "all": 6,
+   "she solves alone": 5,
+   "she does not": 1
+  },
+  "of these not already hers": {
+   "all": 7,
+   "she solves alone": 3,
+   "she does not": 4
+  },
+  "descriptive": {
+   "also agree on 400 further inputs": 13,
+   "also agree on 6 lists of 0 to 2 numbers": 13,
+   "equal or one step, element steps allowed": {
+    "all": 14,
+    "she solves alone": 9,
+    "she does not": 5
+   },
+   "of these not already hers": {
+    "all": 8,
+    "she solves alone": 4,
+    "she does not": 4
+   }
+  }
+ },
+ "descriptive: chance control, element steps allowed": {
+  "all": 5,
+  "she solves alone": 5,
+  "she does not": 0
+ },
+ "decision": {
+  "equal or one step, first 50": 11,
+  "distinct behaviors among them": 10,
+  "needed": 6,
+  "verdict": "NOT DEAD",
+  "not solved alone and not already hers": 4,
+  "note": "at least 3 are new to her"
+ }
+}

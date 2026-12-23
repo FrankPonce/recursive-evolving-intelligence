@@ -1,0 +1,1 @@
+{"backend": "native3", "resolve": true, "placebo": true, "injection": true, "positive": true, "positive_detail": {"A": {"found": false, "hidden_ok": false, "units": 300011071940, "allowance": 300000000000}, "D": {"found": true, "hidden_ok": true, "units": 144097169350, "allowance": 300000000000}}, "charged": true}

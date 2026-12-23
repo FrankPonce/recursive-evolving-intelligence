@@ -1,0 +1,109 @@
+{
+ "work": {
+  "dev592": {
+   "default": [
+    175,
+    2
+   ],
+   "NC2": [
+    177,
+    2
+   ],
+   "tasks": [
+    592,
+    592
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    2,
+    2
+   ]
+  },
+  "dev83": {
+   "default": [
+    24,
+    6
+   ],
+   "NC2": [
+    25,
+    6
+   ],
+   "tasks": [
+    77,
+    77
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    1,
+    1
+   ]
+  },
+  "sm55": {
+   "default": [
+    36,
+    1
+   ],
+   "NC2": [
+    36,
+    1
+   ],
+   "tasks": [
+    55,
+    55
+   ],
+   "neuro_c2 route (fit, hidden-valid)": [
+    0,
+    0
+   ]
+  }
+ },
+ "gains": [
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-C-06",
+   "nc2_via": "neuro_c2",
+   "default_via": null,
+   "default_units": 812266808854
+  },
+  {
+   "set": "dev592",
+   "task": "S0B:S0-B-L2-02",
+   "nc2_via": "neuro_c2",
+   "default_via": null,
+   "default_units": 831037093526
+  },
+  {
+   "set": "dev83",
+   "task": "list_functions/c174",
+   "nc2_via": "neuro_c2",
+   "default_via": null,
+   "default_units": 818101985434
+  }
+ ],
+ "losses": [],
+ "wall_dev83": {
+  "default": [
+   31,
+   11
+  ],
+  "NC2": [
+   31,
+   11
+  ]
+ },
+ "total": {
+  "NEW+ALL+M2r+W2": [
+   235,
+   9
+  ],
+  "NEW+ALL+M2r+W2+NC2": [
+   238,
+   9
+  ]
+ },
+ "rule": {
+  "not lower on any work set": true,
+  "higher in total": true,
+  "wrong fits not higher": true,
+  "wall dev83 not lower": true
+ },
+ "verdict": "ADOPT NC2"
+}

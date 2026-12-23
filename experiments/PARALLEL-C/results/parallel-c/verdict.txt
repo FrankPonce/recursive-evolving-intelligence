@@ -1,0 +1,4 @@
+work-budget rows identical (4 pairs): True
+wall legacy-256: hidden-valid off 31 on 30; wrong fits off 12 on 12; visible fit off 48 on 47 -> FAIL
+wall seq-8192: hidden-valid off 30 on 30; wrong fits off 12 on 12; visible fit off 47 on 47 -> pass
+VERDICT: KEEP OFF (rule not met)

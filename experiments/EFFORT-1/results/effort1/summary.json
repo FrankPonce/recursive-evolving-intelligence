@@ -1,0 +1,185 @@
+{
+ "work": {
+  "dev592": {
+   "BANKT": {
+    "tasks": 592,
+    "hidden_valid": 182,
+    "wrong": 2,
+    "units": 474973783093172,
+    "wall_s": 786.612,
+    "mh2 skipped": 27,
+    "bank: deposited": 3373905603891.5,
+    "bank: bonus paid": 0.0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0.027,
+    "flagged": 0,
+    "unflagged": 592
+   },
+   "default": {
+    "tasks": 592,
+    "hidden_valid": 183,
+    "wrong": 2,
+    "units": 481980108635746,
+    "wall_s": 791.478,
+    "mh2 skipped": 28,
+    "bank: deposited": 3420336077576.948,
+    "bank: bonus paid": 92.009,
+    "bank: solves with a bonus": 525,
+    "bank: withdrawn": 16.207,
+    "flagged": 0,
+    "unflagged": 0
+   }
+  },
+  "dev83": {
+   "BANKT": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong": 6,
+    "units": 52445927649892,
+    "wall_s": 91.564,
+    "mh2 skipped": 3,
+    "bank: deposited": 338228483029.0,
+    "bank: bonus paid": 0.0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0.002,
+    "flagged": 14,
+    "unflagged": 63
+   },
+   "default": {
+    "tasks": 77,
+    "hidden_valid": 25,
+    "wrong": 6,
+    "units": 52545548414850,
+    "wall_s": 90.924,
+    "mh2 skipped": 3,
+    "bank: deposited": 338228483029.0,
+    "bank: bonus paid": 1.086,
+    "bank: solves with a bonus": 11,
+    "bank: withdrawn": 0.339,
+    "flagged": 0,
+    "unflagged": 0
+   }
+  },
+  "sm55": {
+   "BANKT": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong": 1,
+    "units": 35128061784768,
+    "wall_s": 59.309,
+    "mh2 skipped": 7,
+    "bank: deposited": 1232287654237.5,
+    "bank: bonus paid": 0.0,
+    "bank: solves with a bonus": 0,
+    "bank: withdrawn": 0.008,
+    "flagged": 0,
+    "unflagged": 55
+   },
+   "default": {
+    "tasks": 55,
+    "hidden_valid": 36,
+    "wrong": 1,
+    "units": 35288292616026,
+    "wall_s": 58.885,
+    "mh2 skipped": 7,
+    "bank: deposited": 1249648883011.456,
+    "bank: bonus paid": 3.081,
+    "bank: solves with a bonus": 17,
+    "bank: withdrawn": 0.87,
+    "flagged": 0,
+    "unflagged": 0
+   }
+  }
+ },
+ "diffs": [
+  {
+   "set": "dev592",
+   "task": "S1A:S1-A-L1-12",
+   "new": [
+    null,
+    false,
+    false
+   ],
+   "current": [
+    "conceptgraph-v1",
+    true,
+    false
+   ],
+   "new mh": null,
+   "bank": {
+    "bonus": 0.0,
+    "bank_before": 1.988219,
+    "unit": "units",
+    "flagged": false,
+    "p_target": 0.018042,
+    "withdrawn": 1.9e-05,
+    "bank_after": 1.9882
+   }
+  }
+ ],
+ "total (work): hidden-valid, wrong, units": {
+  "new": [
+   243,
+   9,
+   562547772527832
+  ],
+  "current": [
+   244,
+   9,
+   569813949666622
+  ]
+ },
+ "wall_dev83 (3 runs, arms rotated)": {
+  "new": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     30,
+     11,
+     470.561
+    ],
+    [
+     30,
+     11,
+     469.911
+    ],
+    [
+     30,
+     11,
+     469.382
+    ]
+   ],
+   "median total wall s": 469.911,
+   "median hidden-valid": 30
+  },
+  "current": {
+   "runs (hidden-valid, wrong, total wall s)": [
+    [
+     31,
+     11,
+     458.663
+    ],
+    [
+     31,
+     11,
+     458.655
+    ],
+    [
+     31,
+     11,
+     458.364
+    ]
+   ],
+   "median total wall s": 458.655,
+   "median hidden-valid": 31
+  }
+ },
+ "rule": {
+  "1 hidden-valid not lower on any set": false,
+  "2 hidden-valid higher in total": false,
+  "3 total wrong fits not higher": false,
+  "4 total work units not higher": false,
+  "5 median total wall not higher": false,
+  "6 median wall hidden-valid not lower": false
+ },
+ "verdict": "BANKT STAYS OPT-IN; failed: 1 hidden-valid not lower on any set; 2 hidden-valid higher in total; 3 total wrong fits not higher; 4 total work units not higher; 5 median total wall not higher; 6 median wall hidden-valid not lower"
+}

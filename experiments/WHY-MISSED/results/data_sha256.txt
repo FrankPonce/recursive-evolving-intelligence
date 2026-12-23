@@ -1,0 +1,12 @@
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+cff1f55b0b07a82edc1e28ab92729461dd43ac22377100f45e2d5dd6b16a7445  /root/exn/data/oracle2/families/S0.json
+7f854501ec8417294c9d583404ede5229a5346871a0b5ab2b7f3b422832f2d2b  /root/exn/data/oracle2/families/S1.json
+462a19cb37edfaa19ad1438dddc024c8d22e57198ad42f78ac3f76b34af6c83e  /root/exn/data/oracle2/families/S2.json
+a536d66c5eb4201f8c69b7d1d974588fccdfd588fa67e5c5a71b6808942571dd  /root/exn/data/oracle2/families/S3.json

@@ -1,0 +1,6 @@
+.godot/
+override.cfg
+*.uid
+!data/
+web/
+export_presets.cfg

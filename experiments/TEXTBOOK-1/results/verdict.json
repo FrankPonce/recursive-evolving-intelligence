@@ -1,0 +1,82 @@
+{
+ "verdict": [
+  "PICK6: GOES FORWARD. Score +37, p = 0.0000, PLACEBO -10. WORSE on sm55 -1: this blocks a default, not further work.",
+  "ALL50: NO GAIN. Score -1. WORSE on dev83 -10 and sm55 -2: this blocks a default, not further work.",
+  "Guidance, no threshold: on dev592 CEILING scores +45 and PICK6 +37; the difference is what a better picker could still add."
+ ],
+ "forward": [
+  "PICK6"
+ ],
+ "checks": {
+  "MAIN: a row for every task, no error": true,
+  "BASE: a row for every task, no error": true,
+  "ALL50: a row for every task, no error": true,
+  "PICK6: a row for every task, no error": true,
+  "PLACEBO: a row for every task, no error": true,
+  "CEILING: a row for every task, no error": true,
+  "PICK6_again: a row for every task, no error": true,
+  "off: every row equals main": true,
+  "PICK6 again, tasks in reverse order: every row equal": true,
+  "every arm offered its functions": true
+ },
+ "base": [
+  259,
+  10
+ ],
+ "arms": {
+  "ALL50": {
+   "right": 266,
+   "wrong": 14,
+   "score": -1,
+   "sets": {
+    "dev592": 11,
+    "dev83": -10,
+    "sm55": -2
+   },
+   "p": 0.19084669883160643,
+   "newly_right": 27,
+   "uses_function": 27,
+   "lost": 20
+  },
+  "PICK6": {
+   "right": 302,
+   "wrong": 13,
+   "score": 37,
+   "sets": {
+    "dev592": 37,
+    "dev83": 1,
+    "sm55": -1
+   },
+   "p": 9.014011891940454e-09,
+   "newly_right": 52,
+   "uses_function": 52,
+   "lost": 9
+  },
+  "PLACEBO": {
+   "right": 255,
+   "wrong": 13,
+   "score": -10,
+   "sets": {
+    "dev592": -5,
+    "dev83": -5,
+    "sm55": 0
+   },
+   "p": 0.91021728515625,
+   "newly_right": 5,
+   "uses_function": 5,
+   "lost": 9
+  },
+  "CEILING": {
+   "right": 242,
+   "wrong": 3,
+   "score": 45,
+   "sets": {
+    "dev592": 45
+   },
+   "p": 9.837464176598587e-12,
+   "newly_right": 48,
+   "uses_function": "-",
+   "lost": 3
+  }
+ }
+}

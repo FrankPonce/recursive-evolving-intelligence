@@ -1,0 +1,12 @@
+{
+ "commit": "e0c12152aeb7f2d7ae27f4894139df5633081d4d",
+ "dirty": true,
+ "python": "3.12.1",
+ "sha256": {
+  "experiments/ISO-2/run.py": "cb6e85fda4e307b743a49b4af1a53991e5dc703d7534d4b63bac84df02e32b61",
+  "rei/isocompute.py": "08451010e4fe192f4b2c9f858175c489a224f809f7ee8bde896517edc0032d1d",
+  "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+  "engine/results/law-mine2-2026-12-06/LIST2.json": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760"
+ },
+ "utc": "2026-12-17T06:55:21Z"
+}

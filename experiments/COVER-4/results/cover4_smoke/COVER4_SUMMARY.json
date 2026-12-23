@@ -1,0 +1,282 @@
+{
+ "unit_gate": true,
+ "missing_sets": [],
+ "table": {
+  "NEW+ALL+M2r+W2": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 6,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 3,
+     "unanswered": 2
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 2,
+     "wrong": 0,
+     "unanswered": 4
+    },
+    "other": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 6,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 3,
+     "unanswered": 2
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 2,
+     "wrong": 0,
+     "unanswered": 4
+    },
+    "other": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 6,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 3,
+     "unanswered": 2
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 2,
+     "wrong": 0,
+     "unanswered": 4
+    },
+    "other": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 6,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 3,
+     "unanswered": 2
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 2,
+     "wrong": 0,
+     "unanswered": 4
+    },
+    "other": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  }
+ },
+ "totals": {
+  "NEW+ALL+M2r+W2": {
+   "routed": {
+    "correct": 2,
+    "wrong": 0,
+    "unanswered": 4
+   },
+   "other": {
+    "correct": 7,
+    "wrong": 3,
+    "unanswered": 2
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "routed": {
+    "correct": 2,
+    "wrong": 0,
+    "unanswered": 4
+   },
+   "other": {
+    "correct": 7,
+    "wrong": 3,
+    "unanswered": 2
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "routed": {
+    "correct": 2,
+    "wrong": 0,
+    "unanswered": 4
+   },
+   "other": {
+    "correct": 7,
+    "wrong": 3,
+    "unanswered": 2
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "routed": {
+    "correct": 2,
+    "wrong": 0,
+    "unanswered": 4
+   },
+   "other": {
+    "correct": 7,
+    "wrong": 3,
+    "unanswered": 2
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  }
+ },
+ "integrity": {
+  "NEW+ALL+M2r+W2": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "compiled_disagree": 0,
+   "errors": 0
+  }
+ },
+ "route_mismatch": 0,
+ "routed_counts": {
+  "ss_dev592": 0,
+  "ss_dev83": 0,
+  "ss_sm55": 6
+ },
+ "non_routed_identity": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "non_routed": 12,
+   "identical": 12
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "non_routed": 12,
+   "identical": 12
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "1_routed_gain": false,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": false
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "1_routed_gain": false,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": false
+  }
+ },
+ "verdict": "no specialist arm advances under the frozen rule (recorded as a negative)",
+ "advance": null
+}

@@ -1,0 +1,12 @@
+{
+ "rows differing from lr1, per stream": {
+  "ONE__S0-S3_WXYZ.jsonl": 0,
+  "ONE__S0-S3_WZYX.jsonl": 0,
+  "ONE__S0-S3_XWZY.jsonl": 0,
+  "ONE__S0-S3_XYZW.jsonl": 0,
+  "ONE__S0-S3_YXWZ.jsonl": 0,
+  "ONE__S0-S3_YZWX.jsonl": 0,
+  "ONE__S0-S3_ZWXY.jsonl": 0,
+  "ONE__S0-S3_ZYXW.jsonl": 0
+ }
+}

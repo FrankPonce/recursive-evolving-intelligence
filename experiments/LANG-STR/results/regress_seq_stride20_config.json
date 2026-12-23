@@ -1,0 +1,10 @@
+{
+ "secs": 10.0,
+ "stride": 20,
+ "workers": 2,
+ "arms": "OFF,ON",
+ "tasks": 30,
+ "accounting": "v7",
+ "rates": "rome-7b12-2",
+ "backend": "python-reference"
+}

@@ -1,0 +1,236 @@
+{
+ "counts": {
+  "B0": {
+   "all": 4,
+   "learn": 4,
+   "predict": 0,
+   "predict_identified": 0,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 0,
+   "O": 0,
+   "C1": 1,
+   "C2": 0
+  },
+  "B1": {
+   "all": 5,
+   "learn": 4,
+   "predict": 1,
+   "predict_identified": 1,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 1,
+   "O": 0,
+   "C1": 1,
+   "C2": 0
+  },
+  "I1": {
+   "all": 5,
+   "learn": 4,
+   "predict": 1,
+   "predict_identified": 1,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 0,
+   "O": 1,
+   "C1": 1,
+   "C2": 0
+  },
+  "M1": {
+   "all": 9,
+   "learn": 8,
+   "predict": 1,
+   "predict_identified": 1,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 0,
+   "O": 1,
+   "C1": 5,
+   "C2": 0
+  },
+  "M2": {
+   "all": 13,
+   "learn": 8,
+   "predict": 5,
+   "predict_identified": 4,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 2,
+   "O": 3,
+   "C1": 5,
+   "C2": 0
+  },
+  "B1+M2": {
+   "all": 10,
+   "learn": 7,
+   "predict": 3,
+   "predict_identified": 3,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 1,
+   "O": 2,
+   "C1": 4,
+   "C2": 0
+  },
+  "B2X4": {
+   "all": 4,
+   "learn": 4,
+   "predict": 0,
+   "predict_identified": 0,
+   "wrong_fits": 0,
+   "T": 3,
+   "P": 0,
+   "O": 0,
+   "C1": 1,
+   "C2": 0
+  }
+ },
+ "gates": {
+  "G1": {
+   "M1_minus_base_learn": 4,
+   "pass_margin": true,
+   "gains_from_sm_hypotheses": 4,
+   "pass_sm_share": true,
+   "pass": true
+  },
+  "G2": {
+   "M2_minus_base_predict": 4,
+   "M2_minus_M1_predict": 4,
+   "identified_M2_minus_base": 3,
+   "identified_M2_minus_M1": 3,
+   "pass": true
+  },
+  "G3": {
+   "M1": {
+    "wrong_fits": 0,
+    "base_arm": "B1",
+    "base_wrong_fits": 0,
+    "pass": true
+   },
+   "M2": {
+    "wrong_fits": 0,
+    "base_arm": "B1",
+    "base_wrong_fits": 0,
+    "pass": true
+   }
+  },
+  "G4": {
+   "tasks": 592,
+   "OFF_identical_to_B0": true,
+   "B0": {
+    "hidden": 114,
+    "wrong_fits": 7,
+    "median_units": 971084217142.0
+   },
+   "M1": {
+    "hidden": 129,
+    "wrong_fits": 7,
+    "median_units": 968928541787.0,
+    "pass": true
+   },
+   "M2": {
+    "hidden": 129,
+    "wrong_fits": 7,
+    "median_units": 968928541787.0,
+    "pass": true
+   }
+  },
+  "G5": {
+   "error_files": 0,
+   "errors": 0,
+   "state_changes": 0,
+   "over_allowance_accepts": 0,
+   "OFF_vs_B0_SM_differences": 0,
+   "replicate_rows": 55,
+   "replicate_differences": 0,
+   "pass": true
+  }
+ },
+ "decision": {
+  "M1_passes_stage_A": true,
+  "M2_passes_stage_A": true
+ },
+ "descriptive": {
+  "M1_1x_vs_B2X4_learn": [
+   8,
+   4
+  ],
+  "M2_1x_vs_B2X4_predict": [
+   5,
+   0
+  ],
+  "long_hidden_valid": {
+   "B0": 4,
+   "B1": 5,
+   "M1": 9,
+   "M2": 11,
+   "B2X4": 4
+  },
+  "solved_by_arm": {
+   "B0": [
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-T",
+    "SM0-D6-random3x2s11-C1"
+   ],
+   "B1": [
+    "SM0-D1-parity-P",
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-T",
+    "SM0-D6-random3x2s11-C1"
+   ],
+   "I1": [
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-T",
+    "SM0-D6-random3x2s11-C1",
+    "SM0-D6-random3x2s11-O"
+   ],
+   "M1": [
+    "SM0-D1-parity-C1",
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-C1",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-C1",
+    "SM0-D2-modk53-T",
+    "SM0-D3-reset3-C1",
+    "SM0-D6-random3x2s11-C1",
+    "SM0-D6-random3x2s11-O"
+   ],
+   "M2": [
+    "SM0-D1-parity-C1",
+    "SM0-D1-parity-P",
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-C1",
+    "SM0-D2-modk32-O",
+    "SM0-D2-modk32-P",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-C1",
+    "SM0-D2-modk53-O",
+    "SM0-D2-modk53-T",
+    "SM0-D3-reset3-C1",
+    "SM0-D6-random3x2s11-C1",
+    "SM0-D6-random3x2s11-O"
+   ],
+   "B1+M2": [
+    "SM0-D1-parity-C1",
+    "SM0-D1-parity-P",
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-C1",
+    "SM0-D2-modk32-O",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-T",
+    "SM0-D3-reset3-C1",
+    "SM0-D6-random3x2s11-C1",
+    "SM0-D6-random3x2s11-O"
+   ],
+   "B2X4": [
+    "SM0-D1-parity-T",
+    "SM0-D2-modk32-T",
+    "SM0-D2-modk53-T",
+    "SM0-D6-random3x2s11-C1"
+   ]
+  }
+ }
+}

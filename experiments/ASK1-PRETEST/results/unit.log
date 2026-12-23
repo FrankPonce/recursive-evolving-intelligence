@@ -1,0 +1,6 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.154s
+
+OK
+{"H12_with_verified_witness": 1, "H12_witness_fails": 1, "H12_not_found_by_custodian": 0, "sizes_verified": [2]}

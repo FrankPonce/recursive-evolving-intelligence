@@ -1,0 +1,78 @@
+
+=== 2026-12-21T12:51:41Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+cfbbdbef3f43aae228dacd2ed34346610cfa544bbec93feb2bdf2f535b3e0a9c  data/ext3/lf_train.jsonl
+
+=== 2026-12-21T12:51:41Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T12:52:24Z [0 min] 2 archives A7 (P7 consolidation), ALL + NOT0..3, in parallel (10 s per task)
+A7_ALL: {"tasks": 681, "fit": 173, "learned_hidden_valid": 163, "learned_hidden_invalid": 10, "consolidations": 62, "by_part": {"families": [592, 134], "list_functions_train": [89, 39]}, "library": 88, "solut
+A7_NOT0: {"tasks": 533, "fit": 134, "learned_hidden_valid": 127, "learned_hidden_invalid": 7, "consolidations": 49, "by_part": {"families": [444, 95], "list_functions_train": [89, 39]}, "library": 83, "solutio
+A7_NOT1: {"tasks": 533, "fit": 144, "learned_hidden_valid": 136, "learned_hidden_invalid": 8, "consolidations": 49, "by_part": {"families": [444, 105], "list_functions_train": [89, 39]}, "library": 84, "soluti
+A7_NOT2: {"tasks": 533, "fit": 142, "learned_hidden_valid": 134, "learned_hidden_invalid": 8, "consolidations": 49, "by_part": {"families": [444, 103], "list_functions_train": [89, 39]}, "library": 84, "soluti
+A7_NOT3: {"tasks": 533, "fit": 137, "learned_hidden_valid": 128, "learned_hidden_invalid": 9, "consolidations": 49, "by_part": {"families": [444, 98], "list_functions_train": [89, 39]}, "library": 84, "solutio
+
+=== 2026-12-21T12:59:37Z [7 min] 3 single shot, arm NEW+ALL+M2r+W2: BASE / P7LB; work 10 s on every set, wall 10 s on dev83 x 3 runs
+dev592_S0 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 51, "hidden_valid": 49, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592_S0 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 53, "hidden_valid": 51, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 40, "hidden_valid": 40, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S1 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 37, "hidden_valid": 37, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 43, "hidden_valid": 43, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S2 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 44, "hidden_valid": 44, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 BASE: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 49, "hidden_valid": 49, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev592_S3 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 148, "visible_fit": 48, "hidden_valid": 48, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+dev83 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+dev83 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+sm55 BASE: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+sm55 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 30, "hidden_valid": 29, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r1 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r1 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r2 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r2 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r3 BASE: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 46, "hidden_valid": 30, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+wall_dev83 r3 P7LB: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T13:10:50Z [19 min] 4 lifelong, cascade, streams S0-S3:XYZW,S0-S3:ZWXY,S0-S3:YZWX,S0-S3:WXYZ,S0-S3:WZYX,S0-S3:YXWZ,S0-S3:ZYXW,S0-S3:XWZY: BASE (LIB-BOUND default), P7LB
+FIXED S0-S3:YXWZ ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:XYZW ok
+FIXED S0-S3:YXWZ ok
+
+=== 2026-12-21T13:50:26Z [58 min] 5 frozen verdict (P7LB vs BASE)
+| set | BASE | P7LB |
+|---|---|---|
+| dev592_S0 | 49 / 2 | 51 / 2 |
+| dev592_S1 | 40 / 0 | 37 / 0 |
+| dev592_S2 | 43 / 0 | 44 / 0 |
+| dev592_S3 | 49 / 0 | 48 / 0 |
+| dev83 | 24 / 6 | 24 / 6 |
+| sm55 | 36 / 1 | 29 / 1 |
+| wall_dev83 | 30 / 11 | 30 / 12 |
+| lifelong total | 1324 / 65 | 1326 / 60 |
+| lifelong S0 | 419 | 409 |
+| lifelong S1 | 262 | 261 |
+| lifelong S2 | 319 | 317 |
+| lifelong S3 | 324 | 339 |
+
+(hidden-valid / wrong fits)
+
+- no set or family group lower: FAIL
+- total higher: FAIL
+- single-shot wrong fits not higher: FAIL
+- lifelong wrong fits not higher: PASS
+- unit gate: PASS
+- totals {'BASE': 1595, 'P7LB': 1589}; lower: ['dev592_S1', 'dev592_S3', 'sm55', 'lifelong S0', 'lifelong S1', 'lifelong S2']; wrong fits single-shot {'BASE': 20, 'P7LB': 21}, lifelong {'BASE': 65, 'P7LB': 60}
+
+VERDICT: KEEP OFF
+done in 58 min

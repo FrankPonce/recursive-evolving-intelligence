@@ -1,0 +1,15 @@
+{
+ "_note": "CROSS-1 development material. Paths are relative to the archive root; a missing file is skipped and listed (strings and state sequences join as they become representable). Fresh sealed sets are NEVER listed here.",
+ "static": [
+  {"name": "ext3_dev77", "jsonl": "data/ext3/dev_native_all.jsonl"},
+  {"name": "ext3_dev_p2", "jsonl": "data/ext3/dev_p2_nonlf.jsonl"},
+  {"name": "int_dev592", "io_dir": "data/dev9io", "sessions": "S0A,S0B,S1A,S1B,S2A,S2B,S3A,S3B"},
+  {"name": "strings_dev", "jsonl": "data/cross1/strings_dev.jsonl"},
+  {"name": "state_dev", "jsonl": "data/cross1/state_dev.jsonl"}
+ ],
+ "transfer": [
+  {"name": "int_to_string", "source": {"io_dir": "data/dev9io", "sessions": "S0A,S1A,S2A,S3A"}, "target": {"jsonl": "data/cross1/strings_dev.jsonl"}},
+  {"name": "int_to_event", "source": {"io_dir": "data/dev9io", "sessions": "S0A,S1A,S2A,S3A"}, "target": {"jsonl": "data/cross1/state_dev.jsonl"}},
+  {"name": "int_to_ext3", "source": {"io_dir": "data/dev9io", "sessions": "S0A,S1A,S2A,S3A"}, "target": {"jsonl": "data/ext3/dev_native_all.jsonl"}}
+ ]
+}

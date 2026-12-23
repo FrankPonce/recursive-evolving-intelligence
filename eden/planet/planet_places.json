@@ -1,0 +1,1770 @@
+{
+ "planet_radius_m": 200,
+ "home": [
+  0,
+  0
+ ],
+ "convention": "lat/lon degrees in the core frame; dir = (cos lat cos lon, cos lat sin lon, sin lat); sizes metres",
+ "source": "planet/PLACEMENTS.json (planet/scripts/sites.gd places in the core frame) via tools/eden_planet_places_core.py",
+ "places": [
+  {
+   "name": "sanctuary.column1",
+   "kind": "column",
+   "lat": 0.354,
+   "lon": 1.09,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column2",
+   "kind": "column",
+   "lat": 0.927,
+   "lon": 0.674,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column3",
+   "kind": "column",
+   "lat": 1.146,
+   "lon": 0.0,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column4",
+   "kind": "column",
+   "lat": 0.927,
+   "lon": -0.674,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column5",
+   "kind": "column",
+   "lat": 0.354,
+   "lon": -1.09,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column6",
+   "kind": "column",
+   "lat": -0.354,
+   "lon": -1.09,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column7",
+   "kind": "column",
+   "lat": -0.927,
+   "lon": -0.674,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column8",
+   "kind": "column",
+   "lat": -1.146,
+   "lon": -0.0,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column9",
+   "kind": "column",
+   "lat": -0.927,
+   "lon": 0.674,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.column10",
+   "kind": "column",
+   "lat": -0.354,
+   "lon": 1.09,
+   "size": {
+    "radius": 0.15,
+    "height": 2.4
+   },
+   "behaviour": "solid column of the central chamber; carries a roof ring above head height (scenery)"
+  },
+  {
+   "name": "sanctuary.wall1",
+   "kind": "wall",
+   "lat": 1.168,
+   "lon": 3.596,
+   "size": {
+    "height": 2.3,
+    "width": 0.15
+   },
+   "behaviour": "library: back wall; doorway side faces home",
+   "points": [
+    [
+     0.7593,
+     3.7288
+    ],
+    [
+     1.5767,
+     3.4632
+    ]
+   ],
+   "heading": 252
+  },
+  {
+   "name": "sanctuary.wall2",
+   "kind": "wall",
+   "lat": 0.708,
+   "lon": 3.384,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "library: low side wall",
+   "points": [
+    [
+     0.8142,
+     3.7109
+    ],
+    [
+     0.6018,
+     3.0571
+    ]
+   ],
+   "heading": 162
+  },
+  {
+   "name": "sanctuary.wall3",
+   "kind": "wall",
+   "lat": 1.416,
+   "lon": 3.154,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "library: low side wall",
+   "points": [
+    [
+     1.3098,
+     2.8271
+    ],
+    [
+     1.5222,
+     3.4809
+    ]
+   ],
+   "heading": 342
+  },
+  {
+   "name": "sanctuary.tablet1",
+   "kind": "tablet",
+   "lat": 1.151,
+   "lon": 3.541,
+   "size": {
+    "radius": 0.25,
+    "height": 0.5
+   },
+   "behaviour": "library: sign over the door (marks from the core script)"
+  },
+  {
+   "name": "sanctuary.wall4",
+   "kind": "wall",
+   "lat": 1.142,
+   "lon": 3.514,
+   "size": {
+    "height": 1.6,
+    "width": 0.3
+   },
+   "behaviour": "shelf: solid shelf; later the place where records REI may read are kept (W4+) (a short low wall in the core; the planet draws it as shelf)",
+   "points": [
+    [
+     1.4858,
+     3.514
+    ],
+    [
+     0.7982,
+     3.514
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.wall5",
+   "kind": "wall",
+   "lat": 3.059,
+   "lon": 2.223,
+   "size": {
+    "height": 2.3,
+    "width": 0.15
+   },
+   "behaviour": "study: back wall; doorway side faces home",
+   "points": [
+    [
+     2.8064,
+     2.5706
+    ],
+    [
+     3.3116,
+     1.8754
+    ]
+   ],
+   "heading": 216
+  },
+  {
+   "name": "sanctuary.wall6",
+   "kind": "wall",
+   "lat": 2.562,
+   "lon": 2.322,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "study: low side wall",
+   "points": [
+    [
+     2.8401,
+     2.5241
+    ],
+    [
+     2.2839,
+     2.1199
+    ]
+   ],
+   "heading": 126
+  },
+  {
+   "name": "sanctuary.wall7",
+   "kind": "wall",
+   "lat": 3.0,
+   "lon": 1.72,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "study: low side wall",
+   "points": [
+    [
+     2.7219,
+     1.5179
+    ],
+    [
+     3.2781,
+     1.9221
+    ]
+   ],
+   "heading": 306
+  },
+  {
+   "name": "sanctuary.tablet2",
+   "kind": "tablet",
+   "lat": 3.013,
+   "lon": 2.189,
+   "size": {
+    "radius": 0.25,
+    "height": 0.5
+   },
+   "behaviour": "study: sign over the door (marks from the core script)"
+  },
+  {
+   "name": "sanctuary.wall8",
+   "kind": "wall",
+   "lat": 2.897,
+   "lon": 2.105,
+   "size": {
+    "height": 0.75,
+    "width": 0.8
+   },
+   "behaviour": "desk: solid desk (a short low wall in the core; the planet draws it as desk)",
+   "points": [
+    [
+     3.1262,
+     2.105
+    ],
+    [
+     2.6678,
+     2.105
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.wall9",
+   "kind": "wall",
+   "lat": 3.782,
+   "lon": 0.0,
+   "size": {
+    "height": 2.3,
+    "width": 0.15
+   },
+   "behaviour": "workshop: back wall; doorway side faces home",
+   "points": [
+    [
+     3.782,
+     0.4297
+    ],
+    [
+     3.782,
+     -0.4297
+    ]
+   ],
+   "heading": 180
+  },
+  {
+   "name": "sanctuary.wall10",
+   "kind": "wall",
+   "lat": 3.438,
+   "lon": 0.372,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "workshop: low side wall",
+   "points": [
+    [
+     3.7818,
+     0.372
+    ],
+    [
+     3.0942,
+     0.372
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.wall11",
+   "kind": "wall",
+   "lat": 3.438,
+   "lon": -0.372,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "workshop: low side wall",
+   "points": [
+    [
+     3.0942,
+     -0.372
+    ],
+    [
+     3.7818,
+     -0.372
+    ]
+   ],
+   "heading": 270
+  },
+  {
+   "name": "sanctuary.tablet3",
+   "kind": "tablet",
+   "lat": 3.724,
+   "lon": 0.0,
+   "size": {
+    "radius": 0.25,
+    "height": 0.5
+   },
+   "behaviour": "workshop: sign over the door (marks from the core script)"
+  },
+  {
+   "name": "sanctuary.wall12",
+   "kind": "wall",
+   "lat": 3.61,
+   "lon": 0.0,
+   "size": {
+    "height": 0.9,
+    "width": 0.9
+   },
+   "behaviour": "desk: solid workbench (a short low wall in the core; the planet draws it as desk)",
+   "points": [
+    [
+     3.9251,
+     0.0
+    ],
+    [
+     3.2949,
+     0.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.box1",
+   "kind": "box",
+   "lat": 3.372,
+   "lon": 0.055,
+   "size": {},
+   "behaviour": "a movable block to build with"
+  },
+  {
+   "name": "sanctuary.wall13",
+   "kind": "wall",
+   "lat": 1.168,
+   "lon": -3.596,
+   "size": {
+    "height": 2.3,
+    "width": 0.15
+   },
+   "behaviour": "gallery: back wall; doorway side faces home",
+   "points": [
+    [
+     1.5767,
+     -3.4632
+    ],
+    [
+     0.7593,
+     -3.7288
+    ]
+   ],
+   "heading": 108
+  },
+  {
+   "name": "sanctuary.wall14",
+   "kind": "wall",
+   "lat": 1.416,
+   "lon": -3.154,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "gallery: low side wall",
+   "points": [
+    [
+     1.5222,
+     -3.4809
+    ],
+    [
+     1.3098,
+     -2.8271
+    ]
+   ],
+   "heading": 18
+  },
+  {
+   "name": "sanctuary.wall15",
+   "kind": "wall",
+   "lat": 0.708,
+   "lon": -3.384,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "gallery: low side wall",
+   "points": [
+    [
+     0.6018,
+     -3.0571
+    ],
+    [
+     0.8142,
+     -3.7109
+    ]
+   ],
+   "heading": 198
+  },
+  {
+   "name": "sanctuary.tablet4",
+   "kind": "tablet",
+   "lat": 1.151,
+   "lon": -3.541,
+   "size": {
+    "radius": 0.25,
+    "height": 0.5
+   },
+   "behaviour": "gallery: sign over the door (marks from the core script)"
+  },
+  {
+   "name": "sanctuary.plinth1",
+   "kind": "plinth",
+   "lat": 1.154,
+   "lon": -3.338,
+   "size": {
+    "radius": 0.26,
+    "height": 0.5
+   },
+   "behaviour": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "name": "sanctuary.plinth2",
+   "kind": "plinth",
+   "lat": 1.097,
+   "lon": -3.378,
+   "size": {
+    "radius": 0.26,
+    "height": 0.5
+   },
+   "behaviour": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "name": "sanctuary.plinth3",
+   "kind": "plinth",
+   "lat": 1.028,
+   "lon": -3.379,
+   "size": {
+    "radius": 0.26,
+    "height": 0.5
+   },
+   "behaviour": "empty display stand; keep/place verbs put an object here (W4; Astra: free, never evaluated)"
+  },
+  {
+   "name": "sanctuary.column11",
+   "kind": "column",
+   "lat": -1.062,
+   "lon": -3.269,
+   "size": {
+    "radius": 0.7,
+    "height": 5.2
+   },
+   "behaviour": "solid tower; a telescope instrument at the top later"
+  },
+  {
+   "name": "sanctuary.wall16",
+   "kind": "wall",
+   "lat": -3.059,
+   "lon": -2.223,
+   "size": {
+    "height": 2.3,
+    "width": 0.15
+   },
+   "behaviour": "communication: back wall; doorway side faces home",
+   "points": [
+    [
+     -2.8064,
+     -2.5706
+    ],
+    [
+     -3.3116,
+     -1.8754
+    ]
+   ],
+   "heading": 36
+  },
+  {
+   "name": "sanctuary.wall17",
+   "kind": "wall",
+   "lat": -2.562,
+   "lon": -2.322,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "communication: low side wall",
+   "points": [
+    [
+     -2.8401,
+     -2.5241
+    ],
+    [
+     -2.2839,
+     -2.1199
+    ]
+   ],
+   "heading": 306
+  },
+  {
+   "name": "sanctuary.wall18",
+   "kind": "wall",
+   "lat": -3.0,
+   "lon": -1.72,
+   "size": {
+    "height": 1.1,
+    "width": 0.15
+   },
+   "behaviour": "communication: low side wall",
+   "points": [
+    [
+     -2.7219,
+     -1.5179
+    ],
+    [
+     -3.2781,
+     -1.9221
+    ]
+   ],
+   "heading": 126
+  },
+  {
+   "name": "sanctuary.tablet5",
+   "kind": "tablet",
+   "lat": -3.013,
+   "lon": -2.189,
+   "size": {
+    "radius": 0.25,
+    "height": 0.5
+   },
+   "behaviour": "communication: sign over the door (marks from the core script)"
+  },
+  {
+   "name": "sanctuary.panel_inactive1",
+   "kind": "panel_inactive",
+   "lat": -2.99,
+   "lon": -2.173,
+   "size": {
+    "radius": 0.45,
+    "height": 1.4
+   },
+   "behaviour": "communication chamber screen; inert until Frank decides on contact"
+  },
+  {
+   "name": "sanctuary.wall19",
+   "kind": "wall",
+   "lat": -3.51,
+   "lon": -0.124,
+   "size": {
+    "height": 0.45,
+    "width": 0.45
+   },
+   "behaviour": "bench: solid bench facing outward (a short low wall in the core; the planet draws it as bench)",
+   "points": [
+    [
+     -3.3381,
+     -0.124
+    ],
+    [
+     -3.6819,
+     -0.124
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.wall20",
+   "kind": "wall",
+   "lat": -3.51,
+   "lon": 0.124,
+   "size": {
+    "height": 0.45,
+    "width": 0.45
+   },
+   "behaviour": "bench: solid bench facing outward (a short low wall in the core; the planet draws it as bench)",
+   "points": [
+    [
+     -3.3381,
+     0.124
+    ],
+    [
+     -3.6819,
+     0.124
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "sanctuary.basin1",
+   "kind": "basin",
+   "lat": -2.781,
+   "lon": 2.021,
+   "size": {
+    "radius": 2.0,
+    "depth": 0.5
+   },
+   "behaviour": "shallow pond (above DEEP, so it can be entered)"
+  },
+  {
+   "name": "atelier.column1",
+   "kind": "column",
+   "lat": -2.507,
+   "lon": -14.296,
+   "size": {
+    "radius": 0.1,
+    "height": 2.3
+   },
+   "behaviour": "pergola post; the slats above are scenery"
+  },
+  {
+   "name": "atelier.column2",
+   "kind": "column",
+   "lat": -2.507,
+   "lon": -15.704,
+   "size": {
+    "radius": 0.1,
+    "height": 2.3
+   },
+   "behaviour": "pergola post; the slats above are scenery"
+  },
+  {
+   "name": "atelier.column3",
+   "kind": "column",
+   "lat": -3.493,
+   "lon": -15.704,
+   "size": {
+    "radius": 0.1,
+    "height": 2.3
+   },
+   "behaviour": "pergola post; the slats above are scenery"
+  },
+  {
+   "name": "atelier.column4",
+   "kind": "column",
+   "lat": -3.493,
+   "lon": -14.296,
+   "size": {
+    "radius": 0.1,
+    "height": 2.3
+   },
+   "behaviour": "pergola post; the slats above are scenery"
+  },
+  {
+   "name": "atelier.wall1",
+   "kind": "wall",
+   "lat": -2.656,
+   "lon": -15.0,
+   "size": {
+    "height": 0.75,
+    "width": 0.8
+   },
+   "behaviour": "desk: solid workbench (a short low wall in the core; the planet draws it as desk)",
+   "points": [
+    [
+     -2.3122,
+     -15.0
+    ],
+    [
+     -2.9998,
+     -15.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "atelier.weight1",
+   "kind": "weight",
+   "lat": -2.677,
+   "lon": -14.882,
+   "size": {
+    "radius": 0.12,
+    "height": 0.12
+   },
+   "behaviour": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "name": "atelier.weight2",
+   "kind": "weight",
+   "lat": -2.656,
+   "lon": -15.0,
+   "size": {
+    "radius": 0.17,
+    "height": 0.18
+   },
+   "behaviour": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "name": "atelier.weight3",
+   "kind": "weight",
+   "lat": -2.677,
+   "lon": -15.118,
+   "size": {
+    "radius": 0.22,
+    "height": 0.24
+   },
+   "behaviour": "movable, graspable weight; obeys the plate and balance laws"
+  },
+  {
+   "name": "atelier.balance1",
+   "kind": "balance",
+   "lat": -2.653,
+   "lon": -15.201,
+   "size": {
+    "radius": 0.45,
+    "height": 1.0
+   },
+   "behaviour": "two pans; visible state tilt in {-1, 0, 1} from the masses placed on them",
+   "wires": [
+    "atelier.lamp2"
+   ]
+  },
+  {
+   "name": "atelier.switch1",
+   "kind": "switch",
+   "lat": -3.196,
+   "lon": -15.538,
+   "size": {},
+   "behaviour": "a lever; wire it to the lamp below",
+   "wires": [
+    "atelier.lamp1"
+   ]
+  },
+  {
+   "name": "atelier.lamp1",
+   "kind": "lamp",
+   "lat": -3.645,
+   "lon": -15.372,
+   "size": {},
+   "behaviour": "lit by the lever"
+  },
+  {
+   "name": "atelier.mirror1",
+   "kind": "mirror",
+   "lat": -3.404,
+   "lon": -14.853,
+   "size": {},
+   "behaviour": "turnable mirror, same law as site C"
+  },
+  {
+   "name": "atelier.mirror2",
+   "kind": "mirror",
+   "lat": -3.215,
+   "lon": -14.628,
+   "size": {},
+   "behaviour": "turnable mirror, same law as site C"
+  },
+  {
+   "name": "atelier.lens1",
+   "kind": "lens",
+   "lat": -3.0,
+   "lon": -14.484,
+   "size": {
+    "radius": 0.22,
+    "height": 1.0
+   },
+   "behaviour": "optics item for a later light law (focus); not in the core yet"
+  },
+  {
+   "name": "atelier.gear_train1",
+   "kind": "gear_train",
+   "lat": -2.891,
+   "lon": -15.621,
+   "size": {
+    "radius": 0.4,
+    "height": 0.9
+   },
+   "behaviour": "gears: turning one turns the next with a fixed ratio (later)",
+   "wires": [
+    "atelier.bell1"
+   ]
+  },
+  {
+   "name": "atelier.box1",
+   "kind": "box",
+   "lat": -3.078,
+   "lon": -15.215,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "atelier.box2",
+   "kind": "box",
+   "lat": -3.162,
+   "lon": -15.162,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "atelier.box3",
+   "kind": "box",
+   "lat": -3.215,
+   "lon": -15.078,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "atelier.box4",
+   "kind": "box",
+   "lat": -3.228,
+   "lon": -14.98,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "atelier.box5",
+   "kind": "box",
+   "lat": -3.198,
+   "lon": -14.885,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "atelier.box6",
+   "kind": "box",
+   "lat": -3.131,
+   "lon": -14.812,
+   "size": {},
+   "behaviour": "construction block (movable)"
+  },
+  {
+   "name": "chamber.area1",
+   "kind": "area",
+   "lat": 16.0,
+   "lon": -2.0,
+   "size": {
+    "radius": 3.2
+   },
+   "behaviour": "reset area: the core's area_reset restores every part inside exactly"
+  },
+  {
+   "name": "chamber.wall1",
+   "kind": "wall",
+   "lat": 16.63,
+   "lon": -2.0,
+   "size": {
+    "height": 2.0,
+    "width": 0.2
+   },
+   "behaviour": "chamber wall",
+   "points": [
+    [
+     16.63,
+     -1.3697
+    ],
+    [
+     16.63,
+     -2.6303
+    ]
+   ],
+   "heading": 180
+  },
+  {
+   "name": "chamber.wall2",
+   "kind": "wall",
+   "lat": 16.0,
+   "lon": -2.63,
+   "size": {
+    "height": 2.0,
+    "width": 0.2
+   },
+   "behaviour": "chamber wall",
+   "points": [
+    [
+     16.6303,
+     -2.63
+    ],
+    [
+     15.3697,
+     -2.63
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "chamber.wall3",
+   "kind": "wall",
+   "lat": 16.0,
+   "lon": -1.37,
+   "size": {
+    "height": 2.0,
+    "width": 0.2
+   },
+   "behaviour": "chamber wall",
+   "points": [
+    [
+     15.3697,
+     -1.37
+    ],
+    [
+     16.6303,
+     -1.37
+    ]
+   ],
+   "heading": 270
+  },
+  {
+   "name": "chamber.wall4",
+   "kind": "wall",
+   "lat": 15.37,
+   "lon": -2.415,
+   "size": {
+    "height": 2.0,
+    "width": 0.2
+   },
+   "behaviour": "front wall beside the doorway (faces home)",
+   "points": [
+    [
+     15.37,
+     -2.6299
+    ],
+    [
+     15.37,
+     -2.2001
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "chamber.wall5",
+   "kind": "wall",
+   "lat": 15.37,
+   "lon": -1.585,
+   "size": {
+    "height": 2.0,
+    "width": 0.2
+   },
+   "behaviour": "front wall beside the doorway (faces home)",
+   "points": [
+    [
+     15.37,
+     -1.7999
+    ],
+    [
+     15.37,
+     -1.3701
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "chamber.plate1",
+   "kind": "plate",
+   "lat": 16.248,
+   "lon": -2.143,
+   "size": {},
+   "behaviour": "pressure plate (50 kg)",
+   "wires": [
+    "chamber.gate1"
+   ]
+  },
+  {
+   "name": "chamber.crate1",
+   "kind": "crate",
+   "lat": 15.752,
+   "lon": -1.857,
+   "size": {},
+   "behaviour": "80 kg crate: heavy enough for the plate"
+  },
+  {
+   "name": "chamber.beacon1",
+   "kind": "beacon",
+   "lat": 16.258,
+   "lon": -1.553,
+   "size": {},
+   "behaviour": "emitter"
+  },
+  {
+   "name": "chamber.photocell1",
+   "kind": "photocell",
+   "lat": 15.742,
+   "lon": -2.447,
+   "size": {},
+   "behaviour": "receiver; wire it to the lamp",
+   "wires": [
+    "chamber.lamp1"
+   ]
+  },
+  {
+   "name": "chamber.lamp1",
+   "kind": "lamp",
+   "lat": 16.272,
+   "lon": -2.471,
+   "size": {},
+   "behaviour": "shows the receiver"
+  },
+  {
+   "name": "chamber.tablet1",
+   "kind": "tablet",
+   "lat": 16.573,
+   "lon": -2.0,
+   "size": {},
+   "behaviour": "marks naming the parts, like sites A to C"
+  },
+  {
+   "name": "grove.tablet1",
+   "kind": "tablet",
+   "lat": 18.0,
+   "lon": 16.602,
+   "size": {
+    "radius": 0.4,
+    "height": 1.3
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet2",
+   "kind": "tablet",
+   "lat": 18.47,
+   "lon": 16.375,
+   "size": {
+    "radius": 0.4,
+    "height": 1.45
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet3",
+   "kind": "tablet",
+   "lat": 18.587,
+   "lon": 15.866,
+   "size": {
+    "radius": 0.4,
+    "height": 1.6
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet4",
+   "kind": "tablet",
+   "lat": 18.261,
+   "lon": 15.458,
+   "size": {
+    "radius": 0.4,
+    "height": 1.3
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet5",
+   "kind": "tablet",
+   "lat": 17.739,
+   "lon": 15.458,
+   "size": {
+    "radius": 0.4,
+    "height": 1.45
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet6",
+   "kind": "tablet",
+   "lat": 17.413,
+   "lon": 15.866,
+   "size": {
+    "radius": 0.4,
+    "height": 1.6
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.tablet7",
+   "kind": "tablet",
+   "lat": 17.53,
+   "lon": 16.375,
+   "size": {
+    "radius": 0.4,
+    "height": 1.3
+   },
+   "behaviour": "standing stone with one mark; the ring is the grove's quiet mystery (its rule is track A's to author)"
+  },
+  {
+   "name": "grove.rock_low1",
+   "kind": "rock_low",
+   "lat": 18.0,
+   "lon": 16.0,
+   "size": {},
+   "behaviour": "centre stone"
+  },
+  {
+   "name": "grove.tree1",
+   "kind": "tree",
+   "lat": 18.0,
+   "lon": 16.0,
+   "size": {},
+   "behaviour": "dense forest around the ring, kept 4 m clear of it"
+  },
+  {
+   "name": "silent_city.wall1",
+   "kind": "wall",
+   "lat": 15.5,
+   "lon": -19.0,
+   "size": {
+    "height": 1.2,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     15.8151,
+     -19.0
+    ],
+    [
+     15.1849,
+     -19.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall2",
+   "kind": "wall",
+   "lat": 15.5,
+   "lon": -19.286,
+   "size": {
+    "height": 0.9,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     15.5,
+     -19.5438
+    ],
+    [
+     15.5,
+     -19.0282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet1",
+   "kind": "tablet",
+   "lat": 15.328,
+   "lon": -19.0,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.wall3",
+   "kind": "wall",
+   "lat": 17.0,
+   "lon": -17.0,
+   "size": {
+    "height": 1.45,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     17.3151,
+     -17.0
+    ],
+    [
+     16.6849,
+     -17.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall4",
+   "kind": "wall",
+   "lat": 17.0,
+   "lon": -17.286,
+   "size": {
+    "height": 1.05,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     17.0,
+     -17.5438
+    ],
+    [
+     17.0,
+     -17.0282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet2",
+   "kind": "tablet",
+   "lat": 16.828,
+   "lon": -17.0,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.wall5",
+   "kind": "wall",
+   "lat": 13.5,
+   "lon": -21.0,
+   "size": {
+    "height": 1.7,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     13.8151,
+     -21.0
+    ],
+    [
+     13.1849,
+     -21.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall6",
+   "kind": "wall",
+   "lat": 13.5,
+   "lon": -21.286,
+   "size": {
+    "height": 1.2,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     13.5,
+     -21.5438
+    ],
+    [
+     13.5,
+     -21.0282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet3",
+   "kind": "tablet",
+   "lat": 13.328,
+   "lon": -21.0,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.wall7",
+   "kind": "wall",
+   "lat": 17.5,
+   "lon": -20.5,
+   "size": {
+    "height": 1.95,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     17.8151,
+     -20.5
+    ],
+    [
+     17.1849,
+     -20.5
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall8",
+   "kind": "wall",
+   "lat": 17.5,
+   "lon": -20.786,
+   "size": {
+    "height": 1.35,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     17.5,
+     -21.0438
+    ],
+    [
+     17.5,
+     -20.5282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet4",
+   "kind": "tablet",
+   "lat": 17.328,
+   "lon": -20.5,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.wall9",
+   "kind": "wall",
+   "lat": 15.0,
+   "lon": -23.0,
+   "size": {
+    "height": 2.2,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     15.3151,
+     -23.0
+    ],
+    [
+     14.6849,
+     -23.0
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall10",
+   "kind": "wall",
+   "lat": 15.0,
+   "lon": -23.286,
+   "size": {
+    "height": 1.5,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     15.0,
+     -23.5438
+    ],
+    [
+     15.0,
+     -23.0282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet5",
+   "kind": "tablet",
+   "lat": 14.828,
+   "lon": -23.0,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.wall11",
+   "kind": "wall",
+   "lat": 18.5,
+   "lon": -23.5,
+   "size": {
+    "height": 2.45,
+    "width": 0.25
+   },
+   "behaviour": "ruined house wall",
+   "points": [
+    [
+     18.8151,
+     -23.5
+    ],
+    [
+     18.1849,
+     -23.5
+    ]
+   ],
+   "heading": 90
+  },
+  {
+   "name": "silent_city.wall12",
+   "kind": "wall",
+   "lat": 18.5,
+   "lon": -23.786,
+   "size": {
+    "height": 1.65,
+    "width": 0.25
+   },
+   "behaviour": "ruined house side wall",
+   "points": [
+    [
+     18.5,
+     -24.0438
+    ],
+    [
+     18.5,
+     -23.5282
+    ]
+   ],
+   "heading": 0
+  },
+  {
+   "name": "silent_city.tablet6",
+   "kind": "tablet",
+   "lat": 18.328,
+   "lon": -23.5,
+   "size": {
+    "radius": 0.6,
+    "height": 0.9
+   },
+   "behaviour": "inscription in the core script on the house"
+  },
+  {
+   "name": "silent_city.column1",
+   "kind": "column",
+   "lat": 13.5,
+   "lon": -17.714,
+   "size": {
+    "radius": 0.2,
+    "height": 3.2
+   },
+   "behaviour": "city gate post"
+  },
+  {
+   "name": "silent_city.column2",
+   "kind": "column",
+   "lat": 13.5,
+   "lon": -18.286,
+   "size": {
+    "radius": 0.2,
+    "height": 3.2
+   },
+   "behaviour": "city gate post"
+  },
+  {
+   "name": "silent_city.tablet7",
+   "kind": "tablet",
+   "lat": 13.5,
+   "lon": -18.0,
+   "size": {
+    "radius": 0.7,
+    "height": 0.6
+   },
+   "behaviour": "gate inscription (lintel above is scenery)"
+  },
+  {
+   "name": "astrarium.hill1",
+   "kind": "hill",
+   "lat": -20.0,
+   "lon": 18.0,
+   "size": {
+    "radius": 14.0,
+    "top": 9.0
+   },
+   "behaviour": "a hill high enough to see the region from"
+  },
+  {
+   "name": "astrarium.column1",
+   "kind": "column",
+   "lat": -20.0,
+   "lon": 18.0,
+   "size": {
+    "radius": 1.3,
+    "height": 4.4
+   },
+   "behaviour": "observatory tower; telescope and dome are instruments for later"
+  },
+  {
+   "name": "astrarium.gnomon1",
+   "kind": "gnomon",
+   "lat": -20.0,
+   "lon": 18.859,
+   "size": {
+    "radius": 0.9,
+    "height": 0.6
+   },
+   "behaviour": "sundial: the gnomon's shadow on the dial follows the core's sun (shade is already in the light law)"
+  },
+  {
+   "name": "astrarium.column2",
+   "kind": "column",
+   "lat": -14.0,
+   "lon": 22.0,
+   "size": {
+    "radius": 0.35,
+    "height": 2.4
+   },
+   "behaviour": "mouth of the Echoing Depths, left post"
+  },
+  {
+   "name": "astrarium.column3",
+   "kind": "column",
+   "lat": -14.0,
+   "lon": 22.859,
+   "size": {
+    "radius": 0.35,
+    "height": 2.4
+   },
+   "behaviour": "mouth of the Echoing Depths, right post (caves later)"
+  },
+  {
+   "name": "landmark.monolith_tall1",
+   "kind": "monolith_tall",
+   "lat": -10.0,
+   "lon": 40.0,
+   "size": {
+    "radius": 1.2,
+    "height": 10.0
+   },
+   "behaviour": "the Monolith; one line of marks near the top; purpose not shown"
+  },
+  {
+   "name": "landmark.column1",
+   "kind": "column",
+   "lat": 30.0,
+   "lon": -40.0,
+   "size": {
+    "height": 4.5
+   },
+   "behaviour": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "name": "landmark.column2",
+   "kind": "column",
+   "lat": 32.0,
+   "lon": -36.0,
+   "size": {
+    "height": 3.9
+   },
+   "behaviour": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "name": "landmark.column3",
+   "kind": "column",
+   "lat": 34.0,
+   "lon": -32.0,
+   "size": {
+    "height": 3.3
+   },
+   "behaviour": "Expanse obelisks on one line (alignment)"
+  },
+  {
+   "name": "landmark.column4",
+   "kind": "column",
+   "lat": -35.0,
+   "lon": -20.0,
+   "size": {
+    "radius": 0.7,
+    "height": 6.0
+   },
+   "behaviour": "Foundry chimney"
+  },
+  {
+   "name": "atelier.cell1",
+   "kind": "cell",
+   "lat": -3.196,
+   "lon": -15.9677,
+   "size": {},
+   "behaviour": "power source of the atelier bench",
+   "wires": [
+    "atelier.switch1",
+    "atelier.balance1",
+    "atelier.gear_train1"
+   ]
+  },
+  {
+   "name": "atelier.lamp2",
+   "kind": "lamp",
+   "lat": -2.1373,
+   "lon": -15.201,
+   "size": {},
+   "behaviour": "lit while the balance tilts the powered way"
+  },
+  {
+   "name": "atelier.bell1",
+   "kind": "bell",
+   "lat": -3.3494,
+   "lon": -15.621,
+   "size": {},
+   "behaviour": "rings when the gear train's notch aligns"
+  },
+  {
+   "name": "chamber.cell1",
+   "kind": "cell",
+   "lat": 16.5445,
+   "lon": -1.553,
+   "size": {},
+   "behaviour": "power source inside the chamber",
+   "wires": [
+    "chamber.beacon1",
+    "chamber.photocell1",
+    "chamber.plate1"
+   ]
+  },
+  {
+   "name": "chamber.gate1",
+   "kind": "gate",
+   "lat": 16.248,
+   "lon": -1.6846,
+   "size": {
+    "radius": 0.9,
+    "height": 2.0
+   },
+   "behaviour": "an inner gate opened by the plate (the crate on the plate keeps it open)"
+  },
+  {
+   "name": "landscape.river1",
+   "kind": "river",
+   "lat": -16.4545,
+   "lon": -9.5,
+   "size": {
+    "width": 4.0,
+    "depth": 1.5
+   },
+   "behaviour": "a stream round the west of the garden, from the foot of the Astrarium hill towards the south; water where the trough is below 0",
+   "points": [
+    [
+     0.0,
+     -19.0
+    ],
+    [
+     -4.9176,
+     -18.3526
+    ],
+    [
+     -9.5,
+     -16.4545
+    ],
+    [
+     -13.435,
+     -13.435
+    ],
+    [
+     -16.4545,
+     -9.5
+    ],
+    [
+     -18.3526,
+     -4.9176
+    ],
+    [
+     -19.0,
+     -0.0
+    ],
+    [
+     -18.3526,
+     4.9176
+    ],
+    [
+     -16.4545,
+     9.5
+    ]
+   ]
+  },
+  {
+   "name": "landscape.bridge1",
+   "kind": "bridge",
+   "lat": -16.4545,
+   "lon": -9.5,
+   "size": {
+    "width": 2.0
+   },
+   "behaviour": "walkable deck across the stream",
+   "points": [
+    [
+     -15.1554,
+     -8.75
+    ],
+    [
+     -17.7535,
+     -10.25
+    ]
+   ]
+  }
+ ]
+}

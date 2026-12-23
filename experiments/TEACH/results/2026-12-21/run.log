@@ -1,0 +1,358 @@
+
+=== 2026-12-21T04:09:29Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T04:09:29Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+workers (one per physical core): 16
+
+=== 2026-12-21T04:09:44Z [0 min] 2 teaching tasks (per family 40) with evaluation-visible exclusion
+{"generated": 2166, "kept": 1480, "excluded_dev_match": 686, "dev_visible_tasks": 724, "families": 42}
+
+=== 2026-12-21T04:09:45Z [0 min] 3 DREAM-1 batch from the living lineage
+{"total": {"records": 1781, "executions": 222751, "nodes": 6819542, "dream": 1333, "replay": 181, "specialization": 267}, "det": null, "wall_seconds": 63.57, "jobs": 1}
+
+=== 2026-12-21T04:10:49Z [1 min] 4 extended-compute self-solving (budgets 10,60,180)
+
+=== 2026-12-21T08:34:04Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T08:34:04Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+workers (one per physical core): 16
+
+=== 2026-12-21T08:35:26Z [1 min] 2-4 RESUME: generation and self-solving skipped; using the staged rows
+tasks generated: 1480  solve rows: 1395
+
+=== 2026-12-21T08:35:27Z [1 min] 5 distill
+{"store": "results/teach/store.json", "sha256": "2db32f839d59f3aeb32bee7c5909563b85205b9eb91ac9e2037af0f5b695e017", "items": 1000, "behaviors": 621, "entries": 64, "rejected": {"constant": 15, "identity": 13}, "rows": 1395, "fit": 736, "hidden_valid": 558, "dream": 442, "dream_dev_match": 31, "bad_rows": 0}
+
+=== 2026-12-21T08:38:39Z [4 min] 6 single-shot work 1 s: BASE, TAUGHT, TAUGHT+M on dev592, dev83, SM55
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 5, "hidden_valid": 5, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 1, "hidden_valid": 1, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T08:40:44Z [6 min] 7 lifelong work 1 s: BASE and TAUGHT, 8 dev592 streams each (concurrent)
+{"arm": "BASE", "tasks": 48, "fit": 44, "hidden_valid": 39, "wrong_fit": 5, "by_group": {"S0": {"tasks": 12, "hidden_valid": 11, "wrong_fit": 1}, "S1": {"tasks": 12, "hidden_valid": 8, "wrong_fit": 2}, "S2": {"tasks": 12, "hidden_valid": 10, "wrong_fit": 1}, "S3": {"tasks": 12, "hidden_valid": 10, "wrong_fit": 1}}, "errors": 0, "wall_s": 14.0}
+{"arm": "TAUGHT", "tasks": 48, "fit": 44, "hidden_valid": 39, "wrong_fit": 5, "by_group": {"S0": {"tasks": 12, "hidden_valid": 11, "wrong_fit": 1}, "S1": {"tasks": 12, "hidden_valid": 8, "wrong_fit": 2}, "S2": {"tasks": 12, "hidden_valid": 10, "wrong_fit": 1}, "S3": {"tasks": 12, "hidden_valid": 10, "wrong_fit": 1}}, "errors": 0, "wall_s": 13.8}
+
+=== 2026-12-21T08:40:59Z [6 min] 8 verdict (frozen rule, PREREG section 4)
+{
+ "lifelong": {
+  "a'_not_lower_any_group": true,
+  "b'_higher_total": false,
+  "base": [
+   39,
+   5
+  ],
+  "by_group": {
+   "S0": [
+    11,
+    11
+   ],
+   "S1": [
+    8,
+    8
+   ],
+   "S2": [
+    10,
+    10
+   ],
+   "S3": [
+    10,
+    10
+   ]
+  },
+  "c'_wrong_not_higher": true,
+  "cand": [
+   39,
+   5
+  ],
+  "complete": true,
+  "d'_unit": true,
+  "met": false,
+  "ships": null
+ },
+ "single_shot": {
+  "TAUGHT": {
+   "a_not_lower_any_set": true,
+   "arm": "TAUGHT",
+   "b_higher_total": false,
+   "base": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 6,
+     "tasks": 6,
+     "wrong_fit": 0
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 1,
+     "tasks": 6,
+     "wrong_fit": 3
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 2,
+     "tasks": 6,
+     "wrong_fit": 0
+    }
+   },
+   "c_wrong_not_higher": true,
+   "cand": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 6,
+     "tasks": 6,
+     "wrong_fit": 0
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 1,
+     "tasks": 6,
+     "wrong_fit": 3
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 2,
+     "tasks": 6,
+     "wrong_fit": 0
+    }
+   },
+   "complete": true,
+   "d_unit": true,
+   "met": false,
+   "total": [
+    9,
+    9
+   ],
+   "wrong_fit": [
+    3,
+    3
+   ]
+  },
+  "TAUGHT+M": {
+   "a_not_lower_any_set": false,
+   "arm": "TAUGHT+M",
+   "b_higher_total": false,
+   "base": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 6,
+     "tasks": 6,
+     "wrong_fit": 0
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 1,
+     "tasks": 6,
+     "wrong_fit": 3
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 2,
+     "tasks": 6,
+     "wrong_fit": 0
+    }
+   },
+   "c_wrong_not_higher": true,
+   "cand": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 5,
+     "tasks": 6,
+     "wrong_fit": 0
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 1,
+     "tasks": 6,
+     "wrong_fit": 3
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 1,
+     "tasks": 6,
+     "wrong_fit": 0
+    }
+   },
+   "complete": true,
+   "d_unit": true,
+   "met": false,
+   "total": [
+    9,
+    7
+   ],
+   "wrong_fit": [
+    3,
+    3
+   ]
+  },
+  "ships": null
+ }
+}
+
+=== 2026-12-21T08:40:59Z [6 min] done
+
+=== 2026-12-21T08:40:59Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+
+=== 2026-12-21T08:40:59Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+workers (one per physical core): 16
+
+=== 2026-12-21T08:41:18Z [0 min] 2-4 RESUME: generation and self-solving skipped; using the staged rows
+tasks generated: 1480  solve rows: 1395
+
+=== 2026-12-21T08:41:18Z [0 min] 5 distill
+{"store": "results/teach/store.json", "sha256": "2db32f839d59f3aeb32bee7c5909563b85205b9eb91ac9e2037af0f5b695e017", "items": 1000, "behaviors": 621, "entries": 64, "rejected": {"constant": 15, "identity": 13}, "rows": 1395, "fit": 736, "hidden_valid": 558, "dream": 442, "dream_dev_match": 31, "bad_rows": 0}
+
+=== 2026-12-21T08:44:30Z [3 min] 6 single-shot work 10 s: BASE, TAUGHT, TAUGHT+M on dev592, dev83, SM55
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 183, "hidden_valid": 181, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 173, "hidden_valid": 171, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 34, "hidden_valid": 23, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T08:50:17Z [9 min] 7 lifelong work 10 s: BASE and TAUGHT, 8 dev592 streams each (concurrent)
+{"arm": "BASE", "tasks": 592, "fit": 138, "hidden_valid": 130, "wrong_fit": 8, "by_group": {"S0": {"tasks": 148, "hidden_valid": 38, "wrong_fit": 3}, "S1": {"tasks": 148, "hidden_valid": 27, "wrong_fit": 2}, "S2": {"tasks": 148, "hidden_valid": 34, "wrong_fit": 2}, "S3": {"tasks": 148, "hidden_valid": 31, "wrong_fit": 1}}, "errors": 0, "wall_s": 122.9}
+{"arm": "TAUGHT", "tasks": 592, "fit": 142, "hidden_valid": 134, "wrong_fit": 8, "by_group": {"S0": {"tasks": 148, "hidden_valid": 38, "wrong_fit": 3}, "S1": {"tasks": 148, "hidden_valid": 27, "wrong_fit": 2}, "S2": {"tasks": 148, "hidden_valid": 34, "wrong_fit": 2}, "S3": {"tasks": 148, "hidden_valid": 35, "wrong_fit": 1}}, "errors": 0, "wall_s": 125.6}
+
+=== 2026-12-21T08:52:22Z [11 min] 8 verdict (frozen rule, PREREG section 4)
+{
+ "lifelong": {
+  "a'_not_lower_any_group": true,
+  "b'_higher_total": true,
+  "base": [
+   130,
+   8
+  ],
+  "by_group": {
+   "S0": [
+    38,
+    38
+   ],
+   "S1": [
+    27,
+    27
+   ],
+   "S2": [
+    34,
+    34
+   ],
+   "S3": [
+    31,
+    35
+   ]
+  },
+  "c'_wrong_not_higher": true,
+  "cand": [
+   134,
+   8
+  ],
+  "complete": true,
+  "d'_unit": true,
+  "met": true,
+  "ships": "TAUGHT"
+ },
+ "single_shot": {
+  "TAUGHT": {
+   "a_not_lower_any_set": true,
+   "arm": "TAUGHT",
+   "b_higher_total": true,
+   "base": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 175,
+     "tasks": 592,
+     "wrong_fit": 2
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 24,
+     "tasks": 77,
+     "wrong_fit": 6
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 36,
+     "tasks": 55,
+     "wrong_fit": 1
+    }
+   },
+   "c_wrong_not_higher": true,
+   "cand": {
+    "dev592": {
+     "errors": 0,
+     "hidden_valid": 181,
+     "tasks": 592,
+     "wrong_fit": 2
+    },
+    "dev83": {
+     "errors": 0,
+     "hidden_valid": 24,
+     "tasks": 77,
+     "wrong_fit": 6
+    },
+    "sm55": {
+     "errors": 0,
+     "hidden_valid": 36,
+     "tasks": 55,
+     "wrong_fit": 1
+    }
+   },
+   "complete": true,
+   "d_unit": true,
+   "met": true,
+   "total": [
+    235,
+    241
+   ],
+   "wrong_fit": [
+    9,
+    9
+   ]
+  },
+  "TAUGHT+M": null,
+  "ships": "TAUGHT"
+ }
+}
+
+=== 2026-12-21T08:52:22Z [11 min] done

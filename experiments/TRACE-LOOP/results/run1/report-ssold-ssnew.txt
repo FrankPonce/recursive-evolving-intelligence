@@ -1,0 +1,35 @@
+TRACE REPORT  before NEW+ALL+M2r+W2 (single-shot)  after NEW+ALL+M2r+W2 (single-shot)
+NOTE: accounting ['v8'] -> ['v8+graph0']: spent/allotted of conceptgraph-v1 is not comparable across the two
+hidden-valid 182 -> 184   wrong fits 2 -> 2   gained 2 lost 0   adoption score +2
+  gained by stage: {'conceptgraph-v1': 2}   lost (stage before / crossing after): {}
+stage            runs   sp/al  finds uniqO surv   rep%  prun%(cov)  lib off/try/used  lostfit heldfit
+-- before
+bidir              580   0.94    81     0  1.00  77.5    n/v(0.00)     -/ n/v/0     n/v     n/v
+compose1           859   0.66   324     0  0.98  74.7    0.0(1.00)   0.5/ 0.5/19      0       0
+conceptgraph-v1    508   2.79     3     0     -  65.7    n/v(0.00)     -/ n/v/0     n/v       2
+const1             637   0.02    96     0  1.00     -    n/v(   -)     -/ n/v/4     n/v     n/v
+decompose-v1       454   0.48     5     0  1.00  80.6    n/v(0.00)     -/ n/v/0     n/v       0
+deduce             914   0.79   343     0  1.00     -    n/v(0.00)     -/ n/v/0     n/v     n/v
+macfac-v1          575   1.89    67     0  1.00  73.9    n/v(0.00)     -/ n/v/0     n/v       0
+mh2-alternatives   156      -     0     0     -     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:bidir       0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:compose     0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:deduce      0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+neuro_c2             0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+-- after
+bidir              580   0.94    81     0  1.00  77.5    n/v(0.00)     -/ n/v/0     n/v     n/v
+compose1           859   0.66   324     0  0.98  74.7    0.0(1.00)   0.5/ 0.5/19      0       0
+conceptgraph-v1    525   1.00    15     2  1.00  60.9    n/v(0.00)     -/ n/v/0     n/v       0
+const1             637   0.02    96     0  1.00     -    n/v(   -)     -/ n/v/4     n/v     n/v
+decompose-v1       510   0.48    23     0  1.00  81.0    n/v(0.00)     -/ n/v/0     n/v       0
+deduce             914   0.79   344     0  1.00     -    n/v(0.00)     -/ n/v/0     n/v     n/v
+macfac-v1          575   0.98    50     0  1.00  61.1    n/v(0.00)     -/ n/v/0     n/v       0
+mh2-alternatives   156      -     0     0     -     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:bidir       0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:compose     0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+multihyp:deduce      0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+neuro_c2             0      -     0     0  1.00     -    n/v(   -)     -/ n/v/0     n/v     n/v
+uniqO = unique finds, observed (solved here, not in the other run), not marginal; marginal needs tools/trace_loo.py
+lostfit = exhausted after a Python enumerator kept the target; heldfit = stage reported a full visible fit (native keys included), did not return it, and the solve returned no program
+n/v = not visible: the per-candidate hook sees Python enumerators only (native search: 'not visible (native)'); heldfit needs kept behaviour keys (native bidir keeps none). For these columns run a Python-backend sample
+prediction error: REI makes no explicit prediction in task solving today

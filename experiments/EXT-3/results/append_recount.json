@@ -1,0 +1,1061 @@
+{
+ "p0": {
+  "ss_dev592": {
+   "tasks": 592,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 0,
+   "recorded": {
+    "NEW+ALL": {
+     "tasks": 598,
+     "visible_fit": 172,
+     "hidden_valid": 170,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 598,
+     "visible_fit": 183,
+     "hidden_valid": 181,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 598,
+     "visible_fit": 180,
+     "hidden_valid": 178,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 598,
+     "visible_fit": 186,
+     "hidden_valid": 181,
+     "wrong_fit": 5,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   },
+   "corrected": {
+    "NEW+ALL": {
+     "tasks": 592,
+     "visible_fit": 166,
+     "hidden_valid": 164,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 592,
+     "visible_fit": 177,
+     "hidden_valid": 175,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 592,
+     "visible_fit": 174,
+     "hidden_valid": 172,
+     "wrong_fit": 2,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 592,
+     "visible_fit": 180,
+     "hidden_valid": 175,
+     "wrong_fit": 5,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   }
+  },
+  "ss_dev83": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "NEW+ALL": {
+     "tasks": 83,
+     "visible_fit": 38,
+     "hidden_valid": 21,
+     "wrong_fit": 12,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 83,
+     "visible_fit": 39,
+     "hidden_valid": 21,
+     "wrong_fit": 13,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 83,
+     "visible_fit": 39,
+     "hidden_valid": 21,
+     "wrong_fit": 13,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 83,
+     "visible_fit": 40,
+     "hidden_valid": 21,
+     "wrong_fit": 14,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   },
+   "corrected": {
+    "NEW+ALL": {
+     "tasks": 77,
+     "visible_fit": 34,
+     "hidden_valid": 20,
+     "wrong_fit": 9,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 77,
+     "visible_fit": 35,
+     "hidden_valid": 20,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 77,
+     "visible_fit": 35,
+     "hidden_valid": 20,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 77,
+     "visible_fit": 36,
+     "hidden_valid": 20,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   }
+  },
+  "ss_sm55": {
+   "tasks": 55,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 0,
+   "recorded": {
+    "NEW+ALL": {
+     "tasks": 61,
+     "visible_fit": 7,
+     "hidden_valid": 7,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 61,
+     "visible_fit": 14,
+     "hidden_valid": 14,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 61,
+     "visible_fit": 29,
+     "hidden_valid": 28,
+     "wrong_fit": 1,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 61,
+     "visible_fit": 29,
+     "hidden_valid": 29,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   },
+   "corrected": {
+    "NEW+ALL": {
+     "tasks": 55,
+     "visible_fit": 6,
+     "hidden_valid": 6,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2": {
+     "tasks": 55,
+     "visible_fit": 12,
+     "hidden_valid": 12,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 55,
+     "visible_fit": 26,
+     "hidden_valid": 25,
+     "wrong_fit": 1,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 55,
+     "visible_fit": 27,
+     "hidden_valid": 27,
+     "wrong_fit": 0,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   }
+  },
+  "wall_dev83": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "NEW+ALL+M2r+W2": {
+     "tasks": 83,
+     "visible_fit": 49,
+     "hidden_valid": 30,
+     "wrong_fit": 14,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 83,
+     "visible_fit": 49,
+     "hidden_valid": 32,
+     "wrong_fit": 12,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 83,
+     "visible_fit": 50,
+     "hidden_valid": 31,
+     "wrong_fit": 14,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   },
+   "corrected": {
+    "NEW+ALL+M2r+W2": {
+     "tasks": 77,
+     "visible_fit": 45,
+     "hidden_valid": 29,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "tasks": 77,
+     "visible_fit": 45,
+     "hidden_valid": 31,
+     "wrong_fit": 9,
+     "compiled_disagree": 0,
+     "errors": 0
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "tasks": 77,
+     "visible_fit": 46,
+     "hidden_valid": 30,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0
+    }
+   }
+  }
+ },
+ "ext3bench": {
+  "bench_wall10": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 40,
+     "hidden_valid": 24,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 83,
+     "visible_fit": 50,
+     "hidden_valid": 31,
+     "wrong_fit": 14,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 1
+     }
+    }
+   },
+   "corrected": {
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 35,
+     "hidden_valid": 23,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 77,
+     "visible_fit": 45,
+     "hidden_valid": 30,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 1
+     }
+    }
+   }
+  },
+  "bench_wall30": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 41,
+     "hidden_valid": 23,
+     "wrong_fit": 13,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 83,
+     "visible_fit": 51,
+     "hidden_valid": 30,
+     "wrong_fit": 16,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 1
+     }
+    }
+   },
+   "corrected": {
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 36,
+     "hidden_valid": 22,
+     "wrong_fit": 9,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 77,
+     "visible_fit": 46,
+     "hidden_valid": 29,
+     "wrong_fit": 12,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 1
+     }
+    }
+   }
+  },
+  "lib_wall30": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 36,
+     "hidden_valid": 17,
+     "wrong_fit": 14,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   },
+   "corrected": {
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 32,
+     "hidden_valid": 16,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   }
+  },
+  "lib_work10": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 4,
+   "recorded": {
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 23,
+     "hidden_valid": 12,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   },
+   "corrected": {
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 19,
+     "hidden_valid": 11,
+     "wrong_fit": 4,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   }
+  },
+  "lib_work10_rel8": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 4,
+   "recorded": {
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 35,
+     "hidden_valid": 21,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   },
+   "corrected": {
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 31,
+     "hidden_valid": 20,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    }
+   }
+  },
+  "screen_dev592": {
+   "tasks": 592,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 0,
+   "recorded": {
+    "B0": {
+     "tasks": 598,
+     "visible_fit": 127,
+     "hidden_valid": 119,
+     "wrong_fit": 8,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 12
+     }
+    },
+    "NEW": {
+     "tasks": 598,
+     "visible_fit": 139,
+     "hidden_valid": 131,
+     "wrong_fit": 8,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+I1": {
+     "tasks": 598,
+     "visible_fit": 147,
+     "hidden_valid": 139,
+     "wrong_fit": 8,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 0
+     }
+    },
+    "NEW+P-1b": {
+     "tasks": 598,
+     "visible_fit": 160,
+     "hidden_valid": 152,
+     "wrong_fit": 8,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 23,
+      "losses": 2
+     }
+    },
+    "NEW+K-SABC": {
+     "tasks": 598,
+     "visible_fit": 146,
+     "hidden_valid": 144,
+     "wrong_fit": 2,
+     "compiled_disagree": 4,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 12,
+      "losses": 0
+     }
+    },
+    "NEW+K-SABC+P-1b": {
+     "tasks": 598,
+     "visible_fit": 168,
+     "hidden_valid": 166,
+     "wrong_fit": 2,
+     "compiled_disagree": 4,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 35,
+      "losses": 1
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 598,
+     "visible_fit": 171,
+     "hidden_valid": 169,
+     "wrong_fit": 2,
+     "compiled_disagree": 9,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 38,
+      "losses": 1
+     }
+    }
+   },
+   "corrected": {
+    "B0": {
+     "tasks": 592,
+     "visible_fit": 121,
+     "hidden_valid": 114,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 12
+     }
+    },
+    "NEW": {
+     "tasks": 592,
+     "visible_fit": 133,
+     "hidden_valid": 126,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+I1": {
+     "tasks": 592,
+     "visible_fit": 141,
+     "hidden_valid": 134,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 8,
+      "losses": 0
+     }
+    },
+    "NEW+P-1b": {
+     "tasks": 592,
+     "visible_fit": 154,
+     "hidden_valid": 147,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 23,
+      "losses": 2
+     }
+    },
+    "NEW+K-SABC": {
+     "tasks": 592,
+     "visible_fit": 140,
+     "hidden_valid": 138,
+     "wrong_fit": 2,
+     "compiled_disagree": 4,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 12,
+      "losses": 0
+     }
+    },
+    "NEW+K-SABC+P-1b": {
+     "tasks": 592,
+     "visible_fit": 162,
+     "hidden_valid": 160,
+     "wrong_fit": 2,
+     "compiled_disagree": 4,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 35,
+      "losses": 1
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 592,
+     "visible_fit": 165,
+     "hidden_valid": 163,
+     "wrong_fit": 2,
+     "compiled_disagree": 9,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 38,
+      "losses": 1
+     }
+    }
+   }
+  },
+  "screen_dev77": {
+   "tasks": 77,
+   "smoke_rows_per_arm": 6,
+   "tasks_fitted_without_hidden_cases": 5,
+   "recorded": {
+    "B0": {
+     "tasks": 83,
+     "visible_fit": 36,
+     "hidden_valid": 21,
+     "wrong_fit": 11,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 3,
+      "losses": 2
+     }
+    },
+    "NEW": {
+     "tasks": 83,
+     "visible_fit": 35,
+     "hidden_valid": 20,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+I1": {
+     "tasks": 83,
+     "visible_fit": 35,
+     "hidden_valid": 20,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+P-1b": {
+     "tasks": 83,
+     "visible_fit": 38,
+     "hidden_valid": 21,
+     "wrong_fit": 12,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    },
+    "NEW+K-SABC": {
+     "tasks": 83,
+     "visible_fit": 35,
+     "hidden_valid": 20,
+     "wrong_fit": 10,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+K-SABC+P-1b": {
+     "tasks": 83,
+     "visible_fit": 38,
+     "hidden_valid": 21,
+     "wrong_fit": 12,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 83,
+     "visible_fit": 38,
+     "hidden_valid": 21,
+     "wrong_fit": 12,
+     "compiled_disagree": 1,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    }
+   },
+   "corrected": {
+    "B0": {
+     "tasks": 77,
+     "visible_fit": 32,
+     "hidden_valid": 20,
+     "wrong_fit": 8,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 3,
+      "losses": 2
+     }
+    },
+    "NEW": {
+     "tasks": 77,
+     "visible_fit": 31,
+     "hidden_valid": 19,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+I1": {
+     "tasks": 77,
+     "visible_fit": 31,
+     "hidden_valid": 19,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+P-1b": {
+     "tasks": 77,
+     "visible_fit": 34,
+     "hidden_valid": 20,
+     "wrong_fit": 9,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    },
+    "NEW+K-SABC": {
+     "tasks": 77,
+     "visible_fit": 31,
+     "hidden_valid": 19,
+     "wrong_fit": 7,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "NEW+K-SABC+P-1b": {
+     "tasks": 77,
+     "visible_fit": 34,
+     "hidden_valid": 20,
+     "wrong_fit": 9,
+     "compiled_disagree": 0,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    },
+    "NEW+ALL": {
+     "tasks": 77,
+     "visible_fit": 34,
+     "hidden_valid": 20,
+     "wrong_fit": 9,
+     "compiled_disagree": 1,
+     "errors": 0,
+     "vs_NEW": {
+      "wins": 2,
+      "losses": 1
+     }
+    }
+   }
+  }
+ },
+ "p0_rule": {
+  "recorded": {
+   "combined": {
+    "NEW+ALL": {
+     "hidden_valid": 198,
+     "wrong_fit": 14,
+     "tasks": 742
+    },
+    "NEW+ALL+M2r+W2": {
+     "hidden_valid": 216,
+     "wrong_fit": 15,
+     "tasks": 742
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "hidden_valid": 227,
+     "wrong_fit": 16,
+     "tasks": 742
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "hidden_valid": 231,
+     "wrong_fit": 19,
+     "tasks": 742
+    }
+   },
+   "profile": "keep the integrated single-shot profile",
+   "extras": "keep COND, COVER and MULTIHYP off (none adds solves without adding wrong fits over the profile)",
+   "wrong_fits": {
+    "NEW+ALL": 14,
+    "NEW+ALL+M2r+W2": 15,
+    "NEW+ALL+M2r+W2+COND+M": 16,
+    "NEW+ALL+M2r+W2+COVER+M": 19
+   }
+  },
+  "corrected": {
+   "combined": {
+    "NEW+ALL": {
+     "hidden_valid": 190,
+     "wrong_fit": 11,
+     "tasks": 724
+    },
+    "NEW+ALL+M2r+W2": {
+     "hidden_valid": 207,
+     "wrong_fit": 12,
+     "tasks": 724
+    },
+    "NEW+ALL+M2r+W2+COND+M": {
+     "hidden_valid": 217,
+     "wrong_fit": 13,
+     "tasks": 724
+    },
+    "NEW+ALL+M2r+W2+COVER+M": {
+     "hidden_valid": 222,
+     "wrong_fit": 16,
+     "tasks": 724
+    }
+   },
+   "profile": "keep the integrated single-shot profile",
+   "extras": "keep COND, COVER and MULTIHYP off (none adds solves without adding wrong fits over the profile)",
+   "wrong_fits": {
+    "NEW+ALL": 11,
+    "NEW+ALL+M2r+W2": 12,
+    "NEW+ALL+M2r+W2+COND+M": 13,
+    "NEW+ALL+M2r+W2+COVER+M": 16
+   }
+  }
+ },
+ "ext3bench_rule": {
+  "recorded": {
+   "B0": {
+    "hidden_valid": 140,
+    "wrong_fit": 19,
+    "wins": 3,
+    "losses": 14,
+    "conditions": [
+     false,
+     false,
+     false
+    ]
+   },
+   "NEW+I1": {
+    "hidden_valid": 159,
+    "wrong_fit": 18,
+    "wins": 8,
+    "losses": 0,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+P-1b": {
+    "hidden_valid": 173,
+    "wrong_fit": 20,
+    "wins": 25,
+    "losses": 3,
+    "conditions": [
+     true,
+     false,
+     true
+    ]
+   },
+   "NEW+K-SABC": {
+    "hidden_valid": 164,
+    "wrong_fit": 12,
+    "wins": 12,
+    "losses": 0,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+K-SABC+P-1b": {
+    "hidden_valid": 187,
+    "wrong_fit": 14,
+    "wins": 37,
+    "losses": 2,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+ALL": {
+    "hidden_valid": 190,
+    "wrong_fit": 14,
+    "wins": 40,
+    "losses": 2,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW": {
+    "hidden_valid": 151,
+    "wrong_fit": 18
+   }
+  },
+  "corrected": {
+   "B0": {
+    "hidden_valid": 134,
+    "wrong_fit": 15,
+    "wins": 3,
+    "losses": 14,
+    "conditions": [
+     false,
+     false,
+     false
+    ]
+   },
+   "NEW+I1": {
+    "hidden_valid": 153,
+    "wrong_fit": 14,
+    "wins": 8,
+    "losses": 0,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+P-1b": {
+    "hidden_valid": 167,
+    "wrong_fit": 16,
+    "wins": 25,
+    "losses": 3,
+    "conditions": [
+     true,
+     false,
+     true
+    ]
+   },
+   "NEW+K-SABC": {
+    "hidden_valid": 157,
+    "wrong_fit": 9,
+    "wins": 12,
+    "losses": 0,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+K-SABC+P-1b": {
+    "hidden_valid": 180,
+    "wrong_fit": 11,
+    "wins": 37,
+    "losses": 2,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW+ALL": {
+    "hidden_valid": 183,
+    "wrong_fit": 11,
+    "wins": 40,
+    "losses": 2,
+    "conditions": [
+     true,
+     true,
+     true
+    ]
+   },
+   "NEW": {
+    "hidden_valid": 145,
+    "wrong_fit": 14
+   }
+  }
+ }
+}

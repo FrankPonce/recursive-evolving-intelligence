@@ -1,0 +1,206 @@
+{
+ "seconds per task": 10.0,
+ "workers": 18,
+ "K": 12,
+ "families": {
+  "G0": {
+   "source sha256": "c484f61ec60ddccc22e8737ff3c0920b8b1d14af5fe47e392f803fc620a72653",
+   "n": {
+    "0": 12,
+    "1": 12,
+    "2": 20,
+    "3": 19,
+    "control": 10
+   },
+   "solved": {
+    "0": {
+     "ref:none": 10,
+     "full:none": 11
+    },
+    "1": {
+     "ref:none": 5,
+     "ref:onestep": 7,
+     "ref:recursive": 7,
+     "full:none": 10,
+     "full:onestep": 10,
+     "full:recursive": 10
+    },
+    "2": {
+     "ref:none": 1,
+     "ref:onestep": 1,
+     "ref:recursive": 9,
+     "full:none": 1,
+     "full:onestep": 2,
+     "full:recursive": 14
+    },
+    "3": {
+     "ref:none": 0,
+     "ref:onestep": 0,
+     "ref:recursive": 4,
+     "full:none": 1,
+     "full:onestep": 0,
+     "full:recursive": 7
+    },
+    "control": {
+     "ref:none": 0,
+     "ref:onestep": 0,
+     "ref:recursive": 0,
+     "full:none": 2,
+     "full:onestep": 2,
+     "full:recursive": 2
+    }
+   },
+   "library sizes (final)": {
+    "ref:none": 0,
+    "ref:onestep": 4,
+    "ref:recursive": 26,
+    "full:none": 0,
+    "full:onestep": 6,
+    "full:recursive": 30
+   },
+   "recursive library growth": {
+    "ref": [
+     {
+      "round": 0,
+      "added": 4,
+      "built on earlier": 0
+     },
+     {
+      "round": 1,
+      "added": 10,
+      "built on earlier": 4
+     },
+     {
+      "round": 2,
+      "added": 12,
+      "built on earlier": 12
+     }
+    ],
+    "full": [
+     {
+      "round": 0,
+      "added": 6,
+      "built on earlier": 0
+     },
+     {
+      "round": 1,
+      "added": 12,
+      "built on earlier": 2
+     },
+     {
+      "round": 2,
+      "added": 12,
+      "built on earlier": 12
+     }
+    ]
+   }
+  }
+ },
+ "paired": {
+  "full:none - ref:none (levels 1)": {
+   "diff": 5,
+   "n": 12,
+   "wins": 5,
+   "losses": 0,
+   "boot95": [
+    2,
+    8
+   ],
+   "per family": {
+    "G0": 5
+   }
+  },
+  "full:none - ref:none (levels 0,1,2,3)": {
+   "diff": 7,
+   "n": 63,
+   "wins": 7,
+   "losses": 0,
+   "boot95": [
+    3,
+    12
+   ],
+   "per family": {
+    "G0": 7
+   }
+  },
+  "full:none - ref:none (levels control)": {
+   "diff": 2,
+   "n": 10,
+   "wins": 2,
+   "losses": 0,
+   "boot95": [
+    0,
+    5
+   ],
+   "per family": {
+    "G0": 2
+   }
+  },
+  "full:recursive - full:onestep (levels 2,3)": {
+   "diff": 19,
+   "n": 39,
+   "wins": 19,
+   "losses": 0,
+   "boot95": [
+    13,
+    25
+   ],
+   "per family": {
+    "G0": 19
+   }
+  },
+  "full:recursive - full:none (levels 2,3)": {
+   "diff": 19,
+   "n": 39,
+   "wins": 19,
+   "losses": 0,
+   "boot95": [
+    13,
+    25
+   ],
+   "per family": {
+    "G0": 19
+   }
+  },
+  "full:recursive - ref:recursive (levels 1,2,3)": {
+   "diff": 11,
+   "n": 51,
+   "wins": 13,
+   "losses": 2,
+   "boot95": [
+    4,
+    18
+   ],
+   "per family": {
+    "G0": 11
+   }
+  },
+  "ref:recursive - ref:onestep (levels 2,3)": {
+   "diff": 12,
+   "n": 39,
+   "wins": 12,
+   "losses": 0,
+   "boot95": [
+    6,
+    18
+   ],
+   "per family": {
+    "G0": 12
+   }
+  },
+  "full:recursive - full:none (levels control)": {
+   "diff": 0,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "boot95": [
+    0,
+    0
+   ],
+   "per family": {
+    "G0": 0
+   }
+  }
+ },
+ "total s": 261.1
+}

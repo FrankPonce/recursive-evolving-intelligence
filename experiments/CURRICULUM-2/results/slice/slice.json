@@ -1,0 +1,53 @@
+{
+ "freeze": "7d57c122ba30168d20f2266b124642df9185d797",
+ "stage": "slice",
+ "accounting": "v8",
+ "date": "2026-12-22",
+ "cpu": "AMD EPYC 9654",
+ "python": "3.12.3",
+ "lessons_sha256": {
+  "learner_view": "bdffc989d1d868139e65bb6d4e5665f0330a1a2fd4c45f048312782fa6e0b302",
+  "full": "7ecce9bf99e80c238d65df5df1a3a5adf1970c07cf0e4bac5f25cdcc1ae6c123"
+ },
+ "unit_gate": {
+  "tests": 55,
+  "failed": 0
+ },
+ "needed": "at least 3 of 4 acquired from steps and exact on every fresh input",
+ "lessons": [
+  {
+   "lesson": "count-value",
+   "route": "steps",
+   "reference_s": 1.63,
+   "wall_s": 0.13,
+   "fresh_inputs": 300,
+   "fresh_agree": 300
+  },
+  {
+   "lesson": "running-totals",
+   "route": "steps",
+   "reference_s": 3.098,
+   "wall_s": 0.27,
+   "fresh_inputs": 300,
+   "fresh_agree": 300
+  },
+  {
+   "lesson": "max-with-position",
+   "route": "steps",
+   "reference_s": 62.343,
+   "wall_s": 5.18,
+   "fresh_inputs": 300,
+   "fresh_agree": 300
+  },
+  {
+   "lesson": "window-totals",
+   "route": "steps",
+   "reference_s": 18.905,
+   "wall_s": 1.25,
+   "fresh_inputs": 300,
+   "fresh_agree": 300
+  }
+ ],
+ "met": 4,
+ "verdict": "GO"
+}

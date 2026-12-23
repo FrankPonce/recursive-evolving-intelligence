@@ -1,0 +1,5772 @@
+{
+ "packing": "args-v1",
+ "phases": [
+  "3B",
+  "3C",
+  "3D",
+  "3E",
+  "3F",
+  "3G"
+ ],
+ "phase_of": {
+  "bool argument": "3B",
+  "list of bools": "3B",
+  "multiple arguments (non-integer)": "3B",
+  "string data": "3C",
+  "dict data": "3D",
+  "set data": "3D",
+  "tuple data": "3E",
+  "nested lists": "3E",
+  "mixed-type list": "3G",
+  "none/null data": "3G",
+  "stdin/stdout text I/O": "3G",
+  "zero arguments": "3G",
+  "other type": "3G",
+  "float data": "floats (not a listed phase)",
+  "value beyond kernel bounds": "kernel bounds (not a phase)",
+  "no parseable tests": "not scoreable"
+ },
+ "salt": "EXT3-dev-v1",
+ "dev_frac": 0.2,
+ "tiers": [
+  "native",
+  "kernel-scalar",
+  "packed",
+  "packable",
+  "unsupported"
+ ],
+ "reason_order": [
+  "no parseable tests",
+  "stdin/stdout text I/O",
+  "zero arguments",
+  "string data",
+  "float data",
+  "none/null data",
+  "dict data",
+  "set data",
+  "tuple data",
+  "bool argument",
+  "list of bools",
+  "nested lists",
+  "mixed-type list",
+  "value beyond kernel bounds",
+  "other type",
+  "multiple arguments (non-integer)"
+ ],
+ "benchmarks": {
+  "mbppplus": {
+   "all": {
+    "tasks": 378,
+    "tiers": {
+     "native": 27,
+     "kernel-scalar": 3,
+     "packed": 21,
+     "packable": 0,
+     "unsupported": 327
+    },
+    "primary_reason": {
+     "tuple data": 35,
+     "bool argument": 56,
+     "string data": 115,
+     "list of bools": 13,
+     "nested lists": 11,
+     "float data": 65,
+     "value beyond kernel bounds": 8,
+     "dict data": 12,
+     "no parseable tests": 6,
+     "set data": 2,
+     "none/null data": 1,
+     "mixed-type list": 3
+    },
+    "any_reason": {
+     "tuple data": 67,
+     "bool argument": 90,
+     "string data": 115,
+     "list of bools": 48,
+     "nested lists": 35,
+     "float data": 93,
+     "value beyond kernel bounds": 72,
+     "mixed-type list": 55,
+     "dict data": 20,
+     "no parseable tests": 6,
+     "none/null data": 11,
+     "other type": 2,
+     "set data": 2
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 38,
+     "kernel-scalar": 30,
+     "packed": 21,
+     "packable": 6,
+     "unsupported": 283
+    },
+    "packed_kinds": {
+     "(list[int], int)": 10,
+     "(list[int], int, int)": 2,
+     "(int, int)": 3,
+     "(list[int], int, int, int)": 1,
+     "(int, int, int)": 3,
+     "(list[int], list[int], list[int])": 1,
+     "(list[int], list[int])": 1
+    },
+    "phase_sets": {
+     "3B+3E": 13,
+     "3B": 44,
+     "3C": 51,
+     "3B+3C": 12,
+     "3E": 23,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 12,
+     "3B+floats (not a listed phase)": 29,
+     "3B+3G": 3,
+     "3B+kernel bounds (not a phase)": 26,
+     "floats (not a listed phase)": 2,
+     "3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3C+3G+floats (not a listed phase)": 10,
+     "3B+3D": 4,
+     "not scoreable": 6,
+     "kernel bounds (not a phase)": 6,
+     "3C+3E": 5,
+     "3D+3E": 3,
+     "3G+floats (not a listed phase)+kernel bounds (not a phase)": 2,
+     "3B+3C+kernel bounds (not a phase)": 1,
+     "3B+3C+3D+3E+3G+floats (not a listed phase)": 3,
+     "3B+3G+floats (not a listed phase)": 5,
+     "3C+3G": 3,
+     "3E+kernel bounds (not a phase)": 5,
+     "3E+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3G+floats (not a listed phase)+kernel bounds (not a phase)": 4,
+     "3G+floats (not a listed phase)": 3,
+     "3D+3E+kernel bounds (not a phase)": 3,
+     "3B+3E+3G": 2,
+     "3B+3C+3E+3G+floats (not a listed phase)": 8,
+     "3B+3C+3D+3E+3G": 2,
+     "3E+3G+kernel bounds (not a phase)": 2,
+     "3C+3E+3G+floats (not a listed phase)": 3,
+     "3B+3E+floats (not a listed phase)": 1,
+     "3E+3G": 1,
+     "3B+3E+kernel bounds (not a phase)": 2,
+     "3B+3C+3E+3G": 5,
+     "3G": 3,
+     "3D+kernel bounds (not a phase)": 1,
+     "3C+3E+3G": 2,
+     "3B+3C+3D+3G+floats (not a listed phase)": 1,
+     "3B+3C+3E+3G+kernel bounds (not a phase)": 1,
+     "3B+3C+3E": 2,
+     "3C+3E+kernel bounds (not a phase)": 2,
+     "3D": 1,
+     "3B+3D+3E+kernel bounds (not a phase)": 1,
+     "3C+floats (not a listed phase)": 1,
+     "3B+3E+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3E+floats (not a listed phase)": 2,
+     "3B+3D+3E": 1,
+     "3B+3D+floats (not a listed phase)": 1,
+     "3B+3C+floats (not a listed phase)": 1,
+     "3B+3C+3G": 1,
+     "3C+3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3D+floats (not a listed phase)": 1
+    },
+    "phase_single": {
+     "3B": 44,
+     "3C": 51,
+     "3D": 1,
+     "3E": 23,
+     "3F": 0,
+     "3G": 3
+    },
+    "phase_cumulative": {
+     "3B": 44,
+     "3C": 107,
+     "3D": 112,
+     "3E": 159,
+     "3F": 159,
+     "3G": 181
+    }
+   },
+   "dev": {
+    "tasks": 83,
+    "tiers": {
+     "native": 10,
+     "kernel-scalar": 0,
+     "packed": 4,
+     "packable": 0,
+     "unsupported": 69
+    },
+    "primary_reason": {
+     "bool argument": 11,
+     "string data": 23,
+     "list of bools": 4,
+     "tuple data": 11,
+     "float data": 12,
+     "nested lists": 4,
+     "dict data": 1,
+     "set data": 1,
+     "value beyond kernel bounds": 1,
+     "no parseable tests": 1
+    },
+    "any_reason": {
+     "bool argument": 19,
+     "string data": 23,
+     "list of bools": 10,
+     "mixed-type list": 12,
+     "tuple data": 18,
+     "nested lists": 7,
+     "float data": 18,
+     "value beyond kernel bounds": 15,
+     "other type": 1,
+     "none/null data": 1,
+     "dict data": 2,
+     "set data": 1,
+     "no parseable tests": 1
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 13,
+     "kernel-scalar": 5,
+     "packed": 4,
+     "packable": 3,
+     "unsupported": 58
+    },
+    "packed_kinds": {
+     "(list[int], int)": 2,
+     "(int, int)": 1,
+     "(list[int], int, int, int)": 1
+    },
+    "phase_sets": {
+     "3B": 9,
+     "3C": 10,
+     "3B+3G": 2,
+     "3E": 6,
+     "3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+floats (not a listed phase)": 5,
+     "3B+kernel bounds (not a phase)": 4,
+     "3B+3C": 2,
+     "3G+floats (not a listed phase)": 2,
+     "3B+3C+3G+floats (not a listed phase)": 2,
+     "3E+3G+kernel bounds (not a phase)": 1,
+     "3B+3E": 5,
+     "3B+3C+3E+3G+floats (not a listed phase)": 2,
+     "3B+3E+kernel bounds (not a phase)": 2,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 3,
+     "3C+3E+3G": 1,
+     "3C+3E": 2,
+     "3B+3C+3D+3G+floats (not a listed phase)": 1,
+     "3E+kernel bounds (not a phase)": 1,
+     "3B+3C+3E+3G": 2,
+     "3D": 1,
+     "3B+3D+3E+kernel bounds (not a phase)": 1,
+     "kernel bounds (not a phase)": 1,
+     "3C+floats (not a listed phase)": 1,
+     "3B+3E+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "not scoreable": 1
+    },
+    "phase_single": {
+     "3B": 9,
+     "3C": 10,
+     "3D": 1,
+     "3E": 6,
+     "3F": 0,
+     "3G": 0
+    },
+    "phase_cumulative": {
+     "3B": 9,
+     "3C": 21,
+     "3D": 22,
+     "3E": 35,
+     "3F": 35,
+     "3G": 40
+    }
+   },
+   "heldout": {
+    "tasks": 295,
+    "tiers": {
+     "native": 17,
+     "kernel-scalar": 3,
+     "packed": 17,
+     "packable": 0,
+     "unsupported": 258
+    },
+    "primary_reason": {
+     "tuple data": 24,
+     "bool argument": 45,
+     "string data": 92,
+     "nested lists": 7,
+     "float data": 53,
+     "value beyond kernel bounds": 7,
+     "dict data": 11,
+     "no parseable tests": 5,
+     "list of bools": 9,
+     "set data": 1,
+     "none/null data": 1,
+     "mixed-type list": 3
+    },
+    "any_reason": {
+     "tuple data": 49,
+     "bool argument": 71,
+     "string data": 92,
+     "nested lists": 28,
+     "float data": 75,
+     "value beyond kernel bounds": 57,
+     "list of bools": 38,
+     "mixed-type list": 43,
+     "dict data": 18,
+     "no parseable tests": 5,
+     "none/null data": 10,
+     "other type": 1,
+     "set data": 1
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 25,
+     "kernel-scalar": 25,
+     "packed": 17,
+     "packable": 3,
+     "unsupported": 225
+    },
+    "packed_kinds": {
+     "(list[int], int)": 8,
+     "(list[int], int, int)": 2,
+     "(int, int)": 2,
+     "(int, int, int)": 3,
+     "(list[int], list[int], list[int])": 1,
+     "(list[int], list[int])": 1
+    },
+    "phase_sets": {
+     "3B+3E": 8,
+     "3B": 35,
+     "3C": 41,
+     "3B+3C": 10,
+     "3E": 17,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 9,
+     "3B+floats (not a listed phase)": 24,
+     "3B+kernel bounds (not a phase)": 22,
+     "floats (not a listed phase)": 2,
+     "3B+3C+3G+floats (not a listed phase)": 8,
+     "3B+3D": 4,
+     "not scoreable": 5,
+     "kernel bounds (not a phase)": 5,
+     "3C+3E": 3,
+     "3D+3E": 3,
+     "3G+floats (not a listed phase)+kernel bounds (not a phase)": 2,
+     "3B+3C+kernel bounds (not a phase)": 1,
+     "3B+3C+3D+3E+3G+floats (not a listed phase)": 3,
+     "3B+3G+floats (not a listed phase)": 5,
+     "3C+3G": 3,
+     "3E+kernel bounds (not a phase)": 4,
+     "3E+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3G+floats (not a listed phase)+kernel bounds (not a phase)": 4,
+     "3D+3E+kernel bounds (not a phase)": 3,
+     "3B+3E+3G": 2,
+     "3B+3C+3E+3G+floats (not a listed phase)": 6,
+     "3B+3C+3D+3E+3G": 2,
+     "3C+3E+3G+floats (not a listed phase)": 3,
+     "3B+3E+floats (not a listed phase)": 1,
+     "3E+3G": 1,
+     "3B+3C+3E+3G": 3,
+     "3G": 3,
+     "3E+3G+kernel bounds (not a phase)": 1,
+     "3D+kernel bounds (not a phase)": 1,
+     "3B+3C+3E+3G+kernel bounds (not a phase)": 1,
+     "3B+3C+3E": 2,
+     "3B+3G": 1,
+     "3C+3E+3G": 1,
+     "3C+3E+kernel bounds (not a phase)": 2,
+     "3E+floats (not a listed phase)": 2,
+     "3B+3D+3E": 1,
+     "3B+3D+floats (not a listed phase)": 1,
+     "3B+3C+floats (not a listed phase)": 1,
+     "3B+3C+3G": 1,
+     "3G+floats (not a listed phase)": 1,
+     "3C+3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3D+floats (not a listed phase)": 1
+    },
+    "phase_single": {
+     "3B": 35,
+     "3C": 41,
+     "3D": 0,
+     "3E": 17,
+     "3F": 0,
+     "3G": 3
+    },
+    "phase_cumulative": {
+     "3B": 35,
+     "3C": 86,
+     "3D": 90,
+     "3E": 124,
+     "3F": 124,
+     "3G": 141
+    }
+   }
+  },
+  "humanevalplus": {
+   "all": {
+    "tasks": 164,
+    "tiers": {
+     "native": 14,
+     "kernel-scalar": 9,
+     "packed": 10,
+     "packable": 0,
+     "unsupported": 131
+    },
+    "primary_reason": {
+     "float data": 22,
+     "string data": 77,
+     "value beyond kernel bounds": 12,
+     "no parseable tests": 6,
+     "list of bools": 3,
+     "bool argument": 3,
+     "tuple data": 4,
+     "dict data": 1,
+     "nested lists": 2,
+     "none/null data": 1
+    },
+    "any_reason": {
+     "float data": 28,
+     "string data": 77,
+     "value beyond kernel bounds": 32,
+     "list of bools": 14,
+     "tuple data": 8,
+     "dict data": 6,
+     "none/null data": 7,
+     "no parseable tests": 6,
+     "mixed-type list": 14,
+     "nested lists": 4,
+     "bool argument": 5
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 15,
+     "kernel-scalar": 9,
+     "packed": 10,
+     "packable": 0,
+     "unsupported": 130
+    },
+    "packed_kinds": {
+     "(list[int], int)": 3,
+     "(int, int)": 4,
+     "(int, int, int)": 2,
+     "(list[int], list[int])": 1
+    },
+    "phase_sets": {
+     "3B+floats (not a listed phase)": 4,
+     "3C": 42,
+     "floats (not a listed phase)": 4,
+     "floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3C": 16,
+     "3B+3C+3D+3E+kernel bounds (not a phase)": 1,
+     "3C+3G": 2,
+     "3B+kernel bounds (not a phase)": 7,
+     "not scoreable": 6,
+     "3C+kernel bounds (not a phase)": 3,
+     "3E+floats (not a listed phase)": 1,
+     "3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3C+3D+3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B": 10,
+     "3B+3G+floats (not a listed phase)": 4,
+     "3B+3C+3G+floats (not a listed phase)": 2,
+     "3B+3C+3G+floats (not a listed phase)+kernel bounds (not a phase)": 2,
+     "3G+floats (not a listed phase)": 4,
+     "kernel bounds (not a phase)": 10,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 3,
+     "3B+3C+kernel bounds (not a phase)": 2,
+     "3C+3D": 2,
+     "3C+3G+floats (not a listed phase)": 1,
+     "3B+3E": 3,
+     "3C+3D+3G": 1,
+     "3D": 1,
+     "3E": 2,
+     "3B+3C+3E": 2,
+     "3G": 1,
+     "3E+kernel bounds (not a phase)": 1
+    },
+    "phase_single": {
+     "3B": 10,
+     "3C": 42,
+     "3D": 1,
+     "3E": 2,
+     "3F": 0,
+     "3G": 1
+    },
+    "phase_cumulative": {
+     "3B": 10,
+     "3C": 68,
+     "3D": 71,
+     "3E": 78,
+     "3F": 78,
+     "3G": 82
+    }
+   },
+   "dev": {
+    "tasks": 32,
+    "tiers": {
+     "native": 1,
+     "kernel-scalar": 2,
+     "packed": 3,
+     "packable": 0,
+     "unsupported": 26
+    },
+    "primary_reason": {
+     "string data": 15,
+     "float data": 6,
+     "list of bools": 1,
+     "bool argument": 1,
+     "tuple data": 2,
+     "no parseable tests": 1
+    },
+    "any_reason": {
+     "string data": 15,
+     "float data": 6,
+     "value beyond kernel bounds": 4,
+     "mixed-type list": 2,
+     "list of bools": 2,
+     "bool argument": 2,
+     "dict data": 1,
+     "nested lists": 1,
+     "tuple data": 2,
+     "no parseable tests": 1
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 2,
+     "kernel-scalar": 2,
+     "packed": 3,
+     "packable": 0,
+     "unsupported": 25
+    },
+    "packed_kinds": {
+     "(list[int], int)": 1,
+     "(int, int, int)": 2
+    },
+    "phase_sets": {
+     "3C": 10,
+     "floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3C": 3,
+     "3C+kernel bounds (not a phase)": 1,
+     "3B": 3,
+     "3B+3G+floats (not a listed phase)": 1,
+     "floats (not a listed phase)": 1,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3G+floats (not a listed phase)": 1,
+     "3B+kernel bounds (not a phase)": 1,
+     "3C+3D": 1,
+     "3B+3E": 1,
+     "not scoreable": 1,
+     "3E": 1,
+     "3B+floats (not a listed phase)": 1
+    },
+    "phase_single": {
+     "3B": 3,
+     "3C": 10,
+     "3D": 0,
+     "3E": 1,
+     "3F": 0,
+     "3G": 0
+    },
+    "phase_cumulative": {
+     "3B": 3,
+     "3C": 16,
+     "3D": 17,
+     "3E": 19,
+     "3F": 19,
+     "3G": 19
+    }
+   },
+   "heldout": {
+    "tasks": 132,
+    "tiers": {
+     "native": 13,
+     "kernel-scalar": 7,
+     "packed": 7,
+     "packable": 0,
+     "unsupported": 105
+    },
+    "primary_reason": {
+     "float data": 16,
+     "string data": 62,
+     "value beyond kernel bounds": 12,
+     "no parseable tests": 5,
+     "bool argument": 2,
+     "list of bools": 2,
+     "dict data": 1,
+     "tuple data": 2,
+     "nested lists": 2,
+     "none/null data": 1
+    },
+    "any_reason": {
+     "float data": 22,
+     "string data": 62,
+     "list of bools": 12,
+     "value beyond kernel bounds": 28,
+     "tuple data": 6,
+     "dict data": 5,
+     "none/null data": 7,
+     "no parseable tests": 5,
+     "mixed-type list": 12,
+     "nested lists": 3,
+     "bool argument": 3
+    },
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 13,
+     "kernel-scalar": 7,
+     "packed": 7,
+     "packable": 0,
+     "unsupported": 105
+    },
+    "packed_kinds": {
+     "(list[int], int)": 2,
+     "(int, int)": 4,
+     "(list[int], list[int])": 1
+    },
+    "phase_sets": {
+     "3B+floats (not a listed phase)": 3,
+     "floats (not a listed phase)": 3,
+     "3C": 32,
+     "3B+3C": 13,
+     "3B+3C+3D+3E+kernel bounds (not a phase)": 1,
+     "3C+3G": 2,
+     "3B+kernel bounds (not a phase)": 6,
+     "not scoreable": 5,
+     "3E+floats (not a listed phase)": 1,
+     "3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B+3C+3D+3E+3G+floats (not a listed phase)+kernel bounds (not a phase)": 1,
+     "3B": 7,
+     "3B+3C+3G+floats (not a listed phase)": 2,
+     "3B+3C+3G+floats (not a listed phase)+kernel bounds (not a phase)": 2,
+     "3G+floats (not a listed phase)": 3,
+     "kernel bounds (not a phase)": 10,
+     "3B+3G+floats (not a listed phase)": 3,
+     "3B+3C+kernel bounds (not a phase)": 2,
+     "3B+floats (not a listed phase)+kernel bounds (not a phase)": 2,
+     "3C+kernel bounds (not a phase)": 2,
+     "3C+3G+floats (not a listed phase)": 1,
+     "3C+3D+3G": 1,
+     "3D": 1,
+     "3E": 1,
+     "3C+3D": 1,
+     "3B+3C+3E": 2,
+     "3B+3E": 2,
+     "3G": 1,
+     "3E+kernel bounds (not a phase)": 1
+    },
+    "phase_single": {
+     "3B": 7,
+     "3C": 32,
+     "3D": 1,
+     "3E": 1,
+     "3F": 0,
+     "3G": 1
+    },
+    "phase_cumulative": {
+     "3B": 7,
+     "3C": 52,
+     "3D": 54,
+     "3E": 59,
+     "3F": 59,
+     "3G": 63
+    }
+   }
+  },
+  "lcb_v6": {
+   "all": {
+    "tasks": 175,
+    "tiers": {
+     "native": 10,
+     "kernel-scalar": 0,
+     "packed": 22,
+     "packable": 0,
+     "unsupported": 143
+    },
+    "primary_reason": {
+     "stdin/stdout text I/O": 112,
+     "nested lists": 15,
+     "string data": 15,
+     "float data": 1
+    },
+    "any_reason": {
+     "stdin/stdout text I/O": 112,
+     "nested lists": 16,
+     "string data": 15,
+     "float data": 1
+    },
+    "by_platform": {
+     "atcoder": {
+      "native": 0,
+      "kernel-scalar": 0,
+      "packed": 0,
+      "packable": 0,
+      "unsupported": 112
+     },
+     "leetcode": {
+      "native": 10,
+      "kernel-scalar": 0,
+      "packed": 22,
+      "packable": 0,
+      "unsupported": 31
+     }
+    },
+    "tiers_without_bool_arg_cases": {
+     "native": 10,
+     "kernel-scalar": 0,
+     "packed": 22,
+     "packable": 0,
+     "unsupported": 143
+    },
+    "packed_kinds": {
+     "(list[int], int)": 7,
+     "(list[int], list[int])": 5,
+     "(list[int], int, int)": 3,
+     "(list[int], list[int], int)": 2,
+     "(int, int)": 2,
+     "(int, int, int)": 2,
+     "(int, int, list[int], list[int])": 1
+    },
+    "phase_sets": {
+     "3G": 112,
+     "3E": 5,
+     "3B+3E": 10,
+     "3C": 7,
+     "3B+3C": 8,
+     "3E+floats (not a listed phase)": 1
+    },
+    "phase_single": {
+     "3B": 0,
+     "3C": 7,
+     "3D": 0,
+     "3E": 5,
+     "3F": 0,
+     "3G": 112
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 15,
+     "3D": 15,
+     "3E": 30,
+     "3F": 30,
+     "3G": 142
+    }
+   },
+   "dev": {
+    "tasks": 37,
+    "tiers": {
+     "native": 5,
+     "kernel-scalar": 0,
+     "packed": 6,
+     "packable": 0,
+     "unsupported": 26
+    },
+    "primary_reason": {
+     "stdin/stdout text I/O": 20,
+     "nested lists": 3,
+     "string data": 3
+    },
+    "any_reason": {
+     "stdin/stdout text I/O": 20,
+     "nested lists": 3,
+     "string data": 3
+    },
+    "by_platform": {
+     "atcoder": {
+      "native": 0,
+      "kernel-scalar": 0,
+      "packed": 0,
+      "packable": 0,
+      "unsupported": 20
+     },
+     "leetcode": {
+      "native": 5,
+      "kernel-scalar": 0,
+      "packed": 6,
+      "packable": 0,
+      "unsupported": 6
+     }
+    },
+    "tiers_without_bool_arg_cases": {
+     "native": 5,
+     "kernel-scalar": 0,
+     "packed": 6,
+     "packable": 0,
+     "unsupported": 26
+    },
+    "packed_kinds": {
+     "(list[int], int)": 3,
+     "(int, int)": 1,
+     "(list[int], list[int])": 1,
+     "(list[int], int, int)": 1
+    },
+    "phase_sets": {
+     "3G": 20,
+     "3E": 1,
+     "3B+3E": 2,
+     "3B+3C": 2,
+     "3C": 1
+    },
+    "phase_single": {
+     "3B": 0,
+     "3C": 1,
+     "3D": 0,
+     "3E": 1,
+     "3F": 0,
+     "3G": 20
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 3,
+     "3D": 3,
+     "3E": 6,
+     "3F": 6,
+     "3G": 26
+    }
+   },
+   "heldout": {
+    "tasks": 138,
+    "tiers": {
+     "native": 5,
+     "kernel-scalar": 0,
+     "packed": 16,
+     "packable": 0,
+     "unsupported": 117
+    },
+    "primary_reason": {
+     "stdin/stdout text I/O": 92,
+     "nested lists": 12,
+     "string data": 12,
+     "float data": 1
+    },
+    "any_reason": {
+     "stdin/stdout text I/O": 92,
+     "nested lists": 13,
+     "string data": 12,
+     "float data": 1
+    },
+    "by_platform": {
+     "atcoder": {
+      "native": 0,
+      "kernel-scalar": 0,
+      "packed": 0,
+      "packable": 0,
+      "unsupported": 92
+     },
+     "leetcode": {
+      "native": 5,
+      "kernel-scalar": 0,
+      "packed": 16,
+      "packable": 0,
+      "unsupported": 25
+     }
+    },
+    "tiers_without_bool_arg_cases": {
+     "native": 5,
+     "kernel-scalar": 0,
+     "packed": 16,
+     "packable": 0,
+     "unsupported": 117
+    },
+    "packed_kinds": {
+     "(list[int], int)": 4,
+     "(list[int], list[int])": 4,
+     "(list[int], int, int)": 2,
+     "(list[int], list[int], int)": 2,
+     "(int, int, int)": 2,
+     "(int, int, list[int], list[int])": 1,
+     "(int, int)": 1
+    },
+    "phase_sets": {
+     "3G": 92,
+     "3E": 4,
+     "3B+3E": 8,
+     "3C": 6,
+     "3B+3C": 6,
+     "3E+floats (not a listed phase)": 1
+    },
+    "phase_single": {
+     "3B": 0,
+     "3C": 6,
+     "3D": 0,
+     "3E": 4,
+     "3F": 0,
+     "3G": 92
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 12,
+     "3D": 12,
+     "3E": 24,
+     "3F": 24,
+     "3G": 116
+    }
+   }
+  },
+  "list_functions": {
+   "all": {
+    "tasks": 250,
+    "tiers": {
+     "native": 250,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "primary_reason": {},
+    "any_reason": {},
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 250,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "packed_kinds": {},
+    "phase_sets": {},
+    "phase_single": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    }
+   },
+   "dev": {
+    "tasks": 61,
+    "tiers": {
+     "native": 61,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "primary_reason": {},
+    "any_reason": {},
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 61,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "packed_kinds": {},
+    "phase_sets": {},
+    "phase_single": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    }
+   },
+   "heldout": {
+    "tasks": 189,
+    "tiers": {
+     "native": 189,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "primary_reason": {},
+    "any_reason": {},
+    "by_platform": {},
+    "tiers_without_bool_arg_cases": {
+     "native": 189,
+     "kernel-scalar": 0,
+     "packed": 0,
+     "packable": 0,
+     "unsupported": 0
+    },
+    "packed_kinds": {},
+    "phase_sets": {},
+    "phase_single": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    },
+    "phase_cumulative": {
+     "3B": 0,
+     "3C": 0,
+     "3D": 0,
+     "3E": 0,
+     "3F": 0,
+     "3G": 0
+    }
+   }
+  }
+ },
+ "dev_rows": {
+  "mbppplus": [
+   {
+    "id": "6",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "packable",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 114
+   },
+   {
+    "id": "7",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[str]"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "8",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [
+     "list of bools"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "19",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [
+     "list of bools",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3B",
+     "3G"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "57",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 95
+   },
+   {
+    "id": "63",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[tuple]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 124
+   },
+   {
+    "id": "65",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "mixed-type list",
+     "nested lists",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3E",
+     "3G",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]",
+       "list[list]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "float",
+      "int"
+     ]
+    },
+    "n_tests": 115
+   },
+   {
+    "id": "68",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "list of bools"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "80",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 101
+   },
+   {
+    "id": "86",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "89",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "95",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[list]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "101",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "103",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "packable",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 101
+   },
+   {
+    "id": "109",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "111",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[list]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 113
+   },
+   {
+    "id": "127",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "129",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[list]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "131",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "133",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "float",
+      "int"
+     ]
+    },
+    "n_tests": 111
+   },
+   {
+    "id": "168",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data",
+     "list of bools",
+     "mixed-type list",
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "172",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "224",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 102
+   },
+   {
+    "id": "230",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "232",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "packable",
+    "reasons": [
+     "list of bools"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[bool]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "239",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "242",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "252",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "other type",
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3E",
+     "3G",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "other"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 123
+   },
+   {
+    "id": "259",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "261",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "262",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "mixed-type list",
+     "string data",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3E",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 112
+   },
+   {
+    "id": "265",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data",
+     "list of bools",
+     "mixed-type list",
+     "nested lists",
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3E",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[list]",
+       "list[mixed]",
+       "list[str]"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "list[list]"
+     ]
+    },
+    "n_tests": 114
+   },
+   {
+    "id": "266",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "float",
+      "int"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "269",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 82
+   },
+   {
+    "id": "273",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "274",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 103
+   },
+   {
+    "id": "276",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "float",
+       "int"
+      ],
+      [
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "281",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "287",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "305",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "none/null data",
+     "string data",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3C",
+     "3E",
+     "3G"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "none",
+      "tuple"
+     ]
+    },
+    "n_tests": 110
+   },
+   {
+    "id": "306",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ],
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "309",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "float",
+       "int"
+      ],
+      [
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "float",
+      "int"
+     ]
+    },
+    "n_tests": 112
+   },
+   {
+    "id": "310",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3C",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 115
+   },
+   {
+    "id": "391",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "dict data",
+     "float data",
+     "list of bools",
+     "mixed-type list",
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3D",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ],
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ],
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[dict]"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "409",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3E",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[tuple]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 114
+   },
+   {
+    "id": "413",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "mixed-type list",
+     "string data",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3E",
+     "3G"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[tuple]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]",
+      "list[mixed]",
+      "list[str]"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "421",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3C",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 115
+   },
+   {
+    "id": "445",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 110
+   },
+   {
+    "id": "454",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "455",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 13
+   },
+   {
+    "id": "456",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[str]"
+     ]
+    },
+    "n_tests": 109
+   },
+   {
+    "id": "463",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "465",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "dict data"
+    ],
+    "phases_needed": [
+     "3D"
+    ],
+    "signature": {
+     "args": [
+      [
+       "dict"
+      ]
+     ],
+     "out": [
+      "dict"
+     ]
+    },
+    "n_tests": 113
+   },
+   {
+    "id": "473",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "set data",
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "3D",
+     "3E",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[tuple]"
+      ],
+      [
+       "list[]",
+       "list[tuple]"
+      ]
+     ],
+     "out": [
+      "set"
+     ]
+    },
+    "n_tests": 111
+   },
+   {
+    "id": "476",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "479",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "559",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 112
+   },
+   {
+    "id": "560",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 132
+   },
+   {
+    "id": "567",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "string data"
+    ],
+    "phases_needed": [
+     "3C",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[float]",
+       "list[int]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "590",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data",
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "float",
+       "int"
+      ],
+      [
+       "bool",
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "596",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 124
+   },
+   {
+    "id": "599",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "tuple data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 90
+   },
+   {
+    "id": "604",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 116
+   },
+   {
+    "id": "605",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "606",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 106
+   },
+   {
+    "id": "612",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[list]"
+      ]
+     ],
+     "out": [
+      "list[list]"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "620",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 109
+   },
+   {
+    "id": "622",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 114
+   },
+   {
+    "id": "630",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "no parseable tests"
+    ],
+    "phases_needed": [
+     "not scoreable"
+    ],
+    "signature": null,
+    "n_tests": 0
+   },
+   {
+    "id": "632",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [
+     "list of bools",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3B",
+     "3G"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]",
+      "list[mixed]"
+     ]
+    },
+    "n_tests": 109
+   },
+   {
+    "id": "635",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 4
+   },
+   {
+    "id": "734",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 4
+   },
+   {
+    "id": "736",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "list of bools",
+     "mixed-type list",
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]"
+      ],
+      [
+       "int",
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 107
+   },
+   {
+    "id": "739",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 103
+   },
+   {
+    "id": "741",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "751",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "760",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 108
+   },
+   {
+    "id": "763",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "tuple"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 104
+   },
+   {
+    "id": "765",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [
+     "bool argument"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 109
+   },
+   {
+    "id": "777",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 113
+   },
+   {
+    "id": "778",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "list of bools",
+     "mixed-type list",
+     "nested lists",
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C",
+     "3E",
+     "3G"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]",
+       "list[mixed]",
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[list]"
+     ]
+    },
+    "n_tests": 110
+   },
+   {
+    "id": "784",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 105
+   },
+   {
+    "id": "787",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 105
+   }
+  ],
+  "humanevalplus": [
+   {
+    "id": "HumanEval/1",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[str]"
+     ]
+    },
+    "n_tests": 87
+   },
+   {
+    "id": "HumanEval/4",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[float]"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 788
+   },
+   {
+    "id": "HumanEval/11",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 407
+   },
+   {
+    "id": "HumanEval/17",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3C",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 218
+   },
+   {
+    "id": "HumanEval/25",
+    "tier": "kernel-scalar",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 145
+   },
+   {
+    "id": "HumanEval/30",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "list of bools",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3B",
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[float]",
+       "list[int]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[bool]",
+      "list[float]",
+      "list[int]",
+      "list[mixed]"
+     ]
+    },
+    "n_tests": 1002
+   },
+   {
+    "id": "HumanEval/37",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data"
+    ],
+    "phases_needed": [
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[float]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[float]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 977
+   },
+   {
+    "id": "HumanEval/40",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [
+     "list of bools"
+    ],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[bool]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 988
+   },
+   {
+    "id": "HumanEval/45",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "float data",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "float",
+       "int"
+      ],
+      [
+       "bool",
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "float"
+     ]
+    },
+    "n_tests": 1002
+   },
+   {
+    "id": "HumanEval/47",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data",
+     "mixed-type list"
+    ],
+    "phases_needed": [
+     "3G",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[float]",
+       "list[int]",
+       "list[mixed]"
+      ]
+     ],
+     "out": [
+      "float",
+      "int"
+     ]
+    },
+    "n_tests": 1000
+   },
+   {
+    "id": "HumanEval/51",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 1003
+   },
+   {
+    "id": "HumanEval/53",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "bool argument",
+     "value beyond kernel bounds"
+    ],
+    "phases_needed": [
+     "3B",
+     "kernel bounds (not a phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "bool",
+       "int"
+      ],
+      [
+       "bool",
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 969
+   },
+   {
+    "id": "HumanEval/69",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 1025
+   },
+   {
+    "id": "HumanEval/78",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "dict data",
+     "string data"
+    ],
+    "phases_needed": [
+     "3C",
+     "3D"
+    ],
+    "signature": {
+     "args": [
+      [
+       "dict",
+       "list[]",
+       "str"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 1007
+   },
+   {
+    "id": "HumanEval/87",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists",
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[list]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[tuple]"
+     ]
+    },
+    "n_tests": 212
+   },
+   {
+    "id": "HumanEval/93",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 1005
+   },
+   {
+    "id": "HumanEval/100",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "no parseable tests"
+    ],
+    "phases_needed": [
+     "not scoreable"
+    ],
+    "signature": null,
+    "n_tests": 0
+   },
+   {
+    "id": "HumanEval/105",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[str]"
+     ]
+    },
+    "n_tests": 1003
+   },
+   {
+    "id": "HumanEval/118",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 1013
+   },
+   {
+    "id": "HumanEval/120",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 1011
+   },
+   {
+    "id": "HumanEval/124",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 1000
+   },
+   {
+    "id": "HumanEval/127",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 587
+   },
+   {
+    "id": "HumanEval/134",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 999
+   },
+   {
+    "id": "HumanEval/136",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "tuple data"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "tuple"
+     ]
+    },
+    "n_tests": 1009
+   },
+   {
+    "id": "HumanEval/138",
+    "tier": "kernel-scalar",
+    "tier_without_bool_arg_cases": "kernel-scalar",
+    "reasons": [],
+    "phases_needed": [
+     "3B"
+    ],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 113
+   },
+   {
+    "id": "HumanEval/140",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 1004
+   },
+   {
+    "id": "HumanEval/145",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]",
+       "str"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 1006
+   },
+   {
+    "id": "HumanEval/150",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 1008
+   },
+   {
+    "id": "HumanEval/153",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "list[str]"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 203
+   },
+   {
+    "id": "HumanEval/157",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "float data"
+    ],
+    "phases_needed": [
+     "3B",
+     "floats (not a listed phase)"
+    ],
+    "signature": {
+     "args": [
+      [
+       "float",
+       "int"
+      ],
+      [
+       "float",
+       "int"
+      ],
+      [
+       "float",
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 1009
+   },
+   {
+    "id": "HumanEval/159",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 982
+   },
+   {
+    "id": "HumanEval/161",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 990
+   }
+  ],
+  "lcb_v6": [
+   {
+    "id": "abc387_f",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-04T00:00:00"
+   },
+   {
+    "id": "abc388_e",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-11T00:00:00"
+   },
+   {
+    "id": "abc389_a",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-18T00:00:00"
+   },
+   {
+    "id": "abc390_b",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-25T00:00:00"
+   },
+   {
+    "id": "abc391_a",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-02-01T00:00:00"
+   },
+   {
+    "id": "abc392_g",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-02-08T00:00:00"
+   },
+   {
+    "id": "abc392_d",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-02-08T00:00:00"
+   },
+   {
+    "id": "abc394_c",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-02-22T00:00:00"
+   },
+   {
+    "id": "abc394_e",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-02-22T00:00:00"
+   },
+   {
+    "id": "abc395_b",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-01T00:00:00"
+   },
+   {
+    "id": "abc396_g",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-08T00:00:00"
+   },
+   {
+    "id": "abc396_c",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-08T00:00:00"
+   },
+   {
+    "id": "abc396_d",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-08T00:00:00"
+   },
+   {
+    "id": "abc396_a",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-08T00:00:00"
+   },
+   {
+    "id": "abc399_f",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-29T00:00:00"
+   },
+   {
+    "id": "arc190_d",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-12T00:00:00"
+   },
+   {
+    "id": "arc191_c",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-26T00:00:00"
+   },
+   {
+    "id": "arc191_a",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-01-26T00:00:00"
+   },
+   {
+    "id": "arc194_c",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-09T00:00:00"
+   },
+   {
+    "id": "arc195_c",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "stdin/stdout text I/O"
+    ],
+    "phases_needed": [
+     "3G"
+    ],
+    "signature": null,
+    "n_tests": null,
+    "platform": "atcoder",
+    "contest_date": "2025-03-23T00:00:00"
+   },
+   {
+    "id": "3677",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "list[list]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-01-11T18:30:00"
+   },
+   {
+    "id": "3720",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "list[list]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 4,
+    "platform": "leetcode",
+    "contest_date": "2025-01-11T18:30:00"
+   },
+   {
+    "id": "3714",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-01-18T18:30:00"
+   },
+   {
+    "id": "3751",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-01-25T18:30:00"
+   },
+   {
+    "id": "3762",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-02-08T18:30:00"
+   },
+   {
+    "id": "3709",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "bool"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-02-15T18:30:00"
+   },
+   {
+    "id": "3779",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-02-15T18:30:00"
+   },
+   {
+    "id": "3781",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "nested lists"
+    ],
+    "phases_needed": [
+     "3B",
+     "3E"
+    ],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "list[list]"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-02-22T18:30:00"
+   },
+   {
+    "id": "3786",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3B",
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-03-01T18:30:00"
+   },
+   {
+    "id": "3788",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-03-15T19:30:00"
+   },
+   {
+    "id": "3801",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-03-15T19:30:00"
+   },
+   {
+    "id": "3794",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-03-22T19:30:00"
+   },
+   {
+    "id": "3832",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-03-29T19:30:00"
+   },
+   {
+    "id": "3773",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-04-05T19:30:00"
+   },
+   {
+    "id": "3777",
+    "tier": "packed",
+    "tier_without_bool_arg_cases": "packed",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ],
+      [
+       "int"
+      ],
+      [
+       "int"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-04-05T19:30:00"
+   },
+   {
+    "id": "3747",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "int"
+     ]
+    },
+    "n_tests": 2,
+    "platform": "leetcode",
+    "contest_date": "2025-01-18T06:30:00"
+   },
+   {
+    "id": "3736",
+    "tier": "unsupported",
+    "tier_without_bool_arg_cases": "unsupported",
+    "reasons": [
+     "string data"
+    ],
+    "phases_needed": [
+     "3C"
+    ],
+    "signature": {
+     "args": [
+      [
+       "str"
+      ]
+     ],
+     "out": [
+      "str"
+     ]
+    },
+    "n_tests": 3,
+    "platform": "leetcode",
+    "contest_date": "2025-02-01T06:30:00"
+   }
+  ],
+  "list_functions": [
+   {
+    "id": "c002",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c008",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c009",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c017",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c019",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c024",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c025",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c026",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c030",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c033",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c034",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c040",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c044",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c047",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c052",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c055",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c056",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c062",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c063",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c069",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c070",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c075",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c082",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c094",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c096",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c098",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c101",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c107",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c111",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c114",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c116",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c118",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c123",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c125",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c130",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c132",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c135",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c141",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c146",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c148",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c149",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c156",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c159",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c168",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c174",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c179",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c195",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c201",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c204",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c205",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c209",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c210",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c215",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c219",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c222",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[]",
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c229",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c232",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c238",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[]",
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c243",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c244",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   },
+   {
+    "id": "c250",
+    "tier": "native",
+    "tier_without_bool_arg_cases": "native",
+    "reasons": [],
+    "phases_needed": [],
+    "signature": {
+     "args": [
+      [
+       "list[int]"
+      ]
+     ],
+     "out": [
+      "list[int]"
+     ]
+    },
+    "n_tests": 32
+   }
+  ]
+ }
+}

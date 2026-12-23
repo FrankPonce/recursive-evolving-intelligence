@@ -1,0 +1,44 @@
+
+=== 2026-12-21T04:55:57Z [0 min] 0 data
+
+=== 2026-12-21T04:55:57Z [0 min] 1 native build
+📦 Built wheel for abi3 Python ≥ 3.12 to dist/rei_native-0.0.1-cp312-abi3-manylinux_2_34_x86_64.whl
+
+=== 2026-12-21T04:56:05Z [0 min] 2 unit gate
+OK
+OK
+workers (one per physical core): 16; portfolio layout: 4 workers x 4 cores
+
+=== 2026-12-21T05:01:29Z [5 min] 3 work 10 s, 16 workers x 1 core: REI_PORTFOLIO=auto (serial) vs main
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 legacy-256: tasks 592 vs 592: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+dev83 legacy-256: tasks 77 vs 77: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 seq-8192: tasks 592 vs 592: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+dev83 seq-8192: tasks 77 vs 77: ROWS IDENTICAL
+
+=== 2026-12-21T05:04:32Z [8 min] 4 work 10 s on dev83, 4 workers: forked portfolio (4 cores) vs sequential executor (1 core)
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 20, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+portfolio determinism (fork vs seq): tasks 77 vs 77: ROWS IDENTICAL
+
+=== 2026-12-21T05:05:12Z [9 min] 5 wall 10 s, 4 workers x 4 cores, seq-8192: portfolio vs serial
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 49, "hidden_valid": 32, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+  portfolio solves 70 / 77 ; winners {'bidir': 7, None: 35, 'compose1': 35}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 198, "hidden_valid": 193, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 209, "hidden_valid": 201, "wrong_fit": 8, "compiled_disagree": 0, "errors": 0}}
+  portfolio solves 531 / 592 ; winners {None: 444, 'compose1': 121, 'deduce': 14, 'conceptgraph-v1': 3, 'bidir': 4, 'macfac-v1': 5, 'decompose-v1': 1}
+
+=== 2026-12-21T05:43:54Z [47 min] VERDICT
+wall dev83: hidden-valid serial 30 portfolio 32; wrong fits serial 12 portfolio 12
+wall dev592: hidden-valid serial 193 portfolio 201; wrong fits serial 5 portfolio 8
+(i) hidden-valid higher in total, not lower on any set: True
+(ii) wrong fits not higher on any set: False
+(iii) work rows (1 core per worker) identical to main on 4 runs: True
+(iv) unit gate passed: True
+portfolio determinism under the work budget (fork vs seq; requirement, not part of the rule): tasks 77 vs 77: ROWS IDENTICAL
+VERDICT: KEEP OPT-IN, DEFAULT OFF (rule not met)
+PARALLEL-B DONE in 47 min

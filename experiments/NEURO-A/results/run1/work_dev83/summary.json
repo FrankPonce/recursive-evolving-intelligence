@@ -1,0 +1,134 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 77,
+   "visible_fit": 35,
+   "hidden_valid": 20,
+   "wrong_fit": 10,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 44.7,
+   "cpu_s": 44.7,
+   "units": 39528071097302,
+   "by_src": {
+    "dev_native_all.jsonl": 20
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 14,
+    "const1": 0,
+    "decompose-v1": 1,
+    "deduce": 2
+   }
+  },
+  "NEW+ALL+M2r+W2+NA": {
+   "tasks": 77,
+   "visible_fit": 40,
+   "hidden_valid": 25,
+   "wrong_fit": 10,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 48.7,
+   "cpu_s": 48.7,
+   "units": 36186111779018,
+   "by_src": {
+    "dev_native_all.jsonl": 25
+   },
+   "via": {
+    "bidir": 2,
+    "compose1": 22,
+    "const1": 0,
+    "deduce": 1
+   }
+  },
+  "NEW+ALL+M2r+W2+NAs": {
+   "tasks": 77,
+   "visible_fit": 39,
+   "hidden_valid": 23,
+   "wrong_fit": 11,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 49.5,
+   "cpu_s": 49.5,
+   "units": 37898241631328,
+   "by_src": {
+    "dev_native_all.jsonl": 23
+   },
+   "via": {
+    "bidir": 4,
+    "compose1": 16,
+    "const1": 0,
+    "decompose-v1": 1,
+    "deduce": 2
+   }
+  },
+  "NEW+ALL+M2r+W2+NAe": {
+   "tasks": 77,
+   "visible_fit": 40,
+   "hidden_valid": 25,
+   "wrong_fit": 10,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 78.8,
+   "cpu_s": 78.8,
+   "units": 34751851912350,
+   "by_src": {
+    "dev_native_all.jsonl": 25
+   },
+   "via": {
+    "bidir": 2,
+    "compose1": 22,
+    "const1": 0,
+    "deduce": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 77.7,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 77.7,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 75.0,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 73.8,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 76.6,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 76.9,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 74.6,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 76.9,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 39.1,
+ "energy_j": "not exposed"
+}

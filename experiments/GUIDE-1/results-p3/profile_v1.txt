@@ -1,0 +1,41 @@
+dataset 480 records 0.3s
+trained 0.4s
+tasks 4.8s
+{
+ "impl": "v1",
+ "tasks": 12,
+ "budget": 20000,
+ "unguided_wall_s": 1.63,
+ "guided_wall_s": 33.39,
+ "self_time_s": {
+  "features (property signatures)": 21.19,
+  "inference (model)": 1.42,
+  "operator evaluation (cosmos / domains)": 0.58
+ },
+ "solved_guided": 7,
+ "values_scored": 33546,
+ "unprofiled_split": null
+}
+         87289381 function calls (87281425 primitive calls) in 33.368 seconds
+
+   Ordered by: internal time
+   List reduced from 144 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+  9662976    3.416    0.000    4.574    0.000 /root/exn/rei/guidance/properties.py:21(seq)
+  4362389    2.837    0.000    5.945    0.000 {built-in method builtins.all}
+    67104    2.790    0.000   25.408    0.000 /root/exn/rei/guidance/properties.py:216(signature)
+  6441984    2.789    0.000   22.000    0.000 /root/exn/rei/guidance/properties.py:43(wrapped)
+ 14085697    2.442    0.000    2.442    0.000 /root/exn/rei/guidance/properties.py:31(<genexpr>)
+  3757824    1.719    0.000    5.248    0.000 /root/exn/rei/guidance/properties.py:53(_seqs)
+ 11245534    1.404    0.000    1.404    0.000 {built-in method builtins.isinstance}
+509314/508875    1.163    0.000    2.224    0.000 {built-in method builtins.sum}
+  2792816    1.096    0.000    5.510    0.000 /root/exn/rei/guidance/properties.py:30(_ints)
+  9728340    1.025    0.000    1.025    0.000 /root/exn/rei/guidance/score.py:53(<genexpr>)
+   100638    0.917    0.000    0.917    0.000 /root/exn/rei/guidance/properties.py:246(one_hot)
+       12    0.708    0.059   33.365    2.780 /root/exn/rei/guidance/search.py:134(run)
+  5523180    0.621    0.000    0.621    0.000 {built-in method builtins.len}
+   268416    0.513    0.000    0.877    0.000 /root/exn/rei/guidance/properties.py:109(elements_in)
+
+
+

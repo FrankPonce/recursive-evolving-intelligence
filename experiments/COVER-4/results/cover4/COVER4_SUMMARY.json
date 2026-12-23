@@ -1,0 +1,282 @@
+{
+ "unit_gate": true,
+ "missing_sets": [],
+ "table": {
+  "NEW+ALL+M2r+W2": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 175,
+     "wrong": 2,
+     "unanswered": 415
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 20,
+     "wrong": 10,
+     "unanswered": 47
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 11,
+     "wrong": 0,
+     "unanswered": 43
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 176,
+     "wrong": 4,
+     "unanswered": 412
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 20,
+     "wrong": 11,
+     "unanswered": 46
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 35,
+     "wrong": 1,
+     "unanswered": 18
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 175,
+     "wrong": 2,
+     "unanswered": 415
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 20,
+     "wrong": 10,
+     "unanswered": 47
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 35,
+     "wrong": 1,
+     "unanswered": 18
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "ss_dev592": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 175,
+     "wrong": 2,
+     "unanswered": 415
+    }
+   },
+   "ss_dev83": {
+    "routed": {
+     "correct": 0,
+     "wrong": 0,
+     "unanswered": 0
+    },
+    "other": {
+     "correct": 20,
+     "wrong": 10,
+     "unanswered": 47
+    }
+   },
+   "ss_sm55": {
+    "routed": {
+     "correct": 33,
+     "wrong": 1,
+     "unanswered": 20
+    },
+    "other": {
+     "correct": 1,
+     "wrong": 0,
+     "unanswered": 0
+    }
+   }
+  }
+ },
+ "totals": {
+  "NEW+ALL+M2r+W2": {
+   "routed": {
+    "correct": 11,
+    "wrong": 0,
+    "unanswered": 43
+   },
+   "other": {
+    "correct": 196,
+    "wrong": 12,
+    "unanswered": 462
+   },
+   "all": {
+    "correct": 207,
+    "wrong": 12,
+    "unanswered": 505
+   }
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "routed": {
+    "correct": 35,
+    "wrong": 1,
+    "unanswered": 18
+   },
+   "other": {
+    "correct": 197,
+    "wrong": 15,
+    "unanswered": 458
+   },
+   "all": {
+    "correct": 232,
+    "wrong": 16,
+    "unanswered": 476
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "routed": {
+    "correct": 35,
+    "wrong": 1,
+    "unanswered": 18
+   },
+   "other": {
+    "correct": 196,
+    "wrong": 12,
+    "unanswered": 462
+   },
+   "all": {
+    "correct": 231,
+    "wrong": 13,
+    "unanswered": 480
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "routed": {
+    "correct": 33,
+    "wrong": 1,
+    "unanswered": 20
+   },
+   "other": {
+    "correct": 196,
+    "wrong": 12,
+    "unanswered": 462
+   },
+   "all": {
+    "correct": 229,
+    "wrong": 13,
+    "unanswered": 482
+   }
+  }
+ },
+ "integrity": {
+  "NEW+ALL+M2r+W2": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "compiled_disagree": 0,
+   "errors": 0
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "compiled_disagree": 0,
+   "errors": 0
+  }
+ },
+ "route_mismatch": 0,
+ "routed_counts": {
+  "ss_dev592": 0,
+  "ss_dev83": 0,
+  "ss_sm55": 54
+ },
+ "non_routed_identity": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "non_routed": 670,
+   "identical": 670
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "non_routed": 670,
+   "identical": 670
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "1_routed_gain": true,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": true
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "1_routed_gain": true,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": true
+  }
+ },
+ "verdict": "NEW+ALL+M2r+W2+D(COVER4) advances as a SPECIALIST (routed tasks only): routed correct/wrong/unanswered {'correct': 35, 'wrong': 1, 'unanswered': 18} vs B {'correct': 11, 'wrong': 0, 'unanswered': 43}; overall {'correct': 231, 'wrong': 13, 'unanswered': 480} vs B {'correct': 207, 'wrong': 12, 'unanswered': 505}",
+ "advance": "NEW+ALL+M2r+W2+D(COVER4)"
+}

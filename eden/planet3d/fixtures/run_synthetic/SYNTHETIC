@@ -1,0 +1,8 @@
+SYNTHETIC FIXTURE. Not the record of any organism.
+
+places.json  : exnihilo.eden.world.make_world(100)['places'], written by
+               python tools/eden_planet_export.py --fixture-places 100 planet/fixtures/run_synthetic
+journal.jsonl: twelve `moved` events written by hand (track D, 2026-12-05) along exits that World allows:
+               home p2 m2 p5 home m0 p3 m3 home p1 p0 p2 home. Step and period numbers are invented.
+
+It exists to test the viewer and the G3 benchmark. No organism observed, predicted, learned or chose anything here.

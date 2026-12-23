@@ -1,0 +1,94 @@
+{
+ "A today without concepts": {
+  "chain": {
+   "attempted": 232,
+   "solved": 7,
+   "wrong fit": 1
+  },
+  "chain, 2 applications": {
+   "attempted": 100,
+   "solved": 7
+  },
+  "chain, 3 or more applications": {
+   "attempted": 132,
+   "solved": 0
+  },
+  "no concept": {
+   "attempted": 176,
+   "solved": 139,
+   "wrong fit": 0
+  },
+  "non-chain": {
+   "attempted": 88,
+   "solved": 2,
+   "wrong fit": 0
+  },
+  "non-chain, 2 applications": {
+   "attempted": 60,
+   "solved": 2
+  },
+  "non-chain, 3 or more applications": {
+   "attempted": 28,
+   "solved": 0
+  },
+  "non-chain: one line with a plain step": {
+   "attempted": 2,
+   "solved": 0
+  },
+  "non-chain: two separate branches": {
+   "attempted": 86,
+   "solved": 2
+  },
+  "one concept": {
+   "attempted": 96,
+   "solved": 35,
+   "wrong fit": 1
+  }
+ },
+ "D own concepts": {
+  "chain": {
+   "attempted": 232,
+   "solved": 195,
+   "wrong fit": 5
+  },
+  "chain, 2 applications": {
+   "attempted": 100,
+   "solved": 100
+  },
+  "chain, 3 or more applications": {
+   "attempted": 132,
+   "solved": 95
+  },
+  "no concept": {
+   "attempted": 176,
+   "solved": 139,
+   "wrong fit": 0
+  },
+  "non-chain": {
+   "attempted": 88,
+   "solved": 56,
+   "wrong fit": 4
+  },
+  "non-chain, 2 applications": {
+   "attempted": 60,
+   "solved": 41
+  },
+  "non-chain, 3 or more applications": {
+   "attempted": 28,
+   "solved": 15
+  },
+  "non-chain: one line with a plain step": {
+   "attempted": 2,
+   "solved": 1
+  },
+  "non-chain: two separate branches": {
+   "attempted": 86,
+   "solved": 55
+  },
+  "one concept": {
+   "attempted": 96,
+   "solved": 93,
+   "wrong fit": 2
+  }
+ }
+}

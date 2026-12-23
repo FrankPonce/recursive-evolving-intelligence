@@ -1,0 +1,207 @@
+{
+ "ranking": [
+  {
+   "phase": "3C",
+   "dev_newly_representable": 21,
+   "dev_by_source": {
+    "mbppplus": 10,
+    "humanevalplus": 10,
+    "lcb_v6": 1,
+    "list_functions": 0
+   },
+   "full_newly_representable": 100,
+   "full_by_source": {
+    "mbppplus": 51,
+    "humanevalplus": 42,
+    "lcb_v6": 7,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 5.06,
+   "score": 5.06
+  },
+  {
+   "phase": "3G",
+   "dev_newly_representable": 20,
+   "dev_by_source": {
+    "mbppplus": 0,
+    "humanevalplus": 0,
+    "lcb_v6": 20,
+    "list_functions": 0
+   },
+   "full_newly_representable": 116,
+   "full_by_source": {
+    "mbppplus": 3,
+    "humanevalplus": 1,
+    "lcb_v6": 112,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 4.0,
+   "score": 4.0
+  },
+  {
+   "phase": "3B",
+   "dev_newly_representable": 12,
+   "dev_by_source": {
+    "mbppplus": 9,
+    "humanevalplus": 3,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "full_newly_representable": 54,
+   "full_by_source": {
+    "mbppplus": 44,
+    "humanevalplus": 10,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 3.17,
+   "score": 3.17
+  },
+  {
+   "phase": "3E",
+   "dev_newly_representable": 8,
+   "dev_by_source": {
+    "mbppplus": 6,
+    "humanevalplus": 1,
+    "lcb_v6": 1,
+    "list_functions": 0
+   },
+   "full_newly_representable": 30,
+   "full_by_source": {
+    "mbppplus": 23,
+    "humanevalplus": 2,
+    "lcb_v6": 5,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 2.11,
+   "score": 2.11
+  },
+  {
+   "phase": "3D",
+   "dev_newly_representable": 1,
+   "dev_by_source": {
+    "mbppplus": 1,
+    "humanevalplus": 0,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "full_newly_representable": 2,
+   "full_by_source": {
+    "mbppplus": 1,
+    "humanevalplus": 1,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 0.29,
+   "score": 0.29
+  },
+  {
+   "phase": "3F",
+   "dev_newly_representable": 0,
+   "dev_by_source": {
+    "mbppplus": 0,
+    "humanevalplus": 0,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "full_newly_representable": 0,
+   "full_by_source": {
+    "mbppplus": 0,
+    "humanevalplus": 0,
+    "lcb_v6": 0,
+    "list_functions": 0
+   },
+   "expected_dev_solved_prior": 0.0,
+   "score": 0.0
+  }
+ ],
+ "priors": {
+  "mbppplus": {
+   "rate": 0.2857142857142857,
+   "basis": "REI dev compatible 4/14",
+   "ci95": [
+    0.117,
+    0.546
+   ]
+  },
+  "humanevalplus": {
+   "rate": 0.2,
+   "ci95": [
+    0.081,
+    0.416
+   ],
+   "basis": "pooled EvalPlus 4/20 (own sample 0/6 too small or unscored)"
+  },
+  "lcb_v6": {
+   "rate": 0.2,
+   "ci95": [
+    0.081,
+    0.416
+   ],
+   "basis": "pooled EvalPlus 4/20 (own sample 0/0 too small or unscored)"
+  }
+ },
+ "top_requirement_sets": [
+  {
+   "needs": "3G",
+   "full": 116,
+   "dev": 20
+  },
+  {
+   "needs": "3C",
+   "full": 100,
+   "dev": 21
+  },
+  {
+   "needs": "3B",
+   "full": 54,
+   "dev": 12
+  },
+  {
+   "needs": "3B+3C",
+   "full": 36,
+   "dev": 7
+  },
+  {
+   "needs": "3B+floats (not a listed phase)",
+   "full": 33,
+   "dev": 6
+  },
+  {
+   "needs": "3B+kernel bounds (not a phase)",
+   "full": 33,
+   "dev": 5
+  },
+  {
+   "needs": "3E",
+   "full": 30,
+   "dev": 8
+  },
+  {
+   "needs": "3B+3E",
+   "full": 26,
+   "dev": 8
+  },
+  {
+   "needs": "kernel bounds (not a phase)",
+   "full": 16,
+   "dev": 1
+  },
+  {
+   "needs": "3B+floats (not a listed phase)+kernel bounds (not a phase)",
+   "full": 15,
+   "dev": 4
+  },
+  {
+   "needs": "3B+3C+3G+floats (not a listed phase)",
+   "full": 12,
+   "dev": 2
+  },
+  {
+   "needs": "not scoreable",
+   "full": 12,
+   "dev": 2
+  }
+ ],
+ "note": "score = dev newly representable x prior solve rate (measured solves replace it after each coverage step); 3F (state machines, graphs) cannot be detected from argument types, so it shows 0 here; stdin problems are mapped to 3G and their prior is an upper bound"
+}

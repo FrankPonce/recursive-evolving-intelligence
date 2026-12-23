@@ -1,0 +1,474 @@
+{
+ "direct and twist": {
+  "p-002": {
+   "kind": "direct",
+   "title": "smaller-of-each",
+   "cause": "b",
+   "change": "the largest item, 0 for an empty list",
+   "right_of_31": 31,
+   "as_learned": 31,
+   "program": [
+    "d_max",
+    [
+     "d_ifl",
+     [
+      "d_gt",
+      [
+       "length",
+       [
+        "d_t0e74af41",
+        [
+         "input"
+        ]
+       ]
+      ],
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_t0e74af41",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_single",
+      [
+       "d_k0",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "learned_wrong": false
+  },
+  "p-011": {
+   "kind": "direct",
+   "title": "floor-root",
+   "cause": "b",
+   "change": "add 1",
+   "right_of_31": 31,
+   "as_learned": 29,
+   "program": [
+    "add",
+    [
+     "d_tcdd5e852",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "learned_wrong": true
+  },
+  "p-013": {
+   "kind": "direct",
+   "title": "stair-ways",
+   "cause": "b",
+   "change": "remainder by 10",
+   "right_of_31": 31,
+   "as_learned": 31,
+   "program": [
+    "d_mod",
+    [
+     "d_t5ba006ba",
+     [
+      "input"
+     ]
+    ],
+    [
+     "add",
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_k5",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "learned_wrong": false
+  },
+  "p-006": {
+   "kind": "twist",
+   "title": "walk-top",
+   "cause": "b",
+   "change": "put the start place in front of the moves; 0 for the second argument",
+   "right_of_31": 31,
+   "as_learned": 31,
+   "program": [
+    "d_t56f77abb",
+    [
+     "pair",
+     [
+      "d_cons",
+      [
+       "d_a1n",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_a0l",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_k0",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "learned_wrong": false
+  },
+  "p-009": {
+   "kind": "twist",
+   "title": "evens-then-odds",
+   "cause": "b",
+   "change": "drop repeated items",
+   "right_of_31": 31,
+   "as_learned": 10,
+   "program": [
+    "unique",
+    [
+     "d_t6e974b15",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "learned_wrong": true
+  },
+  "p-026": {
+   "kind": "twist",
+   "title": "smaller-of-each",
+   "cause": "b",
+   "change": "append what is left of the longer list",
+   "right_of_31": 31,
+   "as_learned": 31,
+   "program": [
+    "concat",
+    [
+     "d_t0e74af41",
+     [
+      "input"
+     ]
+    ],
+    [
+     "concat",
+     [
+      "d_drop",
+      [
+       "d_a0l",
+       [
+        "input"
+       ]
+      ],
+      [
+       "length",
+       [
+        "d_a1l",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_drop",
+      [
+       "d_a1l",
+       [
+        "input"
+       ]
+      ],
+      [
+       "length",
+       [
+        "d_a0l",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   "learned_wrong": false
+  },
+  "p-045": {
+   "kind": "direct",
+   "title": "far-from-mean",
+   "cause": "order",
+   "change": "the bare call",
+   "right_of_31": 31,
+   "as_learned": 31,
+   "program": [
+    "d_td5e205b9",
+    [
+     "input"
+    ]
+   ],
+   "learned_wrong": false
+  },
+  "p-005": {
+   "kind": "twist",
+   "title": "halving-steps",
+   "cause": "a",
+   "change": "divide by 3",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-015": {
+   "kind": "twist",
+   "title": "alternating-gap",
+   "cause": "a",
+   "change": "the test turned round",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": true
+  },
+  "p-029": {
+   "kind": "twist",
+   "title": "far-from-mean",
+   "cause": "a",
+   "change": "stop before the last step (the count)",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-032": {
+   "kind": "twist",
+   "title": "stair-ways",
+   "cause": "a",
+   "change": "three starting values; add the last one and the third from the end",
+   "places_changed": 2,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-034": {
+   "kind": "twist",
+   "title": "clamped-walk",
+   "cause": "a",
+   "change": "an upper bound of 10",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-039": {
+   "kind": "twist",
+   "title": "take-turns",
+   "cause": "a",
+   "change": "two items from the first list each turn",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-044": {
+   "kind": "twist",
+   "title": "floor-root",
+   "cause": "a",
+   "change": "cube instead of square (one rule, used in three places)",
+   "places_changed": 3,
+   "right_of_31": 30,
+   "learned_wrong": true
+  },
+  "p-046": {
+   "kind": "twist",
+   "title": "weighted-places",
+   "cause": "a",
+   "change": "add instead of multiply",
+   "places_changed": 1,
+   "right_of_31": 31,
+   "learned_wrong": false
+  },
+  "p-024": {
+   "kind": "direct",
+   "title": "alternating-gap",
+   "cause": "c",
+   "change": "the bare call with 0 for the second argument",
+   "right_of_31": 31,
+   "as_learned": 11,
+   "learned_wrong": true
+  }
+ },
+ "other compositions REPAIR misses": {
+  "p-003": {
+   "titles": [
+    "alternating-gap",
+    "halving-steps"
+   ],
+   "needs": "calls",
+   "right_of_31": 31,
+   "as_learned": 15
+  },
+  "p-004": {
+   "titles": [
+    "evens-then-odds",
+    "alternating-gap"
+   ],
+   "needs": "calls",
+   "right_of_31": 31,
+   "as_learned": 4
+  },
+  "p-007": {
+   "titles": [
+    "clamped-walk",
+    "alternating-gap"
+   ],
+   "needs": "calls",
+   "right_of_31": 31,
+   "as_learned": 11
+  },
+  "p-023": {
+   "titles": [
+    "walk-top",
+    "floor-root"
+   ],
+   "needs": "calls",
+   "right_of_31": 31,
+   "as_learned": 30
+  },
+  "p-027": {
+   "titles": [
+    "evens-then-odds",
+    "weighted-places"
+   ],
+   "needs": "calls",
+   "right_of_31": 31,
+   "as_learned": 5
+  },
+  "p-001": {
+   "titles": [
+    "weighted-places",
+    "clamped-walk"
+   ],
+   "needs": "a step between the calls (second item of every pair)",
+   "right_of_31": 31,
+   "as_learned": 31
+  },
+  "p-010": {
+   "titles": [
+    "floor-root",
+    "take-turns"
+   ],
+   "needs": "a call on every item",
+   "right_of_31": 31,
+   "as_learned": 31
+  },
+  "p-036": {
+   "titles": [
+    "halving-steps",
+    "weighted-places"
+   ],
+   "needs": "a call on every item",
+   "right_of_31": 31,
+   "as_learned": 31
+  },
+  "p-047": {
+   "titles": [
+    "stair-ways",
+    "smaller-of-each"
+   ],
+   "needs": "a call on every place",
+   "right_of_31": 31,
+   "as_learned": 31
+  },
+  "p-048": {
+   "titles": [
+    "floor-root",
+    "far-from-mean"
+   ],
+   "needs": "a call on every item",
+   "right_of_31": 31,
+   "as_learned": 31
+  }
+ },
+ "compositions TODAY solves and REPAIR does not": {
+  "p-018": {
+   "found": [
+    "d_t984076c4",
+    [
+     "d_td44843d7",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "reference_s": 0.381
+  },
+  "p-037": {
+   "found": [
+    "d_td5e205b9",
+    [
+     "d_t0e74af41",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "reference_s": 0.693
+  },
+  "p-038": {
+   "found": [
+    "d_t56f77abb",
+    [
+     "pair",
+     [
+      "d_t0e74af41",
+      [
+       "pair",
+       [
+        "d_a0l",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_a1l",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_a2n",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "reference_s": 3.403
+  }
+ },
+ "floor-root on every n from 0 to 1000": {
+  "as_learned": 893,
+  "set_right": 1001
+ },
+ "claims without a program right on all 31 cases": [
+  "p-044"
+ ]
+}

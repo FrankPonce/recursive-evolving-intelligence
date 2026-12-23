@@ -1,0 +1,31 @@
+{
+ "records": {
+  "R_train": 18000,
+  "R_test": 18000,
+  "M_train": 13076,
+  "M_test": 13102
+ },
+ "size_only_auc_R_test": 0.7919975617283951,
+ "mean_size_R_test": {
+  "positive": 2.8715555555555556,
+  "negative": 6.034
+ },
+ "size_only_auc_M_test": 0.5,
+ "mean_size_M_test": {
+  "positive": 3.6002137078308656,
+  "negative": 3.6002137078308656
+ },
+ "auc[R+size on R_test]": 0.9572636790123457,
+ "auc[R+size on M_test]": 0.8574895176232066,
+ "w_size[R+size]": -2.030786724013786,
+ "auc[R-size on R_test]": 0.9508333888888889,
+ "auc[R-size on M_test]": 0.8618990329414238,
+ "w_size[R-size]": 0.0,
+ "auc[M+size on R_test]": 0.8953371358024691,
+ "auc[M+size on M_test]": 0.8789922923367658,
+ "w_size[M+size]": -0.24285259174911183,
+ "auc[M-size on R_test]": 0.8924463024691358,
+ "auc[M-size on M_test]": 0.8788369292556336,
+ "w_size[M-size]": 0.0,
+ "seconds": 97.9
+}

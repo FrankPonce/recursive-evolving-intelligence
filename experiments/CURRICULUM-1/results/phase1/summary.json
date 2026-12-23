@@ -1,0 +1,1122 @@
+{
+ "label": "CURRICULUM-1 phase 1 (development material)",
+ "families": [
+  "G0",
+  "J0",
+  "J1",
+  "J2",
+  "K0",
+  "K1",
+  "K2",
+  "M0",
+  "M1",
+  "M2",
+  "N0",
+  "N1",
+  "N2",
+  "P0",
+  "P1",
+  "P2"
+ ],
+ "arms": [
+  "N",
+  "C0",
+  "C0R",
+  "C1",
+  "C2a",
+  "C2b",
+  "C2c",
+  "C3"
+ ],
+ "per arm": {
+  "N": {
+   "families": 16,
+   "B hidden-valid": 8,
+   "B tasks": 477,
+   "B second half hidden-valid": 2,
+   "B wrong generalizations": 8,
+   "work units per B solve": 57058381641176,
+   "controls hidden-valid": 59,
+   "learning-phase fits": 271,
+   "learning-phase hidden-valid": 255,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 0,
+   "library at end": 32,
+   "entries calling entries": 4,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 2,
+    "J0": 0,
+    "J1": 1,
+    "J2": 0,
+    "K0": 1,
+    "K1": 0,
+    "K2": 0,
+    "M0": 0,
+    "M1": 0,
+    "M2": 0,
+    "N0": 0,
+    "N1": 0,
+    "N2": 3,
+    "P0": 1,
+    "P1": 0,
+    "P2": 0
+   },
+   "B-frozen hidden-valid": 5,
+   "B-frozen second half hidden-valid": 0
+  },
+  "C0": {
+   "families": 16,
+   "B hidden-valid": 107,
+   "B tasks": 477,
+   "B second half hidden-valid": 43,
+   "B wrong generalizations": 14,
+   "work units per B solve": 3690557693718,
+   "controls hidden-valid": 54,
+   "learning-phase fits": 332,
+   "learning-phase hidden-valid": 315,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 303,
+   "library at end": 449,
+   "entries calling entries": 230,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 14,
+    "J0": 4,
+    "J1": 10,
+    "J2": 0,
+    "K0": 2,
+    "K1": 0,
+    "K2": 2,
+    "M0": 2,
+    "M1": 12,
+    "M2": 8,
+    "N0": 2,
+    "N1": 4,
+    "N2": 11,
+    "P0": 5,
+    "P1": 17,
+    "P2": 14
+   },
+   "B-frozen hidden-valid": 85,
+   "B-frozen second half hidden-valid": 25
+  },
+  "C0R": {
+   "families": 16,
+   "B hidden-valid": 112,
+   "B tasks": 477,
+   "B second half hidden-valid": 44,
+   "B wrong generalizations": 17,
+   "work units per B solve": 3488997773485,
+   "controls hidden-valid": 53,
+   "learning-phase fits": 332,
+   "learning-phase hidden-valid": 315,
+   "retries": 186,
+   "retry fits": 15,
+   "unattempted": 26,
+   "library after learning": 320,
+   "library at end": 471,
+   "entries calling entries": 252,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 14,
+    "J0": 4,
+    "J1": 16,
+    "J2": 0,
+    "K0": 2,
+    "K1": 0,
+    "K2": 2,
+    "M0": 2,
+    "M1": 12,
+    "M2": 8,
+    "N0": 2,
+    "N1": 4,
+    "N2": 11,
+    "P0": 5,
+    "P1": 16,
+    "P2": 14
+   },
+   "B-frozen hidden-valid": 93,
+   "B-frozen second half hidden-valid": 28
+  },
+  "C1": {
+   "families": 16,
+   "B hidden-valid": 86,
+   "B tasks": 477,
+   "B second half hidden-valid": 30,
+   "B wrong generalizations": 17,
+   "work units per B solve": 4758352861072,
+   "controls hidden-valid": 58,
+   "learning-phase fits": 272,
+   "learning-phase hidden-valid": 256,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 224,
+   "library at end": 357,
+   "entries calling entries": 129,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 12,
+    "J0": 3,
+    "J1": 8,
+    "J2": 0,
+    "K0": 1,
+    "K1": 2,
+    "K2": 3,
+    "M0": 2,
+    "M1": 8,
+    "M2": 5,
+    "N0": 3,
+    "N1": 6,
+    "N2": 13,
+    "P0": 6,
+    "P1": 6,
+    "P2": 8
+   },
+   "B-frozen hidden-valid": 63,
+   "B-frozen second half hidden-valid": 12
+  },
+  "C2a": {
+   "families": 16,
+   "B hidden-valid": 94,
+   "B tasks": 477,
+   "B second half hidden-valid": 32,
+   "B wrong generalizations": 18,
+   "work units per B solve": 4235800438036,
+   "controls hidden-valid": 55,
+   "learning-phase fits": 283,
+   "learning-phase hidden-valid": 266,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 243,
+   "library at end": 374,
+   "entries calling entries": 158,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 15,
+    "J0": 3,
+    "J1": 13,
+    "J2": 0,
+    "K0": 1,
+    "K1": 0,
+    "K2": 3,
+    "M0": 2,
+    "M1": 8,
+    "M2": 5,
+    "N0": 2,
+    "N1": 4,
+    "N2": 12,
+    "P0": 6,
+    "P1": 10,
+    "P2": 10
+   },
+   "B-frozen hidden-valid": 70,
+   "B-frozen second half hidden-valid": 14
+  },
+  "C2b": {
+   "families": 16,
+   "B hidden-valid": 88,
+   "B tasks": 477,
+   "B second half hidden-valid": 31,
+   "B wrong generalizations": 17,
+   "work units per B solve": 4615789407479,
+   "controls hidden-valid": 54,
+   "learning-phase fits": 304,
+   "learning-phase hidden-valid": 284,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 258,
+   "library at end": 386,
+   "entries calling entries": 172,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 12,
+    "J0": 4,
+    "J1": 8,
+    "J2": 0,
+    "K0": 1,
+    "K1": 4,
+    "K2": 3,
+    "M0": 2,
+    "M1": 8,
+    "M2": 5,
+    "N0": 3,
+    "N1": 6,
+    "N2": 11,
+    "P0": 5,
+    "P1": 8,
+    "P2": 8
+   },
+   "B-frozen hidden-valid": 65,
+   "B-frozen second half hidden-valid": 13
+  },
+  "C2c": {
+   "families": 16,
+   "B hidden-valid": 108,
+   "B tasks": 477,
+   "B second half hidden-valid": 42,
+   "B wrong generalizations": 16,
+   "work units per B solve": 3650072217372,
+   "controls hidden-valid": 53,
+   "learning-phase fits": 299,
+   "learning-phase hidden-valid": 279,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 262,
+   "library at end": 418,
+   "entries calling entries": 201,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 18,
+    "J0": 4,
+    "J1": 16,
+    "J2": 0,
+    "K0": 1,
+    "K1": 2,
+    "K2": 2,
+    "M0": 2,
+    "M1": 11,
+    "M2": 5,
+    "N0": 3,
+    "N1": 8,
+    "N2": 11,
+    "P0": 4,
+    "P1": 13,
+    "P2": 8
+   },
+   "B-frozen hidden-valid": 80,
+   "B-frozen second half hidden-valid": 19
+  },
+  "C3": {
+   "families": 16,
+   "B hidden-valid": 83,
+   "B tasks": 477,
+   "B second half hidden-valid": 30,
+   "B wrong generalizations": 16,
+   "work units per B solve": 4946125170391,
+   "controls hidden-valid": 56,
+   "learning-phase fits": 284,
+   "learning-phase hidden-valid": 269,
+   "retries": 0,
+   "retry fits": 0,
+   "unattempted": 0,
+   "library after learning": 245,
+   "library at end": 369,
+   "entries calling entries": 145,
+   "concepts acquired (raw / wide)": null,
+   "consolidation units": 0,
+   "per family B": {
+    "G0": 12,
+    "J0": 4,
+    "J1": 8,
+    "J2": 0,
+    "K0": 1,
+    "K1": 3,
+    "K2": 2,
+    "M0": 2,
+    "M1": 11,
+    "M2": 5,
+    "N0": 1,
+    "N1": 4,
+    "N2": 10,
+    "P0": 4,
+    "P1": 8,
+    "P2": 8
+   },
+   "B-frozen hidden-valid": 60,
+   "B-frozen second half hidden-valid": 13
+  }
+ },
+ "contrasts vs C0 (B, paired by task)": {
+  "N - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     -12,
+     -4,
+     -9,
+     0,
+     -1,
+     0,
+     -2,
+     -2,
+     -12,
+     -8,
+     -2,
+     -4,
+     -8,
+     -4,
+     -17,
+     -14
+    ],
+    "total": -99,
+    "families + / 0 / -": [
+     0,
+     2,
+     14
+    ],
+    "permutation p (primary, one-sided)": 1.0,
+    "family sign test p": 1.0,
+    "Wilcoxon p": 1.0,
+    "bootstrap 95% CI of total": [
+     -141,
+     -60
+    ],
+    "leave-one-family-out total min / max": [
+     -99,
+     -82
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     -11,
+     -4,
+     -8,
+     0,
+     -1,
+     0,
+     -2,
+     -2,
+     -9,
+     -7,
+     -2,
+     -3,
+     -6,
+     -3,
+     -11,
+     -11
+    ],
+    "total": -80,
+    "families + / 0 / -": [
+     0,
+     2,
+     14
+    ],
+    "permutation p (primary, one-sided)": 1.0,
+    "family sign test p": 1.0,
+    "Wilcoxon p": 1.0,
+    "bootstrap 95% CI of total": [
+     -111,
+     -50
+    ],
+    "leave-one-family-out total min / max": [
+     -80,
+     -69
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "net": -99,
+   "wins (task level, descriptive)": 1,
+   "losses (task level, descriptive)": 100,
+   "sign p (one-sided, X better)": 1.0,
+   "sign p (one-sided, C0 better)": 0.0,
+   "families >= 0": 2,
+   "families <= -2": 13,
+   "controls diff": 5
+  },
+  "C0R - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     0
+    ],
+    "total": 5,
+    "families + / 0 / -": [
+     1,
+     14,
+     1
+    ],
+    "permutation p (primary, one-sided)": 0.5,
+    "family sign test p": 0.75,
+    "Wilcoxon p": 0.5,
+    "bootstrap 95% CI of total": [
+     -3,
+     18
+    ],
+    "leave-one-family-out total min / max": [
+     -1,
+     6
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "total": 8,
+    "families + / 0 / -": [
+     3,
+     13,
+     0
+    ],
+    "permutation p (primary, one-sided)": 0.125,
+    "family sign test p": 0.125,
+    "Wilcoxon p": 0.125,
+    "bootstrap 95% CI of total": [
+     0,
+     21
+    ],
+    "leave-one-family-out total min / max": [
+     2,
+     8
+    ],
+    "leave-one-family-out max p": 0.25,
+    "decision holds in every leave-one-out": false
+   },
+   "net": 5,
+   "wins (task level, descriptive)": 7,
+   "losses (task level, descriptive)": 2,
+   "sign p (one-sided, X better)": 0.08984,
+   "sign p (one-sided, C0 better)": 0.98047,
+   "families >= 0": 15,
+   "families <= -2": 0,
+   "controls diff": -1
+  },
+  "C1 - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     -2,
+     -1,
+     -2,
+     0,
+     -1,
+     2,
+     1,
+     0,
+     -4,
+     -3,
+     1,
+     2,
+     2,
+     1,
+     -11,
+     -6
+    ],
+    "total": -21,
+    "families + / 0 / -": [
+     6,
+     2,
+     8
+    ],
+    "permutation p (primary, one-sided)": 0.93671,
+    "family sign test p": 0.78802,
+    "Wilcoxon p": 0.89801,
+    "bootstrap 95% CI of total": [
+     -50,
+     2
+    ],
+    "leave-one-family-out total min / max": [
+     -23,
+     -10
+    ],
+    "leave-one-family-out max p": 0.96008,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     -4,
+     -1,
+     -3,
+     0,
+     -1,
+     1,
+     1,
+     0,
+     -2,
+     -4,
+     1,
+     2,
+     1,
+     1,
+     -8,
+     -6
+    ],
+    "total": -22,
+    "families + / 0 / -": [
+     6,
+     2,
+     8
+    ],
+    "permutation p (primary, one-sided)": 0.96967,
+    "family sign test p": 0.78802,
+    "Wilcoxon p": 0.93701,
+    "bootstrap 95% CI of total": [
+     -46,
+     -2
+    ],
+    "leave-one-family-out total min / max": [
+     -24,
+     -14
+    ],
+    "leave-one-family-out max p": 0.98315,
+    "decision holds in every leave-one-out": false
+   },
+   "net": -21,
+   "wins (task level, descriptive)": 15,
+   "losses (task level, descriptive)": 36,
+   "sign p (one-sided, X better)": 0.99912,
+   "sign p (one-sided, C0 better)": 0.0023,
+   "families >= 0": 8,
+   "families <= -2": 6,
+   "controls diff": 4
+  },
+  "C2a - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     1,
+     -1,
+     3,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     -4,
+     -3,
+     0,
+     0,
+     1,
+     1,
+     -7,
+     -4
+    ],
+    "total": -13,
+    "families + / 0 / -": [
+     5,
+     5,
+     6
+    ],
+    "permutation p (primary, one-sided)": 0.90576,
+    "family sign test p": 0.72559,
+    "Wilcoxon p": 0.85645,
+    "bootstrap 95% CI of total": [
+     -33,
+     5
+    ],
+    "leave-one-family-out total min / max": [
+     -16,
+     -6
+    ],
+    "leave-one-family-out max p": 0.95801,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     -2,
+     -1,
+     0,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     0,
+     -4,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -2
+    ],
+    "total": -15,
+    "families + / 0 / -": [
+     1,
+     8,
+     7
+    ],
+    "permutation p (primary, one-sided)": 0.99609,
+    "family sign test p": 0.99609,
+    "Wilcoxon p": 0.99609,
+    "bootstrap 95% CI of total": [
+     -28,
+     -4
+    ],
+    "leave-one-family-out total min / max": [
+     -16,
+     -10
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "net": -13,
+   "wins (task level, descriptive)": 14,
+   "losses (task level, descriptive)": 27,
+   "sign p (one-sided, X better)": 0.98623,
+   "sign p (one-sided, C0 better)": 0.02979,
+   "families >= 0": 10,
+   "families <= -2": 4,
+   "controls diff": 1
+  },
+  "C2b - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     -2,
+     0,
+     -2,
+     0,
+     -1,
+     4,
+     1,
+     0,
+     -4,
+     -3,
+     1,
+     2,
+     0,
+     0,
+     -9,
+     -6
+    ],
+    "total": -19,
+    "families + / 0 / -": [
+     4,
+     5,
+     7
+    ],
+    "permutation p (primary, one-sided)": 0.93262,
+    "family sign test p": 0.88672,
+    "Wilcoxon p": 0.91846,
+    "bootstrap 95% CI of total": [
+     -44,
+     3
+    ],
+    "leave-one-family-out total min / max": [
+     -23,
+     -10
+    ],
+    "leave-one-family-out max p": 0.97949,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     -3,
+     0,
+     -3,
+     0,
+     -1,
+     3,
+     1,
+     0,
+     -3,
+     -4,
+     1,
+     2,
+     0,
+     -1,
+     -6,
+     -6
+    ],
+    "total": -20,
+    "families + / 0 / -": [
+     4,
+     4,
+     8
+    ],
+    "permutation p (primary, one-sided)": 0.96777,
+    "family sign test p": 0.927,
+    "Wilcoxon p": 0.9624,
+    "bootstrap 95% CI of total": [
+     -41,
+     -1
+    ],
+    "leave-one-family-out total min / max": [
+     -23,
+     -14
+    ],
+    "leave-one-family-out max p": 0.98877,
+    "decision holds in every leave-one-out": false
+   },
+   "net": -19,
+   "wins (task level, descriptive)": 12,
+   "losses (task level, descriptive)": 31,
+   "sign p (one-sided, X better)": 0.99904,
+   "sign p (one-sided, C0 better)": 0.0027,
+   "families >= 0": 9,
+   "families <= -2": 6,
+   "controls diff": 0
+  },
+  "C2c - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     4,
+     0,
+     6,
+     0,
+     -1,
+     2,
+     0,
+     0,
+     -1,
+     -3,
+     1,
+     4,
+     0,
+     -1,
+     -4,
+     -6
+    ],
+    "total": 1,
+    "families + / 0 / -": [
+     5,
+     5,
+     6
+    ],
+    "permutation p (primary, one-sided)": 0.5,
+    "family sign test p": 0.72559,
+    "Wilcoxon p": 0.49512,
+    "bootstrap 95% CI of total": [
+     -22,
+     24
+    ],
+    "leave-one-family-out total min / max": [
+     -5,
+     7
+    ],
+    "leave-one-family-out max p": 0.71582,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     1,
+     0,
+     4,
+     0,
+     -1,
+     1,
+     0,
+     0,
+     -2,
+     -4,
+     1,
+     3,
+     0,
+     0,
+     -3,
+     -5
+    ],
+    "total": -5,
+    "families + / 0 / -": [
+     5,
+     6,
+     5
+    ],
+    "permutation p (primary, one-sided)": 0.73633,
+    "family sign test p": 0.62305,
+    "Wilcoxon p": 0.70605,
+    "bootstrap 95% CI of total": [
+     -23,
+     12
+    ],
+    "leave-one-family-out total min / max": [
+     -9,
+     0
+    ],
+    "leave-one-family-out max p": 0.88086,
+    "decision holds in every leave-one-out": false
+   },
+   "net": 1,
+   "wins (task level, descriptive)": 19,
+   "losses (task level, descriptive)": 18,
+   "sign p (one-sided, X better)": 0.5,
+   "sign p (one-sided, C0 better)": 0.62859,
+   "families >= 0": 10,
+   "families <= -2": 3,
+   "controls diff": -1
+  },
+  "C3 - C0": {
+   "family level (primary)": {
+    "families": 16,
+    "per-family differences": [
+     -2,
+     0,
+     -2,
+     0,
+     -1,
+     3,
+     0,
+     0,
+     -1,
+     -3,
+     -1,
+     0,
+     -1,
+     -1,
+     -9,
+     -6
+    ],
+    "total": -24,
+    "families + / 0 / -": [
+     1,
+     5,
+     10
+    ],
+    "permutation p (primary, one-sided)": 0.99121,
+    "family sign test p": 0.99951,
+    "Wilcoxon p": 0.99121,
+    "bootstrap 95% CI of total": [
+     -47,
+     -5
+    ],
+    "leave-one-family-out total min / max": [
+     -27,
+     -15
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "excluded families (failed or incomplete)": [],
+   "inconclusive (>= 3 families excluded)": false,
+   "B-frozen family level (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     -4,
+     0,
+     -3,
+     0,
+     -1,
+     2,
+     0,
+     0,
+     -1,
+     -4,
+     -1,
+     0,
+     -1,
+     0,
+     -6,
+     -6
+    ],
+    "total": -25,
+    "families + / 0 / -": [
+     1,
+     6,
+     9
+    ],
+    "permutation p (primary, one-sided)": 0.99512,
+    "family sign test p": 0.99902,
+    "Wilcoxon p": 0.99512,
+    "bootstrap 95% CI of total": [
+     -44,
+     -8
+    ],
+    "leave-one-family-out total min / max": [
+     -27,
+     -19
+    ],
+    "leave-one-family-out max p": 1.0,
+    "decision holds in every leave-one-out": false
+   },
+   "net": -24,
+   "wins (task level, descriptive)": 6,
+   "losses (task level, descriptive)": 30,
+   "sign p (one-sided, X better)": 0.99999,
+   "sign p (one-sided, C0 better)": 3e-05,
+   "families >= 0": 6,
+   "families <= -2": 5,
+   "controls diff": 2
+  }
+ },
+ "decision rules": {
+  "R0 (C0 - N >= +10 and family-level permutation p <= 0.05)": {
+   "C0 - N": 99,
+   "permutation p": 6e-05,
+   "family level": {
+    "families": 16,
+    "per-family differences": [
+     12,
+     4,
+     9,
+     0,
+     1,
+     0,
+     2,
+     2,
+     12,
+     8,
+     2,
+     4,
+     8,
+     4,
+     17,
+     14
+    ],
+    "total": 99,
+    "families + / 0 / -": [
+     14,
+     2,
+     0
+    ],
+    "permutation p (primary, one-sided)": 6e-05,
+    "family sign test p": 6e-05,
+    "Wilcoxon p": 6e-05,
+    "bootstrap 95% CI of total": [
+     60,
+     141
+    ],
+    "leave-one-family-out total min / max": [
+     82,
+     99
+    ],
+    "leave-one-family-out max p": 0.00012,
+    "decision holds in every leave-one-out": true
+   },
+   "excluded families": [],
+   "inconclusive": false,
+   "pass": true,
+   "B-frozen (secondary)": {
+    "families": 16,
+    "per-family differences": [
+     11,
+     4,
+     8,
+     0,
+     1,
+     0,
+     2,
+     2,
+     9,
+     7,
+     2,
+     3,
+     6,
+     3,
+     11,
+     11
+    ],
+    "total": 80,
+    "families + / 0 / -": [
+     14,
+     2,
+     0
+    ],
+    "permutation p (primary, one-sided)": 6e-05,
+    "family sign test p": 6e-05,
+    "Wilcoxon p": 6e-05,
+    "bootstrap 95% CI of total": [
+     50,
+     111
+    ],
+    "leave-one-family-out total min / max": [
+     69,
+     80
+    ],
+    "leave-one-family-out max p": 0.00012,
+    "decision holds in every leave-one-out": true
+   }
+  },
+  "R1 order sensitivity": {
+   "RS (C2 spread)": 20,
+   "X - C0": {
+    "C1": -21,
+    "C3": -24,
+    "C2a": -13,
+    "C2b": -19,
+    "C2c": 1
+   },
+   "C0R - C0": 5,
+   "order-insensitive": false,
+   "family-level permutation p (descriptive)": {
+    "C1": 0.93671,
+    "C3": 0.99121,
+    "C2a": 0.90576,
+    "C2b": 0.93262,
+    "C2c": 0.5,
+    "C0R": 0.5
+   },
+   "phase 2 (C4, C5)": "build and run"
+  },
+  "consolidation guard (<= 1.25 x C0)": {
+   "C0": true,
+   "C0R": true,
+   "C1": true,
+   "C2a": true,
+   "C2b": true,
+   "C2c": true,
+   "C3": true
+  }
+ },
+ "integrity": {
+  "stream errors": 0,
+  "exam state changes": 0,
+  "solve errors": 0,
+  "over-allowance accepts": 0,
+  "learning work above W_L": 0,
+  "native fallbacks (streams)": 0,
+  "determinism pairs": 16,
+  "differing determinism pairs": 0,
+  "all zero": true
+ },
+ "stream errors": []
+}

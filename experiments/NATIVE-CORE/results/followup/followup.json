@@ -1,0 +1,22 @@
+{
+ "pass": true,
+ "smoke": false,
+ "gates": {
+  "single shot: 724 tasks": true,
+  "single shot and Gate 0: every row equals main's of job ng1, all fields but the clock": true,
+  "every run used this tree's native build and its switches": true,
+  "Gate 0, lifelong with contexts: rows equal over workers, hash seeds and a cut": true,
+  "the two hash seeds took effect": true,
+  "lifelong default (ONE REI): Rust by default equals the three switches on python": true,
+  "unit suites: no test fails but those that failed on main in job ng1": true,
+  "unit suites: every module of main ran": true,
+  "unit suites: the modules of the change pass completely": true
+ },
+ "notes": [],
+ "single_shot": {
+  "right": 259,
+  "unsolved": 450,
+  "wrong": 10,
+  "not judged": 5
+ }
+}

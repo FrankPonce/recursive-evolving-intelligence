@@ -1,0 +1,39 @@
+{
+ "budget": [
+  "work",
+  1.3
+ ],
+ "backend": "native3",
+ "arms": [
+  "NEW+ALL+M2r+W2+META1"
+ ],
+ "tasks": 6,
+ "library": null,
+ "relevance": false,
+ "topk": null,
+ "taught": null,
+ "taught_memories": false,
+ "compile": true,
+ "workers": 8,
+ "affinity": "physical",
+ "features": {
+  "induce": true,
+  "induce_sm": true,
+  "compose1": true,
+  "const1": true,
+  "translate": true,
+  "native_backward": true,
+  "STORE_TRANSLATE": true
+ },
+ "cores_per_worker": 1,
+ "parallel_batch": "0",
+ "parallel_threads": "0",
+ "parallel_min_elements": "default",
+ "lib_bound": "",
+ "portfolio": "auto",
+ "specialists": "",
+ "cpu_model": "AMD EPYC 9655 96-Core Processor",
+ "logical_cpus": 16,
+ "started": 1797861762.105432,
+ "arm_order": "fixed"
+}

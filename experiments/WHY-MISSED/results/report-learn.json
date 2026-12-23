@@ -1,0 +1,119 @@
+{
+ "before": {
+  "tasks": 592,
+  "failures": 402,
+  "causes": {
+   "a": 0,
+   "b": 51,
+   "c": 0,
+   "d": 29,
+   "e": 9,
+   "f": 2,
+   "?": 311
+  },
+  "reasons": {
+   "?: not built when asked (form or depth)": 250,
+   "?: tool error": 2,
+   "?: within the completed levels, yet not kept": 59,
+   "b: a stage builds it when given its whole budget": 34,
+   "b: its input was produced by another stage only": 8,
+   "b: needs a higher level than was completed": 9,
+   "d: owned, not offered: cut by the cap": 4,
+   "d: owned, not offered: demoted": 25,
+   "e: a stage builds it when given its whole budget": 3,
+   "e: its input was produced by another stage only": 1,
+   "e: needs a higher level than was completed": 5,
+   "f: a wrong program was returned": 2
+  },
+  "inner_of_f": {
+   "cannot tell": 1,
+   "e": 1
+  },
+  "first_missed": {
+   "earlier step": 323,
+   "kind concept": 352,
+   "last step": 76,
+   "kind join": 47
+  },
+  "by_family": {
+   "S0": {
+    "f": 1,
+    "?": 87,
+    "b": 5,
+    "e": 5
+   },
+   "S1": {
+    "?": 78,
+    "b": 15,
+    "d": 4,
+    "e": 3
+   },
+   "S2": {
+    "?": 79,
+    "b": 26,
+    "f": 1
+   },
+   "S3": {
+    "?": 67,
+    "b": 5,
+    "d": 25,
+    "e": 1
+   }
+  },
+  "concept_steps": {
+   "solved": {
+    "all": 72,
+    "produced": 36,
+    "owned": 19,
+    "offered": 13
+   },
+   "failed": {
+    "all": 867,
+    "produced": 114,
+    "owned": 197,
+    "offered": 57
+   }
+  },
+  "chain": {
+   "failed_tasks": 299,
+   "all_concepts_right_before": 28,
+   "tasks_by_earliest_break": {
+    "never solved alone": 270,
+    "solved alone, wrongly": 0,
+    "right, not kept as an entry": 24,
+    "an entry, not offered": 4,
+    "offered, not used": 1,
+    "every part used, still failed": 0
+   },
+   "concepts": {
+    "never solved alone": 410,
+    "solved alone, wrongly": 0,
+    "right, not kept as an entry": 197,
+    "an entry, not offered": 140,
+    "offered, not used": 56,
+    "every part used, still failed": 0
+   },
+   "not_offered_because": {
+    "demoted": 130,
+    "an equal entry was offered": 1,
+    "cut by the cap": 8,
+    "not a learned entry": 1
+   },
+   "right_before_but_not_produced_now": 278,
+   "single_concept_tasks": {
+    "all": 96,
+    "right": 34,
+    "right_kept": {
+     "stored": 6,
+     "already an entry": 20,
+     "unknown operator": 8
+    }
+   }
+  },
+  "tool_errors": 2,
+  "observer_errors": 0,
+  "cannot_tell_share": 0.7736,
+  "valid": true,
+  "informative": false
+ }
+}

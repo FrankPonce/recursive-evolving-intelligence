@@ -1,0 +1,1373 @@
+{
+ "slots": 72,
+ "search_seconds_per_slot": 3.0,
+ "discovery_cpu": 246.2,
+ "wall": 16.0,
+ "counts": {
+  "certified": 18,
+  "partial": 0,
+  "rejected": 0,
+  "none": 54
+ },
+ "witnesses": [
+  {
+   "slot": [
+    "abs",
+    [
+     "number"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.34,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "add",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.25,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "add",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "delta",
+     [
+      "reverse",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 3.92,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "add",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.16,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "add",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    1
+   ],
+   "program": [
+    "d_head",
+    [
+     "delta",
+     [
+      "reverse",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 3.94,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "adjacent",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "concat",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.64,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "concat",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.33,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "concat",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.5,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "concat",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_cons",
+    [
+     "number",
+     "list"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 3.91,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_cons",
+    [
+     "number",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "flatten",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 3.98,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_cons",
+    [
+     "number",
+     "list"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": [
+    "d_tail",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 3.92,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_cons",
+    [
+     "number",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": [
+    "d_init",
+    [
+     "d_tail",
+     [
+      "flatten",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 4.0,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_drop",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.31,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_drop",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_drop",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.45,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_drop",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 4.36,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_head",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_init",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.47,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_last",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.3,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_max",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.27,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_min",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.31,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mod",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mod",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.2,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mod",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.3,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mod",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.23,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mul",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.28,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mul",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.19,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mul",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.31,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_mul",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.19,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_nth",
+    [
+     "list",
+     "number"
+    ],
+    "number",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.27,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_nth",
+    [
+     "list",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.22,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_nth",
+    [
+     "list",
+     "number"
+    ],
+    "number",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.27,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_nth",
+    [
+     "list",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.31,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_product",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.27,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_single",
+    [
+     "number"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 11,
+   "cpu": 2.95,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_snoc",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": [
+    "d_init",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 2.89,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_snoc",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": [
+    "d_init",
+    [
+     "d_init",
+     [
+      "flatten",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 3.02,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_snoc",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": [
+    "d_last",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 2.89,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_snoc",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": [
+    "d_last",
+    [
+     "flatten",
+     [
+      "d_init",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 935,
+   "cpu": 3.0,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "d_tail",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.42,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_take",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.23,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_take",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.19,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_take",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.52,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "d_take",
+    [
+     "list",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.17,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "delta",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.42,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "flatten",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.41,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "intersect",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.17,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "intersect",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.22,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "intersect",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.14,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "intersect",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.14,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": [
+    "flatten",
+    [
+     "d_init",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 2.95,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.19,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": [
+    "flatten",
+    [
+     "d_tail",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 2.94,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.12,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "number",
+     "number"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.88,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "number",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": [
+    "d_head",
+    [
+     "flatten",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.88,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "number",
+     "number"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": [
+    "d_last",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.8,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "pair",
+    [
+     "number",
+     "number"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": [
+    "d_head",
+    [
+     "d_tail",
+     [
+      "flatten",
+      [
+       "input"
+      ]
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.94,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "reverse",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": [
+    "reverse",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 85,
+   "cpu": 2.92,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "sort",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.25,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "subtract",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.2,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "subtract",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    0
+   ],
+   "program": [
+    "sum",
+    [
+     "input"
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.88,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "subtract",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.22,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "subtract",
+    [
+     "number",
+     "number"
+    ],
+    "number",
+    "one-sided",
+    1
+   ],
+   "program": [
+    "d_head",
+    [
+     "delta",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "domain_fraction": 1.0,
+   "domain_points": 121,
+   "cpu": 2.88,
+   "class": "certified"
+  },
+  {
+   "slot": [
+    "sum",
+    [
+     "list"
+    ],
+    "number",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.12,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "unique",
+    [
+     "list"
+    ],
+    "list",
+    "inverse",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.23,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "zip",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.11,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "zip",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    0
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.09,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "zip",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "decompose",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 3.06,
+   "class": "none"
+  },
+  {
+   "slot": [
+    "zip",
+    [
+     "list",
+     "list"
+    ],
+    "list",
+    "one-sided",
+    1
+   ],
+   "program": null,
+   "domain_fraction": null,
+   "domain_points": null,
+   "cpu": 2.98,
+   "class": "none"
+  }
+ ]
+}

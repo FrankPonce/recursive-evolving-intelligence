@@ -1,0 +1,1 @@
+Compression backfires when the CPU cost of the codec outpaces the I/O it saves.

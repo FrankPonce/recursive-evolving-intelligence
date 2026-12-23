@@ -1,0 +1,91 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 30,
+   "visible_fit": 29,
+   "hidden_valid": 24,
+   "wrong_fit": 5,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 9.0,
+   "cpu_s": 9.0,
+   "units": 3607513447096,
+   "by_src": {
+    "strings_dev.jsonl": 24
+   },
+   "via": {
+    "bidir": 7,
+    "compose1": 13,
+    "const1": 2,
+    "macfac-v1": 2
+   }
+  },
+  "NEW+ALL+M2r+W2+POLY": {
+   "tasks": 30,
+   "visible_fit": 29,
+   "hidden_valid": 24,
+   "wrong_fit": 5,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 6,
+   "wall_s": 5.6,
+   "cpu_s": 5.6,
+   "units": 3349132354202,
+   "by_src": {
+    "strings_dev.jsonl": 24
+   },
+   "via": {
+    "bidir": 5,
+    "compose1": 10,
+    "const1": 1,
+    "macfac-v1": 2,
+    "poly": 6
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 72.9,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 74.1,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 75.6,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 76.4,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 75.4,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 75.8,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 74.2,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 72.9,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 10.7,
+ "energy_j": "not exposed"
+}

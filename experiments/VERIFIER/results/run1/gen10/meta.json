@@ -1,0 +1,8 @@
+{
+ "n": 6000,
+ "start": 0,
+ "budget": "work:10",
+ "backend": "native3",
+ "workers": 16,
+ "families_seed_rule": "verifier-<seed>"
+}

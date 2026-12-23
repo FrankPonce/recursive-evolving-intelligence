@@ -1,0 +1,1426 @@
+{
+ "per_arm": {
+  "BASE": {
+   "compositions_hidden": 0,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 0,
+   "transformed_argument": 0,
+   "via_argcompose": 0,
+   "hidden_ids": [
+    "ac1-B-abstotal"
+   ]
+  },
+  "FIXED": {
+   "compositions_hidden": 1,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 1,
+   "transformed_argument": 0,
+   "via_argcompose": 0,
+   "hidden_ids": [
+    "ac1-A-double",
+    "ac1-B-abstotal"
+   ]
+  },
+  "TAUGHT": {
+   "compositions_hidden": 1,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 1,
+   "transformed_argument": 0,
+   "via_argcompose": 0,
+   "hidden_ids": [
+    "ac1-A-double",
+    "ac1-B-abstotal"
+   ]
+  },
+  "BASE+AC": {
+   "compositions_hidden": 0,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 0,
+   "transformed_argument": 0,
+   "via_argcompose": 0,
+   "hidden_ids": [
+    "ac1-B-abstotal"
+   ]
+  },
+  "FIXED+AC": {
+   "compositions_hidden": 6,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 6,
+   "transformed_argument": 5,
+   "via_argcompose": 5,
+   "hidden_ids": [
+    "ac1-A-double",
+    "ac1-A-evens",
+    "ac1-A-minsq",
+    "ac1-A-mod3",
+    "ac1-A-pos",
+    "ac1-A-posmax",
+    "ac1-B-abstotal"
+   ]
+  },
+  "TAUGHT+AC": {
+   "compositions_hidden": 6,
+   "distractors_hidden": 1,
+   "wrong_fits": 0,
+   "distractor_wrong_fits": 0,
+   "calls_procedure": 6,
+   "transformed_argument": 5,
+   "via_argcompose": 5,
+   "hidden_ids": [
+    "ac1-A-double",
+    "ac1-A-evens",
+    "ac1-A-minsq",
+    "ac1-A-mod3",
+    "ac1-A-pos",
+    "ac1-A-posmax",
+    "ac1-B-abstotal"
+   ]
+  }
+ },
+ "gains_TAUGHT+AC_vs_TAUGHT": [
+  {
+   "id": "ac1-A-evens",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-pos",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-mod3",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-minsq",
+   "program": "[\"d_min\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-posmax",
+   "program": "[\"d_max\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  }
+ ],
+ "gains_FIXED+AC_vs_FIXED": [
+  {
+   "id": "ac1-A-evens",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-pos",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-mod3",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-minsq",
+   "program": "[\"d_min\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-posmax",
+   "program": "[\"d_max\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  }
+ ],
+ "established": [
+  {
+   "id": "ac1-A-evens",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-pos",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-mod3",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-minsq",
+   "program": "[\"d_min\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-posmax",
+   "program": "[\"d_max\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  }
+ ],
+ "distractor_wrong_fits_not_higher": true,
+ "BASE+AC_identical_to_BASE": true,
+ "decision": "ARGUMENT-PRESERVING COMPOSITION GAIN ESTABLISHED",
+ "per_task": {
+  "ac1-A-abs": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-A-double": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": false,
+    "program": "[\"e_mapi\", [\"sum\", [\"d_tail\", [\"flatten\", [\"input\"]]]], [\"zip\", [\"d_l79421355\", [\"input\"]], [\"d_l79421355\", [\"input\"]]]]"
+   },
+   "TAUGHT": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": false,
+    "program": "[\"e_mapi\", [\"sum\", [\"d_tail\", [\"flatten\", [\"input\"]]]], [\"zip\", [\"d_l430314a4\", [\"input\"]], [\"d_l430314a4\", [\"input\"]]]]"
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": false,
+    "program": "[\"e_mapi\", [\"sum\", [\"d_tail\", [\"flatten\", [\"input\"]]]], [\"zip\", [\"d_l79421355\", [\"input\"]], [\"d_l79421355\", [\"input\"]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": false,
+    "program": "[\"e_mapi\", [\"sum\", [\"d_tail\", [\"flatten\", [\"input\"]]]], [\"zip\", [\"d_l430314a4\", [\"input\"]], [\"d_l430314a4\", [\"input\"]]]]"
+   }
+  },
+  "ac1-A-evens": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   }
+  },
+  "ac1-A-maxabs": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-A-minsq": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_min\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_min\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]"
+   }
+  },
+  "ac1-A-mod3": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   }
+  },
+  "ac1-A-pos": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]"
+   }
+  },
+  "ac1-A-posmax": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_max\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "argcompose",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "transformed_argument": true,
+    "program": "[\"d_max\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]"
+   }
+  },
+  "ac1-A-spaces": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-A-upper": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-B-absblocks": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-B-abstotal": {
+   "BASE": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   },
+   "FIXED": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   },
+   "BASE+AC": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   },
+   "FIXED+AC": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   },
+   "TAUGHT+AC": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": "[\"sum\", [\"h_map\", [\"abs\", [\"input\"]], [\"input\"]]]"
+   }
+  },
+  "ac1-B-evenprefix": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  },
+  "ac1-B-sqmax": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "BASE+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "FIXED+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   },
+   "TAUGHT+AC": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "transformed_argument": false,
+    "program": null
+   }
+  }
+ },
+ "scaling_visits": {
+  "BASE": {
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ]
+  },
+  "FIXED": {
+   "ac1-A-double": [
+    [
+     16,
+     3,
+     true,
+     352
+    ],
+    [
+     32,
+     16,
+     true,
+     426
+    ],
+    [
+     64,
+     32,
+     true,
+     823
+    ],
+    [
+     128,
+     64,
+     true,
+     1615
+    ]
+   ],
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ]
+  },
+  "TAUGHT": {
+   "ac1-A-double": [
+    [
+     16,
+     3,
+     true,
+     352
+    ],
+    [
+     32,
+     16,
+     true,
+     426
+    ],
+    [
+     64,
+     32,
+     true,
+     823
+    ],
+    [
+     128,
+     64,
+     true,
+     1615
+    ]
+   ],
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ]
+  },
+  "BASE+AC": {
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ]
+  },
+  "FIXED+AC": {
+   "ac1-A-double": [
+    [
+     16,
+     3,
+     true,
+     352
+    ],
+    [
+     32,
+     16,
+     true,
+     426
+    ],
+    [
+     64,
+     32,
+     true,
+     823
+    ],
+    [
+     128,
+     64,
+     true,
+     1615
+    ]
+   ],
+   "ac1-A-evens": [
+    [
+     16,
+     3,
+     true,
+     264
+    ],
+    [
+     32,
+     16,
+     true,
+     407
+    ],
+    [
+     64,
+     32,
+     true,
+     799
+    ],
+    [
+     128,
+     64,
+     true,
+     1580
+    ]
+   ],
+   "ac1-A-pos": [
+    [
+     16,
+     3,
+     true,
+     296
+    ],
+    [
+     32,
+     16,
+     true,
+     471
+    ],
+    [
+     64,
+     32,
+     true,
+     927
+    ],
+    [
+     128,
+     64,
+     true,
+     1836
+    ]
+   ],
+   "ac1-A-mod3": [
+    [
+     16,
+     3,
+     true,
+     216
+    ],
+    [
+     32,
+     16,
+     true,
+     311
+    ],
+    [
+     64,
+     32,
+     true,
+     607
+    ],
+    [
+     128,
+     64,
+     true,
+     1196
+    ]
+   ],
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ],
+   "ac1-A-minsq": [
+    [
+     16,
+     3,
+     true,
+     201
+    ],
+    [
+     32,
+     16,
+     true,
+     280
+    ],
+    [
+     64,
+     32,
+     true,
+     544
+    ],
+    [
+     128,
+     64,
+     true,
+     1070
+    ]
+   ],
+   "ac1-A-posmax": [
+    [
+     16,
+     3,
+     true,
+     297
+    ],
+    [
+     32,
+     16,
+     true,
+     472
+    ],
+    [
+     64,
+     32,
+     true,
+     928
+    ],
+    [
+     128,
+     64,
+     true,
+     1838
+    ]
+   ]
+  },
+  "TAUGHT+AC": {
+   "ac1-A-double": [
+    [
+     16,
+     3,
+     true,
+     352
+    ],
+    [
+     32,
+     16,
+     true,
+     426
+    ],
+    [
+     64,
+     32,
+     true,
+     823
+    ],
+    [
+     128,
+     64,
+     true,
+     1615
+    ]
+   ],
+   "ac1-A-evens": [
+    [
+     16,
+     3,
+     true,
+     264
+    ],
+    [
+     32,
+     16,
+     true,
+     407
+    ],
+    [
+     64,
+     32,
+     true,
+     799
+    ],
+    [
+     128,
+     64,
+     true,
+     1580
+    ]
+   ],
+   "ac1-A-pos": [
+    [
+     16,
+     3,
+     true,
+     296
+    ],
+    [
+     32,
+     16,
+     true,
+     471
+    ],
+    [
+     64,
+     32,
+     true,
+     927
+    ],
+    [
+     128,
+     64,
+     true,
+     1836
+    ]
+   ],
+   "ac1-A-mod3": [
+    [
+     16,
+     3,
+     true,
+     216
+    ],
+    [
+     32,
+     16,
+     true,
+     311
+    ],
+    [
+     64,
+     32,
+     true,
+     607
+    ],
+    [
+     128,
+     64,
+     true,
+     1196
+    ]
+   ],
+   "ac1-B-abstotal": [
+    [
+     16,
+     null,
+     true,
+     35
+    ],
+    [
+     32,
+     null,
+     true,
+     67
+    ],
+    [
+     64,
+     null,
+     true,
+     132
+    ],
+    [
+     128,
+     null,
+     true,
+     261
+    ]
+   ],
+   "ac1-A-minsq": [
+    [
+     16,
+     3,
+     true,
+     201
+    ],
+    [
+     32,
+     16,
+     true,
+     280
+    ],
+    [
+     64,
+     32,
+     true,
+     544
+    ],
+    [
+     128,
+     64,
+     true,
+     1070
+    ]
+   ],
+   "ac1-A-posmax": [
+    [
+     16,
+     3,
+     true,
+     297
+    ],
+    [
+     32,
+     16,
+     true,
+     472
+    ],
+    [
+     64,
+     32,
+     true,
+     928
+    ],
+    [
+     128,
+     64,
+     true,
+     1838
+    ]
+   ]
+  }
+ },
+ "errors": []
+}

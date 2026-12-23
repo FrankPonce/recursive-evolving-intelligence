@@ -1,0 +1,91 @@
+
+=== 2026-12-21T05:08:20Z [0 min] 0 data
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+d7df1dbaeeab1daf4b703695735cd27c556904c8d6f211cadd2b9db11433da0a  data/ext3/dev_native_all.jsonl
+eca29fcbf5ea81478e061d21587269fddcb7f4c56d81031eb7402e0f3cb5d9c1  experiments/SM-0/dev/SM0-D1-io.json
+646012e4fcd955a831eb9fb92a1d006f5fc1af3b6105b32c8c2bd0113526064e  experiments/SM-0/dev/SM0-D2-io.json
+22429dcb81f351dba3ee3df9954ee7e94c056e5d6acaf707b25b13d11a8dfb47  experiments/SM-0/dev/SM0-D3-io.json
+ef19c5e02dcc9f1a2f12cb66527581b1a1a1739d0fcb7a796fe76dabf5713aba  experiments/SM-0/dev/SM0-D4-io.json
+bb235259c60b6e65eaf55e35dff15c4acbb0876ca10cc022b68195fcd4f1df1b  experiments/SM-0/dev/SM0-D5-io.json
+a83f141aea76324a7443924e477c1dbde5d061c5cf6972b6cc94aa7893135c33  experiments/SM-0/dev/SM0-D6-io.json
+
+=== 2026-12-21T05:08:20Z [0 min] 1 native build and unit gate
+rei_native ok
+OK
+unit gate: 1
+workers (one per physical core): 8
+
+=== 2026-12-21T05:09:20Z [1 min] 2 single-shot screen (work 1 s): NEW+ALL+M2r+W2,NEW+ALL+M2r+W2+D(COVERs),NEW+ALL+M2r+W2+D(COVER4),NEW+ALL+M2r+W2+COVER4
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVERs)": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVER4)": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+COVER4": {"tasks": 6, "visible_fit": 6, "hidden_valid": 6, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVERs)": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVER4)": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+COVER4": {"tasks": 6, "visible_fit": 4, "hidden_valid": 1, "wrong_fit": 3, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVERs)": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+D(COVER4)": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2+COVER4": {"tasks": 6, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T05:09:42Z [1 min] 3 summary (frozen rule: experiments/COVER-4/RULE.md)
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "routed": {
+    "correct": 2,
+    "wrong": 0,
+    "unanswered": 4
+   },
+   "other": {
+    "correct": 7,
+    "wrong": 3,
+    "unanswered": 2
+   },
+   "all": {
+    "correct": 9,
+    "wrong": 3,
+    "unanswered": 6
+   }
+  }
+ },
+ "rule": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "1_routed_gain": false,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": false
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "1_routed_gain": false,
+   "2_non_routed_not_lower_every_set": true,
+   "3_dev592_dev83_not_lower": true,
+   "4_integrity": true,
+   "5_unit_gate": true,
+   "advances": false
+  }
+ },
+ "route_mismatch": 0,
+ "routed_counts": {
+  "ss_dev592": 0,
+  "ss_dev83": 0,
+  "ss_sm55": 6
+ },
+ "non_routed_identity": {
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "non_routed": 12,
+   "identical": 12
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "non_routed": 12,
+   "identical": 12
+  }
+ }
+}
+COVER-4 SCREEN DONE in 1 min

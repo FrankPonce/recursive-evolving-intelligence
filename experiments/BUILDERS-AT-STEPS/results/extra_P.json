@@ -1,0 +1,13 @@
+{
+ "tasks": 8,
+ "builder runs": 108,
+ "covered at 0.1 s": 0,
+ "covered at 0.3 s": 0,
+ "covered at 0.3 s with all of level 2": 0,
+ "covered at 1.0 s": 0,
+ "has a new goal the author computes too": 4,
+ "has a value of the author beyond the input": 2,
+ "only a path today's stages allow, at 0.3 s": 0,
+ "reached": 8,
+ "verdict": "part, extra or made up: no gate"
+}

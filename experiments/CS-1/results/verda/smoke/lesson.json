@@ -1,0 +1,124 @@
+{
+ "units": 1322165407520,
+ "seconds_reference": 13.2216540752,
+ "wall_s": 4.9,
+ "program": [
+  "e_zscan",
+  [
+   "add",
+   [
+    "subtract",
+    [
+     "d_head",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_last",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "d_nth",
+    [
+     "input"
+    ],
+    [
+     "d_k1",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  [
+   "sum",
+   [
+    "d_take",
+    [
+     "d_a0l",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_a1n",
+     [
+      "input"
+     ]
+    ]
+   ]
+  ],
+  [
+   "zip",
+   [
+    "d_drop",
+    [
+     "d_a0l",
+     [
+      "input"
+     ]
+    ],
+    [
+     "d_a1n",
+     [
+      "input"
+     ]
+    ]
+   ],
+   [
+    "d_a0l",
+    [
+     "input"
+    ]
+   ]
+  ]
+ ],
+ "name": "d_l430314a4",
+ "provenance": {
+  "supplied": [
+   "types",
+   "worked cases (6)",
+   "one worked trace",
+   "the update law",
+   "loop form e_zscan and its slot map (language knowledge)"
+  ],
+  "constructed": [
+   "loop body from the law: [\"add\", [\"subtract\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]], [\"d_nth\", [\"input\"], [\"d_k1\", [\"input\"]]]]",
+   "initial state: [\"sum\", [\"d_take\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]]",
+   "incoming stream: [\"d_drop\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+   "outgoing stream: [\"d_a0l\", [\"input\"]]",
+   "assembled and verified on all worked cases",
+   "stored as library entry d_l430314a4"
+  ],
+  "steps": {
+   "law_holds_on_trace": true,
+   "rediscovered_law": [
+    "subtract",
+    [
+     "add",
+     [
+      "current"
+     ],
+     [
+      "incoming"
+     ]
+    ],
+    [
+     "outgoing"
+    ]
+   ],
+   "rediscovered_agrees_on_rows": true,
+   "levels_searched": 4,
+   "candidates": {
+    "init": 1,
+    "incoming": 3,
+    "outgoing": 249
+   },
+   "search_seconds_wall": 4.882
+  }
+ }
+}

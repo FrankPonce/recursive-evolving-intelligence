@@ -1,0 +1,24 @@
+{
+ "id": "lesson-rolling-sums-v1",
+ "supplied_by": "developer (CS-1); authored after experiments/CS-1/tasks/eval.jsonl was frozen (commit 62280ec)",
+ "statement_for_the_record": "Return the sums of all consecutive blocks of width k of xs, 1 <= k <= len(xs). Not given to REI (no English parser): REI receives the types, the worked cases, the trace and the update law below.",
+ "reference_python": "def rolling_sums(xs, k):\n    assert 1 <= k <= len(xs)\n    return [sum(xs[i:i + k]) for i in range(len(xs) - k + 1)]",
+ "types": {"scheme": "seqtypes-v0", "in": "Pack[Seq[Int],Int]", "out": "Seq[Int]"},
+ "cases": [
+  {"input": [[1, 2, 3, 4, 5], 2], "output": [3, 5, 7, 9]},
+  {"input": [[4, -1, 2, 7], 1], "output": [4, -1, 2, 7]},
+  {"input": [[3, -2, 5], 3], "output": [6]},
+  {"input": [[-3, -1, -4, 2, 6, -5], 3], "output": [-8, -3, 4, 3]},
+  {"input": [[5], 1], "output": [5]},
+  {"input": [[2, 0, -2, 8, 1], 4], "output": [8, 7]}
+ ],
+ "trace": {
+  "case": 3,
+  "note": "worked execution of the update law on case 3 (xs = [-3, -1, -4, 2, 6, -5], k = 3): the first window's sum is the initial state; each step removes the element leaving the window and adds the element entering it",
+  "initial": -8,
+  "columns": ["current", "outgoing", "incoming", "next"],
+  "rows": [[-8, -3, 2, -3], [-3, -1, 6, 4], [4, -4, -5, 3]],
+  "emitted": [-8, -3, 4, 3]
+ },
+ "law": {"next": ["add", ["subtract", "current", "outgoing"], "incoming"], "text": "next_sum = current_sum - outgoing + incoming"}
+}

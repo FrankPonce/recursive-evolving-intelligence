@@ -1,0 +1,42 @@
+{
+ "verdict": "depends on the reading (narrow yes, wide no)",
+ "counts": {
+  "1a in the pools: no": 8,
+  "1a in the pools: no body in the program": 1,
+  "1b in the pools or built: no": 3,
+  "1b in the pools or built: no body in the program": 1,
+  "1b in the pools or built: yes": 5,
+  "SELECTED": 9,
+  "every body present and level 3 or below (cause elsewhere, by the frozen wording)": 0,
+  "every body present and level completed (cause elsewhere)": 0,
+  "highest level completed: 2": 9,
+  "level 2 or below if every body cost one level": 3,
+  "level 3 or below": 0,
+  "level completed at 10 s": 0,
+  "narrow: a body outside the pools": 8,
+  "never held and reached by nothing": 18,
+  "not verified": 8,
+  "program differs from the reference on a fresh input": 0,
+  "programs submitted": 37,
+  "verified": 10,
+  "verified, other size": 1,
+  "wide: a body outside the pools and built by nothing": 3
+ },
+ "bodies": {
+  "element body, absent, over 3 levels": 1,
+  "element body, built only, over 3 levels": 3,
+  "of an operator REI does not have": 0,
+  "row body, absent, over 3 levels": 2,
+  "row body, built only, over 3 levels": 3
+ },
+ "program level": {
+  "lowest": 4,
+  "median": 7,
+  "highest": 13
+ },
+ "program level if every body cost one level": {
+  "lowest": 2,
+  "median": 3,
+  "highest": 5
+ }
+}

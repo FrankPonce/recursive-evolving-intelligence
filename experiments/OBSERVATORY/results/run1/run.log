@@ -1,0 +1,87 @@
+
+=== 2026-12-21T12:31:03Z [0 min] 0 data
+
+=== 2026-12-21T12:31:03Z [0 min] 1 native build and unit gate
+OK
+workers: 8
+
+=== 2026-12-21T12:31:49Z [0 min] 2 identity + overhead on dev83 (work 10 s; 3 interleaved reps per level)
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T12:35:17Z [4 min] 3 DETAILED traces on dev592 and dev83 (work 10 s)
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 183, "hidden_valid": 181, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-21T12:36:51Z [5 min] 4 summary
+  ],
+  [
+   "L1.12",
+   {
+    "decisions_changed": 4,
+    "mean_abs_dp": 0.046925
+   }
+  ],
+  [
+   "L0.27",
+   {
+    "decisions_changed": 4,
+    "mean_abs_dp": 0.031648
+   }
+  ],
+  [
+   "L0.10",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.119067
+   }
+  ],
+  [
+   "L1.3",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.086578
+   }
+  ],
+  [
+   "L0.14",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.068989
+   }
+  ],
+  [
+   "L0.3",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.041427
+   }
+  ],
+  [
+   "L0.18",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.034248
+   }
+  ],
+  [
+   "L1.10",
+   {
+    "decisions_changed": 3,
+    "mean_abs_dp": 0.030289
+   }
+  ]
+ ]
+}
+
+OBSERVATORY DONE in 5 min

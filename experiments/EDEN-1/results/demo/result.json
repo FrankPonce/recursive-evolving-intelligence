@@ -1,0 +1,37 @@
+{
+ "acts": 600,
+ "seed": 1,
+ "wall_s": 42.7,
+ "stats": {
+  "acts": 600,
+  "refound": 350,
+  "lost": 296,
+  "pushes": 12
+ },
+ "rules": {
+  "push_moves": {
+   "program": "[\"d_ifn\",[\"d_gt\",[\"d_nth\",[\"input\"],[\"d_k2\",[\"input\"]]],[\"d_mul\",[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]],[\"d_mul\",[\"d_k5\",[\"input\"]],[\"d_k2\",[\"input\"]]]]],[\"d_k0\",[\"input\"]],[\"d_k1\",[\"input\"]]]",
+   "competitors": 1,
+   "rows": 12,
+   "symbols": {
+    "column": 0,
+    "cube": 1,
+    "wall": 2,
+    "lectern": 3,
+    "gate": 4,
+    "cone": 5,
+    "sphere": 6,
+    "torus": 7,
+    "lantern": 8,
+    "drum": 9,
+    "lever": 10,
+    "tablet": 11
+   }
+  },
+  "turn": {
+   "rad_per_step": -0.02454407364964267,
+   "samples": 19
+  }
+ },
+ "world_hash": "850ea3608dd68b09"
+}

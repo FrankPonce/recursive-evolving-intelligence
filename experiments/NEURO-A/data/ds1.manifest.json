@@ -1,0 +1,41 @@
+{
+ "dataset_version": "neuroa-data-v1",
+ "feature_version": [
+  "guide1-props-v1",
+  "neuroa-feat-v1"
+ ],
+ "vocab_version": "neuroa-vocab-v1",
+ "examples": 29202,
+ "by_source": {
+  "corpus": 141,
+  "p3gen": 4287,
+  "dream1": 2875,
+  "special": 21899
+ },
+ "rejected": {
+  "constant": 144,
+  "identity": 208,
+  "behavioral duplicate": 4406,
+  "special: execution failure": 23637
+ },
+ "groups": 3234,
+ "sha256": "81ae1b24d88e85569a2187cc9e0fc296c7eda353a624fb8d7c0da0d3f0fc5d62",
+ "inputs": {
+  "dream1": [
+   "../dream1-66559a/scratch/dream1"
+  ],
+  "p3gen": [
+   [
+    "scratch/neuroa/p3/experiments/VERIFIER/results/run1/gen10",
+    "scratch/neuroa/families.py"
+   ],
+   [
+    "scratch/neuroa/p3/experiments/VERIFIER/results/run1/gen30",
+    "scratch/neuroa/families.py"
+   ]
+  ],
+  "rows": [],
+  "corpus": true,
+  "special": true
+ }
+}

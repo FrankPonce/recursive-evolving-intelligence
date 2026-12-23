@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ex-nihilo-runtime"
+version = "0.5.0"
+description = "Experimental persistent executable discovery runtime"
+requires-python = ">=3.10"
+dependencies = []
+[tool.setuptools.packages.find]
+include = ["exnihilo*"]
+[project.scripts]
+exnihilo = "exnihilo.__main__:main"
+exnihilo-frontier = "exnihilo.runtime:main"
+
+exnihilo-cosmos = "exnihilo.cosmos:main"
+exnihilo-evaluate = "exnihilo.evaluation:main"

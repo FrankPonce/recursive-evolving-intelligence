@@ -1,0 +1,22 @@
+{
+ "format": "curriculum2-syllabus-v1",
+ "source": "titles chosen from the owner's generic syllabus of 2026-12-22 (foundations, algorithms, data science with whole numbers)",
+ "lessons": [
+  {"id": "count-value", "title": "Count how often a value occurs", "in": "Pack[Seq[Int],Int]", "out": "Int", "slice": 1},
+  {"id": "running-totals", "title": "Running totals of a list", "in": "Seq[Int]", "out": "Seq[Int]", "slice": 1},
+  {"id": "max-with-position", "title": "Largest value and its first position (from 0), for a non-empty list", "in": "Seq[Int]", "out": "Tup[Int,Int]", "slice": 1},
+  {"id": "find-value", "title": "Linear search: first position of a value (from 0), or -1", "in": "Pack[Seq[Int],Int]", "out": "Int", "slice": 2},
+  {"id": "frequency-table", "title": "Frequency table: each distinct value with its count, in order of first appearance", "in": "Seq[Int]", "out": "Seq[Tup[Int,Int]]", "slice": 2},
+  {"id": "remove-duplicates", "title": "Remove duplicates, keeping the first of each", "in": "Seq[Int]", "out": "Seq[Int]", "slice": 2},
+  {"id": "range-total", "title": "Total of the items from position i up to but not including j, using prefix sums", "in": "Pack[Seq[Int],Int,Int]", "out": "Int", "slice": 2},
+  {"id": "window-totals", "title": "Totals of all consecutive blocks of width k, 1 <= k <= length", "in": "Pack[Seq[Int],Int]", "out": "Seq[Int]", "slice": 1},
+  {"id": "run-lengths", "title": "Run-length coding: each run as value and length", "in": "Seq[Int]", "out": "Seq[Tup[Int,Int]]", "slice": 2},
+  {"id": "merge-sorted", "title": "Merge two sorted lists by walking both", "in": "Pack[Seq[Int],Seq[Int]]", "out": "Seq[Int]", "slice": 3},
+  {"id": "insert-sorted", "title": "Insert a value into a sorted list", "in": "Pack[Seq[Int],Int]", "out": "Seq[Int]", "slice": 3},
+  {"id": "binary-search", "title": "Binary search: position of a value in a sorted list without repeats, or -1", "in": "Pack[Seq[Int],Int]", "out": "Int", "slice": 3},
+  {"id": "group-totals", "title": "Group by key: total of the values of each key, keys in order of first appearance", "in": "Pack[Seq[Int],Seq[Int]]", "out": "Seq[Tup[Int,Int]]", "slice": 3},
+  {"id": "middle-and-mean", "title": "Lower median and rounded-down mean of a non-empty list", "in": "Seq[Int]", "out": "Tup[Int,Int]", "slice": 3},
+  {"id": "best-block", "title": "Largest total of a non-empty consecutive block", "in": "Seq[Int]", "out": "Int", "slice": 3},
+  {"id": "fewest-coins", "title": "Fewest coins that make a total, or -1 (each coin may be reused)", "in": "Pack[Seq[Int],Int]", "out": "Int", "slice": 3}
+ ]
+}

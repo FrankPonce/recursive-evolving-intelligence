@@ -1,0 +1,9048 @@
+{
+ "summary": {
+  "deduce": {
+   "raw@10": 26,
+   "raw@30": 34,
+   "raw@120": 35,
+   "wide-correct among raw-correct": 35,
+   "fit but raw-wrong": 5,
+   "conditional raw@120": 0,
+   "conditional n": 3,
+   "cpu s": 1801.6
+  },
+  "bidir": {
+   "raw@10": 20,
+   "raw@30": 23,
+   "raw@120": 24,
+   "wide-correct among raw-correct": 20,
+   "fit but raw-wrong": 2,
+   "conditional raw@120": 0,
+   "conditional n": 3,
+   "cpu s": 6013.6
+  },
+  "dec1": {
+   "raw@10": 26,
+   "raw@30": 30,
+   "raw@120": 33,
+   "wide-correct among raw-correct": 33,
+   "fit but raw-wrong": 2,
+   "conditional raw@120": 0,
+   "conditional n": 3,
+   "cpu s": 2439.7
+  },
+  "dec2fix": {
+   "raw@10": 19,
+   "raw@30": 21,
+   "raw@120": 24,
+   "wide-correct among raw-correct": 24,
+   "fit but raw-wrong": 3,
+   "conditional raw@120": 1,
+   "conditional n": 3,
+   "cpu s": 2054.2
+  },
+  "dec2ndfix": {
+   "raw@10": 20,
+   "raw@30": 22,
+   "raw@120": 25,
+   "wide-correct among raw-correct": 24,
+   "fit but raw-wrong": 2,
+   "conditional raw@120": 2,
+   "conditional n": 3,
+   "cpu s": 2056.8
+  }
+ },
+ "rows": [
+  {
+   "family": "G0",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.97,
+     "cpu": 0.97,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 33
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.0,
+     "cpu": 1.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 33
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.07,
+     "cpu": 1.08,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 33
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.13,
+     "cpu": 0.12,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.14,
+     "cpu": 0.14,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.14,
+     "cpu": 0.14,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.09,
+     "cpu": 0.09,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 215
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.51,
+     "cpu": 2.5,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 33
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.89,
+     "cpu": 2.89,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 33
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.53,
+     "cpu": 2.53,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 27.55,
+     "cpu": 26.95,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.09,
+     "cpu": 3.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.33,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.1,
+     "cpu": 4.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.12,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.15,
+     "cpu": 35.39,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.94,
+     "cpu": 3.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.14,
+     "cpu": 35.2,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.99,
+     "cpu": 0.97,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 162
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.01,
+     "cpu": 1.84,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.7,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 20.15,
+     "cpu": 19.41,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.31,
+     "cpu": 4.14,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.17,
+     "cpu": 8.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.33,
+     "cpu": 35.14,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.19,
+     "cpu": 4.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 8.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.62,
+     "cpu": 3.5,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.09,
+     "cpu": 3.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 8.78,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.1,
+     "cpu": 35.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.61,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 13.64,
+     "cpu": 13.3,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.14,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.13,
+     "cpu": 8.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 10.96,
+     "cpu": 10.67,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.15,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 11.52,
+     "cpu": 11.14,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.65,
+     "cpu": 2.62,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 49
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.16,
+     "cpu": 0.16,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 49
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.16,
+     "cpu": 0.16,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 49
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.15,
+     "cpu": 1.16,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 49
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.35,
+     "cpu": 1.34,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 106
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.2,
+     "cpu": 3.11,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 8.7,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 11.55,
+     "cpu": 11.41,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "G0",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.64,
+     "cpu": 10.55,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.14,
+     "cpu": 33.33,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.09,
+     "cpu": 122.19,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.59,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 25.53,
+     "cpu": 25.08,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 104
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.62,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.38,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 31.5,
+     "cpu": 30.88,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 49
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 6.59,
+     "cpu": 6.41,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": true,
+     "program_size": 85
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.98,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "G0",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.49,
+     "cpu": 10.16,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.18,
+     "cpu": 32.12,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 127.58,
+     "cpu": 124.39,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.16,
+     "cpu": 3.05,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 85
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.08,
+     "cpu": 3.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.14,
+     "cpu": 34.8,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 152
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.0,
+     "cpu": 3.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.67,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.98,
+     "cpu": 3.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.7,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.15,
+     "cpu": 3.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.12,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.31,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.7,
+     "cpu": 10.34,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.27,
+     "cpu": 33.62,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 129.11,
+     "cpu": 125.81,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 184
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 2.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.25,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 2.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.67,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.32,
+     "cpu": 9.86,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.81,
+     "cpu": 31.61,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.28,
+     "cpu": 120.03,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.85,
+     "cpu": 10.67,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.79,
+     "cpu": 32.8,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 128.49,
+     "cpu": 126.45,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.98,
+     "cpu": 3.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.59,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.95,
+     "cpu": 3.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.59,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 11.77,
+     "cpu": 11.48,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 107
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.13,
+     "cpu": 3.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J0",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.97,
+     "cpu": 3.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.06,
+     "cpu": 8.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.66,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.0,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J0",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.01,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.7,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J1",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.49,
+     "cpu": 2.39,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J1",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J1",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.95,
+     "cpu": 0.92,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J1",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.48,
+     "cpu": 2.45,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.91,
+     "cpu": 0.91,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.55,
+     "cpu": 10.38,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.76,
+     "cpu": 32.42,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.04,
+     "cpu": 124.45,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.83,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 12.98,
+     "cpu": 12.94,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J0",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.97,
+     "cpu": 3.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.8,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.99,
+     "cpu": 3.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.22,
+     "cpu": 3.2,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.06,
+     "cpu": 8.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.27,
+     "cpu": 35.84,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.1,
+     "cpu": 0.09,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 250
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "J0",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.55,
+     "cpu": 10.28,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.47,
+     "cpu": 33.23,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 124.07,
+     "cpu": 122.84,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.83,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.86,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 65.86,
+     "cpu": 65.27,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 2.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.78,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.12,
+     "cpu": 3.11,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.12,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.76,
+     "cpu": 0.73,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 88
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.14,
+     "cpu": 3.12,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 76
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.1,
+     "cpu": 3.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.69,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.29,
+     "cpu": 10.23,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 7.52,
+     "cpu": 7.5,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 88
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 5.48,
+     "cpu": 5.44,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.72,
+     "cpu": 10.61,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.23,
+     "cpu": 33.12,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 125.85,
+     "cpu": 124.88,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.01,
+     "cpu": 2.02,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.9,
+     "cpu": 0.89,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J1",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.89,
+     "cpu": 0.89,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.24,
+     "cpu": 4.2,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 4.25,
+     "cpu": 4.22,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 4.23,
+     "cpu": 4.19,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.03,
+     "cpu": 4.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.61,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.02,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.7,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J1",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.78,
+     "cpu": 10.59,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.16,
+     "cpu": 33.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 128.14,
+     "cpu": 127.06,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.66,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 33.52,
+     "cpu": 32.53,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.67,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.82,
+     "cpu": 10.72,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.16,
+     "cpu": 33.83,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 127.82,
+     "cpu": 125.81,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.78,
+     "cpu": 1.77,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.7,
+     "cpu": 2.62,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.83,
+     "cpu": 1.75,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.16,
+     "cpu": 3.11,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": false,
+     "program_size": 141
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": false
+  },
+  {
+   "family": "J2",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.73,
+     "cpu": 4.66,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 4.73,
+     "cpu": 4.69,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 4.71,
+     "cpu": 4.66,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.13,
+     "cpu": 4.11,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 4.14,
+     "cpu": 4.12,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 4.36,
+     "cpu": 4.27,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.07,
+     "cpu": 9.95,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.86,
+     "cpu": 32.47,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 123.76,
+     "cpu": 122.28,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.01,
+     "cpu": 9.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.27,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.34,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.66,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.81,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 21.73,
+     "cpu": 21.28,
+     "fit": true,
+     "info": {
+      "how": "decompose2",
+      "alternatives": 2,
+      "disagreement": 0.0,
+      "found_via": "map-cond",
+      "fits": 2,
+      "contested": false
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 178
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.77,
+     "cpu": 10.72,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.09,
+     "cpu": 32.69,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 125.49,
+     "cpu": 123.47,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.8,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 26.43,
+     "cpu": 26.14,
+     "fit": true,
+     "info": {
+      "how": "decompose2",
+      "alternatives": 2,
+      "disagreement": 0.0,
+      "found_via": "map-cond",
+      "fits": 1,
+      "contested": false
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 178
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 13.48,
+     "cpu": 13.25,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.07,
+     "cpu": 13.03,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.06,
+     "cpu": 4.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.11,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.14,
+     "cpu": 35.61,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.99,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.8,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.97,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.7,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.4,
+     "cpu": 3.38,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": false,
+     "program_size": 188
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": false
+  },
+  {
+   "family": "J2",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.69,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.47,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.11,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.13,
+     "cpu": 9.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.06,
+     "cpu": 0.05,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.48,
+     "cpu": 2.48,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.91,
+     "cpu": 0.89,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.9,
+     "cpu": 0.91,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "J2",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.16,
+     "cpu": 10.06,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 31.91,
+     "cpu": 31.75,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.09,
+     "cpu": 121.25,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "J2",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.86,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.89,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 73.44,
+     "cpu": 72.91,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.78,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 30.91,
+     "cpu": 30.61,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.02,
+     "cpu": 4.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.0,
+     "cpu": 3.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.09,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.78,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.11,
+     "cpu": 3.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.59,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.52,
+     "cpu": 10.36,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.69,
+     "cpu": 33.56,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 128.0,
+     "cpu": 127.23,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.62,
+     "cpu": 1.62,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.5,
+     "cpu": 2.48,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.63,
+     "cpu": 1.62,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 8.43,
+     "cpu": 8.14,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 121
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.86,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 102.17,
+     "cpu": 101.2,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.95,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.89,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 34.13,
+     "cpu": 33.88,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 18.0,
+     "cpu": 17.97,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 119
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.67,
+     "cpu": 10.61,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.43,
+     "cpu": 33.22,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.74,
+     "cpu": 125.7,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.95,
+     "cpu": 3.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.5,
+     "cpu": 2.48,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.13,
+     "cpu": 0.12,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.02,
+     "cpu": 1.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.13,
+     "cpu": 0.12,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K0",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.8,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.88,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 21.42,
+     "cpu": 21.33,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 48
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.46,
+     "cpu": 1.45,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.35,
+     "cpu": 2.36,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.46,
+     "cpu": 1.45,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.24,
+     "cpu": 1.23,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 78
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.94,
+     "cpu": 2.94,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 78
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.08,
+     "cpu": 4.06,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 78
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 3.21,
+     "cpu": 3.19,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 78
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 3.39,
+     "cpu": 3.39,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 78
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 5.25,
+     "cpu": 5.19,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 5.19,
+     "cpu": 5.19,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 5.42,
+     "cpu": 5.36,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 22.25,
+     "cpu": 22.2,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 22.69,
+     "cpu": 22.55,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.4,
+     "cpu": 10.38,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.31,
+     "cpu": 31.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.99,
+     "cpu": 122.2,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K0",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.67,
+     "cpu": 10.59,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.68,
+     "cpu": 33.56,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.49,
+     "cpu": 125.52,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.54,
+     "cpu": 2.55,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 47
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.55,
+     "cpu": 2.5,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 47
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.62,
+     "cpu": 1.62,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 47
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.53,
+     "cpu": 0.53,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 47
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.46,
+     "cpu": 1.45,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 47
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.12,
+     "cpu": 1.11,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 51
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.08,
+     "cpu": 4.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.12,
+     "cpu": 3.06,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 51
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.28,
+     "cpu": 10.25,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.87,
+     "cpu": 32.75,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 121.81,
+     "cpu": 120.8,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.73,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.0,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 150
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K1",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.18,
+     "cpu": 29.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.84,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.1,
+     "cpu": 35.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.63,
+     "cpu": 10.47,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.24,
+     "cpu": 32.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.45,
+     "cpu": 125.34,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.04,
+     "cpu": 4.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.13,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.73,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.04,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.1,
+     "cpu": 4.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.56,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.09,
+     "cpu": 9.81,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.42,
+     "cpu": 32.16,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.14,
+     "cpu": 121.23,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.91,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 20.33,
+     "cpu": 20.22,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 94
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.11,
+     "cpu": 3.11,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.85,
+     "cpu": 13.81,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.93,
+     "cpu": 0.91,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.53,
+     "cpu": 2.52,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.93,
+     "cpu": 0.92,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.19,
+     "cpu": 1.19,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 109
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.09,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.92,
+     "cpu": 13.81,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.52,
+     "cpu": 10.44,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 31.1,
+     "cpu": 30.77,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 14.95,
+     "cpu": 14.58,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 23.04,
+     "cpu": 22.81,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 107
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.09,
+     "cpu": 0.09,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 250
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "K2",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.1,
+     "cpu": 2.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.09,
+     "cpu": 8.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.78,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.09,
+     "cpu": 8.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K1",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.92,
+     "cpu": 10.83,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.11,
+     "cpu": 34.03,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 129.1,
+     "cpu": 128.02,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.09,
+     "cpu": 4.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.12,
+     "cpu": 9.11,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.73,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.0,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.99,
+     "cpu": 3.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.81,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.16,
+     "cpu": 3.17,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": false,
+     "program_size": 141
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": false
+  },
+  {
+   "family": "K2",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.77,
+     "cpu": 4.73,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 4.64,
+     "cpu": 4.64,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 4.72,
+     "cpu": 4.72,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.43,
+     "cpu": 10.3,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.13,
+     "cpu": 32.75,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.88,
+     "cpu": 125.66,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.69,
+     "cpu": 10.67,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.55,
+     "cpu": 33.23,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 127.66,
+     "cpu": 126.45,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.02,
+     "cpu": 117.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.69,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 121.41,
+     "cpu": 118.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 2.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.42,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.91,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.67,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 117.41,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.0,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "K2",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.12,
+     "cpu": 2.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.62,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.9,
+     "cpu": 0.86,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "M0",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "M0",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.03,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "M0",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.02,
+     "cpu": 1.97,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 35
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "K2",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 11.04,
+     "cpu": 10.91,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.88,
+     "cpu": 33.08,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 128.65,
+     "cpu": 126.42,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.03,
+     "cpu": 4.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.12,
+     "cpu": 8.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.12,
+     "cpu": 35.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.99,
+     "cpu": 3.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.13,
+     "cpu": 35.84,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "K2",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.56,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.36,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.46,
+     "cpu": 2.45,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.55,
+     "cpu": 1.53,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.54,
+     "cpu": 1.55,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 55
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.45,
+     "cpu": 3.44,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.49,
+     "cpu": 2.48,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.91,
+     "cpu": 0.91,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.01,
+     "cpu": 0.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 36
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.08,
+     "cpu": 0.08,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 215
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M0",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.81,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.8,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 85.27,
+     "cpu": 84.78,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.36,
+     "cpu": 10.28,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.79,
+     "cpu": 33.48,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 124.27,
+     "cpu": 123.59,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.92,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 30.51,
+     "cpu": 30.2,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.02,
+     "cpu": 4.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.11,
+     "cpu": 9.09,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.95,
+     "cpu": 3.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.73,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.22,
+     "cpu": 10.16,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.56,
+     "cpu": 32.34,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.43,
+     "cpu": 121.52,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.7,
+     "cpu": 10.67,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.02,
+     "cpu": 32.8,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.29,
+     "cpu": 125.42,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.84,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.91,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.58,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 117.04,
+     "cpu": 116.36,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.96,
+     "cpu": 3.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.11,
+     "cpu": 3.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.13,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.1,
+     "cpu": 35.89,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M0",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 11.02,
+     "cpu": 10.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.11,
+     "cpu": 33.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 127.95,
+     "cpu": 126.8,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.04,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.48,
+     "cpu": 2.45,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.9,
+     "cpu": 0.91,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.02,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 34
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.95,
+     "cpu": 0.94,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 51
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.91,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.58,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 46.5,
+     "cpu": 46.25,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.02,
+     "cpu": 3.89,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 51
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 10.07,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.66,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.94,
+     "cpu": 3.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.64,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 8.84,
+     "cpu": 8.84,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 89
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.1,
+     "cpu": 2.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.23,
+     "cpu": 36.17,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.12,
+     "cpu": 3.12,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 77
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.08,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.45,
+     "cpu": 3.3,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.75,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.85,
+     "cpu": 10.66,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 34.47,
+     "cpu": 34.27,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 128.04,
+     "cpu": 126.95,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.04,
+     "cpu": 2.03,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 46
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.21,
+     "cpu": 1.2,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 46
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.34,
+     "cpu": 0.34,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 46
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.34,
+     "cpu": 0.34,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 46
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.1,
+     "cpu": 0.09,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 250
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.94,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 18.99,
+     "cpu": 18.84,
+     "fit": true,
+     "info": {},
+     "raw": false,
+     "wide": false,
+     "program_size": 46
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "M1",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.23,
+     "cpu": 10.03,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 32.37,
+     "cpu": 32.16,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 122.25,
+     "cpu": 121.31,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.02,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 8.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.11,
+     "cpu": 35.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.94,
+     "cpu": 3.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c1",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.75,
+     "cpu": 10.69,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 7.9,
+     "cpu": 7.75,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": false,
+     "program_size": 179
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": false
+  },
+  {
+   "family": "M2",
+   "concept": "c1",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.88,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 25.51,
+     "cpu": 25.3,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 94
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M1",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.94,
+     "cpu": 3.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.06,
+     "cpu": 9.0,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.72,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.94,
+     "cpu": 10.88,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.76,
+     "cpu": 33.58,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.86,
+     "cpu": 119.83,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 89
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c1",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.11,
+     "cpu": 2.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.1,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.15,
+     "cpu": 13.0,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c1",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.09,
+     "cpu": 3.08,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.08,
+     "cpu": 12.92,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c1",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.06,
+     "cpu": 3.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.02,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 13.13,
+     "cpu": 12.95,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 68
+    }
+   ],
+   "solved_budget": 120.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c2",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.92,
+     "cpu": 3.89,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 84
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c2",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.8,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 33.27,
+     "cpu": 33.02,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c2",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.99,
+     "cpu": 3.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 9.03,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.88,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M1",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 11.01,
+     "cpu": 10.88,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 35.0,
+     "cpu": 34.7,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 130.51,
+     "cpu": 129.66,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c2",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.98,
+     "cpu": 3.98,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.08,
+     "cpu": 8.94,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.83,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c3",
+   "strategy": "dec2fix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 6.91,
+     "cpu": 6.91,
+     "fit": true,
+     "info": {
+      "how": "decompose2",
+      "found_via": "map-cond",
+      "fits": 2,
+      "contested": false
+     },
+     "raw": false,
+     "wide": false,
+     "program_size": 150
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": false,
+   "wide": false
+  },
+  {
+   "family": "M2",
+   "concept": "c3",
+   "strategy": "dec2ndfix",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 7.54,
+     "cpu": 7.55,
+     "fit": true,
+     "info": {
+      "how": "decompose2",
+      "found_via": "map-cond",
+      "fits": 1,
+      "contested": false
+     },
+     "raw": true,
+     "wide": false,
+     "program_size": 166
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": false
+  },
+  {
+   "family": "M2",
+   "concept": "c3",
+   "strategy": "deduce",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 6.24,
+     "cpu": 6.23,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 6.27,
+     "cpu": 6.23,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 6.35,
+     "cpu": 6.36,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c4",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.5,
+     "cpu": 2.5,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 32
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c4",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.9,
+     "cpu": 0.89,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 32
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c4",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.02,
+     "cpu": 0.03,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 32
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c4",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.91,
+     "cpu": 0.89,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 32
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c4",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 5.95,
+     "cpu": 5.92,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 32
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c5",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.16,
+     "cpu": 1.16,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 109
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c5",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.92,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 20.43,
+     "cpu": 20.14,
+     "fit": true,
+     "info": {
+      "how": "decompose",
+      "found_via": "map"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 107
+    }
+   ],
+   "solved_budget": 30.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c5",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 3.07,
+     "cpu": 3.06,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 9.05,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.09,
+     "cpu": 35.95,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c2",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.61,
+     "cpu": 10.58,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.81,
+     "cpu": 33.47,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.94,
+     "cpu": 126.12,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c6",
+   "strategy": "deduce",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.19,
+     "cpu": 0.14,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 59
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c6",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 2.11,
+     "cpu": 2.03,
+     "fit": true,
+     "info": {},
+     "raw": true,
+     "wide": true,
+     "program_size": 59
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c6",
+   "strategy": "dec1",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.43,
+     "cpu": 1.36,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 59
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c6",
+   "strategy": "dec2fix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 1.41,
+     "cpu": 1.38,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 59
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c6",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 0.48,
+     "cpu": 0.48,
+     "fit": true,
+     "info": {
+      "how": "forward"
+     },
+     "raw": true,
+     "wide": true,
+     "program_size": 59
+    }
+   ],
+   "solved_budget": 10.0,
+   "raw": true,
+   "wide": true
+  },
+  {
+   "family": "M2",
+   "concept": "c5",
+   "strategy": "dec2ndfix",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 4.01,
+     "cpu": 3.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 9.07,
+     "cpu": 8.77,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 36.08,
+     "cpu": 35.84,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c3",
+   "strategy": "dec1",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.0,
+     "cpu": 9.97,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 30.0,
+     "wall": 30.0,
+     "cpu": 29.91,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    },
+    {
+     "budget": 120.0,
+     "wall": 120.0,
+     "cpu": 118.86,
+     "fit": false,
+     "info": {
+      "how": null
+     }
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c3",
+   "strategy": "bidir",
+   "conditional": true,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.62,
+     "cpu": 10.58,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.18,
+     "cpu": 32.98,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 125.87,
+     "cpu": 124.88,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  },
+  {
+   "family": "M2",
+   "concept": "c5",
+   "strategy": "bidir",
+   "conditional": false,
+   "attempts": [
+    {
+     "budget": 10.0,
+     "wall": 10.64,
+     "cpu": 10.56,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 30.0,
+     "wall": 33.08,
+     "cpu": 32.86,
+     "fit": false,
+     "info": {}
+    },
+    {
+     "budget": 120.0,
+     "wall": 126.86,
+     "cpu": 125.66,
+     "fit": false,
+     "info": {}
+    }
+   ],
+   "solved_budget": null,
+   "raw": null,
+   "wide": null
+  }
+ ]
+}

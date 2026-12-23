@@ -1,0 +1,20 @@
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+  factorial    off 37,261/s, 1 thr 37,195/s (x1.00), 2 thr 52,475/s (x1.41), 4 thr 79,612/s (x2.14), 8 thr 112,161/s (x3.01)
+  contextual   off 16,040/s, 1 thr 15,993/s (x1.00), 2 thr 23,098/s (x1.44), 4 thr 34,425/s (x2.15), 8 thr 47,319/s (x2.95)
+  typed        off 30,973/s, 1 thr 30,960/s (x1.00), 2 thr 45,925/s (x1.48), 4 thr 62,752/s (x2.03), 8 thr 81,669/s (x2.64)
+SPEED threads 1: 24,648 candidates/s vs 24,698 off (x1.00)
+SPEED threads 2: 35,661 candidates/s vs 24,698 off (x1.44)
+SPEED threads 4: 52,133 candidates/s vs 24,698 off (x2.11)
+SPEED threads 8: 70,933 candidates/s vs 24,698 off (x2.87)
+speed runs mismatching: 0
+configuration: batched runs, mismatching
+TOTAL batched runs 0, mismatching 0
+  factorial    off 790,432/s, 1 thr 792,596/s (x1.00), 2 thr 468,672/s (x0.59), 4 thr 431,668/s (x0.55), 8 thr 502,786/s (x0.64)
+  contextual   off 499,133/s, 1 thr 500,817/s (x1.00), 2 thr 325,342/s (x0.65), 4 thr 395,820/s (x0.79), 8 thr 459,116/s (x0.92)
+  typed        off 135,909/s, 1 thr 136,429/s (x1.00), 2 thr 118,410/s (x0.87), 4 thr 126,979/s (x0.93), 8 thr 137,723/s (x1.01)
+SPEED threads 1: 283,334 candidates/s vs 282,314 off (x1.00)
+SPEED threads 2: 219,738 candidates/s vs 282,314 off (x0.78)
+SPEED threads 4: 235,880 candidates/s vs 282,314 off (x0.84)
+SPEED threads 8: 262,514 candidates/s vs 282,314 off (x0.93)
+speed runs mismatching: 0

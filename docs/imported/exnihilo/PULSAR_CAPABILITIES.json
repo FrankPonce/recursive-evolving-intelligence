@@ -1,0 +1,115 @@
+{
+ "schema": "research/capabilities.json entry fields (AGENTS.md section 5); proposed PULSAR records for the registry, 2026-12-02",
+ "profiles": {
+  "id": "pulsar.execution-profiles",
+  "contract": "exnihilo.pulsar.profile(name) / env GRAVITAL_PROFILE select legacy | reference | accelerated. Library default with nothing selected = legacy (historical, frozen and preregistered runners replay unchanged); GRAVITAL_PROFILE is ignored inside frozen runners (scripts named in PREREG_*.md, *confirm*, sealed*). New runners call pulsar.profile(pulsar.dev_default()) -> accelerated unless GRAVITAL_PROFILE says otherwise. pulsar.stamp(seed, budget) records commit, dirty flag, profile, mechanisms+versions, pool mode/cap/fingerprint, seed, budget, python, platform.",
+  "accelerated_mechanisms": ["child_outputs M1.1", "fast_dump M3.1", "scalar_bounds M3b.1", "sleep_corpus M5.1"],
+  "pool": "legacy: time-budgeted (search._make_pools, POOL_SECONDS); reference/accelerated: search.make_pools_count(1500) per element type"
+ },
+ "capabilities": [
+  {
+   "id": "pulsar.m1-compositional-eval", "version": "1", "status": "adopted",
+   "name": "Compositional evaluation from children's cached outputs (PULSAR M1)",
+   "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "evaluate / Inputs / seed_cache; search.Enumerator._try_fast", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "exact mirror of cosmos.execute with lib={}: fuel (node visits charged per cached subtree), caught error classes -> UNDEFINED, bounds, root-only output-kind check (parents receive the raw value); identical behaviour sets, trial order, solutions and digest(state)",
+                "resource": "one cache entry (raw value + visits per input) per admitted program; +8..13 MB peak at 480k candidates"},
+   "dependencies": ["core.oe-enumerator"], "consumers": ["exnihilo/search.py (accelerated profile)", "examples/pulsar_ob1.py FastGuided"],
+   "measured": "quiet machine, 3 paired reps: CA2 enumeration 480k candidates x4.62 (4.58-4.64) with M3/M3b, 3,815 -> 17,647 cands/s; Genesis wake x5.40 (5.32-5.42); M1 alone x3.4 CPU (loaded machine). Fixed 10 s on fresh families 34-43 (frozen protocol): valid 61 -> 103 of 240 (+4.2/family, CI 2.8-5.6, 9/10 better, 0 lost), mean completed level 3.0 -> 3.0 (gain comes from covering ~4.8x more of the unfinished level 4)",
+   "limitations": ["falls back to the reference when a work meter is active, SELF_RELATE is on, or a child is not cached (macros)", "OB1 Guided/AB1 Collect call cosmos.outputs directly (FastGuided in examples/pulsar_ob1.py covers OB1)", "speed does not complete an extra level at 10 s on CA2 (levels grow faster than x5)"],
+   "fallback": "cosmos.execute (reference interpreter; profile reference)",
+   "tests": ["tests/test_pulsar.py CompositionalEvaluation, EnumeratorEquivalence", "tests/test_pulsar_ob1.py GuidedEquivalence"],
+   "evidence": ["docs/PULSAR.md", "docs/PULSAR_FIXED_TIME_PROTOCOL.md", "results/pulsar-2026-12-02/quiet/", "results/pulsar-2026-12-02/fixed_time_34-43.jsonl"],
+   "ex0_kind": "transformation"
+  },
+  {
+   "id": "pulsar.m3-serialization", "version": "1", "status": "adopted",
+   "name": "Fast serialization and scalar bounds inside M1 (PULSAR M3 fast_dump + M3b scalar_bounds)",
+   "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "bounded_dump, bounded_scalar", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "byte-identical to cosmos.dump and the same exception class as cosmos.bounded for every value; behaviour keys unchanged (still JSON strings), so 1 / true / 1.0 stay distinct", "resource": "none"},
+   "dependencies": ["pulsar.m1-compositional-eval"], "consumers": ["accelerated profile"],
+   "measured": "about x1.25 each on top of M1 (enumeration x3.40 -> x4.24 CPU with M3; Genesis x5.19 -> x6.53 with M3b, loaded machine)",
+   "limitations": ["flat-int shortcut requires type(v) is int exactly; other values use one reused JSONEncoder"],
+   "fallback": "cosmos.bounded + cosmos.dump",
+   "tests": ["tests/test_pulsar.py test_serialization_boundaries (huge ints, nested, empty, bounds, NaN/inf, tuples, non-str keys), test_scalar_bounds, test_behaviour_keys_adversarial"],
+   "evidence": ["docs/PULSAR.md"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m5-sleep-corpus", "version": "1", "status": "adopted",
+   "name": "Incremental Cosmos sleep corpus (PULSAR M5)",
+   "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "sleep_corpus (used by cosmos.sleep)", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "same corpus, subtree counts and arm credits as the full rebuild; identical digest(state)", "resource": "memo of the last 8 campaigns per process"},
+   "dependencies": [], "consumers": ["cosmos.sleep (accelerated profile)"],
+   "measured": "quiet machine, paired: x1.15 (1,500 trials), x1.33 (4,500), x1.48 (10,000); identical state hash at all three lengths",
+   "limitations": ["full rebuild when the trials list is replaced, a world is removed or SELF_RELATE changes", "assumes trial records and library programs are not mutated in place"],
+   "fallback": "full corpus rebuild (reference sleep)",
+   "tests": ["tests/test_pulsar.py SleepCorpus"], "evidence": ["results/pulsar-2026-12-02/quiet/time_cosmos_*.json"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m2-struct-cache", "version": "1", "status": "experimental",
+   "name": "Size/depth/redundancy/type from cached children (PULSAR M2)", "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "struct_info (flag struct_cache)", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "same accept/reject decisions and kinds as size/redundant/infer", "resource": "one tuple per admitted program"},
+   "dependencies": ["core.oe-enumerator"], "consumers": [],
+   "measured": "no demonstrated gain (x1.26 CPU alone, range 0.47-2.06; no addition on top of M1+M3)",
+   "limitations": ["SELF_RELATE off only"], "fallback": "cosmos.size/redundant/infer",
+   "tests": ["tests/test_pulsar.py StructuralCache, EnumeratorEquivalence"], "evidence": ["docs/PULSAR.md section 3"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m6-step-refs", "version": "1", "status": "experimental",
+   "name": "Hoisted set(active) and iterative refs in the Cosmos step (PULSAR M6)", "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "refs_iter (flag step_refs)", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "identical bank filter and state hash", "resource": "none"},
+   "dependencies": [], "consumers": [], "measured": "no demonstrated gain (x1.02 CPU)", "limitations": [], "fallback": "cosmos.refs",
+   "tests": ["tests/test_pulsar.py Refs, SleepCorpus"], "evidence": ["docs/PULSAR.md section 3"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m7-fit-model-fast", "version": "1", "status": "experimental",
+   "name": "Bottom-up kinds in fit_model's walk (PULSAR M7)", "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "exnihilo/cosmos.py", "symbol": "fit_model (flag fit_model_fast)", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "identical counts and abort points", "resource": "none"},
+   "dependencies": [], "consumers": [], "measured": "no demonstrated gain alone (x0.98 CPU)", "limitations": ["only without higher-order operators"],
+   "fallback": "reference walk with infer", "tests": ["tests/test_pulsar.py FitModel, SleepCorpus"], "evidence": ["docs/PULSAR.md section 3"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.m4-rs1-actions", "version": "1", "status": "experimental",
+   "name": "Memoized RS1 actions(world, state) (PULSAR M4; optional, off by default)", "origin": "PULSAR", "kind": "execution-optimization",
+   "implementation": {"path": "examples/rs1_v2.py", "symbol": "_ACTS_ON / actions", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "identical RS1 trajectories (fingerprint)", "resource": "4x peak memory (27 -> 115 MB): one action list per visited state"},
+   "dependencies": [], "consumers": [], "measured": "quiet machine x1.47 (1.46-1.49)", "limitations": ["memory"], "fallback": "unmemoized actions",
+   "tests": ["benchmark fingerprint (examples/pulsar_bench.py rs1)"], "evidence": ["results/pulsar-2026-12-02/quiet/time_rs1.json"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.deterministic-pool", "version": "1", "status": "adopted",
+   "name": "Count-built higher-order element-function pool", "origin": "PULSAR", "kind": "infrastructure",
+   "implementation": {"path": "exnihilo/search.py", "symbol": "make_pools_count, pool_key, pool_fingerprint", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "same enumeration as _make_pools, stopped at 1,500 executed candidates per element type instead of 2.5 s; independent of machine speed", "resource": "built once per process (cacheable: element_pool)"},
+   "dependencies": ["core.oe-enumerator"], "consumers": ["reference and accelerated profiles"],
+   "measured": "legacy pool reaches 118 of 604 level-3 functions in 2.5 s on this machine and varies with load",
+   "limitations": ["differs from the legacy pool, so legacy results are not comparable with reference/accelerated ones"],
+   "fallback": "legacy time-budgeted pool", "tests": ["tests/test_pulsar.py (pool equality with the bench pool)"], "evidence": ["docs/PULSAR.md section 1"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.content-cache", "version": "1", "status": "validated",
+   "name": "Content-addressed cache of deterministic inputs", "origin": "PULSAR", "kind": "infrastructure",
+   "implementation": {"path": "exnihilo/pulsar.py", "symbol": "cached, content_key, source_closure, CACHEABLE", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "allow-list only (ca2_generate, element_pool); key = sha256(category, params, configuration [operators, higher-order ops, profile, flags, pool, python], bytes of the transitive repository import closure); evaluation-like names refused; hidden-case checks always re-run", "resource": "JSON files under .pulsar_cache/ (git-ignored), atomic writes"},
+   "dependencies": [], "consumers": ["examples/pulsar_bench.py --cache"],
+   "measured": "cold vs warm reported separately (CACHE_STATS); smoke runs: Genesis 27 s -> 0.9 s, enum 70 s -> 19 s with a warm cache; identical fingerprints",
+   "limitations": ["only two categories so far"], "fallback": "recompute",
+   "tests": ["tests/test_pulsar_ob1.py ContentCache"], "evidence": ["docs/PULSAR.md section 8.3"], "ex0_kind": null
+  },
+  {
+   "id": "pulsar.compiled-mechanisms", "version": "1", "status": "diagnostic",
+   "name": "Compiled lazy predicates + FastGuided for OB1-style guidance (infrastructure only; OB1 closed)", "origin": "PULSAR", "kind": "infrastructure",
+   "implementation": {"path": "examples/pulsar_ob1.py", "symbol": "compile_rules, Feats, FastGuided", "branch": "claude/dreamy-elbakyan-8355de"},
+   "contract": {"semantic": "same pre/post decisions as ob1_run.hooks (96/96 identical, --verify checks every call)", "resource": "none"},
+   "dependencies": ["pulsar.m1-compositional-eval"], "consumers": [],
+   "measured": "mechanism cost E 65.9 -> 8.3 us/candidate, B2 106 -> 2.2; avoided-execution / mechanism-cost 0.52 -> 1.19 (pre-deferrals only). Astra: 14.6 % overhead caps the direct gain at ~1.17x; no further OB1 rescue",
+   "limitations": ["S and D mechanisms not stored in the OB1 results, not compiled"], "fallback": "ob1_run.hooks",
+   "tests": ["tests/test_pulsar_ob1.py CompiledFeatures, GuidedEquivalence"], "evidence": ["results/pulsar-2026-12-02/ob1_dev.jsonl"], "ex0_kind": null
+  }
+ ]
+}

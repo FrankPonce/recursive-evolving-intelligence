@@ -1,0 +1,368 @@
+{
+ "G0": {
+  "c1": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c2": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.8
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.8
+  }
+ },
+ "J0": {
+  "c1": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 3.2
+  },
+  "c2": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.3
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 9.9
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.0
+  },
+  "c5": {
+   "in_library": false,
+   "alone_10": true,
+   "wall_10": 0.0
+  },
+  "c6": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.0,
+   "wall_120": 13.6
+  }
+ },
+ "J1": {
+  "c1": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 0.0,
+   "wall_120": 0.0
+  },
+  "c2": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.5,
+   "wall_120": 97.2
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 0.1,
+   "wall_120": 0.2
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.8
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  }
+ },
+ "J2": {
+  "c1": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.0
+  },
+  "c2": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.3,
+   "wall_120": 88.4
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.9
+  },
+  "c4": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.0
+  },
+  "c5": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.3,
+   "wall_120": 91.2
+  },
+  "c6": {
+   "in_library": false,
+   "alone_10": true,
+   "wall_10": 2.8
+  }
+ },
+ "K0": {
+  "c1": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  },
+  "c2": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.5,
+   "wall_120": 97.4
+  },
+  "c3": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.0,
+   "wall_120": 97.7
+  },
+  "c4": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.3,
+   "wall_120": 87.6
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 10.0,
+   "wall_120": 9.3
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  }
+ },
+ "K1": {
+  "c1": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.4,
+   "wall_120": 87.5
+  },
+  "c2": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.6
+  },
+  "c3": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.0
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.7
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.2
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.0
+  }
+ },
+ "K2": {
+  "c1": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.7,
+   "wall_120": 23.3
+  },
+  "c2": {
+   "in_library": false,
+   "alone_10": true,
+   "wall_10": 0.9
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.2
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.8
+  },
+  "c6": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.0
+  }
+ },
+ "M0": {
+  "c1": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 0.1,
+   "wall_120": 0.0
+  },
+  "c2": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.4,
+   "wall_120": 95.7
+  },
+  "c3": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.1,
+   "wall_120": 87.4
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  },
+  "c6": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.0
+  }
+ },
+ "M1": {
+  "c1": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 9.0,
+   "wall_120": 96.2
+  },
+  "c2": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.0
+  },
+  "c3": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.0
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 8.9
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  }
+ },
+ "M2": {
+  "c1": {
+   "in_library": true,
+   "alone_10": false,
+   "alone_120": true,
+   "wall_10": 9.1,
+   "wall_120": 33.6
+  },
+  "c2": {
+   "in_library": false,
+   "alone_10": true,
+   "wall_10": 9.6
+  },
+  "c3": {
+   "in_library": false,
+   "alone_10": false,
+   "alone_120": false,
+   "wall_10": 10.0,
+   "wall_120": 120.3
+  },
+  "c4": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 2.6
+  },
+  "c5": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 1.3
+  },
+  "c6": {
+   "in_library": true,
+   "alone_10": true,
+   "wall_10": 0.1
+  }
+ }
+}

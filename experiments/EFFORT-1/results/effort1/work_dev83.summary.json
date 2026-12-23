@@ -1,0 +1,104 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 77,
+   "visible_fit": 36,
+   "hidden_valid": 25,
+   "wrong_fit": 6,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 1,
+   "wall_s": 90.9,
+   "cpu_s": 90.9,
+   "units": 52545548414850,
+   "by_src": {
+    "dev_native_all.jsonl": 25
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 11,
+    "const1": 0,
+    "decompose-v1": 1,
+    "deduce": 2,
+    "multihyp:bidir": 0,
+    "multihyp:compose1": 1,
+    "multihyp:conceptgraph-v1": 0,
+    "multihyp:decompose-v1": 0,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1
+   }
+  },
+  "NEW+ALL+M2r+W2+BANKT": {
+   "tasks": 77,
+   "visible_fit": 36,
+   "hidden_valid": 25,
+   "wrong_fit": 6,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 1,
+   "wall_s": 91.6,
+   "cpu_s": 91.6,
+   "units": 52445927649892,
+   "by_src": {
+    "dev_native_all.jsonl": 25
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 11,
+    "const1": 0,
+    "decompose-v1": 1,
+    "deduce": 2,
+    "multihyp:bidir": 0,
+    "multihyp:compose1": 1,
+    "multihyp:conceptgraph-v1": 0,
+    "multihyp:decompose-v1": 0,
+    "multihyp:deduce": 6,
+    "neuro_c2": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 83.9,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 80.9,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 86.5,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 81.2,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 80.0,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 84.2,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 85.8,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 88.2,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 34.6,
+ "energy_j": "not exposed"
+}

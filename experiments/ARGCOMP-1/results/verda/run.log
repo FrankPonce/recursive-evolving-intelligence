@@ -1,0 +1,134 @@
+
+=== 2026-12-22T01:49:42Z [0 min] 0 material
+76b1b16b2a2c1e1e22ba08a68ded633f557d9ce20ca605909c2fe7bf8e030c07  experiments/ARGCOMP-1/tasks/eval.jsonl
+90a0ae17ab412a915f0cc9a0bb55dfd89ce6b92931599792c16d129586e8d622  experiments/CS-1/tasks/eval.jsonl
+6b6775f2ab63bb6effccd0562e85890afd1ed0e5f19ea32e0ba37c9e58e8881b  experiments/CS-1/lesson_rolling.json
+fd28bade3969b0e7789e18ec31834c1109f0438aae75806be637fd8d5e7de713  experiments/CS-1/fixed_procedure.json
+
+=== 2026-12-22T01:49:42Z [0 min] 1 native build and unit gate
+OK
+workers: 8
+
+=== 2026-12-22T01:52:30Z [2 min] 2 fresh tasks, six arms, work 10 s
+{"arm": "TAUGHT+AC", "id": "ac1-A-pos", "via": "argcompose", "fit": true, "hidden": true, "calls_procedure": true, "transformed_argument": true}
+{"arm": "TAUGHT+AC", "id": "ac1-B-sqmax", "via": null, "fit": false, "hidden": false, "calls_procedure": false, "transformed_argument": false}
+{"arm": "TAUGHT+AC", "id": "ac1-B-absblocks", "via": null, "fit": false, "hidden": false, "calls_procedure": false, "transformed_argument": false}
+
+=== 2026-12-22T01:53:57Z [4 min] 3 summary (frozen decision) and export
+  }
+ },
+ "gains_TAUGHT+AC_vs_TAUGHT": [
+  {
+   "id": "ac1-A-evens",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-pos",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-mod3",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-minsq",
+   "program": "[\"d_min\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  },
+  {
+   "id": "ac1-A-posmax",
+   "program": "[\"d_max\", [\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  }
+ ],
+ "gains_FIXED+AC_vs_FIXED": [
+  {
+   "id": "ac1-A-evens",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_even\", [\"input\"]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-pos",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-mod3",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mod\", [\"input\"], [\"d_k3\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-minsq",
+   "program": "[\"d_min\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  },
+  {
+   "id": "ac1-A-posmax",
+   "program": "[\"d_max\", [\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_ifn\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_k1\", [\"input\"]], [\"d_k0\", [\"input\"]]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  }
+ ],
+ "BASE+AC_identical_to_BASE": true,
+ "decision": "ARGUMENT-PRESERVING COMPOSITION GAIN ESTABLISHED",
+ "errors": []
+}
+{"limits": "seq-8192", "exported": "ac1-A-posmax", "program": ["d_max", ["d_l430314a4", ["pair", ["h_map", ["d_ifn", ["d_gt", ["input"], ["d_k0", ["input"]]], ["d_k1", ["input"]], ["d_k0", ["input"]]], ["d_a0l", ["input"]]], ["d_a1n", ["input"]]]]], "via": "argcompose", "library_dependency": "d_l430314a4", "hidden_passed": 25, "hidden_total": 25, "scaling_passed": 4, "scaling_total": 4, "load_error": null, "isolation": ["fresh-process", "isolated-mode", "empty-cwd", "timeout", "rlimits", "no-network"], "module_bytes": 9865}
+
+=== 2026-12-22T01:53:57Z [4 min] 4 CS-1 tasks, six arms (descriptive)
+{"arm": "TAUGHT+AC", "id": "cs1-D-winmax", "via": null, "fit": false, "hidden": false, "calls_procedure": false, "transformed_argument": false}
+{"arm": "TAUGHT+AC", "id": "cs1-C-count0", "via": "decompose-v1", "fit": true, "hidden": true, "calls_procedure": true, "transformed_argument": false}
+{"arm": "TAUGHT+AC", "id": "cs1-D-blocks", "via": null, "fit": false, "hidden": false, "calls_procedure": false, "transformed_argument": false}
+  },
+  "FIXED+AC": {
+   "compositions_hidden": 5,
+   "distractors_hidden": 1,
+   "wrong_fits": 1,
+   "distractor_wrong_fits": 1,
+   "calls_procedure": 5,
+   "transformed_argument": 1,
+   "via_argcompose": 4
+  },
+  "TAUGHT+AC": {
+   "compositions_hidden": 5,
+   "distractors_hidden": 1,
+   "wrong_fits": 1,
+   "distractor_wrong_fits": 1,
+   "calls_procedure": 5,
+   "transformed_argument": 1,
+   "via_argcompose": 4
+  }
+ },
+ "gains_TAUGHT+AC_vs_TAUGHT": [
+  {
+   "id": "cs1-C-sq",
+   "program": "[\"d_l430314a4\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": false
+  }
+ ],
+ "gains_FIXED+AC_vs_FIXED": [
+  {
+   "id": "cs1-C-sq",
+   "program": "[\"d_l79421355\", [\"pair\", [\"h_map\", [\"d_mul\", [\"input\"], [\"input\"]], [\"d_a0l\", [\"input\"]]], [\"d_a1n\", [\"input\"]]]]",
+   "via": "argcompose",
+   "ablation_hidden": null
+  }
+ ],
+ "BASE+AC_identical_to_BASE": true,
+ "decision": "ARGUMENT-PRESERVING COMPOSITION GAIN ESTABLISHED",
+ "errors": []
+}
+ARGCOMP-1 DONE in 5 min

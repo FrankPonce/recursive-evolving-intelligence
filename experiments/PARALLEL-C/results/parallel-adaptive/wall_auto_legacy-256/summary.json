@@ -1,0 +1,39 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 77,
+   "visible_fit": 47,
+   "hidden_valid": 30,
+   "wrong_fit": 12,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 249.0,
+   "cpu_s": 249.0,
+   "units": 0,
+   "by_src": {
+    "dev_native_all.jsonl": 30
+   },
+   "via": {
+    "bidir": 3,
+    "compose1": 26,
+    "const1": 0,
+    "deduce": 1
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 8741.1,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 442.2,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 140.5,
+ "energy_j": "not exposed"
+}

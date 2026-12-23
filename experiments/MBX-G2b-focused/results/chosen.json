@@ -1,0 +1,531 @@
+{
+ "chosen": {
+  "M0-RAW": {
+   "alpha": [
+    4,
+    1
+   ],
+   "encoder": "M0",
+   "eta": [
+    1,
+    5
+   ]
+  },
+  "M3-RAW": {
+   "alpha": [
+    4,
+    1
+   ],
+   "encoder": "M3",
+   "eta": [
+    1,
+    5
+   ]
+  },
+  "M3-ADV": {
+   "alpha": [
+    4,
+    1
+   ],
+   "encoder": "M3",
+   "eta": [
+    1,
+    5
+   ],
+   "target": "adv"
+  },
+  "M3-CTR": {
+   "alpha": [
+    4,
+    1
+   ],
+   "encoder": "M3",
+   "eta": [
+    1,
+    5
+   ],
+   "rule": "contrastive"
+  },
+  "dense-CTR": {
+   "alpha": [
+    4,
+    1
+   ],
+   "eta": [
+    1,
+    20
+   ],
+   "rule": "contrastive",
+   "scorer": "dense"
+  },
+  "kNN": {
+   "alpha": [
+    4,
+    1
+   ],
+   "knn_k": 5,
+   "scorer": "knn"
+  },
+  "LinUCB": {
+   "alpha": [
+    4,
+    1
+   ],
+   "linucb_alpha": [
+    1,
+    1
+   ],
+   "scorer": "linucb"
+  }
+ },
+ "tuning": [
+  {
+   "arm": "M0-RAW",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M0",
+    "eta": [
+     1,
+     5
+    ]
+   },
+   "regret": 0.0364,
+   "work": 223411.5
+  },
+  {
+   "arm": "M0-RAW",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M0",
+    "eta": [
+     1,
+     20
+    ]
+   },
+   "regret": 0.274,
+   "work": 223544.5
+  },
+  {
+   "arm": "M0-RAW",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M0",
+    "eta": [
+     1,
+     5
+    ]
+   },
+   "regret": 0.3862,
+   "work": 223534
+  },
+  {
+   "arm": "M0-RAW",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M0",
+    "eta": [
+     1,
+     20
+    ]
+   },
+   "regret": 0.5029,
+   "work": 223670.5
+  },
+  {
+   "arm": "M3-RAW",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ]
+   },
+   "regret": 0.0575,
+   "work": 241373.5
+  },
+  {
+   "arm": "M3-RAW",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ]
+   },
+   "regret": 0.0646,
+   "work": 241377
+  },
+  {
+   "arm": "M3-RAW",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ]
+   },
+   "regret": 0.1911,
+   "work": 241373.5
+  },
+  {
+   "arm": "M3-RAW",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ]
+   },
+   "regret": 0.3911,
+   "work": 241443.5
+  },
+  {
+   "arm": "M3-ADV",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ],
+    "target": "adv"
+   },
+   "regret": 0.0628,
+   "work": 241342
+  },
+  {
+   "arm": "M3-ADV",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ],
+    "target": "adv"
+   },
+   "regret": 0.1456,
+   "work": 241468
+  },
+  {
+   "arm": "M3-ADV",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ],
+    "target": "adv"
+   },
+   "regret": 0.2065,
+   "work": 241412
+  },
+  {
+   "arm": "M3-ADV",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ],
+    "target": "adv"
+   },
+   "regret": 0.4011,
+   "work": 241461
+  },
+  {
+   "arm": "M3-CTR",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ],
+    "rule": "contrastive"
+   },
+   "regret": 0.3594,
+   "work": 241443.5
+  },
+  {
+   "arm": "M3-CTR",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ],
+    "rule": "contrastive"
+   },
+   "regret": 0.3893,
+   "work": 241422.5
+  },
+  {
+   "arm": "M3-CTR",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     5
+    ],
+    "rule": "contrastive"
+   },
+   "regret": 0.4342,
+   "work": 241433
+  },
+  {
+   "arm": "M3-CTR",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "encoder": "M3",
+    "eta": [
+     1,
+     20
+    ],
+    "rule": "contrastive"
+   },
+   "regret": 0.5104,
+   "work": 241443.5
+  },
+  {
+   "arm": "dense-CTR",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "eta": [
+     1,
+     20
+    ],
+    "rule": "contrastive",
+    "scorer": "dense"
+   },
+   "regret": 0.375,
+   "work": 28146
+  },
+  {
+   "arm": "dense-CTR",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "eta": [
+     1,
+     5
+    ],
+    "rule": "contrastive",
+    "scorer": "dense"
+   },
+   "regret": 0.4292,
+   "work": 28146
+  },
+  {
+   "arm": "dense-CTR",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "eta": [
+     1,
+     5
+    ],
+    "rule": "contrastive",
+    "scorer": "dense"
+   },
+   "regret": 0.4841,
+   "work": 28146
+  },
+  {
+   "arm": "dense-CTR",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "eta": [
+     1,
+     20
+    ],
+    "rule": "contrastive",
+    "scorer": "dense"
+   },
+   "regret": 0.4911,
+   "work": 28146
+  },
+  {
+   "arm": "kNN",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "knn_k": 5,
+    "scorer": "knn"
+   },
+   "regret": 0.0542,
+   "work": 215441.5
+  },
+  {
+   "arm": "kNN",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "knn_k": 5,
+    "scorer": "knn"
+   },
+   "regret": 0.1047,
+   "work": 215483.5
+  },
+  {
+   "arm": "kNN",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "knn_k": 1,
+    "scorer": "knn"
+   },
+   "regret": 0.5104,
+   "work": 214603
+  },
+  {
+   "arm": "kNN",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "knn_k": 1,
+    "scorer": "knn"
+   },
+   "regret": 0.5104,
+   "work": 214603
+  },
+  {
+   "arm": "LinUCB",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "linucb_alpha": [
+     1,
+     1
+    ],
+    "scorer": "linucb"
+   },
+   "regret": 0.0115,
+   "work": 529374
+  },
+  {
+   "arm": "LinUCB",
+   "cfg": {
+    "alpha": [
+     4,
+     1
+    ],
+    "linucb_alpha": [
+     1,
+     10
+    ],
+    "scorer": "linucb"
+   },
+   "regret": 0.0735,
+   "work": 529374
+  },
+  {
+   "arm": "LinUCB",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "linucb_alpha": [
+     1,
+     10
+    ],
+    "scorer": "linucb"
+   },
+   "regret": 0.1386,
+   "work": 529374
+  },
+  {
+   "arm": "LinUCB",
+   "cfg": {
+    "alpha": [
+     1,
+     1
+    ],
+    "linucb_alpha": [
+     1,
+     1
+    ],
+    "scorer": "linucb"
+   },
+   "regret": 0.1726,
+   "work": 529374
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "evens-then-odds",
+ "title": "Two walkers: next smaller item of two sorted halves, evens list and odds list",
+ "types": {
+  "in": "Pack[Seq[Int],Seq[Int]]",
+  "out": "Seq[Int]"
+ },
+ "args": [
+  "es",
+  "os"
+ ],
+ "requires": [],
+ "reference_python": "def solve(es, os):\n    i = 0\n    j = 0\n    out = []\n    while i < len(es) or j < len(os):\n        if j >= len(os) or (i < len(es) and es[i] > os[j]):\n            out.append(es[i])\n            i += 1\n        else:\n            out.append(os[j])\n            j += 1\n    return out",
+ "cases": [
+  {
+   "input": [
+    [],
+    []
+   ],
+   "edge": true,
+   "output": []
+  },
+  {
+   "input": [
+    [
+     4
+    ],
+    []
+   ],
+   "edge": true,
+   "output": [
+    4
+   ]
+  },
+  {
+   "input": [
+    [
+     8,
+     4,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "output": [
+    8,
+    7,
+    5,
+    4,
+    2
+   ]
+  },
+  {
+   "input": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     3,
+     1
+    ]
+   ],
+   "output": [
+    9,
+    6,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "input": [
+    [
+     10
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "output": [
+    11,
+    10,
+    1
+   ]
+  },
+  {
+   "input": [
+    [],
+    [
+     5,
+     3
+    ]
+   ],
+   "output": [
+    5,
+    3
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "name": "both",
+   "pattern": "direct",
+   "reads": [
+    "es",
+    "os"
+   ],
+   "type": "Int",
+   "python": "len(es) + len(os)"
+  },
+  {
+   "name": "es_end",
+   "pattern": "direct",
+   "reads": [
+    "es"
+   ],
+   "type": "Seq[Int]",
+   "python": "es + [-1]"
+  },
+  {
+   "name": "os_end",
+   "pattern": "direct",
+   "reads": [
+    "os"
+   ],
+   "type": "Seq[Int]",
+   "python": "os + [-1]"
+  },
+  {
+   "name": "woven",
+   "pattern": "repeat",
+   "reads": [
+    "es_end",
+    "os_end",
+    "both"
+   ],
+   "type": "Seq[Int]",
+   "start": {
+    "out": "[]",
+    "ei": "0",
+    "oj": "0"
+   },
+   "while": "index < both",
+   "update": {
+    "out": "out + [es_end[ei] if es_end[ei] > os_end[oj] else os_end[oj]]",
+    "ei": "ei + 1 if es_end[ei] > os_end[oj] else ei",
+    "oj": "oj if es_end[ei] > os_end[oj] else oj + 1"
+   },
+   "at_most": "both",
+   "result": {
+    "var": "out",
+    "take": "last"
+   }
+  }
+ ],
+ "trace_cases": [
+  2,
+  3
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "both": {
+     "value": 5
+    },
+    "es_end": {
+     "value": [
+      8,
+      4,
+      2,
+      -1
+     ]
+    },
+    "os_end": {
+     "value": [
+      7,
+      5,
+      -1
+     ]
+    },
+    "woven": {
+     "start": {
+      "out": [],
+      "ei": 0,
+      "oj": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "out": [],
+        "ei": 0,
+        "oj": 0
+       },
+       "after": {
+        "out": [
+         8
+        ],
+        "ei": 1,
+        "oj": 0
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "out": [
+         8
+        ],
+        "ei": 1,
+        "oj": 0
+       },
+       "after": {
+        "out": [
+         8,
+         7
+        ],
+        "ei": 1,
+        "oj": 1
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "out": [
+         8,
+         7
+        ],
+        "ei": 1,
+        "oj": 1
+       },
+       "after": {
+        "out": [
+         8,
+         7,
+         5
+        ],
+        "ei": 1,
+        "oj": 2
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "out": [
+         8,
+         7,
+         5
+        ],
+        "ei": 1,
+        "oj": 2
+       },
+       "after": {
+        "out": [
+         8,
+         7,
+         5,
+         4
+        ],
+        "ei": 2,
+        "oj": 2
+       }
+      },
+      {
+       "index": 4,
+       "before": {
+        "out": [
+         8,
+         7,
+         5,
+         4
+        ],
+        "ei": 2,
+        "oj": 2
+       },
+       "after": {
+        "out": [
+         8,
+         7,
+         5,
+         4,
+         2
+        ],
+        "ei": 3,
+        "oj": 2
+       }
+      }
+     ],
+     "at_most": 5,
+     "value": [
+      8,
+      7,
+      5,
+      4,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "both": {
+     "value": 5
+    },
+    "es_end": {
+     "value": [
+      6,
+      2,
+      -1
+     ]
+    },
+    "os_end": {
+     "value": [
+      9,
+      3,
+      1,
+      -1
+     ]
+    },
+    "woven": {
+     "start": {
+      "out": [],
+      "ei": 0,
+      "oj": 0
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "out": [],
+        "ei": 0,
+        "oj": 0
+       },
+       "after": {
+        "out": [
+         9
+        ],
+        "ei": 0,
+        "oj": 1
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "out": [
+         9
+        ],
+        "ei": 0,
+        "oj": 1
+       },
+       "after": {
+        "out": [
+         9,
+         6
+        ],
+        "ei": 1,
+        "oj": 1
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "out": [
+         9,
+         6
+        ],
+        "ei": 1,
+        "oj": 1
+       },
+       "after": {
+        "out": [
+         9,
+         6,
+         3
+        ],
+        "ei": 1,
+        "oj": 2
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "out": [
+         9,
+         6,
+         3
+        ],
+        "ei": 1,
+        "oj": 2
+       },
+       "after": {
+        "out": [
+         9,
+         6,
+         3,
+         2
+        ],
+        "ei": 2,
+        "oj": 2
+       }
+      },
+      {
+       "index": 4,
+       "before": {
+        "out": [
+         9,
+         6,
+         3,
+         2
+        ],
+        "ei": 2,
+        "oj": 2
+       },
+       "after": {
+        "out": [
+         9,
+         6,
+         3,
+         2,
+         1
+        ],
+        "ei": 2,
+        "oj": 3
+       }
+      }
+     ],
+     "at_most": 5,
+     "value": [
+      9,
+      6,
+      3,
+      2,
+      1
+     ]
+    }
+   }
+  }
+ ]
+}

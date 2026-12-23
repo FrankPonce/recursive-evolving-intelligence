@@ -1,0 +1,125 @@
+{
+ "table": {
+  "work_dev592": {
+   "BASE": {
+    "hv": 175,
+    "wrong": 2,
+    "tasks": 592,
+    "units": 446365304169676,
+    "wall_s": 914.8,
+    "stage_hidden_valid": 0
+   },
+   "GUIDED": {
+    "hv": 175,
+    "wrong": 2,
+    "tasks": 592,
+    "units": 493246206715676,
+    "wall_s": 1117.7,
+    "stage_hidden_valid": 6
+   },
+   "UNGUIDED": {
+    "hv": 174,
+    "wrong": 2,
+    "tasks": 592,
+    "units": 495240269016212,
+    "wall_s": 1003.7,
+    "stage_hidden_valid": 5
+   }
+  },
+  "work_dev83": {
+   "BASE": {
+    "hv": 24,
+    "wrong": 6,
+    "tasks": 77,
+    "units": 49225719730654,
+    "wall_s": 124.4,
+    "stage_hidden_valid": 0
+   },
+   "GUIDED": {
+    "hv": 23,
+    "wrong": 6,
+    "tasks": 77,
+    "units": 53970475862764,
+    "wall_s": 146.6,
+    "stage_hidden_valid": 2
+   },
+   "UNGUIDED": {
+    "hv": 23,
+    "wrong": 6,
+    "tasks": 77,
+    "units": 54301162639992,
+    "wall_s": 137.2,
+    "stage_hidden_valid": 1
+   }
+  },
+  "work_sm55": {
+   "BASE": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55,
+    "units": 36795281283342,
+    "wall_s": 119.2,
+    "stage_hidden_valid": 0
+   },
+   "GUIDED": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55,
+    "units": 41552601104798,
+    "wall_s": 140.3,
+    "stage_hidden_valid": 0
+   },
+   "UNGUIDED": {
+    "hv": 36,
+    "wrong": 1,
+    "tasks": 55,
+    "units": 41630295612892,
+    "wall_s": 127.1,
+    "stage_hidden_valid": 0
+   }
+  },
+  "wall_dev83": {
+   "BASE": {
+    "hv": 31,
+    "wrong": 11,
+    "tasks": 77,
+    "units": 0,
+    "wall_s": 457.9,
+    "stage_hidden_valid": 0
+   },
+   "GUIDED": {
+    "hv": 31,
+    "wrong": 10,
+    "tasks": 77,
+    "units": 0,
+    "wall_s": 508.8,
+    "stage_hidden_valid": 3
+   },
+   "UNGUIDED": {
+    "hv": 31,
+    "wrong": 10,
+    "tasks": 77,
+    "units": 0,
+    "wall_s": 505.2,
+    "stage_hidden_valid": 4
+   }
+  }
+ },
+ "checks": {
+  "no set lower": false,
+  "total higher": false,
+  "wrong fits not higher": true,
+  "unit gate": true
+ },
+ "totals": {
+  "BASE": 266,
+  "GUIDED": 265,
+  "UNGUIDED": 264
+ },
+ "wrong": {
+  "BASE": 20,
+  "GUIDED": 19,
+  "UNGUIDED": 19
+ },
+ "verdict": "KEEP OFF"
+}

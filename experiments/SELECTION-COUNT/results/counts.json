@@ -1,0 +1,25 @@
+{
+ "failed tasks": 406,
+ "int-list input on every visible case": 406,
+ "loose": 6,
+ "strict": 1,
+ "ambiguous (loose only through repeated values)": 0,
+ "ambiguous with a number-program fit under some choice": 0,
+ "strict by kind": {
+  "suffix": 1
+ },
+ "strict by view": {
+  "sorted": 1
+ },
+ "chance control: strict after shuffling (20 seeds)": {
+  "mean": 0.0,
+  "min": 0,
+  "max": 0
+ },
+ "strict tasks RELATIVE-1 would express (visible cases)": {
+  "yes": 0,
+  "no": 1,
+  "cannot tell (scalar output)": 0
+ },
+ "rule": "strict under 15 of 406: the line closes"
+}

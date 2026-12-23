@@ -1,0 +1,16 @@
+{
+ "tasks": 9,
+ "at 0.3 s: builder compose": 2,
+ "at 0.3 s: builder induction": 2,
+ "at 0.3 s: goal rest": 4,
+ "builder runs": 78,
+ "covered at 0.1 s": 3,
+ "covered at 0.3 s": 4,
+ "covered at 0.3 s with all of level 2": 4,
+ "covered at 1.0 s": 4,
+ "has a new goal the author computes too": 6,
+ "has a value of the author beyond the input": 5,
+ "only a path today's stages allow, at 0.3 s": 1,
+ "reached": 9,
+ "verdict": "part, extra or made up: no gate"
+}

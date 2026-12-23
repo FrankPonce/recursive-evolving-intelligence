@@ -1,0 +1,38 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 6,
+   "visible_fit": 5,
+   "hidden_valid": 1,
+   "wrong_fit": 4,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 3.6,
+   "cpu_s": 0.1,
+   "units": 0,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "const1": 0,
+    "deduce": 1,
+    "multihyp:decompose-v1": 0
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 35.8,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 35.5,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 7.2,
+ "energy_j": "not exposed"
+}

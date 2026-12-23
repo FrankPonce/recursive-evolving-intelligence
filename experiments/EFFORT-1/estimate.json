@@ -1,0 +1,389 @@
+{
+ "lambda": 1.65e-13,
+ "decisions": {
+  "mh2": {
+   "FIT": {
+    "samples": 1018,
+    "gains": 8,
+    "losses": 6,
+    "wrong +/-": [
+     0,
+     8
+    ],
+    "mean work cost (s-eq)": 3.901,
+    "always act (sum V)": -55.533,
+    "fixed best": 0.0,
+    "oracle": 15.859,
+    "H": 15.859,
+    "R": 11.86,
+    "acted": 85
+   },
+   "EVAL": {
+    "samples": 1075,
+    "gains": 12,
+    "losses": 12,
+    "wrong +/-": [
+     6,
+     12
+    ],
+    "mean work cost (s-eq)": 3.864,
+    "always act (sum V)": -62.543,
+    "fixed best": 0.0,
+    "oracle": 23.242,
+    "H": 23.242,
+    "R": -0.667,
+    "acted": 92
+   },
+   "EVAL dev": {
+    "samples": 125,
+    "gains": 6,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     6
+    ],
+    "mean work cost (s-eq)": 3.522,
+    "always act (sum V)": 4.735,
+    "fixed best": 4.735,
+    "oracle": 11.544,
+    "H": 6.809,
+    "R": -1.569,
+    "acted": 14
+   },
+   "EVAL gen": {
+    "samples": 950,
+    "gains": 6,
+    "losses": 12,
+    "wrong +/-": [
+     6,
+     6
+    ],
+    "mean work cost (s-eq)": 3.909,
+    "always act (sum V)": -67.278,
+    "fixed best": 0.0,
+    "oracle": 11.698,
+    "H": 11.698,
+    "R": -3.833,
+    "acted": 78
+   },
+   "sources": [
+    "dev:mh2v-confirm",
+    "dev:p1-run2",
+    "gen:meta1-a@10",
+    "gen:meta1-a@10.5",
+    "gen:meta1-a@11",
+    "gen:meta1-a@11.5",
+    "gen:meta1-a@12",
+    "gen:meta1-a@13"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  },
+  "nc2": {
+   "FIT": {
+    "samples": 872,
+    "gains": 6,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.805,
+    "always act (sum V)": -5.587,
+    "fixed best": 0.0,
+    "oracle": 5.879,
+    "H": 5.879,
+    "R": 4.581,
+    "acted": 149
+   },
+   "EVAL": {
+    "samples": 816,
+    "gains": 9,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.794,
+    "always act (sum V)": -1.688,
+    "fixed best": 0.0,
+    "oracle": 8.862,
+    "H": 8.862,
+    "R": 1.435,
+    "acted": 143
+   },
+   "EVAL dev": {
+    "samples": 230,
+    "gains": 3,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.846,
+    "always act (sum V)": -0.211,
+    "fixed best": 0.0,
+    "oracle": 2.949,
+    "H": 2.949,
+    "R": 2.417,
+    "acted": 36
+   },
+   "EVAL gen": {
+    "samples": 586,
+    "gains": 6,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.773,
+    "always act (sum V)": -1.478,
+    "fixed best": 0.0,
+    "oracle": 5.914,
+    "H": 5.914,
+    "R": -0.982,
+    "acted": 107
+   },
+   "sources": [
+    "dev:nc2-confirm",
+    "dev:nc2-prereg4",
+    "dev:nc2-run2",
+    "gen:meta1-a@10",
+    "gen:meta1-a@10.5",
+    "gen:meta1-a@11",
+    "gen:meta1-a@11.5",
+    "gen:meta1-a@12",
+    "gen:meta1-a@13"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  },
+  "sel": {
+   "FIT": {
+    "samples": 49,
+    "gains": 0,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": -0.009,
+    "always act (sum V)": 0.007,
+    "fixed best": 0.007,
+    "oracle": 0.009,
+    "H": 0.002,
+    "R": 0.0,
+    "acted": 18
+   },
+   "EVAL": {
+    "samples": 70,
+    "gains": 0,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.002,
+    "always act (sum V)": -0.003,
+    "fixed best": 0.0,
+    "oracle": 0.002,
+    "H": 0.002,
+    "R": -0.002,
+    "acted": 19
+   },
+   "EVAL dev": {
+    "samples": 70,
+    "gains": 0,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.002,
+    "always act (sum V)": -0.003,
+    "fixed best": 0.0,
+    "oracle": 0.002,
+    "H": 0.002,
+    "R": -0.002,
+    "acted": 19
+   },
+   "sources": [
+    "dev:mh2v1"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  },
+  "budget-up": {
+   "FIT": {
+    "samples": 1285,
+    "gains": 15,
+    "losses": 0,
+    "wrong +/-": [
+     1,
+     0
+    ],
+    "mean work cost (s-eq)": 0.869,
+    "always act (sum V)": -4.415,
+    "fixed best": 0.0,
+    "oracle": 16.421,
+    "H": 16.421,
+    "R": 14.386,
+    "acted": 260
+   },
+   "EVAL": {
+    "samples": 1270,
+    "gains": 20,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.811,
+    "always act (sum V)": 3.005,
+    "fixed best": 3.005,
+    "oracle": 22.12,
+    "H": 19.115,
+    "R": 16.177,
+    "acted": 285
+   },
+   "EVAL gen": {
+    "samples": 1270,
+    "gains": 20,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": 0.811,
+    "always act (sum V)": 3.005,
+    "fixed best": 3.005,
+    "oracle": 22.12,
+    "H": 19.115,
+    "R": 16.177,
+    "acted": 285
+   },
+   "sources": [
+    "gen:meta1-a 10->10.5",
+    "gen:meta1-a 10->11",
+    "gen:meta1-a 10->11.5",
+    "gen:meta1-a 10->12",
+    "gen:meta1-a 10->13"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  },
+  "budget-retry": {
+   "FIT": {
+    "samples": 449,
+    "gains": 66,
+    "losses": 0,
+    "wrong +/-": [
+     25,
+     0
+    ],
+    "mean work cost (s-eq)": 46.409,
+    "always act (sum V)": -302.823,
+    "fixed best": 0.0,
+    "oracle": 50.231,
+    "H": 50.231,
+    "R": -54.0,
+    "acted": 163
+   },
+   "EVAL": {
+    "samples": 413,
+    "gains": 59,
+    "losses": 0,
+    "wrong +/-": [
+     29,
+     0
+    ],
+    "mean work cost (s-eq)": 46.38,
+    "always act (sum V)": -286.057,
+    "fixed best": 0.0,
+    "oracle": 42.329,
+    "H": 42.329,
+    "R": -77.166,
+    "acted": 162
+   },
+   "EVAL gen": {
+    "samples": 413,
+    "gains": 59,
+    "losses": 0,
+    "wrong +/-": [
+     29,
+     0
+    ],
+    "mean work cost (s-eq)": 46.38,
+    "always act (sum V)": -286.057,
+    "fixed best": 0.0,
+    "oracle": 42.329,
+    "H": 42.329,
+    "R": -77.166,
+    "acted": 162
+   },
+   "sources": [
+    "gen:teach-solve"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  },
+  "spec": {
+   "FIT": {
+    "samples": 354,
+    "gains": 240,
+    "losses": 0,
+    "wrong +/-": [
+     0,
+     0
+    ],
+    "mean work cost (s-eq)": -3.293,
+    "always act (sum V)": 259.233,
+    "fixed best": 259.233,
+    "oracle": 259.236,
+    "H": 0.002,
+    "R": -64.03,
+    "acted": 228
+   },
+   "EVAL": {
+    "samples": 444,
+    "gains": 289,
+    "losses": 0,
+    "wrong +/-": [
+     12,
+     0
+    ],
+    "mean work cost (s-eq)": -3.313,
+    "always act (sum V)": 301.274,
+    "fixed best": 301.274,
+    "oracle": 312.296,
+    "H": 11.022,
+    "R": -61.884,
+    "acted": 306
+   },
+   "EVAL gen": {
+    "samples": 444,
+    "gains": 289,
+    "losses": 0,
+    "wrong +/-": [
+     12,
+     0
+    ],
+    "mean work cost (s-eq)": -3.313,
+    "always act (sum V)": 301.274,
+    "fixed best": 301.274,
+    "oracle": 312.296,
+    "H": 11.022,
+    "R": -61.884,
+    "acted": 306
+   },
+   "sources": [
+    "gen:meta1-a@10",
+    "gen:meta1-a@10.5",
+    "gen:meta1-a@11",
+    "gen:meta1-a@11.5",
+    "gen:meta1-a@12",
+    "gen:meta1-a@13"
+   ],
+   "qualifies (>= 20 EVAL samples)": true
+  }
+ },
+ "choice": {
+  "decision": "budget-up",
+  "by": "largest R on EVAL"
+ }
+}

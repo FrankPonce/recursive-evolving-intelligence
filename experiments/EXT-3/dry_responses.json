@@ -1,0 +1,6 @@
+{
+ "smoke/double": "<think>easy</think>\n```python\ndef f(xs):\n    return [2*x for x in xs]\n```",
+ "smoke/sort-desc#0": "```python\ndef f(xs):\n    return sorted(xs)\n```",
+ "smoke/sort-desc#1": "```python\ndef f(xs):\n    return sorted(xs, reverse=True)\n```",
+ "smoke/sum": "```python\ndef f(xs) return sum(xs)\n```"
+}

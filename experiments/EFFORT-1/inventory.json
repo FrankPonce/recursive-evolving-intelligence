@@ -1,0 +1,10535 @@
+[
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 3552,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 462,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 330,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2_smoke/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 36,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2_smoke/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 36,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv2/out/results/cover2_smoke/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND",
+   "NEW+ALL+M2r+W2+CONDs",
+   "NEW+ALL+M2r+W2+COVER",
+   "NEW+ALL+M2r+W2+CV",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 36,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 2368,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 308,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 220,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3_smoke/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3_smoke/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv3/out/results/cover3_smoke/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COVERs",
+   "NEW+ALL+M2r+W2+COVERs+M",
+   "NEW+ALL+M2r+W2+COVER"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 2368,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 308,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 220,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4_smoke/ss_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4_smoke/ss_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/cv4/out/results/cover4_smoke/ss_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+D(COVERs)",
+   "NEW+ALL+M2r+W2+D(COVER4)",
+   "NEW+ALL+M2r+W2+COVER4"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_BASE_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_D2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_D2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_D2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2/ss_D2_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_BASE_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_D2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_D2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_D2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2/out/results/dream2-smoke/ss_D2_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_BASE_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_D2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_D2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_D2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b/ss_D2_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_BASE_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_D2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_D2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_D2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/dr2b/out/results/dream2b-smoke/ss_D2_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2-noTEACH"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/bench_wall10",
+  "arms": [
+   "NEW",
+   "NEW+ALL"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 166,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/bench_wall30",
+  "arms": [
+   "NEW",
+   "NEW+ALL"
+  ],
+  "budget": [
+   "wall",
+   30.0
+  ],
+  "material": "dev83",
+  "rows": 166,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/lib_wall30",
+  "arms": [
+   "NEW"
+  ],
+  "budget": [
+   "wall",
+   30.0
+  ],
+  "material": "dev83",
+  "rows": 83,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/lib_work10",
+  "arms": [
+   "NEW"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 83,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/lib_work10_rel8",
+  "arms": [
+   "NEW"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 83,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/screen_dev592",
+  "arms": [
+   "B0",
+   "NEW",
+   "NEW+I1",
+   "NEW+P-1b",
+   "NEW+K-SABC",
+   "NEW+K-SABC+P-1b",
+   "NEW+ALL"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 4186,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ext3bench/out/ext3bench/screen_dev77",
+  "arms": [
+   "B0",
+   "NEW",
+   "NEW+I1",
+   "NEW+P-1b",
+   "NEW+K-SABC",
+   "NEW+K-SABC+P-1b",
+   "NEW+ALL"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 581,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_dev592_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_dev83_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2/ss_sm55_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_dev592_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_dev83_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lb2/out/results/lib1-v2-smoke/ss_sm55_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_dev592_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_dev83_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm/ss_sm55_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_dev592_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_dev83_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/lbc/out/results/lib1-confirm-smoke/ss_sm55_LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_10",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_10.5",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   10.5
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_11",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   11.0
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_11.5",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   11.5
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_12",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   12.0
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a/work_13",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   13.0
+  ],
+  "material": "generated",
+  "rows": 2044,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a-smoke/work_10",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "generated",
+  "rows": 232,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1a/out/results/meta1-a-smoke/work_12",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMH2V",
+   "NEW+ALL+M2r+W2-preNC2",
+   "NEW+ALL+M2r+W2-noSPEC"
+  ],
+  "budget": [
+   "work",
+   12.0
+  ],
+  "material": "generated",
+  "rows": 232,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_fixed_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_fixed_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_fixed_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_learned_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   13.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_learned_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   13.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/wall_learned_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   13.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_fixed_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_fixed_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_fixed_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_learned_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   13.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_learned_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   13.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c/work_learned_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   13.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_fixed_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_fixed_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_fixed_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_learned_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   1.3
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_learned_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   1.3
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/wall_learned_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "wall",
+   1.3
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_fixed_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_fixed_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_fixed_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_learned_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   1.3
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_learned_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   1.3
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c/out/results/meta1-c-smoke/work_learned_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1"
+  ],
+  "budget": [
+   "work",
+   1.3
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_fixed_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_fixed_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_fixed_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_learned_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_learned_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/wall_learned_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_fixed_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_fixed_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_fixed_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_learned_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_learned_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2/work_learned_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_fixed_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_fixed_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_fixed_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_learned_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_learned_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/wall_learned_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_fixed_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_fixed_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_fixed_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_learned_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_learned_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1c2/out/results/meta1-c2-smoke/work_learned_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2+META1V2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": true,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/m1d/out/results/meta1-default-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-noMETA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh1/out/results/candidates-p1-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mh2/out/results/candidates-p1-run2-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2",
+   "NEW+ALL+M2r+W2+MH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mhc/out/results/mh2v-confirm-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preMH2V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mv1/out/results/mh2v1-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2V1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw1/out/results/mh2w-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/mw2/out/results/mh2w-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+MH2W"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 2368,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 308,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 220,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na1/out/results/neuroa-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NAs",
+   "NEW+ALL+M2r+W2+NAe"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 24,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+NA"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/na2/out/results/neuroa-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NA",
+   "NEW+ALL+M2r+W2+NA1"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/wall_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/wall_dev83_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/wall_dev83_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev592_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev592_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev83_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_dev83_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_sm55_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3/work_sm55_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/wall_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/wall_dev83_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/wall_dev83_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev592_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev592_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev83_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_dev83_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_sm55_GUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nb1/out/results/neurob-p3-smoke/work_sm55_UNGUIDED",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc1/out/results/neuro-c2-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc2/out/results/neuro-c2-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/wall_dev83_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/wall_dev83_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/wall_dev83_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/nc4b/out/results/nc2-prereg4-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+NC2",
+   "NEW+ALL+M2r+W2+NC2V3"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncc/out/results/nc2-confirm-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-preNC2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/layout2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/layout2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/layout2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/layout2_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/layout2_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/layout2_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/ncs/out/results/nc2-seed-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2-oldNC2seed"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": "rotate"
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DEEP_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DEEP_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DEEP_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DETAILED_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DETAILED_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_DETAILED_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_OFF_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_OFF_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_OFF_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_SUMMARY_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_SUMMARY_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/ovh_SUMMARY_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/trace_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory/trace_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/ovh_DEEP_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/ovh_DETAILED_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/ovh_OFF_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/ovh_SUMMARY_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/trace_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/obs2/out/results/observatory-smoke/trace_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p0b/out/p0/ss_dev592",
+  "arms": [
+   "NEW+ALL",
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND+M",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 2392,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p0b/out/p0/ss_dev83",
+  "arms": [
+   "NEW+ALL",
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND+M",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 332,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p0b/out/p0/ss_sm55",
+  "arms": [
+   "NEW+ALL",
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND+M",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 244,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p0b/out/p0/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+COND+M",
+   "NEW+ALL+M2r+W2+COVER+M"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 249,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S0_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S1_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S2_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev592_S3_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_dev83_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_sm55_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_BASE_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_BASE_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_BASE_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_P7LB_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_P7LB_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb/ss_wall_dev83_P7LB_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S0_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S1_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S2_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev592_S3_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_dev83_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_sm55_P7LB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_BASE_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_BASE_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_BASE_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_P7LB_r1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_P7LB_r2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/p7lb/out/results/vocab-p7lb-smoke/ss_wall_dev83_P7LB_r3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/auto_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/auto_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/auto_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/auto_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/off_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/off_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/off_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/off_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/wall_auto_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/wall_auto_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/wall_off_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive/wall_off_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/auto_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/auto_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/auto_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/auto_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/off_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/off_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/off_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/off_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/wall_auto_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/wall_auto_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/wall_off_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pa1/out/results/parallel-adaptive-smoke/wall_off_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/det_fork",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/det_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/pf_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/pf_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/pf_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/pf_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/wall_pf_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/wall_pf_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/wall_serial_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b/wall_serial_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/det_fork",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/det_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/pf_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/pf_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/pf_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/pf_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/wall_pf_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/wall_pf_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/wall_serial_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pb1/out/results/parallel-b-smoke/wall_serial_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/off_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/off_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/off_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/off_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/on_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/on_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/on_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/on_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/wall_off_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/wall_off_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/wall_on_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c/wall_on_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/off_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/off_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/off_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/off_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/on_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/on_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/on_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/on_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/wall_off_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/wall_off_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/wall_on_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/pc1/out/results/parallel-c-smoke/wall_on_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_dev592_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_dev83_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex/ss_sm55_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_dev592_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_dev83_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx/out/results/meta1-reflex-smoke/ss_sm55_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_dev592_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_dev83_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2/ss_sm55_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_dev592_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_dev592_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_dev83_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/rfx2/out/results/meta1-reflex-v2-smoke/ss_sm55_REFLEX",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": "fixed"
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_wall_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_wall_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/base_work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/det_fork",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/det_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/main_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/none_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/pfwall_pf_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/pfwall_pf_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/pfwall_serial_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/pfwall_serial_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_wall_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_wall_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2/spec_work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_wall_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_wall_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/base_work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/det_fork",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/det_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/main_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/none_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/pfwall_pf_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/pfwall_pf_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/pfwall_serial_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/pfwall_serial_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_wall_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_wall_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sc2/out/results/scheduler2-smoke/spec_work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/wall_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/wall_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default/work_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/wall_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/wall_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_sm55_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqd2/out/results/seq-default-smoke/work_sm55_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem-smoke/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem-smoke/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem-smoke/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm1/out/results/seq-mem-smoke/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/seqm2/out/results/seq-mem-smoke/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_fork_1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_fork_2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_fork_3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_spawn_1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_spawn_2",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/wall_spawn_3",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/work_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool/work_spawn",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool-smoke/wall_fork_1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   2.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool-smoke/wall_spawn_1",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   2.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool-smoke/work_seq",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   2.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sp1/out/results/spawn-pool-smoke/work_spawn",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   2.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/main_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/dev_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/dev_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/dev_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/dev_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/main_dev592_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/main_dev592_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/main_dev83_legacy-256",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/main_dev83_seq-8192",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/main_wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/sqo2/out/results/seqops-native-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT+M_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT+M_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT+M_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea2/out/results/teach-smoke/ss_TAUGHT_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT+M_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT+M_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT+M_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 592,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/ss_TAUGHT_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_BASE_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_BASE_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_BASE_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT+M_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT+M_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT+M_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/tea3/out/results/teach/stale-20261221T084118Z/ss_TAUGHT_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1184,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 110,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth/work_strings",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "other:strings_dev.jsonl str-reverse",
+  "rows": 60,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ts1/out/results/typed-synth-smoke/work_strings",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+POLY"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "other:strings_dev.jsonl str-reverse",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver1/out/results/verifier-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 154,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 1776,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 231,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 165,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2-smoke/rep_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2-smoke/wall_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 12,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2-smoke/work_dev592",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2-smoke/work_dev83",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/ver2/out/results/verifier2-smoke/work_sm55",
+  "arms": [
+   "NEW+ALL+M2r+W2",
+   "NEW+ALL+M2r+W2+V",
+   "NEW+ALL+M2r+W2+M"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 18,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S0_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S0_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S0_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S1_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S1_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S1_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S2_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S2_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S2_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S3_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S3_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev592_S3_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev83_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_dev83_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_sm55_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_sm55_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6/ss_sm55_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S0_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S0_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S0_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S1_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S1_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S1_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S2_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S2_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S2_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S3_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S3_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev592_S3_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev83_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_dev83_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_sm55_LIB",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_sm55_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp1/out/results/vocab-p6-smoke/ss_sm55_REL8",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S0_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S0_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S1_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S1_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S2_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S2_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S3_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev592_S3_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev592",
+  "rows": 148,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_dev83_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_sm55_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_sm55_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   10.0
+  ],
+  "material": "sm55",
+  "rows": 55,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_wall_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_wall_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7/ss_wall_dev83_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   10.0
+  ],
+  "material": "dev83",
+  "rows": 77,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S0_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S0_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S0_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S1_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S1_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S1_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S2_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S2_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S2_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S3_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S3_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev592_S3_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev592",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_dev83_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_sm55_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_sm55_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_sm55_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "work",
+   1.0
+  ],
+  "material": "sm55",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_wall_dev83_BASE",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_wall_dev83_P6",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ },
+ {
+  "dir": "D:/Repos/rei-build/vp7/out/results/vocab-p7-smoke/ss_wall_dev83_P7",
+  "arms": [
+   "NEW+ALL+M2r+W2"
+  ],
+  "budget": [
+   "wall",
+   1.0
+  ],
+  "material": "dev83",
+  "rows": 6,
+  "pool": false,
+  "arm_order": null
+ }
+]

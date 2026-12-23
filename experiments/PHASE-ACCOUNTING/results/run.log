@@ -1,0 +1,71 @@
+
+=== 2026-12-22T02:01:09Z [0 min] 0 data
+
+=== 2026-12-22T02:01:09Z [0 min] 1 native builds and unit gate
+{"alive": "/tmp/tmpcge5y7xy/rei", "head": "0000-7a983d5f14d189b7.json", "continued_from": "0014-9d40cc196b912900.json"}
+OK
+workers (one per physical core): 8
+
+=== 2026-12-22T02:03:36Z [2 min] 2 single shot, work 10 s: main vs branch, switches off and on
+ss_main_dev592: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 185, "hidden_valid": 183, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+ss_off_dev592: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 185, "hidden_valid": 183, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+ss_on_dev592: {"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 185, "hidden_valid": 183, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+off dev592: tasks 592 vs 592: ROWS IDENTICAL
+on dev592: tasks 592 vs 592: ROWS IDENTICAL
+ss_main_dev83: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+ss_off_dev83: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+ss_on_dev83: {"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 36, "hidden_valid": 25, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+off dev83: tasks 77 vs 77: ROWS IDENTICAL
+on dev83: tasks 77 vs 77: ROWS IDENTICAL
+ss_main_sm55: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+ss_off_sm55: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+ss_on_sm55: {"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+off sm55: tasks 55 vs 55: ROWS IDENTICAL
+on sm55: tasks 55 vs 55: ROWS IDENTICAL
+
+=== 2026-12-22T02:11:08Z [9 min] 3 lifelong, streams S0-S3:XYZW,S0-S3:ZWXY,S0-S3:YZWX,S0-S3:WXYZ,S0-S3:WZYX,S0-S3:YXWZ,S0-S3:ZYXW,S0-S3:XWZY
+life BASE: 8 streams ok, 0 errors
+life METER: 8 streams ok, 0 errors
+life BOTH: 8 streams ok, 0 errors
+life MAINREF: 1 streams ok, 0 errors
+off lifelong: rows 808 vs 808: ROWS IDENTICAL
+
+=== 2026-12-22T03:38:57Z [97 min] 4 frozen verdict
+| lifelong stream | BASE | METER | BOTH |
+|---|---|---|---|
+| S0-S3_WXYZ | 178 / 7 | 158 / 7 | 158 / 7 |
+| S0-S3_WZYX | 167 / 10 | 152 / 7 | 152 / 7 |
+| S0-S3_XWZY | 171 / 8 | 150 / 7 | 150 / 7 |
+| S0-S3_XYZW | 157 / 8 | 155 / 8 | 155 / 8 |
+| S0-S3_YXWZ | 165 / 7 | 158 / 7 | 158 / 7 |
+| S0-S3_YZWX | 158 / 8 | 152 / 8 | 152 / 8 |
+| S0-S3_ZWXY | 169 / 9 | 155 / 9 | 155 / 9 |
+| S0-S3_ZYXW | 159 / 8 | 147 / 8 | 147 / 8 |
+| total | 1324 / 65 | 1227 / 61 | 1227 / 61 |
+
+(hidden-valid / wrong fits)
+
+| phases | BASE | METER | BOTH |
+|---|---|---|---|
+| solves with LIB-BOUND | 6006 | 6015 | 6015 |
+| one phase (no split) | 0 | 0 | 34 |
+| solved in the bounded phase | 897 | 793 | 768 |
+| solved in the reserve phase | 98 | 110 | 110 |
+| unsolved, reserve phase ran | 5011 | 5112 | 5100 |
+| unsolved after a split, reserve NEVER ran | 0 | 0 | 3 |
+| bounded phase stopped at its share | 0 | 1574 | 1571 |
+
+- rows identical to main, off dev592: PASS
+- rows identical to main, off dev83: PASS
+- rows identical to main, off sm55: PASS
+- rows identical to main, on dev592: PASS
+- rows identical to main, on dev83: PASS
+- rows identical to main, on sm55: PASS
+- rows identical to main, off lifelong: PASS
+- unit gate (regression recovered, continuity): PASS
+- all streams complete in every arm: PASS
+- METER vs BASE: hidden-valid 1324 -> 1227, wrong fits 65 -> 61: FAIL
+- BOTH vs BASE: hidden-valid 1324 -> 1227, wrong fits 65 -> 61: FAIL
+
+VERDICT: KEEP BOTH SWITCHES OFF
+PHASE-ACCOUNTING DONE in 97 min

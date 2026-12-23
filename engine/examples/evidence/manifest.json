@@ -1,0 +1,1 @@
+{"evidence":[{"demand_id":"D1","url":"https://example.com/fictional-fixture","snapshot":"snapshot.txt","quote":"Hypothetical facility would like lower load changes.","observed_at":"fictional fixture","kind":"other"}],"assumptions":{"D1":{"monthly_price":100,"monthly_variable_cost":20,"monthly_fixed_cost":1000}}}

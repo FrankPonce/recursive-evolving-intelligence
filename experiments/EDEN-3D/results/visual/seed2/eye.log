@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 610.74 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+--res://shaders/third_party/post_process_outline.gdshader--
+   53 | 
+   54 | 
+E  55-> uniform sampler2D NORMR_TEXTURE : hint_normal_roughness_texture, filter_linear, repeat_disable;
+   56 | 
+   57 | 
+SHADER ERROR: 'hint_normal_roughness_texture' is only available when using the Forward+ renderer.
+   at: (null) (res://shaders/third_party/post_process_outline.gdshader:55)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground (res://scripts/core_view.gd:577)
+       [1] _process (res://scripts/core_view.gd:719)
+ERROR: Shader compilation failed.
+   at: set_code (drivers/gles3/storage/material_storage.cpp:3119)
+   GDScript backtrace (most recent call first):
+       [0] _build_ground (res://scripts/core_view.gd:577)
+       [1] _process (res://scripts/core_view.gd:719)

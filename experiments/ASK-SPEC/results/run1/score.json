@@ -1,0 +1,15 @@
+{
+ "opened_scored": 300,
+ "not_opened_scored": 109,
+ "not_in_oracle_lists": 1,
+ "matches_rows": 410,
+ "M1_own_match_share_of_opened": 0.08333333333333333,
+ "spec_rate_opened": 0.8533333333333334,
+ "spec_rate_not_opened": 0.8348623853211009,
+ "M3_placebo_match_share_of_opened": 0.0,
+ "own_match_not_opened": 0,
+ "condition_1": false,
+ "condition_2": false,
+ "condition_3": true,
+ "verdict": "NO-GO"
+}

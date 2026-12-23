@@ -1,0 +1,35 @@
+{
+ "budget": [
+  "work",
+  10.0
+ ],
+ "backend": "native3",
+ "arms": [
+  "NEW+ALL+M2r+W2"
+ ],
+ "tasks": 55,
+ "library": null,
+ "relevance": false,
+ "topk": null,
+ "taught": "results/teach/store.json",
+ "taught_memories": true,
+ "compile": true,
+ "workers": 16,
+ "affinity": "physical",
+ "features": {
+  "induce": true,
+  "induce_sm": true,
+  "compose1": true,
+  "const1": true,
+  "translate": true,
+  "native_backward": true,
+  "STORE_TRANSLATE": true
+ },
+ "cores_per_worker": 1,
+ "parallel_batch": "0",
+ "parallel_threads": "0",
+ "parallel_min_elements": "default",
+ "cpu_model": "AMD EPYC 7C13 64-Core Processor",
+ "logical_cpus": 32,
+ "started": 1797842993.7038567
+}

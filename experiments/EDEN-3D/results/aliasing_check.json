@@ -1,0 +1,52 @@
+{
+ "msaa": {
+  "frames": 24,
+  "skipped": 0,
+  "ring_left": 10,
+  "sampled": {
+   "balanced": [
+    24,
+    24
+   ],
+   "one_side": [
+    24,
+    24
+   ]
+  },
+  "full": {
+   "balanced": [
+    24,
+    24
+   ],
+   "one_side": [
+    24,
+    24
+   ]
+  }
+ },
+ "no_msaa": {
+  "frames": 22,
+  "skipped": 2,
+  "ring_left": 10,
+  "sampled": {
+   "balanced": [
+    22,
+    22
+   ],
+   "one_side": [
+    21,
+    22
+   ]
+  },
+  "full": {
+   "balanced": [
+    22,
+    22
+   ],
+   "one_side": [
+    22,
+    22
+   ]
+  }
+ }
+}

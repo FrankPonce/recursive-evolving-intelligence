@@ -1,0 +1,33 @@
+
+=== 2026-12-22T07:01:54Z [0 min] 0 data (hashes only)
+88e6da94da728dd0c6416a36a75c0bd73421d97339a0ac0cee80100ceb9924a1  data/dev/S0A-io.json
+83c2555f05f458c3a7de85d22785d7d5576f752b8fc2b300e9c1f5ad9c9eef18  data/dev/S0B-io.json
+bb806864066653d9a3f7a8f5b9101a6fabe0eb43e42850a6741ebaea4844e3c0  data/dev/S1A-io.json
+946ac95419f5667f0aa4215730f4ade5de8482328fb685e1d89d2305b166facc  data/dev/S1B-io.json
+b26f4dd1fb4766c352074e381711012f4c1217de6cda2776d4ef13c1b2c88704  data/dev/S2A-io.json
+8322d077bd874c8c64b3192b102ffd040546dac10e9f4cdcaddcb6fffdebc5a4  data/dev/S2B-io.json
+b997d32e4f0ce93f783cc50dfbe830e671076b69a10a5727d931085920bc6c56  data/dev/S3A-io.json
+b36f3fb91b11355e486ca821dee96b8dd40e1db4ac213a988e5fdab21ffe1a6f  data/dev/S3B-io.json
+
+=== 2026-12-22T07:01:54Z [0 min] 1 native build and unit gate
+OK
+workers (one per physical core): 8
+
+=== 2026-12-22T07:02:00Z [0 min] 2 base: dev592 at work 10 s
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 184, "hidden_valid": 182, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T07:05:26Z [3 min] 3 select the failed set and the seeded sample
+{"base_rows": 592, "failed": 410, "sample": 50, "seed": 20261222}
+
+=== 2026-12-22T07:05:26Z [3 min] 4 retry: every failed task at work 60 s
+{"NEW+ALL+M2r+W2": {"tasks": 410, "visible_fit": 19, "hidden_valid": 15, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T07:14:48Z [12 min] 5 retry: the sample at work 600 s
+{"NEW+ALL+M2r+W2": {"tasks": 50, "visible_fit": 2, "hidden_valid": 2, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+
+=== 2026-12-22T07:24:02Z [22 min] 6 summary (counts only)
+{"base_rows": 592, "base_errors": 0, "base_hidden_valid": 182, "base_wrong_fits": 2, "failed": 410, "oracle2_failed_reference": 409, "sample_size": 50, "sample_inside_failed_set": true, "sample_matches_seed": true}
+{"tasks": 410, "rows": 410, "errors": 0, "opened": 15, "opened_share": 0.0366, "opened_ci95": [0.0223, 0.0595], "wrong_fits": 4, "wrong_fits_new": 2, "wrong_fits_already_at_10s": 2, "no_program": 391, "net_opened_minus_new_wrong": 13, "mean_ref_s": 54.786, "used_whole_allowance": 88}
+{"tasks": 50, "rows": 50, "errors": 0, "opened": 2, "opened_share": 0.04, "opened_ci95": [0.011, 0.1346], "wrong_fits": 0, "wrong_fits_new": 0, "wrong_fits_already_at_10s": 0, "no_program": 48, "net_opened_minus_new_wrong": 2, "mean_ref_s": 556.018, "used_whole_allowance": 12}
+ASK DIRECTLY: no retry before asking
+done in 22 min

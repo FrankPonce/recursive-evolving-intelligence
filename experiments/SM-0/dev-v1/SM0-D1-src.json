@@ -1,0 +1,46 @@
+{
+ "family": "SM0-D1",
+ "material": "development",
+ "machines": {
+  "parity": {
+   "family": "parity",
+   "params": {},
+   "Q": 2,
+   "A": 2,
+   "delta": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "lam": null,
+   "dev_family": "D1"
+  },
+  "symparity2": {
+   "family": "symparity",
+   "params": {
+    "j": 2
+   },
+   "Q": 2,
+   "A": 3,
+   "delta": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "lam": null,
+   "dev_family": "D1"
+  }
+ }
+}

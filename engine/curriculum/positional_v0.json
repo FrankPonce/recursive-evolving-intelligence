@@ -1,0 +1,1629 @@
+{
+ "version": "positional_v0",
+ "note": "docs/INVENTION_ENGINE.md 69.1",
+ "lessons": [
+  {
+   "id": "pos.scale_by_index",
+   "concept": "multiply each element by its position",
+   "prerequisites": [
+    "map",
+    "index"
+   ],
+   "program": [
+    "e_mapi",
+    [
+     "d_mul",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      0,
+      1,
+      8,
+      3,
+      20
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      0,
+      7,
+      2,
+      24,
+      8,
+      40
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      0,
+      2
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      0,
+      6
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      0,
+      4,
+      14,
+      6
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      0,
+      5,
+      10
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      0,
+      2,
+      6,
+      12,
+      20,
+      30
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      0,
+      3,
+      10
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      0,
+      4,
+      -2,
+      9
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "pos.add_index",
+   "concept": "add its position to each element",
+   "prerequisites": [
+    "map",
+    "index"
+   ],
+   "program": [
+    "e_mapi",
+    [
+     "add",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      3,
+      2,
+      6,
+      4,
+      9
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      2,
+      8,
+      3,
+      11,
+      6,
+      13
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      6,
+      3
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      1,
+      5
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      9,
+      5,
+      9,
+      5
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      8,
+      4,
+      7
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      -2,
+      5,
+      1,
+      6
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "pos.even_positions",
+   "concept": "elements at even positions",
+   "prerequisites": [
+    "filter",
+    "index"
+   ],
+   "program": [
+    "e_filteri",
+    [
+     "d_even",
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      6
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      9,
+      7
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      5,
+      5
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      8,
+      5
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      -2,
+      -1
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "pos.odd_positions",
+   "concept": "elements at odd positions",
+   "prerequisites": [
+    "filter",
+    "index"
+   ],
+   "program": [
+    "e_filteri",
+    [
+     "d_even",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      7,
+      8,
+      8
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      2
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      4,
+      2
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      5
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      3
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      4,
+      3
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "win.neighbour_sum",
+   "concept": "each element plus its neighbours (edges count the element twice)",
+   "prerequisites": [
+    "window"
+   ],
+   "program": [
+    "e_mapw",
+    [
+     "add",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_nth",
+       [
+        "input"
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      7,
+      8,
+      6,
+      10,
+      11
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      11,
+      10,
+      16,
+      11,
+      18,
+      18
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      14,
+      10
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      3,
+      6
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      22,
+      20,
+      13,
+      11
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      15,
+      15,
+      15
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      4,
+      6,
+      9,
+      12,
+      15,
+      17
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      19,
+      16,
+      13
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      0,
+      1,
+      6,
+      5
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "win.local_max",
+   "concept": "elements strictly greater than both neighbours",
+   "prerequisites": [
+    "window",
+    "filter"
+   ],
+   "program": [
+    "e_filterw",
+    [
+     "d_gt",
+     [
+      "d_nth",
+      [
+       "input"
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_max",
+      [
+       "pair",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      4
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      7,
+      8
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      7
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      4
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "win.rise",
+   "concept": "elements greater than the previous one (the first kept if greater than itself: never)",
+   "prerequisites": [
+    "window",
+    "filter"
+   ],
+   "program": [
+    "e_filterw",
+    [
+     "d_gt",
+     [
+      "d_nth",
+      [
+       "input"
+      ],
+      [
+       "d_k1",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_head",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      4,
+      5
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      7,
+      8,
+      8
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      7
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      5
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      4,
+      3
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "state.running_min",
+   "concept": "running minimum",
+   "prerequisites": [
+    "scan",
+    "state"
+   ],
+   "program": [
+    "e_scan2h",
+    [
+     "pair",
+     [
+      "d_min",
+      [
+       "pair",
+       [
+        "d_head",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_last",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      3,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      6,
+      2
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      9,
+      4,
+      4,
+      2
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      5,
+      5,
+      5
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      8,
+      3,
+      3
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      -2,
+      -2,
+      -2,
+      -2
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "state.running_count_even",
+   "concept": "running count of even elements",
+   "prerequisites": [
+    "scan",
+    "state"
+   ],
+   "program": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "add",
+      [
+       "d_head",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_ifn",
+       [
+        "d_even",
+        [
+         "d_last",
+         [
+          "input"
+         ]
+        ]
+       ],
+       [
+        "d_k1",
+        [
+         "input"
+        ]
+       ],
+       [
+        "d_k0",
+        [
+         "input"
+        ]
+       ]
+      ]
+     ],
+     [
+      "d_last",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      1,
+      2
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      0,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      1,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  },
+  {
+   "id": "fix.drop_until_short",
+   "concept": "repeatedly drop the first element while more than two remain",
+   "prerequisites": [
+    "fixed point"
+   ],
+   "program": [
+    "e_fix",
+    [
+     "d_ifl",
+     [
+      "d_gt",
+      [
+       "length",
+       [
+        "input"
+       ]
+      ],
+      [
+       "d_k2",
+       [
+        "input"
+       ]
+      ]
+     ],
+     [
+      "d_tail",
+      [
+       "input"
+      ]
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "examples": [
+    {
+     "input": [
+      3,
+      1,
+      4,
+      1,
+      5
+     ],
+     "output": [
+      1,
+      5
+     ]
+    },
+    {
+     "input": [
+      2,
+      7,
+      1,
+      8,
+      2,
+      8
+     ],
+     "output": [
+      2,
+      8
+     ]
+    },
+    {
+     "input": [
+      6,
+      2
+     ],
+     "output": [
+      6,
+      2
+     ]
+    },
+    {
+     "input": [
+      0,
+      0,
+      3
+     ],
+     "output": [
+      0,
+      3
+     ]
+    },
+    {
+     "input": [
+      9,
+      4,
+      7,
+      2
+     ],
+     "output": [
+      7,
+      2
+     ]
+    },
+    {
+     "input": [
+      5,
+      5,
+      5
+     ],
+     "output": [
+      5,
+      5
+     ]
+    },
+    {
+     "input": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "output": [
+      5,
+      6
+     ]
+    },
+    {
+     "input": [
+      8,
+      3,
+      5
+     ],
+     "output": [
+      3,
+      5
+     ]
+    },
+    {
+     "input": [
+      -2,
+      4,
+      -1,
+      3
+     ],
+     "output": [
+      -1,
+      3
+     ]
+    }
+   ],
+   "requires": [
+    "folds",
+    "numeric",
+    "positional",
+    "typed"
+   ],
+   "provenance": "taught",
+   "teacher": "Claude"
+  }
+ ],
+ "rejected": []
+}

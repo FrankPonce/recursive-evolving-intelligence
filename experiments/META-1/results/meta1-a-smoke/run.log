@@ -1,0 +1,98 @@
+
+=== 2026-12-21T13:06:20Z [0 min] 0 data (dev VISIBLE cases for the exclusion filter only)
+
+=== 2026-12-21T13:06:20Z [0 min] 1 native build and unit gate
+OK
+OK
+workers (one per physical core): 8
+
+=== 2026-12-21T13:08:46Z [2 min] 2 generated tasks (TEACH seed 1, NC2-style programs, SM-0 random machines; dev-visible exclusion)
+{"dev_visible_tasks": 724, "teach": {"generated": 55, "kept": 38, "excluded_dev_match": 17}, "nc2gen": {"generated": 18, "kept": 12, "excluded_dev_match": 5, "degenerate": 1}, "sm": {"machines": 2, "skipped_dev_machine": 0}, "rows": 58, "train": 38, "heldout": 20, "sha256": "32653195b073b4fd9cb946a5e2dd835b845b5941b42d2606b7edd7a274c1f86d"}
+{
+ "dev_visible_tasks": 724,
+ "teach": {
+  "generated": 55,
+  "kept": 38,
+  "excluded_dev_match": 17
+ },
+ "nc2gen": {
+  "generated": 18,
+  "kept": 12,
+  "excluded_dev_match": 5,
+  "degenerate": 1
+ },
+ "sm": {
+  "machines": 2,
+  "skipped_dev_machine": 0
+ },
+ "rows": 58,
+ "train": 38,
+ "heldout": 20,
+ "sha256": "32653195b073b4fd9cb946a5e2dd835b845b5941b42d2606b7edd7a274c1f86d"
+}
+=== 2026-12-21T13:08:46Z [2 min] 3 paired outcomes: every arm at every work budget (10 12)
+{"NEW+ALL+M2r+W2": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M
+{"NEW+ALL+M2r+W2": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-noMH2V": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M2r+W2-preNC2": {"tasks": 58, "visible_fit": 29, "hidden_valid": 25, "wrong_fit": 4, "compiled_disagree": 0, "errors": 0}, "NEW+ALL+M
+
+=== 2026-12-21T13:10:06Z [3 min] 4 Stage A (headroom, decision) and Stage B (predictor, offline gate): frozen rule
+ },
+ "lambda (hidden-valid per work unit, train curve 10 -> 12 s)": 0.0,
+ "stage A (train)": {
+  "mh2": {
+   "applicable at 10 s": 19,
+   "gains": 0,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.2481,
+   "work on zero-increment runs share": 0.2481,
+   "oracle matched budget": 12.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    23882640751324
+   ],
+   "headroom (hv vs fixed)": 0
+  },
+  "nc2": {
+   "applicable at 10 s": 19,
+   "gains": 0,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.0566,
+   "work on zero-increment runs share": 0.0566,
+   "oracle matched budget": 10.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    25293491386178
+   ],
+   "headroom (hv vs fixed)": 0
+  },
+  "spec": {
+   "applicable at 10 s": 4,
+   "gains": 4,
+   "losses": 0,
+   "wrong +/-": [
+    0,
+    0
+   ],
+   "action work share of the default": 0.0,
+   "work on zero-increment runs share": 0.0,
+   "oracle matched budget": 10.0,
+   "oracle at matched budget (hv, wrong, units)": [
+    15,
+    4,
+    26811115394452
+   ],
+   "headroom (hv vs fixed)": 0
+  }
+ },
+ "stage A verdict": "NO DECISION WITH RECOVERABLE HEADROOM (>= 2 on train at matched work): stop, report"
+}
+META-1 STAGE A/B DONE in 3 min

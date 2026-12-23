@@ -1,0 +1,334 @@
+{
+ "format": "curriculum2-lesson-v1",
+ "id": "stair-ways",
+ "title": "Ways to climb n stairs with steps of 1 or 2",
+ "types": {
+  "in": "Int",
+  "out": "Int"
+ },
+ "args": [
+  "n"
+ ],
+ "requires": [],
+ "reference_python": "def solve(n):\n    a = 1\n    b = 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+ "cases": [
+  {
+   "input": 0,
+   "edge": true,
+   "output": 1
+  },
+  {
+   "input": 1,
+   "edge": true,
+   "output": 1
+  },
+  {
+   "input": 5,
+   "output": 8
+  },
+  {
+   "input": 7,
+   "output": 21
+  },
+  {
+   "input": 3,
+   "output": 3
+  }
+ ],
+ "steps": [
+  {
+   "name": "table",
+   "pattern": "repeat",
+   "reads": [
+    "n"
+   ],
+   "type": "Seq[Int]",
+   "start": {
+    "ways": "[1, 1]"
+   },
+   "while": "len(ways) <= n",
+   "update": {
+    "ways": "ways + [ways[-1] + ways[-2]]"
+   },
+   "at_most": "n",
+   "result": {
+    "var": "ways",
+    "take": "last"
+   }
+  },
+  {
+   "name": "answer",
+   "pattern": "direct",
+   "reads": [
+    "table",
+    "n"
+   ],
+   "type": "Int",
+   "python": "table[n]"
+  }
+ ],
+ "trace_cases": [
+  2,
+  3
+ ],
+ "traces": [
+  {
+   "case": 2,
+   "steps": {
+    "table": {
+     "start": {
+      "ways": [
+       1,
+       1
+      ]
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "ways": [
+         1,
+         1
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2
+        ]
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3
+        ]
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5
+        ]
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8
+        ]
+       }
+      }
+     ],
+     "at_most": 5,
+     "value": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8
+     ]
+    },
+    "answer": {
+     "value": 8
+    }
+   }
+  },
+  {
+   "case": 3,
+   "steps": {
+    "table": {
+     "start": {
+      "ways": [
+       1,
+       1
+      ]
+     },
+     "rows": [
+      {
+       "index": 0,
+       "before": {
+        "ways": [
+         1,
+         1
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2
+        ]
+       }
+      },
+      {
+       "index": 1,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3
+        ]
+       }
+      },
+      {
+       "index": 2,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5
+        ]
+       }
+      },
+      {
+       "index": 3,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8
+        ]
+       }
+      },
+      {
+       "index": 4,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8,
+         13
+        ]
+       }
+      },
+      {
+       "index": 5,
+       "before": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8,
+         13
+        ]
+       },
+       "after": {
+        "ways": [
+         1,
+         1,
+         2,
+         3,
+         5,
+         8,
+         13,
+         21
+        ]
+       }
+      }
+     ],
+     "at_most": 7,
+     "value": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21
+     ]
+    },
+    "answer": {
+     "value": 21
+    }
+   }
+  }
+ ]
+}

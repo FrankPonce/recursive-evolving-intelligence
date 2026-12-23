@@ -1,0 +1,32 @@
+{
+ "dev_visible_tasks": 724,
+ "excluded_by_family": {
+  "add_index": 40,
+  "count_value": 4,
+  "dedup_first": 40,
+  "delete_at": 31,
+  "drop_head": 40,
+  "even_index": 40,
+  "every_k": 22,
+  "filter_ne_head": 40,
+  "first_k": 17,
+  "keep_gt_first": 40,
+  "last_k": 21,
+  "move_first_last": 40,
+  "mul_const": 5,
+  "odd_index": 40,
+  "pair_sums": 40,
+  "prefix_max": 40,
+  "repeat_head": 4,
+  "reverse_prefix": 12,
+  "rotate": 25,
+  "singles": 40,
+  "sort_desc": 40,
+  "swap": 25,
+  "take_head": 40
+ },
+ "excluded_dev_match": 686,
+ "families": 42,
+ "generated": 2166,
+ "kept": 1480
+}

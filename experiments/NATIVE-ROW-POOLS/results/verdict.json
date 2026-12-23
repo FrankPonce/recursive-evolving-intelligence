@@ -1,0 +1,44 @@
+{
+ "wall_s": {
+  "single shot python": [
+   867.441,
+   868.646,
+   867.597
+  ],
+  "single shot native": [
+   857.687,
+   855.369,
+   854.379
+  ],
+  "lifelong python": [
+   1204.4824,
+   1204.2171,
+   1197.8434
+  ],
+  "lifelong native": [
+   947.6088,
+   972.2035,
+   974.5981
+  ]
+ },
+ "saved": {
+  "single shot": 0.014094101293572914,
+  "lifelong": 0.19266758460746003
+ },
+ "gates": {
+  "every task has a row in all seven runs, no error rows": true,
+  "the seven runs have the same rows, charged units and accounting label": true,
+  "the lifelong stream has the same rows in all seven runs": true,
+  "every pool build of the check runs is equal: programs, levels, order": true,
+  "no unit test fails that passes with the Python builder": true
+ },
+ "builds": {
+  "ss": 57,
+  "life": 909
+ },
+ "operator_sets": {
+  "ss": 21,
+  "life": 909
+ },
+ "verdict": "ADOPT"
+}

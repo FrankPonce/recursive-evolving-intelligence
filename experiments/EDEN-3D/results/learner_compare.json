@@ -1,0 +1,179 @@
+{
+ "Q": true,
+ "L": true,
+ "A": true,
+ "new_look_learned_after": 100,
+ "update_ms": {
+  "inc_300_800": 2.026,
+  "inc_last_500": 2.143,
+  "full_0_100": 3.855,
+  "full_500_600": 9.656
+ },
+ "sizes": {
+  "inc_buffer": [
+   64,
+   64
+  ],
+  "inc_protos": 31,
+  "journal": 3000
+ },
+ "curve": [
+  {
+   "i": 100,
+   "inc_bacc": 1.0,
+   "inc_low": 0.255,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 200,
+   "inc_bacc": 1.0,
+   "inc_low": 0.285,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 300,
+   "inc_bacc": 1.0,
+   "inc_low": 0.9,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 400,
+   "inc_bacc": 1.0,
+   "inc_low": 0.98,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 500,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 600,
+   "inc_bacc": 1.0,
+   "inc_low": 0.965,
+   "full_bacc": 1.0
+  },
+  {
+   "i": 700,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 800,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 900,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 1000,
+   "inc_bacc": 1.0,
+   "inc_low": 0.91
+  },
+  {
+   "i": 1100,
+   "inc_bacc": 1.0,
+   "inc_low": 0.975
+  },
+  {
+   "i": 1200,
+   "inc_bacc": 1.0,
+   "inc_low": 0.985
+  },
+  {
+   "i": 1300,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 1400,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 1500,
+   "inc_bacc": 1.0,
+   "inc_low": 0.99
+  },
+  {
+   "i": 1600,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 1700,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 1800,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 1900,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2000,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2100,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2200,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2300,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2400,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2500,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2600,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2700,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2800,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 2900,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  },
+  {
+   "i": 3000,
+   "inc_bacc": 1.0,
+   "inc_low": 1.0
+  }
+ ],
+ "switch": true
+}

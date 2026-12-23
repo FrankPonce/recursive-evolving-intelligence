@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-journal
+.venv/
+# raw outputs of scratch or smoke runs stay outside the repository; reporting runs are committed under experiments/*/results/
+scratch/
+# never: model weights, private datasets, custodian or held-out items (referenced by path and SHA-256 in docs/DATA.md)
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+engine/data/
+
+# native build outputs (REI-NATIVE)
+native/**/target/
+native/**/dist/
+
+# CTX-1b runner outputs and REI checkpoints (contain task inputs): never committed
+experiments/CTX-1b-context/out*/
+experiments/CTX-1b-context/ckpt*/
+native/**/dist_mem/
+
+# REI organism state from local EDEN runs (checkpoints, journals); never committed
+/state/
+
+# GUIDE-2b native feature kernel (built on the run machine)
+experiments/GUIDE-2b/_featk_native.*

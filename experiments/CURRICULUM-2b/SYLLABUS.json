@@ -1,0 +1,463 @@
+{
+ "format": "curriculum2b-syllabus-v1",
+ "source": "the eleven invented lessons of CURRICULUM-2 (tests/data/curriculum2 and example/)",
+ "lessons": [
+  {
+   "id": "clamped-walk",
+   "title": "Position after each move, never below 0",
+   "in": "Seq[Int]",
+   "out": "Seq[Int]",
+   "args": [
+    "xs"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs):\n    p = 0\n    out = [0]\n    for x in xs:\n        p = max(0, p + x)\n        out.append(p)\n    return out[1:]",
+   "example_cases": [
+    {
+     "input": [],
+     "output": []
+    },
+    {
+     "input": [
+      -4
+     ],
+     "output": [
+      0
+     ]
+    },
+    {
+     "input": [
+      3,
+      -5,
+      2,
+      6,
+      -1
+     ],
+     "output": [
+      3,
+      0,
+      2,
+      8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evens-then-odds",
+   "title": "Two walkers: next smaller item of two sorted halves, evens list and odds list",
+   "in": "Pack[Seq[Int],Seq[Int]]",
+   "out": "Seq[Int]",
+   "args": [
+    "es",
+    "os"
+   ],
+   "notes": "",
+   "reference_python": "def solve(es, os):\n    i = 0\n    j = 0\n    out = []\n    while i < len(es) or j < len(os):\n        if j >= len(os) or (i < len(es) and es[i] > os[j]):\n            out.append(es[i])\n            i += 1\n        else:\n            out.append(os[j])\n            j += 1\n    return out",
+   "example_cases": [
+    {
+     "input": [
+      [],
+      []
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      [
+       4
+      ],
+      []
+     ],
+     "output": [
+      4
+     ]
+    },
+    {
+     "input": [
+      [
+       8,
+       4,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "output": [
+      8,
+      7,
+      5,
+      4,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "far-from-mean",
+   "title": "How many items are above the floor of the mean",
+   "in": "Seq[Int]",
+   "out": "Int",
+   "args": [
+    "xs"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs):\n    if not xs:\n        return 0\n    m = sum(xs) // len(xs)\n    return len([x for x in xs if x > m])",
+   "example_cases": [
+    {
+     "input": [],
+     "output": 0
+    },
+    {
+     "input": [
+      5
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      1,
+      2,
+      9,
+      4
+     ],
+     "output": 1
+    }
+   ]
+  },
+  {
+   "id": "floor-root",
+   "title": "Largest r with r*r <= n, by halving an interval",
+   "in": "Int",
+   "out": "Int",
+   "args": [
+    "n"
+   ],
+   "notes": "",
+   "reference_python": "def solve(n):\n    r = 0\n    while (r + 1) * (r + 1) <= n:\n        r += 1\n    return r",
+   "example_cases": [
+    {
+     "input": 0,
+     "output": 0
+    },
+    {
+     "input": 1,
+     "output": 1
+    },
+    {
+     "input": 10,
+     "output": 3
+    }
+   ]
+  },
+  {
+   "id": "halving-steps",
+   "title": "How often n can be halved (rounding down) before reaching 0",
+   "in": "Pack[Int,Int]",
+   "out": "Int",
+   "args": [
+    "n",
+    "b"
+   ],
+   "notes": "",
+   "reference_python": "def solve(n, b):\n    k = 0\n    while n > 0:\n        n = n // 2\n        k += 1\n    return k * b",
+   "example_cases": [
+    {
+     "input": [
+      0,
+      3
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      1,
+      5
+     ],
+     "output": 5
+    },
+    {
+     "input": [
+      20,
+      1
+     ],
+     "output": 5
+    }
+   ]
+  },
+  {
+   "id": "smaller-of-each",
+   "title": "Walk two lists together; keep the smaller head and move on in both; stop with the shorter list",
+   "in": "Pack[Seq[Int],Seq[Int]]",
+   "out": "Seq[Int]",
+   "args": [
+    "xs",
+    "ys"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs, ys):\n    return [min(a, b) for a, b in zip(xs, ys)]",
+   "example_cases": [
+    {
+     "input": [
+      [],
+      [
+       4
+      ]
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      [
+       2
+      ],
+      []
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      [
+       5,
+       1,
+       8
+      ],
+      [
+       3,
+       7,
+       9
+      ]
+     ],
+     "output": [
+      3,
+      1,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stair-ways",
+   "title": "Ways to climb n stairs with steps of 1 or 2",
+   "in": "Int",
+   "out": "Int",
+   "args": [
+    "n"
+   ],
+   "notes": "",
+   "reference_python": "def solve(n):\n    a = 1\n    b = 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "example_cases": [
+    {
+     "input": 0,
+     "output": 1
+    },
+    {
+     "input": 1,
+     "output": 1
+    },
+    {
+     "input": 5,
+     "output": 8
+    }
+   ]
+  },
+  {
+   "id": "take-turns",
+   "title": "One item from each list in turn, longer list goes on alone",
+   "in": "Pack[Seq[Int],Seq[Int]]",
+   "out": "Seq[Int]",
+   "args": [
+    "xs",
+    "ys"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs, ys):\n    out = []\n    for i in range(max(len(xs), len(ys))):\n        if i < len(xs):\n            out.append(xs[i])\n        if i < len(ys):\n            out.append(ys[i])\n    return out",
+   "example_cases": [
+    {
+     "input": [
+      [],
+      []
+     ],
+     "output": []
+    },
+    {
+     "input": [
+      [
+       1
+      ],
+      []
+     ],
+     "output": [
+      1
+     ]
+    },
+    {
+     "input": [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "output": [
+      1,
+      7,
+      2,
+      8,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-top",
+   "title": "Highest place reached by a clamped walk, plus b",
+   "in": "Pack[Seq[Int],Int]",
+   "out": "Int",
+   "args": [
+    "xs",
+    "b"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs, b):\n    p = 0\n    top = 0\n    for x in xs:\n        p = max(0, p + x)\n        top = max(top, p)\n    return top + b",
+   "example_cases": [
+    {
+     "input": [
+      [],
+      2
+     ],
+     "output": 2
+    },
+    {
+     "input": [
+      [
+       -4
+      ],
+      0
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      [
+       3,
+       -5,
+       2,
+       6,
+       -1
+      ],
+      1
+     ],
+     "output": 9
+    }
+   ]
+  },
+  {
+   "id": "weighted-places",
+   "title": "Item times its place (from 0), with the place",
+   "in": "Seq[Int]",
+   "out": "Seq[Tup[Int,Int]]",
+   "args": [
+    "xs"
+   ],
+   "notes": "",
+   "reference_python": "def solve(xs):\n    return [[i, x * i] for i, x in enumerate(xs)]",
+   "example_cases": [
+    {
+     "input": [],
+     "output": []
+    },
+    {
+     "input": [
+      4
+     ],
+     "output": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "input": [
+      3,
+      -1,
+      5,
+      2
+     ],
+     "output": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       3,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alternating-gap",
+   "title": "Items in even places minus items in odd places, counting only items whose distance from c is at most 5",
+   "in": "Pack[Seq[Int],Int]",
+   "out": "Int",
+   "args": [
+    "xs",
+    "c"
+   ],
+   "notes": "Invented for the format description. Places count from 0 after the far items are dropped. The list may be empty.",
+   "reference_python": "def solve(xs, c):\n    total = 0\n    place = 0\n    for x in xs:\n        if abs(x - c) <= 5:\n            total += x if place % 2 == 0 else -x\n            place += 1\n    return total",
+   "example_cases": [
+    {
+     "input": [
+      [
+       4,
+       9,
+       1,
+       3
+      ],
+      2
+     ],
+     "output": 6
+    },
+    {
+     "input": [
+      [],
+      0
+     ],
+     "output": 0
+    },
+    {
+     "input": [
+      [
+       -3,
+       7,
+       -8,
+       2,
+       20,
+       -1
+      ],
+      -2
+     ],
+     "output": -6
+    }
+   ]
+  }
+ ]
+}

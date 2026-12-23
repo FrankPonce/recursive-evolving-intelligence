@@ -1,0 +1,16 @@
+{
+ "tasks": 40,
+ "items": 80,
+ "own": {
+  "specgap": 6,
+  "generic": 25,
+  "either": 29
+ },
+ "other_tasks_pieces": {
+  "pairs": 6240,
+  "specgap": 34,
+  "generic": 164,
+  "specgap_rate": 0.00545,
+  "generic_rate": 0.02628
+ }
+}

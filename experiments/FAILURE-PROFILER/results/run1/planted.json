@@ -1,0 +1,17 @@
+{
+ "integrity": {
+  "rows": 7,
+  "hidden_valid": 1,
+  "wrong_fit": 0,
+  "failed": 6,
+  "failed_no_program": 6,
+  "failed_traced": 6,
+  "libraries": 1,
+  "truncated_episodes": 0,
+  "stats_errors": 0,
+  "episodes_per_failed_task_max": 1
+ },
+ "expected_labels": 15,
+ "misses": [],
+ "pass": true
+}

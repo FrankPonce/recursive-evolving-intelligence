@@ -1,0 +1,3 @@
+{"arm": "BASE", "id": "cs1-C-avg", "family": "C-avg", "via": null, "found": false, "units": 845652063440, "exhausted": false, "wall_s": 5.47, "procedure": null, "fit": false, "hidden": false, "calls_procedure": false}
+{"arm": "FIXED", "id": "cs1-C-avg", "family": "C-avg", "via": null, "found": false, "units": 1000012202924, "exhausted": true, "wall_s": 4.24, "procedure": "d_l79421355", "fit": false, "hidden": false, "calls_procedure": false}
+{"arm": "TAUGHT", "id": "cs1-C-avg", "family": "C-avg", "via": null, "found": false, "units": 1000000957244, "exhausted": true, "wall_s": 4.22, "procedure": "d_l430314a4", "fit": false, "hidden": false, "calls_procedure": false}

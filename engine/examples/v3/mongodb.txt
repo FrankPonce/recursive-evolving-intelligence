@@ -1,0 +1,1 @@
+Delta Encoding takes advantage of the data in your time series collection having time-series characteristics.

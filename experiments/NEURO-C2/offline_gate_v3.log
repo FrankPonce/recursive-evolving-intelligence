@@ -1,0 +1,27 @@
+v2 {'tasks': 510, 'solved': 13} {'tasks': 80, 'solved': 38}
+v3 {'tasks': 510, 'solved': 23} {'tasks': 80, 'solved': 33}
+{
+ "v2": "nc2-c8dcb7aceab8",
+ "v3": "nc2-b6a59c527b20",
+ "dream2_heldout_v2": {
+  "tasks": 510,
+  "solved": 13
+ },
+ "generated_heldout_v2": {
+  "tasks": 80,
+  "solved": 38
+ },
+ "dream2_heldout_v3": {
+  "tasks": 510,
+  "solved": 23
+ },
+ "generated_heldout_v3": {
+  "tasks": 80,
+  "solved": 33
+ },
+ "gate": {
+  "dream2 held-out strictly higher": true,
+  "generated held-out not lower": false
+ },
+ "verdict": "GATE FAILED: record v3, no Verda run"
+}

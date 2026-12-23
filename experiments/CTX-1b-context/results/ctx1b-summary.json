@@ -1,0 +1,2181 @@
+{
+ "arms": [
+  "FRESH",
+  "LOCAL",
+  "LOCAL+MEM",
+  "LOCAL+MEM+ACT",
+  "LOCAL+MEM+RAND"
+ ],
+ "streams": [
+  "F0-F3:XYZW",
+  "F0-F3:ZWXY",
+  "F4-F7:XYZW",
+  "F4-F7:ZWXY"
+ ],
+ "replicates": 1,
+ "sessions per stream": 8,
+ "measure": "L1-L3 hidden-valid solves, learning + evaluation phases (CTX-1 / CARRY-1); cold start separate",
+ "per arm": {
+  "FRESH": {
+   "L1-L3 sessions 2-8 (per stream: replicates)": {
+    "F0-F3:XYZW": [
+     7
+    ],
+    "F0-F3:ZWXY": [
+     11
+    ],
+    "F4-F7:XYZW": [
+     10
+    ],
+    "F4-F7:ZWXY": [
+     9
+    ]
+   },
+   "total (mean over stream x rep)": 9.25,
+   "sd over stream x rep": 1.71,
+   "cold starts (total)": 12,
+   "controls (total)": 180,
+   "per session (stream -> rep -> [s1..sn])": {
+    "F0-F3:XYZW": {
+     "0": [
+      4,
+      3,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "F0-F3:ZWXY": {
+     "0": [
+      0,
+      2,
+      4,
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    "F4-F7:XYZW": {
+     "0": [
+      1,
+      0,
+      2,
+      1,
+      5,
+      0,
+      0,
+      2
+     ]
+    },
+    "F4-F7:ZWXY": {
+     "0": [
+      2,
+      5,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL": {
+   "L1-L3 sessions 2-8 (per stream: replicates)": {
+    "F0-F3:XYZW": [
+     7
+    ],
+    "F0-F3:ZWXY": [
+     11
+    ],
+    "F4-F7:XYZW": [
+     10
+    ],
+    "F4-F7:ZWXY": [
+     9
+    ]
+   },
+   "total (mean over stream x rep)": 9.25,
+   "sd over stream x rep": 1.71,
+   "cold starts (total)": 12,
+   "controls (total)": 180,
+   "per session (stream -> rep -> [s1..sn])": {
+    "F0-F3:XYZW": {
+     "0": [
+      4,
+      3,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "F0-F3:ZWXY": {
+     "0": [
+      0,
+      2,
+      4,
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    "F4-F7:XYZW": {
+     "0": [
+      1,
+      0,
+      2,
+      1,
+      5,
+      0,
+      0,
+      2
+     ]
+    },
+    "F4-F7:ZWXY": {
+     "0": [
+      2,
+      5,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM": {
+   "L1-L3 sessions 2-8 (per stream: replicates)": {
+    "F0-F3:XYZW": [
+     7
+    ],
+    "F0-F3:ZWXY": [
+     11
+    ],
+    "F4-F7:XYZW": [
+     10
+    ],
+    "F4-F7:ZWXY": [
+     9
+    ]
+   },
+   "total (mean over stream x rep)": 9.25,
+   "sd over stream x rep": 1.71,
+   "cold starts (total)": 12,
+   "controls (total)": 186,
+   "per session (stream -> rep -> [s1..sn])": {
+    "F0-F3:XYZW": {
+     "0": [
+      4,
+      3,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "F0-F3:ZWXY": {
+     "0": [
+      0,
+      2,
+      4,
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    "F4-F7:XYZW": {
+     "0": [
+      1,
+      0,
+      2,
+      1,
+      5,
+      0,
+      0,
+      2
+     ]
+    },
+    "F4-F7:ZWXY": {
+     "0": [
+      2,
+      5,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM+ACT": {
+   "L1-L3 sessions 2-8 (per stream: replicates)": {
+    "F0-F3:XYZW": [
+     14
+    ],
+    "F0-F3:ZWXY": [
+     18
+    ],
+    "F4-F7:XYZW": [
+     11
+    ],
+    "F4-F7:ZWXY": [
+     10
+    ]
+   },
+   "total (mean over stream x rep)": 13.25,
+   "sd over stream x rep": 3.59,
+   "cold starts (total)": 31,
+   "controls (total)": 190,
+   "per session (stream -> rep -> [s1..sn])": {
+    "F0-F3:XYZW": {
+     "0": [
+      5,
+      3,
+      0,
+      2,
+      4,
+      4,
+      1,
+      0
+     ]
+    },
+    "F0-F3:ZWXY": {
+     "0": [
+      1,
+      2,
+      5,
+      1,
+      4,
+      0,
+      2,
+      4
+     ]
+    },
+    "F4-F7:XYZW": {
+     "0": [
+      2,
+      0,
+      1,
+      1,
+      5,
+      0,
+      1,
+      3
+     ]
+    },
+    "F4-F7:ZWXY": {
+     "0": [
+      2,
+      5,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "LOCAL+MEM+RAND": {
+   "L1-L3 sessions 2-8 (per stream: replicates)": {
+    "F0-F3:XYZW": [
+     7
+    ],
+    "F0-F3:ZWXY": [
+     12
+    ],
+    "F4-F7:XYZW": [
+     8
+    ],
+    "F4-F7:ZWXY": [
+     10
+    ]
+   },
+   "total (mean over stream x rep)": 9.25,
+   "sd over stream x rep": 2.22,
+   "cold starts (total)": 16,
+   "controls (total)": 173,
+   "per session (stream -> rep -> [s1..sn])": {
+    "F0-F3:XYZW": {
+     "0": [
+      4,
+      3,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "F0-F3:ZWXY": {
+     "0": [
+      0,
+      2,
+      4,
+      0,
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    "F4-F7:XYZW": {
+     "0": [
+      1,
+      0,
+      2,
+      1,
+      4,
+      0,
+      0,
+      1
+     ]
+    },
+    "F4-F7:ZWXY": {
+     "0": [
+      2,
+      4,
+      2,
+      1,
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "paired block analysis": {
+  "P - LOCAL": {
+   "returning blocks": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 4.0,
+     "F2": 1.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 1.0
+    },
+    "families positive": 4,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.332,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "new-context blocks": {
+    "blocks": 12,
+    "sum": 3,
+    "mean": 0.25,
+    "wins": 3,
+    "losses": 1,
+    "ties": 8,
+    "family means": {
+     "F0": 1.0,
+     "F1": 0.5,
+     "F2": 0.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": -1.0,
+     "F7": 0.0
+    },
+    "families positive": 3,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.218,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 3.5,
+     "F2": 1.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 0.5
+    },
+    "families positive": 5,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.306,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "F0-F3:XYZW": 3.0,
+     "F0-F3:ZWXY": 5.0,
+     "F4-F7:XYZW": -1.0,
+     "F4-F7:ZWXY": 0.0
+    },
+    "mean over streams": 1.75
+   },
+   "SENSITIVITY (overlap ids excluded)": {
+    "returning blocks": {
+     "blocks": 16,
+     "sum": 11,
+     "mean": 0.688,
+     "wins": 7,
+     "losses": 0,
+     "ties": 9,
+     "family means": {
+      "F0": 0.0,
+      "F1": 3.0,
+      "F2": 1.0,
+      "F3": 0.0,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.5,
+      "F7": 1.0
+     },
+     "families positive": 4,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.254,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    },
+    "new-context blocks": {
+     "blocks": 12,
+     "sum": 2,
+     "mean": 0.167,
+     "wins": 3,
+     "losses": 1,
+     "ties": 8,
+     "family means": {
+      "F0": 1.0,
+      "F1": 0.5,
+      "F2": 0.0,
+      "F3": 0.5,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": -1.0,
+      "F7": 0.0
+     },
+     "families positive": 3,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.167,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    }
+   }
+  },
+  "P - RAND": {
+   "returning blocks": {
+    "blocks": 16,
+    "sum": 11,
+    "mean": 0.688,
+    "wins": 7,
+    "losses": 2,
+    "ties": 7,
+    "family means": {
+     "F0": 0.0,
+     "F1": 3.5,
+     "F2": 1.0,
+     "F3": -0.5,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.0,
+     "F7": 1.5
+    },
+    "families positive": 3,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.338,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "new-context blocks": {
+    "blocks": 12,
+    "sum": 5,
+    "mean": 0.417,
+    "wins": 5,
+    "losses": 2,
+    "ties": 5,
+    "family means": {
+     "F0": 1.0,
+     "F1": 0.5,
+     "F2": 0.0,
+     "F3": 1.5,
+     "F4": -1.0,
+     "F5": 0.0,
+     "F6": -1.0,
+     "F7": 1.0
+    },
+    "families positive": 4,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.313,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 16,
+    "sum": 10,
+    "mean": 0.625,
+    "wins": 6,
+    "losses": 1,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 3.0,
+     "F2": 1.0,
+     "F3": 0.5,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 0.0
+    },
+    "families positive": 4,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.287,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "F0-F3:XYZW": 4.0,
+     "F0-F3:ZWXY": 7.0,
+     "F4-F7:XYZW": -1.0,
+     "F4-F7:ZWXY": 3.0
+    },
+    "mean over streams": 3.25
+   },
+   "SENSITIVITY (overlap ids excluded)": {
+    "returning blocks": {
+     "blocks": 16,
+     "sum": 9,
+     "mean": 0.562,
+     "wins": 7,
+     "losses": 2,
+     "ties": 7,
+     "family means": {
+      "F0": 0.0,
+      "F1": 2.5,
+      "F2": 1.0,
+      "F3": -0.5,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.0,
+      "F7": 1.5
+     },
+     "families positive": 3,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.273,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    },
+    "new-context blocks": {
+     "blocks": 12,
+     "sum": 4,
+     "mean": 0.333,
+     "wins": 5,
+     "losses": 1,
+     "ties": 6,
+     "family means": {
+      "F0": 1.0,
+      "F1": 0.5,
+      "F2": 0.0,
+      "F3": 0.5,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": -1.0,
+      "F7": 1.0
+     },
+     "families positive": 4,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.188,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    }
+   }
+  },
+  "P - (LOCAL+MEM)": {
+   "returning blocks": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 4.0,
+     "F2": 1.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 1.0
+    },
+    "families positive": 4,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.332,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "new-context blocks": {
+    "blocks": 12,
+    "sum": 3,
+    "mean": 0.25,
+    "wins": 3,
+    "losses": 1,
+    "ties": 8,
+    "family means": {
+     "F0": 1.0,
+     "F1": 0.5,
+     "F2": 0.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": -1.0,
+     "F7": 0.0
+    },
+    "families positive": 3,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.218,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 3.5,
+     "F2": 1.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 0.5
+    },
+    "families positive": 5,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.306,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "F0-F3:XYZW": 1.0,
+     "F0-F3:ZWXY": 3.0,
+     "F4-F7:XYZW": -1.0,
+     "F4-F7:ZWXY": 0.0
+    },
+    "mean over streams": 0.75
+   },
+   "SENSITIVITY (overlap ids excluded)": {
+    "returning blocks": {
+     "blocks": 16,
+     "sum": 11,
+     "mean": 0.688,
+     "wins": 7,
+     "losses": 0,
+     "ties": 9,
+     "family means": {
+      "F0": 0.0,
+      "F1": 3.0,
+      "F2": 1.0,
+      "F3": 0.0,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.5,
+      "F7": 1.0
+     },
+     "families positive": 4,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.254,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    },
+    "new-context blocks": {
+     "blocks": 12,
+     "sum": 2,
+     "mean": 0.167,
+     "wins": 3,
+     "losses": 1,
+     "ties": 8,
+     "family means": {
+      "F0": 1.0,
+      "F1": 0.5,
+      "F2": 0.0,
+      "F3": 0.5,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": -1.0,
+      "F7": 0.0
+     },
+     "families positive": 3,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.167,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    }
+   }
+  },
+  "P - FRESH": {
+   "returning blocks": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 4.0,
+     "F2": 1.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 1.0
+    },
+    "families positive": 4,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.332,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "new-context blocks": {
+    "blocks": 12,
+    "sum": 3,
+    "mean": 0.25,
+    "wins": 3,
+    "losses": 1,
+    "ties": 8,
+    "family means": {
+     "F0": 1.0,
+     "F1": 0.5,
+     "F2": 0.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": -1.0,
+     "F7": 0.0
+    },
+    "families positive": 3,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.218,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 16,
+    "sum": 13,
+    "mean": 0.812,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "family means": {
+     "F0": 0.0,
+     "F1": 3.5,
+     "F2": 1.0,
+     "F3": 1.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.5,
+     "F7": 0.5
+    },
+    "families positive": 5,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.306,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "F0-F3:XYZW": 3.0,
+     "F0-F3:ZWXY": 5.0,
+     "F4-F7:XYZW": -1.0,
+     "F4-F7:ZWXY": 0.0
+    },
+    "mean over streams": 1.75
+   },
+   "SENSITIVITY (overlap ids excluded)": {
+    "returning blocks": {
+     "blocks": 16,
+     "sum": 11,
+     "mean": 0.688,
+     "wins": 7,
+     "losses": 0,
+     "ties": 9,
+     "family means": {
+      "F0": 0.0,
+      "F1": 3.0,
+      "F2": 1.0,
+      "F3": 0.0,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.5,
+      "F7": 1.0
+     },
+     "families positive": 4,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.254,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    },
+    "new-context blocks": {
+     "blocks": 12,
+     "sum": 2,
+     "mean": 0.167,
+     "wins": 3,
+     "losses": 1,
+     "ties": 8,
+     "family means": {
+      "F0": 1.0,
+      "F1": 0.5,
+      "F2": 0.0,
+      "F3": 0.5,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": -1.0,
+      "F7": 0.0
+     },
+     "families positive": 3,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.167,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    }
+   }
+  },
+  "LOCAL - FRESH": {
+   "returning blocks": {
+    "blocks": 16,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "family means": {
+     "F0": 0.0,
+     "F1": 0.0,
+     "F2": 0.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.0,
+     "F7": 0.0
+    },
+    "families positive": 0,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "new-context blocks": {
+    "blocks": 12,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 12,
+    "family means": {
+     "F0": 0.0,
+     "F1": 0.0,
+     "F2": 0.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.0,
+     "F7": 0.0
+    },
+    "families positive": 0,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "cold-start recurrence (returning blocks)": {
+    "blocks": 16,
+    "sum": 0,
+    "mean": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "family means": {
+     "F0": 0.0,
+     "F1": 0.0,
+     "F2": 0.0,
+     "F3": 0.0,
+     "F4": 0.0,
+     "F5": 0.0,
+     "F6": 0.0,
+     "F7": 0.0
+    },
+    "families positive": 0,
+    "families": 8,
+    "se (replicate noise)": null,
+    "se (between replicate pairs)": 0.0,
+    "mean / se (replicate noise)": null,
+    "replicate pairs": 0
+   },
+   "controls: mean difference per stream": {
+    "per stream": {
+     "F0-F3:XYZW": 0.0,
+     "F0-F3:ZWXY": 0.0,
+     "F4-F7:XYZW": 0.0,
+     "F4-F7:ZWXY": 0.0
+    },
+    "mean over streams": 0.0
+   },
+   "SENSITIVITY (overlap ids excluded)": {
+    "returning blocks": {
+     "blocks": 16,
+     "sum": 0,
+     "mean": 0.0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 16,
+     "family means": {
+      "F0": 0.0,
+      "F1": 0.0,
+      "F2": 0.0,
+      "F3": 0.0,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.0,
+      "F7": 0.0
+     },
+     "families positive": 0,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.0,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    },
+    "new-context blocks": {
+     "blocks": 12,
+     "sum": 0,
+     "mean": 0.0,
+     "wins": 0,
+     "losses": 0,
+     "ties": 12,
+     "family means": {
+      "F0": 0.0,
+      "F1": 0.0,
+      "F2": 0.0,
+      "F3": 0.0,
+      "F4": 0.0,
+      "F5": 0.0,
+      "F6": 0.0,
+      "F7": 0.0
+     },
+     "families positive": 0,
+     "families": 8,
+     "se (replicate noise)": null,
+     "se (between replicate pairs)": 0.0,
+     "mean / se (replicate noise)": null,
+     "replicate pairs": 0
+    }
+   }
+  }
+ },
+ "sensitivity: rows matched by the exclusion list": {
+  "ids in list": 38,
+  "rows excluded (all arms, all phases)": 595,
+  "distinct (session, task) matched": 38
+ },
+ "realized computation": {
+  "FRESH": {
+   "sessions": 40,
+   "task CPU s": 20642.5,
+   "task wall s": 20643.4,
+   "session wall s": 20674.9,
+   "candidates tried": 58024923,
+   "backward operations": 130912825,
+   "recall executions": 229048,
+   "retrieval s": 24.23,
+   "probe throughput (median)": 13810,
+   "session CPU/wall (median)": 1.0,
+   "cores used (cpus: sessions)": {
+    "[14]": 6,
+    "[4]": 5,
+    "[10]": 6,
+    "[0]": 7,
+    "[6]": 3,
+    "[8]": 3,
+    "[12]": 5,
+    "[2]": 5
+   }
+  },
+  "LOCAL": {
+   "sessions": 40,
+   "task CPU s": 20968.2,
+   "task wall s": 20969.0,
+   "session wall s": 21002.8,
+   "candidates tried": 58050246,
+   "backward operations": 130926783,
+   "recall executions": 146888,
+   "retrieval s": 17.82,
+   "probe throughput (median)": 13685,
+   "session CPU/wall (median)": 1.0,
+   "cores used (cpus: sessions)": {
+    "[4]": 5,
+    "[10]": 7,
+    "[2]": 5,
+    "[14]": 3,
+    "[8]": 8,
+    "[12]": 5,
+    "[0]": 2,
+    "[6]": 5
+   }
+  },
+  "LOCAL+MEM": {
+   "sessions": 40,
+   "task CPU s": 20978.5,
+   "task wall s": 20979.2,
+   "session wall s": 21012.8,
+   "candidates tried": 57742755,
+   "backward operations": 130314072,
+   "recall executions": 1229976,
+   "retrieval s": 142.36,
+   "probe throughput (median)": 13715,
+   "session CPU/wall (median)": 1.0,
+   "cores used (cpus: sessions)": {
+    "[10]": 3,
+    "[6]": 7,
+    "[12]": 8,
+    "[2]": 4,
+    "[8]": 4,
+    "[0]": 3,
+    "[14]": 7,
+    "[4]": 4
+   }
+  },
+  "LOCAL+MEM+ACT": {
+   "sessions": 40,
+   "task CPU s": 23613.6,
+   "task wall s": 23614.6,
+   "session wall s": 23648.8,
+   "candidates tried": 52774005,
+   "backward operations": 136998229,
+   "recall executions": 1327328,
+   "retrieval s": 162.87,
+   "probe throughput (median)": 13725,
+   "session CPU/wall (median)": 1.0,
+   "cores used (cpus: sessions)": {
+    "[8]": 7,
+    "[2]": 6,
+    "[4]": 7,
+    "[6]": 3,
+    "[10]": 7,
+    "[14]": 4,
+    "[0]": 4,
+    "[12]": 2
+   }
+  },
+  "LOCAL+MEM+RAND": {
+   "sessions": 40,
+   "task CPU s": 24140.1,
+   "task wall s": 24141.1,
+   "session wall s": 24174.7,
+   "candidates tried": 53598606,
+   "backward operations": 138468023,
+   "recall executions": 1202816,
+   "retrieval s": 141.68,
+   "probe throughput (median)": 13887,
+   "session CPU/wall (median)": 1.0,
+   "cores used (cpus: sessions)": {
+    "[12]": 5,
+    "[0]": 8,
+    "[8]": 4,
+    "[14]": 4,
+    "[6]": 8,
+    "[4]": 3,
+    "[2]": 5,
+    "[10]": 3
+   }
+  }
+ },
+ "mechanism": {
+  "FRESH": {
+   "recalled (tasks)": 2,
+   "mean W_search": 5.83,
+   "mean W_exec": 5.83,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 9.4,
+   "library at end of last session (mean)": 9.6,
+   "recorded witness paths at session start (mean)": 0,
+   "recorded witness paths at session end (mean)": 0.9
+  },
+  "LOCAL": {
+   "recalled (tasks)": 2,
+   "mean W_search": 5.83,
+   "mean W_exec": 5.83,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 57.2,
+   "library at end of last session (mean)": 60.6,
+   "recorded witness paths at session start (mean)": 2.8,
+   "recorded witness paths at session end (mean)": 3.7
+  },
+  "LOCAL+MEM": {
+   "recalled (tasks)": 172,
+   "mean W_search": 5.83,
+   "mean W_exec": 5.83,
+   "mean activated per task": 0,
+   "solutions using an activated memory": 0,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 57.2,
+   "library at end of last session (mean)": 60.6,
+   "recorded witness paths at session start (mean)": 2.77,
+   "recorded witness paths at session end (mean)": 3.62
+  },
+  "LOCAL+MEM+ACT": {
+   "recalled (tasks)": 171,
+   "mean W_search": 9.16,
+   "mean W_exec": 11.01,
+   "mean activated per task": 3.99,
+   "solutions using an activated memory": 153,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 64.4,
+   "library at end of last session (mean)": 54.2,
+   "recorded witness paths at session start (mean)": 4.62,
+   "recorded witness paths at session end (mean)": 5.88
+  },
+  "LOCAL+MEM+RAND": {
+   "recalled (tasks)": 166,
+   "mean W_search": 9.57,
+   "mean W_exec": 10.21,
+   "mean activated per task": 3.99,
+   "solutions using an activated memory": 31,
+   "fuel failures": 0,
+   "procedural store at end of last session (mean)": 56.6,
+   "library at end of last session (mean)": 58.4,
+   "recorded witness paths at session start (mean)": 3.12,
+   "recorded witness paths at session end (mean)": 4.08
+  }
+ },
+ "manipulation: ACT vs RAND activated sets differ (tasks)": [
+  3175,
+  3196
+ ],
+ "manipulation (frozen rule 4)": {
+  "eligible paired tasks (both arms activated >= 1)": 3196,
+  "differing among eligible": 3175,
+  "fraction differing (eligible)": 0.9934,
+  "only ACT activated": 0,
+  "only RAND activated": 0,
+  "neither activated": 4,
+  "mean activated per task (ACT, RAND)": [
+   3.987,
+   3.987
+  ],
+  "comparable opportunity (activation-cardinality means within 10 %)": true
+ },
+ "integrity": {
+  "exam tasks (current trajectory)": 11200,
+  "state changed during an exam, by component (current trajectory; must be 0)": {
+   "witness statistics": 0,
+   "other engine state": 0,
+   "procedural store": 0,
+   "vocabulary / library": 0,
+   "other solver state": 0
+  },
+  "state changed during an exam (all runs incl. superseded)": 0,
+  "restore fingerprint mismatches (all runs)": 0,
+  "task errors": 0,
+  "soft errors (sessions with any)": 0,
+  "trajectory inconsistencies (restored state is not the current previous session)": [],
+  "lockstep violations (a wave started before the previous wave ended)": [],
+  "determinism replicate": {
+   "stream": "F0-F3:XYZW",
+   "expected pairs": 40,
+   "pairs present": 40,
+   "differing": 4,
+   "differing (arm, session)": [
+    [
+     "FRESH",
+     5
+    ],
+    [
+     "LOCAL+MEM",
+     1
+    ],
+    [
+     "LOCAL+MEM",
+     2
+    ],
+    [
+     "LOCAL+MEM",
+     3
+    ]
+   ]
+  },
+  "integrity failures": {
+   "exam state changes": 0,
+   "restore fingerprint mismatches": 0,
+   "task errors": 0,
+   "trajectory inconsistencies": 0,
+   "lockstep violations": 0,
+   "budget violations (task spend > allowance + one batch)": 90,
+   "missing dependencies (store rejections)": 0,
+   "determinism: missing pairs": 0,
+   "determinism: differing pairs": 4
+  },
+  "validity flags": {
+   "probe threshold": "this shard's own probe median (no --calib-thr given)",
+   "sessions (current)": 200,
+   "flagged (current)": 18,
+   "flagged fraction (current)": 0.09,
+   "flagged (all runs)": 18,
+   "superseded session runs (kept)": 0,
+   "flagged by arm (current)": {
+    "FRESH": 3,
+    "LOCAL": 2,
+    "LOCAL+MEM": 0,
+    "LOCAL+MEM+ACT": 6,
+    "LOCAL+MEM+RAND": 7
+   },
+   "reasons (current)": {
+    "probe_after": 13,
+    "probe_before": 7
+   }
+  }
+ },
+ "FROZEN rule evaluation (frozen 2026-12-19)": {
+  "status": "FROZEN 2026-12-19",
+  "1 returning (P - LOCAL)": {
+   "sum > 0": true,
+   "wins > losses": true,
+   "se (replicate noise; descriptive, 0 expected under work budgets)": null,
+   "families positive >= min": false
+  },
+  "2 no harm on new contexts": true,
+  "2 detail": {
+   "blocks": 12,
+   "sum": 3,
+   "allowed minimum": -3.0
+  },
+  "3 no control degradation": true,
+  "4 manipulation check": true,
+  "integrity (all must be 0)": {
+   "exam state changes": 0,
+   "restore fingerprint mismatches": 0,
+   "task errors": 0,
+   "trajectory inconsistencies": 0,
+   "lockstep violations": 0,
+   "budget violations (task spend > allowance + one batch)": 90,
+   "missing dependencies (store rejections)": 0,
+   "determinism: missing pairs": 0,
+   "determinism: differing pairs": 4
+  },
+  "integrity passed": false,
+  "speed flags (informational under deterministic work budgets)": 0.09,
+  "attribution: relevance (P - RAND, rule 1 criteria)": {
+   "sum > 0": true,
+   "wins > losses": true,
+   "se (replicate noise; descriptive, 0 expected under work budgets)": null,
+   "families positive >= min": false
+  }
+ },
+ "FROZEN_RULE": {
+  "status": "FROZEN 2026-12-19",
+  "returning_min_positive_families": 5,
+  "new_context_allowance_per_block": 0.25,
+  "control_margin_per_stream": 2.0,
+  "manipulation_min_fraction": 0.5,
+  "task_spend_bound": 0.05
+ },
+ "shards": [
+  {
+   "shard": [
+    0,
+    4
+   ],
+   "jobs": 5,
+   "record": {
+    "topology": {
+     "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+     "python": "3.12.3",
+     "logical_cpus": 16,
+     "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+     "cpus": [
+      {
+       "cpu": 0,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 1,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 2,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 3,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 4,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 5,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 6,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 7,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 8,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 9,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 10,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 11,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 12,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 13,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 14,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 15,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      }
+     ],
+     "physical_cores": 8,
+     "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               AuthenticAMD\nBIOS Vendor ID:                          QEMU\nModel name:                              AMD EPYC 7B12 64-Core Processor\nBIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz\nBIOS CPU family:                         1\nCPU family:                              23\nModel:                                   49\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4491.56\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr wbnoinvd arat umip rdpid arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                4 MiB (8 instances)\nL3 cache:                                32 MiB (2 instances)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; untrained return thunk; SMT enabled with STIBP protection\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+     "hypervisor": true,
+     "affinity_supported": true,
+     "allowed_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "utc": "2026-12-19T14:35:51Z",
+    "experiment": "CTX-1b",
+    "workers": 8
+   },
+   "probe threshold": 13860.603191279788,
+   "threshold source": "this shard's own probe median (no --calib-thr given)"
+  },
+  {
+   "shard": [
+    1,
+    4
+   ],
+   "jobs": 10,
+   "record": {
+    "topology": {
+     "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+     "python": "3.12.3",
+     "logical_cpus": 16,
+     "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+     "cpus": [
+      {
+       "cpu": 0,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 1,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 2,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 3,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 4,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 5,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 6,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 7,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 8,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 9,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 10,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 11,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 12,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 13,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 14,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 15,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      }
+     ],
+     "physical_cores": 8,
+     "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               AuthenticAMD\nBIOS Vendor ID:                          QEMU\nModel name:                              AMD EPYC 7B12 64-Core Processor\nBIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz\nBIOS CPU family:                         1\nCPU family:                              23\nModel:                                   49\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4491.56\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr wbnoinvd arat umip rdpid arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                4 MiB (8 instances)\nL3 cache:                                32 MiB (2 instances)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; untrained return thunk; SMT enabled with STIBP protection\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+     "hypervisor": true,
+     "affinity_supported": true,
+     "allowed_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "utc": "2026-12-19T14:36:10Z",
+    "experiment": "CTX-1b",
+    "workers": 8
+   },
+   "probe threshold": 13285.351808848802,
+   "threshold source": "this shard's own probe median (no --calib-thr given)"
+  },
+  {
+   "shard": [
+    2,
+    4
+   ],
+   "jobs": 5,
+   "record": {
+    "topology": {
+     "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+     "python": "3.12.3",
+     "logical_cpus": 16,
+     "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+     "cpus": [
+      {
+       "cpu": 0,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 1,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 2,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 3,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 4,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 5,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 6,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 7,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 8,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 9,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 10,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 11,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 12,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 13,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 14,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 15,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      }
+     ],
+     "physical_cores": 8,
+     "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               AuthenticAMD\nBIOS Vendor ID:                          QEMU\nModel name:                              AMD EPYC 7B12 64-Core Processor\nBIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz\nBIOS CPU family:                         1\nCPU family:                              23\nModel:                                   49\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4491.56\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr wbnoinvd arat umip rdpid arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                4 MiB (8 instances)\nL3 cache:                                32 MiB (2 instances)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; untrained return thunk; SMT enabled with STIBP protection\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+     "hypervisor": true,
+     "affinity_supported": true,
+     "allowed_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "utc": "2026-12-19T14:36:23Z",
+    "experiment": "CTX-1b",
+    "workers": 8
+   },
+   "probe threshold": 13487.543604257606,
+   "threshold source": "this shard's own probe median (no --calib-thr given)"
+  },
+  {
+   "shard": [
+    3,
+    4
+   ],
+   "jobs": 5,
+   "record": {
+    "topology": {
+     "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+     "python": "3.12.3",
+     "logical_cpus": 16,
+     "cpu_model": "AMD EPYC 7B13 64-Core Processor",
+     "cpus": [
+      {
+       "cpu": 0,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 1,
+       "core": 0,
+       "package": 0,
+       "siblings": [
+        0,
+        1
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 2,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 3,
+       "core": 1,
+       "package": 0,
+       "siblings": [
+        2,
+        3
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 4,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 5,
+       "core": 2,
+       "package": 0,
+       "siblings": [
+        4,
+        5
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 6,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 7,
+       "core": 3,
+       "package": 0,
+       "siblings": [
+        6,
+        7
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 8,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 9,
+       "core": 4,
+       "package": 0,
+       "siblings": [
+        8,
+        9
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 10,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 11,
+       "core": 5,
+       "package": 0,
+       "siblings": [
+        10,
+        11
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 12,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 13,
+       "core": 6,
+       "package": 0,
+       "siblings": [
+        12,
+        13
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 14,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      },
+      {
+       "cpu": 15,
+       "core": 7,
+       "package": 0,
+       "siblings": [
+        14,
+        15
+       ],
+       "max_khz": null
+      }
+     ],
+     "physical_cores": 8,
+     "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               AuthenticAMD\nBIOS Vendor ID:                          QEMU\nModel name:                              AMD EPYC 7B13 64-Core Processor\nBIOS Model name:                         pc-q35-noble  CPU @ 2.0GHz\nBIOS CPU family:                         1\nCPU family:                              25\nModel:                                   1\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                4491.57\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr wbnoinvd arat umip pku ospke vaes vpclmulqdq rdpid fsrm arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                4 MiB (8 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+     "hypervisor": true,
+     "affinity_supported": true,
+     "allowed_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "utc": "2026-12-19T14:36:04Z",
+    "experiment": "CTX-1b",
+    "workers": 8
+   },
+   "probe threshold": 15761.285731210297,
+   "threshold source": "this shard's own probe median (no --calib-thr given)"
+  }
+ ],
+ "completeness": {
+  "shards present": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "shards expected": 4,
+  "sessions expected": 200,
+  "sessions missing": 0,
+  "missing (first 20)": []
+ },
+ "exclusion list": {
+  "path": "D:/automata-eval/ctx1b/check/overlap-ids.json",
+  "sha256": "be4aca0936ba6064f4745f622703a86cf787c8beac1b1e654d51940c99de5481"
+ }
+}

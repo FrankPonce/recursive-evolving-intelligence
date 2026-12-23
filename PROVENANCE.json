@@ -1,0 +1,3523 @@
+{
+ "docs/imported/exnihilo/ARCHITECTURE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "11a895e9a69396a98a3c215f063990cbb798de3cd257bc2612dfa50aa083a5e0",
+  "source_path": "docs/ARCHITECTURE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/CONSTELLATION.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1c1951c77bbb1e72a2a086ce6b6a8d526b1535d75f8b56259b264eff416f7965",
+  "source_path": "docs/CONSTELLATION.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/CONTRIBUTIONS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e04e58fa33cbae2162181ea575c3a5075a49a8eec8548e2655551a5fdf9ed0d8",
+  "source_path": "docs/CONTRIBUTIONS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/COSMOS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7e25c8da26a0b11c9521c7e43e40c4700d0d5b40740fd55a662b837a6ed08fc8",
+  "source_path": "docs/COSMOS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/EDEN.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ef10078b5a1accc7e14bb96b356dfa1fa11bb8b28457ee4966a918375289fca6",
+  "source_path": "docs/EDEN.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/EVENT_HORIZON.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "402150cc34060edbc21b877a99197ef02a5b3fdd619a92cf154004743b6aa115",
+  "source_path": "docs/EVENT_HORIZON.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/EX_NIHILO_LOOP.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2c720e6e8d271207c44479a21ecc665a843a028ba9b7064a37d3562f96a7a3f6",
+  "source_path": "docs/EX_NIHILO_LOOP.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/GENESIS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "182b04787e75cc7588503dbc564a6eb17cee48a0ffa07dbb16c4aefe2cae33a4",
+  "source_path": "docs/GENESIS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/IDEAS_HISTORY.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f70242bb7c6ef0283ac9c6c7e1a3ed77fa629e6e4e6a9b1bb00a7ece68fdc153",
+  "source_path": "docs/IDEAS_HISTORY.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/INVENTION_ENGINE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f96504eba382f847b40a2afd8fbb140d1dab841aed6536e03ed94b3015831ed0",
+  "source_path": "docs/INVENTION_ENGINE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/METHODOLOGY.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e16e3b7e771321c799a4ef13e56d31795382a6b3052f26f076af03f74591f688",
+  "source_path": "docs/METHODOLOGY.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/MOONSHOTS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "92b847e8b81bf405432bdefe6f2908e8ce7d9648863ced8d3ea302fdda70a774",
+  "source_path": "docs/MOONSHOTS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OB2_FACTORIAL_PROTOCOL.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a69ebeb3e1ff2478a70e0e352f3706d45c4197aa0abe385b089fc6ec6f741f74",
+  "source_path": "docs/OB2_FACTORIAL_PROTOCOL.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OPEN_ENDEDNESS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "acbeab1c0d85db0b29dc29195f7bace477ce5c2694ebdf30f115b92d5f5223cc",
+  "source_path": "docs/OPEN_ENDEDNESS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OUROBOROS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "876f8c6105b33275a04e0193d4b38f4ec9b911dc8dadd80d2cd53c5676137c5a",
+  "source_path": "docs/OUROBOROS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OUROBOROS_ENV.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e8545c5918f12affbc7d01dc0ff7f7108f373da6d880568af9c694847e3a2711",
+  "source_path": "docs/OUROBOROS_ENV.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OUROBOROS_V0.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ccb0b2e93afa75634ccb3bd819e73a66edcaa00ebbb370747e62f279687890eb",
+  "source_path": "docs/OUROBOROS_V0.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OUROBOROS_V0_PROTOCOL_DRAFT.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a8e41695b757248ad01eda0c41801cd201724fe1f895036fcb5c399d95700fc6",
+  "source_path": "docs/OUROBOROS_V0_PROTOCOL_DRAFT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/OURO_DEV2_DESIGN.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "98f5fa97789a39a186b19f62fe714287add1eee84c6c28a8f4a0d0db346b195f",
+  "source_path": "docs/OURO_DEV2_DESIGN.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PRIOR_ART.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3a55091c296b9c44991f8a3497b46c9f3a606d3d8762c3aa08de8929d261a18f",
+  "source_path": "docs/PRIOR_ART.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PROP1B_CONFIRM_DRAFT.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c4c9becc503093aacc89253b834a752e1e16b41837996dada9beeedf082d92f4",
+  "source_path": "docs/PROP1B_CONFIRM_DRAFT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PROP1B_DESIGN.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e84ea27dd7de977947fc7f092f632306a19f2bdf89d824618559fdc0ee5833c6",
+  "source_path": "docs/PROP1B_DESIGN.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PULSAR.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c4b1d3079e1d2ddfa00d9549a9447810baf203e792961dac3c1ca5b5e7ab297b",
+  "source_path": "docs/PULSAR.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PULSAR_CAPABILITIES.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f2af01471ae74c6925636d050a179702169da74c2cf6eb19289c60aafda97bd8",
+  "source_path": "docs/PULSAR_CAPABILITIES.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/PULSAR_FIXED_TIME_PROTOCOL.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "51336cc6b9fc21c9a4f895f879ab934e7d963c5c2f52dbe0a1aa82dcf6a78f50",
+  "source_path": "docs/PULSAR_FIXED_TIME_PROTOCOL.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/REPRODUCE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e6c7df568c86efd595a3c07619bcea3171411480ef0902a10ea822fa91fd1fbf",
+  "source_path": "docs/REPRODUCE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/RESEARCH_PROGRAM.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "75e3b33634442db00594c46f999db94534dc177dd86bb4f046589ec1045fda2e",
+  "source_path": "docs/RESEARCH_PROGRAM.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/RESULTS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3641fc15008aece347b7716f9aa076eb1f4ac4e741d0d24bc3e58fd80935d132",
+  "source_path": "docs/RESULTS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/ROADMAP.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "dbfcf68b90a64ca9664fa1b99ab44c37c77e638a96d7c17b343250a35b6e682d",
+  "source_path": "docs/ROADMAP.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/SEMANTIC_COGNITION.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "448d88c8c612ad8499a2c0422b06315069ac55fa7d76d10a1ca1f6568a2a4511",
+  "source_path": "docs/SEMANTIC_COGNITION.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/SPECTRUM.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fb461212f24f7035bff89c645c66ac07afd76e7fa7bf7c8cf6e29a85530cb07a",
+  "source_path": "docs/SPECTRUM.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/STATUS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3f966ef27163e300122ea31c9bdd501d2286591ef9c078947012dd4f4fc1cf67",
+  "source_path": "docs/STATUS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/STRUCTURE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "caa0ba9eca0ca654a0d36ecf8be4b8de828810a3bb0dfb97859ba80508aeb69d",
+  "source_path": "docs/STRUCTURE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/WORMHOLE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "79b136b1bbfea3b1d379518d6e7b72814fcaa5132c6fe7da3d5809ebe9d6a941",
+  "source_path": "docs/WORMHOLE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/findings/CA2.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "615fcf0ed72b37e2d3998538853559b990ca9e36ba6c94f1319ebdf251ab0478",
+  "source_path": "docs/findings/CA2.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/findings/GENESIS-AUDIT.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "78bd859f7db089079693a69da7f7eca9dd63320f42fe54d948afaed31e6c018c",
+  "source_path": "docs/findings/GENESIS-AUDIT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/findings/ID1.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d8efbb1544796161dec6b699ed7f7162004e6989367c20048841ebee0ab465b9",
+  "source_path": "docs/findings/ID1.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-main/EDEN.md": {
+  "commit": "24e73b56bfedc6d56cf7a599b48c69a7d31a674b",
+  "ref": "main",
+  "sha256": "ef10078b5a1accc7e14bb96b356dfa1fa11bb8b28457ee4966a918375289fca6",
+  "source_path": "docs/EDEN.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-main/EDEN_BUILD.md": {
+  "commit": "24e73b56bfedc6d56cf7a599b48c69a7d31a674b",
+  "ref": "main",
+  "sha256": "6cd82af6e24e8f19d5fb8c239be8caedf27b04907b7128f97d0f5703549173da",
+  "source_path": "docs/EDEN_BUILD.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-main/EDEN_READINESS.md": {
+  "commit": "24e73b56bfedc6d56cf7a599b48c69a7d31a674b",
+  "ref": "main",
+  "sha256": "99380c13299af35c846855c0e8d25726a563a4addff00104994457679c67e82d",
+  "source_path": "docs/EDEN_READINESS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-main/NEURAL_TRANSFER.md": {
+  "commit": "24e73b56bfedc6d56cf7a599b48c69a7d31a674b",
+  "ref": "main",
+  "sha256": "f8f2906dc75377951492fd14334c0c10a77ffcbb9fddbbd2ac51da3682303313",
+  "source_path": "docs/NEURAL_TRANSFER.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-main/VISION.md": {
+  "commit": "24e73b56bfedc6d56cf7a599b48c69a7d31a674b",
+  "ref": "main",
+  "sha256": "bc88783bf7d58c44c7283400daf76d7b753317b3c9ea675412ec2ce3124023c0",
+  "source_path": "docs/VISION.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-other-branches/ARCHITECTURE_FUTURE.md": {
+  "commit": "cb72b9eb2fdbaffd772a1c83277e5ac44dbef5d1",
+  "ref": "explore/architecture-study",
+  "sha256": "4c76b8e713f0c26faba3503ee4308dafd314435c8fc7c59310d0503948d05ec5",
+  "source_path": "docs/ARCHITECTURE_FUTURE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-other-branches/EDEN_E0A.explore-eden.md": {
+  "commit": "c978da5a6d29b6a718b752d8bed7903594312042",
+  "ref": "explore/eden",
+  "sha256": "bda9d2faaeeded80c86204bf0acae83ed2924bccec963fc6a738ccc8a147ee1e",
+  "source_path": "docs/EDEN_E0A.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-other-branches/PAPER1_DRAFT.md": {
+  "commit": "26ced4d5e7c397d3db78a293ba7fe5ae763973fc",
+  "ref": "docs/paper1",
+  "sha256": "f94bc687094739debf69f227e0eb5f708625613097d2cbe414ce83b49684148d",
+  "source_path": "docs/PAPER1_DRAFT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-other-branches/QUASAR.md": {
+  "commit": "7257cec4d419f4d8c2ed9fa6439f13bd2032b40d",
+  "ref": "claude/exciting-vaughan-47d7b4",
+  "sha256": "beddf237017549708ec0df4eefa35ee587a422781b76331b7a3368ffb97a726b",
+  "source_path": "docs/QUASAR.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/from-other-branches/QUASAR_capabilities_q1.json": {
+  "commit": "7257cec4d419f4d8c2ed9fa6439f13bd2032b40d",
+  "ref": "claude/exciting-vaughan-47d7b4",
+  "sha256": "02befbac4cba5f6f826bf2f9a6f7e704fa7709526f539537781d75c8464583d0",
+  "source_path": "results/quasar_q1/capabilities_q1.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/root/AUDIT_CURRENT.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f556c1cea902416e7a427159c11b80bdadccf31b2dbd8c63679a345ebfd3cae0",
+  "source_path": "AUDIT_CURRENT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/root/EXPERIMENTS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7cb2e154cd20f30e3e87fe7a2b17a3ea83cf75df7cda6ba2a2b48a591c7bdb89",
+  "source_path": "EXPERIMENTS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/root/README.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e71372d7af44d42bf1287fc428d1c0fe35ddbfddb5d901166c7ea0f01f1307ca",
+  "source_path": "README.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/root/REPLICATION.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "402890b197f0a6568300053a23da440cf7e0b3af29a1a3feb40dbf3cb6f84e9b",
+  "source_path": "REPLICATION.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "docs/imported/exnihilo/root/VISION_V5.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4f68a9eb24f2d1e26e8065262457103e6c65c728b22daf7b924a07400df1bc60",
+  "source_path": "VISION_V5.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_CA2.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8a79cf711e0c69bd47f66b2923f77ec40c51eb5e07779bacef30905fd1ccc034",
+  "source_path": "PREREG_CA2.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_COMP1.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7339038e2dde17e8b9baf5507d36d450a72ac5010409d551f97b7b9d9d12098b",
+  "source_path": "PREREG_COMP1.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_EXT1.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d1e02be4868f158559435ebfc09c88214cea116dbab1ecce1262905f377d5b2a",
+  "source_path": "PREREG_EXT1.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_EXT2.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "dbfbf2bbe43af0bb80c855c8b994fae129fde6a070608650eec2e019c7130744",
+  "source_path": "PREREG_EXT2.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_FRESH.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "944f784f4c9bfa463e5d1d96b12c85effe133e9003ca81cbf06ca19f5cb3174e",
+  "source_path": "PREREG_FRESH.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_GENERATOR.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "22857f09b6a56414e3bbe3f2da84bdc5bb5b2d0ce90c92a44edafa2271f680b9",
+  "source_path": "PREREG_GENERATOR.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_IMAGINE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9131df6e52f1cd1d89b5cc6a28967f04bb429b1956ece8c96bddd18cc1b8d94a",
+  "source_path": "PREREG_IMAGINE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_JUDGE.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "85ed27e6d8b17805a23636e13a512da6f37f309492d33dc1ca6b35e10573038f",
+  "source_path": "PREREG_JUDGE.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_MEMORY.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ef13a058697b929965e1a8844330266471bb71e35129a8b1241950a76bb117c6",
+  "source_path": "PREREG_MEMORY.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_PROP1A.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "dd3c4ac2f6bc5ac4d63d6e9913225261f794059c66bd39ef509846fefbc64870",
+  "source_path": "PREREG_PROP1A.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_PROP1A_EXT.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d2a9281f27ddb26d68def08547a66e541c8a7cbe252e3ec0607f0c7e7f946d96",
+  "source_path": "PREREG_PROP1A_EXT.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_REPLICATION.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a5f67a054842a9c99b62456e7005190a742e0c9f7f9daaee6453636fd78e2f7c",
+  "source_path": "PREREG_REPLICATION.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_RS1.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d71de402a1403bb33dac1cedbdb9d9cbb349af982c906ac832c34aeeb0a12fa0",
+  "source_path": "PREREG_RS1.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_SC2.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b8f202c2182b19126375eebc5398adcc4ef8ed4bd56052532046ec3291a5be1d",
+  "source_path": "PREREG_SC2.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_SITUATIONS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5c5efd4285d935164adc7911f060286842238971c016e7602f3e964cb7038a77",
+  "source_path": "PREREG_SITUATIONS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/PREREG_TREEHACKS.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b0dbb6ab78887280d2c926262a85106779db97b91c4b15f17c0f213ee15caeaa",
+  "source_path": "PREREG_TREEHACKS.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/curriculum/cs_v0.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2411c38248170a80353bf841e351d088c8d13bf78454676a0d07dd2bf5c417a9",
+  "source_path": "curriculum/cs_v0.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/curriculum/math_v1.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "181396aaf3340c879557723d2f77b8ef243cdb9c6d0f0e54c64348a973940f83",
+  "source_path": "curriculum/math_v1.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/curriculum/positional_v0.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b928ff0b11297c14a191f7e9fd2c68c14033bb14640935ab2b2fce797d6a2e40",
+  "source_path": "curriculum/positional_v0.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/README.md": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "03a76a02280dae1468d3bb0c0452a695a7b12bb01558667e0f3b918d70779c85",
+  "source_path": "examples/README.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ab1_headroom.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "462a15f2ac760275cec3d7690de5c1744774a0fd4dac072fff7f54de82659cea",
+  "source_path": "examples/ab1_headroom.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ablation.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "bd15b0dc2e8aea247a6d9ceed159b1216f3385e66fa8ae1dc84aecea8f08f895",
+  "source_path": "examples/ablation.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/agent_bridge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "74db86bde38aefd9aba1671afe8a77af462732088f40f3e5c19a9b8f4d8d094b",
+  "source_path": "examples/agent_bridge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/baseline_compare.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4563b5a6e33f4df1c604cdae7a13ac524bc88741c411f44f78f4c9027786c260",
+  "source_path": "examples/baseline_compare.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ca1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d4f64b292e5be5b33ce5680ae58dbf1f5685998b51fbc96ec752ff89d189330b",
+  "source_path": "examples/ca1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ca2_confirm.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "73b097025083c425bafe8db86a4dec36f0881d5ecb6770d8215b7972203fb488",
+  "source_path": "examples/ca2_confirm.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ca2_diag.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8a55957db9c40005c871acbd287485be82b9375b49163d5edb09eac08ec97427",
+  "source_path": "examples/ca2_diag.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ca2_pool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "80c63169354f6d0e46f426703b5e65e93234ada3d3dde30bc4199328814db9a7",
+  "source_path": "examples/ca2_pool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/campaign.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cc4a5532f2b9d32b9530569d2aa2ebf126643048103af9ac4afc7e6e7fde6656",
+  "source_path": "examples/campaign.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/check_panel.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "14ea3003002564870c21f50ffc88eb0c6ca153538b9f4825426c3e87925bc3e9",
+  "source_path": "examples/check_panel.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/comp1_analyze.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "097e863e4e6538c78bbdb04ab33cccade69fb5a4a76d2b90c4cf8061a98c5a09",
+  "source_path": "examples/comp1_analyze.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/compare.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "67893f86b8c9620a3ef2c5161f924276d1ec049b12ab8886a2b814f2499b2403",
+  "source_path": "examples/compare.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/competence_suite.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "490095021c54db856ee82bc615dd5b8d706ab28ab7fe311afa6686af9c6877d4",
+  "source_path": "examples/competence_suite.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/competence_suite2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b225a0bff099cf3fbb2692a2884ebd91abd6f360b58935c518bd77fabb23460f",
+  "source_path": "examples/competence_suite2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/confirm.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2a62f71614f8bb24f8a2373e72c1430db68a7241c87a22a201239e7242e6f986",
+  "source_path": "examples/confirm.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/confirm_dc.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ff1ba95765004fe24593a384ecc649b100adf34f74eac2f6b59f1e662d23bf07",
+  "source_path": "examples/confirm_dc.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/confirm_panel.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4e4a140ed36e8ff56e7ad8533e15595a0f0dda689b72c604946100609d6a12a0",
+  "source_path": "examples/confirm_panel.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/confirm_substrate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fbd2b1f98a5ff4818fe64e9f5dc81996d63f5f5a6b7b275fef5cc4fdf0183435",
+  "source_path": "examples/confirm_substrate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/cosmos_demo.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "eac7b15fa304581786373cb4f326d884c6bf4ab983f36a978bb562c45bcc86ca",
+  "source_path": "examples/cosmos_demo.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/cpu_load53.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "91fb82c5483eaf541105e7ed729509c2b5049dea2254f92d12c9d87431515c10",
+  "source_path": "examples/cpu_load53.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/cumulus_headroom.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2034a1051a586b929748f4cbec4527723fee00045b137da49c9d48b47f750a63",
+  "source_path": "examples/cumulus_headroom.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/curriculum_build.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a1ebdaad0268bd88e01450c571d22a1d82f1a5c46de7816101cb48ed85f123af",
+  "source_path": "examples/curriculum_build.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/curriculum_math.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4501fea173fd64ec4455d117383d413e0808299c843826116f998150a5fa4edd",
+  "source_path": "examples/curriculum_math.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/curriculum_positional.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "928c7d0d2393dd5c6a124e052951ece2e78c92005ae5e54cefd1b793625bdaf3",
+  "source_path": "examples/curriculum_positional.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/demands.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "85cc2469b95059df3510de1e1f02a942a79ee8456aff0ac7e982786b81c70e7f",
+  "source_path": "examples/demands.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/devpost_baselines.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f07de964b88092601aa8e07ff5eb389822089d9e1b077cc5c418869d87f98ef3",
+  "source_path": "examples/devpost_baselines.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/discovered_seed.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9a66a136f802873e45588f4f9bb45fa056b142165feca235d28a669cbece20d0",
+  "source_path": "examples/discovered_seed.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/domain_demo.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "35e28e2241099973e4c8adc76921ead8269fd195013c41ea1e22abfe0b8787f8",
+  "source_path": "examples/domain_demo.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/dreamcoder_lite.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "695ef991a63ae11c9c96236ec3ea08a60498cd345f099e6625d804d6de14c5da",
+  "source_path": "examples/dreamcoder_lite.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh1_headroom.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "35a5214027d7a4914696893b7f721182516c63c69b0fee00892defbbcbb36a36",
+  "source_path": "examples/eh1_headroom.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2_envs.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3f9739ebd10bd1b5b238632ea5c771390c3b47a1e9c0d0384cba9c94fc997db7",
+  "source_path": "examples/eh2_envs.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2_oracle.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7f3e7277268c3d8b8a03fe23cf2a97f0a9fe7993209d071bff568d8d461a0173",
+  "source_path": "examples/eh2_oracle.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2_pool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8bfbd3c7bb6064ebcf18f74e193e10cdbf93e27a57aaacca47802845a9b0db37",
+  "source_path": "examples/eh2_pool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2a1_build.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1eacc63ae2fdc557489d74ba8414607e820969af6e264613bdfaad8f4fa7848a",
+  "source_path": "examples/eh2a1_build.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2a_headroom.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4640326297223d62be464053a3e6162f0a8611b5ce28af558a5ab1fd1e986a8b",
+  "source_path": "examples/eh2a_headroom.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2a_lib.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4684c0f8e6eaee904a6c9bf3a967534825df2b52ec518d186c07aff471cc816d",
+  "source_path": "examples/eh2a_lib.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh2a_run.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b4cbe1f0d586f33e64c21a1581e7e9205a3cdc7bc01e4d143129f673f001a71d",
+  "source_path": "examples/eh2a_run.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_basis.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a0d7b835f9d3328a32873d8c705cddba35c811a0ffbed2578b5863c44aac5556",
+  "source_path": "examples/eh_basis.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_learned_phases.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5faf637091f77cc809517503f728dd3d8c1b7c74466e1f3779c39705725a80fe",
+  "source_path": "examples/eh_learned_phases.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_lifecycle.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "10299f2eb51ba15d6cf0e1e0cdee8623671551ef829b499f87e1c22cc41d745e",
+  "source_path": "examples/eh_lifecycle.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_lifecycle2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2a8224dfac17c97bc93f86cb2e29ae6d5b56a61bbc4d69eaf4fe8b507260f22b",
+  "source_path": "examples/eh_lifecycle2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_lifecycle3.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c2f39500c72fec1622b82cf4fd5da2166ddf6e0b7a6fbb10daaf2437c91de0d4",
+  "source_path": "examples/eh_lifecycle3.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_phases.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4055375b996e2d21a7a6e3e7422415377cb89f569c6b31faa071649b83187b11",
+  "source_path": "examples/eh_phases.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_recheck.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d10d0441788b0aadddd8392e3eba56fd1576daf445ad1017877b11d6f4a8378f",
+  "source_path": "examples/eh_recheck.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_robust.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "54f973af85ac51ea8170a9071abbf78fb232e567a9c20527d7fe5c35d0f77e68",
+  "source_path": "examples/eh_robust.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_robust_diag.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6d2b6f6de714995da5a57ac7bb6a60a2d61e9f1680b4330c17053a3151feddab",
+  "source_path": "examples/eh_robust_diag.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/eh_tool_loop.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1fbba65f09f2210275abcf3f25a0be4bf85b55f80e39eb74c41d39d400ed10ab",
+  "source_path": "examples/eh_tool_loop.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/enumerate_baseline.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "050a0bf217f1388b8877b79573899a0bbf3acfd78ca1cb3183dee5ec893a8ac1",
+  "source_path": "examples/enumerate_baseline.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/evidence/manifest.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2dfb9d0f03d65ac05f459a51451645407adfff5e4854fa19b6a2161da4816b70",
+  "source_path": "examples/evidence/manifest.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/evidence/snapshot.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6b48373e0d4c0d6c773a32459be1a23cacef1c48ea07b7a17077efd9a251ce17",
+  "source_path": "examples/evidence/snapshot.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/expressibility_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "04cae12a25b878606aeb5636150f7eddd6f22f828c8e8524dc2f21fb05edf84a",
+  "source_path": "examples/expressibility_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/expressibility_audit_s2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "17c0462ee8523a52a4837ad2efd58180bbc507878e1def4739a6512bf6ddeb85",
+  "source_path": "examples/expressibility_audit_s2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext1_llm_baseline.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "196e1693c1b5193221efc251c3e9d2efc5f10cbd6095284c0196f641dd151898",
+  "source_path": "examples/ext1_llm_baseline.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext1_run.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5c96c46c7cfc6afb91a06c865b566fac4518741ebcf47dd2d6031f0da41fed7d",
+  "source_path": "examples/ext1_run.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext2_analyze.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d789eed24a357e73bd4c95cc54fe4ad7d63f357534176325a66e7771228b32f4",
+  "source_path": "examples/ext2_analyze.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext2_build.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cb9e34854bf34078f13635058e01e16292dc8314250aa4349de9fca4eb475dc5",
+  "source_path": "examples/ext2_build.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext2_gate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ea07f16722c8ef5e2db05e8562717bcb970f7ca2f7bbac258b5f5de33089b786",
+  "source_path": "examples/ext2_gate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext2_llm_baseline.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "51ae0dff32ecad58231f3d8556bbf1962addd6e6a1b43ef48434e3dad88369a9",
+  "source_path": "examples/ext2_llm_baseline.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ext2_meta.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "560089be62ea3247e1b2fdd08b85871afdfbb60cd1c3993a919252655c813672",
+  "source_path": "examples/ext2_meta.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/external_eval.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "635b19be26a9ce9f3340ffb1961acb4eefd8d0b705ae7f3fdc96d64bf72989e5",
+  "source_path": "examples/external_eval.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/factorial_f1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0155a11c5d3240fc56c55d0f5d9067c746ec9b225347b9ec18ba5ac4fc112f39",
+  "source_path": "examples/factorial_f1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/fresh_test.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "49a2baacac080dfc23a27b2953b1cc1da90d63d92fc425badd12056a73ef1782",
+  "source_path": "examples/fresh_test.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/genesis_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4a9f622f18f394fcc058f1e02aecd58a9c86197830f532b04ad130bc6ec7a1e4",
+  "source_path": "examples/genesis_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/genesis_witness_check.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b14894b1f45122225617f39f295e23bbce3d4f269230b4f1202c97dc0322294e",
+  "source_path": "examples/genesis_witness_check.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/guidance_g3.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b40dddb2b419ccc0ac51fa4a87cf98c2c35232191161e7f8a841087d419a461f",
+  "source_path": "examples/guidance_g3.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/guidance_g3_usefulness.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8f9f6d138e2e1f44be28ff29fb65c0c78b1a689e4046d1f8cc916255845cc049",
+  "source_path": "examples/guidance_g3_usefulness.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/guidance_r1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "057a1b584671ad9169a59562351a81da5a546239193b27ebd488b1d496564333",
+  "source_path": "examples/guidance_r1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/guidance_r1_categories.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f47a55666d0363e18f57be51d67cf17410413c0cdc2132162c473b241276bf98",
+  "source_path": "examples/guidance_r1_categories.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/headroom51.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2081c5ef0757f609df8a9f9ade46f8f543f898f4205db6c21573a2190905be1a",
+  "source_path": "examples/headroom51.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/heaps.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2c3895de3998d8922c9930f9b1ac104a5f8b00cda02c454c7999975bb80560b6",
+  "source_path": "examples/heaps.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/hidden_deps.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1827fca1f39fed2a3894b4a023b18c5cfe65f2e6a6d48b3082b8f4db307b2b62",
+  "source_path": "examples/hidden_deps.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/idea_certify.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "526cb21186ecab2e3c8a418412ef2d93d4c70415ea5c28b81a79a2472f564dda",
+  "source_path": "examples/idea_certify.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/idea_generator.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "96c3515d806059d914c07f3fc494c8242025366a33ae84182a163b4ad1f92dea",
+  "source_path": "examples/idea_generator.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/idea_judge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "793a935a5135cfd5535a737b313f71118d2f7b58d12fd48017a4551223b6beb8",
+  "source_path": "examples/idea_judge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie0_signal.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e82913aeb3b119cd28eec6472140293d84f5b8e21446d80600fe48d60a836907",
+  "source_path": "examples/ie0_signal.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie1_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5d6e5be3c57442564b9fe66e92fb40ddf47790dcc9ce27cc25422988afa63081",
+  "source_path": "examples/ie1_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie2_engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4677b6473787be0b0c5ae46f2d0c41e0304578d64195553071b66b089f7bdcc3",
+  "source_path": "examples/ie2_engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie2_run.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a10de9b60beba8a64fd925bdcd3b8667a766b992d93469e31f163e3962b5951c",
+  "source_path": "examples/ie2_run.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie2_table.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "73d114912b357640f308f7cf6773c07212b309f1e5a11c29ee78855901ca8dc0",
+  "source_path": "examples/ie2_table.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie2a_signal.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9230bd939a65902f706cbed733ec6964659d937ef44c36c9fc70a873bf964815",
+  "source_path": "examples/ie2a_signal.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_adopt.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "dd78982c03cec62a7d0530af337931033561f5c09e0ff9890f20360fa2d23ae4",
+  "source_path": "examples/ie3_adopt.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "64853716c95d53b1523bb50551b619c509a3b5d1b8fb88ebf4ba77ecf80012a9",
+  "source_path": "examples/ie3_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_factor.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "76785c610f597d8341c2ddfbfaac80244db1ae552fb62126a4bcf028335197b1",
+  "source_path": "examples/ie3_factor.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_gravity.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5fd6fa2721d2df8fc621e46bde98748438e224b13df59e9e77471bba23632c0d",
+  "source_path": "examples/ie3_gravity.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_ladder.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ba714f702a7cc339d111b3e25a47b7c952c0c836847aa4c4fc286351a6a1017f",
+  "source_path": "examples/ie3_ladder.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_ladder_diag.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c092952ef48c8b0140e19af670749d5aa61061d0ff937bff5091dbc75bffb640",
+  "source_path": "examples/ie3_ladder_diag.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_calib.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "da3b1c1945a9e8418e381a1c41511c7ba9e636c091a7f8688d11e2a12e9c620f",
+  "source_path": "examples/ie3_mirror_calib.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_census.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d891e157eed9035dc75db92d87b364d282b9837100ceb6b54ffebc8534d24538",
+  "source_path": "examples/ie3_mirror_census.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_followup.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "28a9cb72d5f7604670bad1523f0c8ffbdb311afb2352117e6822b53a6a4a401b",
+  "source_path": "examples/ie3_mirror_followup.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_gate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "aefa660c13df4bfac0a9515d7ea38f4b2d58b77080432eab226655c886369d3a",
+  "source_path": "examples/ie3_mirror_gate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_judge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e7260161e164f91e7df05a542f24ffa2f304a4856301e5c3d0855ff0a816ffe7",
+  "source_path": "examples/ie3_mirror_judge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_policy.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b999dc2ef1ab32173d6c1b457229b2bb5da177c52625507ded676e41d882c599",
+  "source_path": "examples/ie3_mirror_policy.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_pros.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "01fc3fa5d7ab1ec8f01acefe8f2a26020f4c30343eeb7864ecbd02ba11e88d7f",
+  "source_path": "examples/ie3_mirror_pros.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_rank.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "13348908ae6da58347e1026b399b1084d8055f9edef1be351e6a8069ce8107e7",
+  "source_path": "examples/ie3_mirror_rank.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_mirror_set.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "83bbc82be39954f2b1c9e1ad6dd8b78910faf76494771245bd8553e1e57e8390",
+  "source_path": "examples/ie3_mirror_set.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_phases.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "eafe813772b8ad215322ce6990ab72b6bcecf41cc02558048faa9b44cb243964",
+  "source_path": "examples/ie3_phases.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_reach.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "41a6e24c7ac499c558413cd385e7fe8c6db317242b06c6c0e8c14497e7ac9b44",
+  "source_path": "examples/ie3_reach.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_recog.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ba7f71b0282b65f1dcbdeef38130890f1bb43d3d93c3e46f254be0b6a2f7e4dc",
+  "source_path": "examples/ie3_recog.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_shapes.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6efda29a39224209f37ce43dadab5ee00ae6e7eebfdb051cf0095256e5012b3f",
+  "source_path": "examples/ie3_shapes.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie3_staged.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d08f027a5851ffdbbb09468e95375afa5a0968d8246290c2da9ac9672efddab8",
+  "source_path": "examples/ie3_staged.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie_arch_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d0b6692ee6bde78beb8a2da9ec1808ff3bd9217b4cb8280631118bca8383e20e",
+  "source_path": "examples/ie_arch_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie_engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5b3150f94f10dd2b85436bd233af65b8a7995423ee551efab149103ccc18bc53",
+  "source_path": "examples/ie_engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie_envs.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1baa63a5fe6f4b20bd4d857d668cfd60ed676d18ae100edd3973fda9b6491889",
+  "source_path": "examples/ie_envs.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ie_run.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f0ea2bd957612975d5985bfea826d7a626b9d000da2c915d705d288f395732b5",
+  "source_path": "examples/ie_run.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/imagination_queries.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f164d33b00508fdcb70b5aebe06e09a869baeaf0d991a112f0ba39e0cc8f1827",
+  "source_path": "examples/imagination_queries.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/imagine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "12bea29a7d143a7fe04c2437ce7231b4e2ae3b8f6096c5a13b00f3fd37e5d02e",
+  "source_path": "examples/imagine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/imagine_backtest.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "76c7942f83da68ebfb2ae09be7fc79779cc164977ccf6702a8c610ca2ab6f03d",
+  "source_path": "examples/imagine_backtest.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/instrument_discovery.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "da59287f36954bd011e5ab298356b56269a47ab24ec333f584f15e09ee4e7448",
+  "source_path": "examples/instrument_discovery.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/instrument_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "33edb199531f5719aefbd699ae8e8a1a1452670fab7ac6a2d97570581ab10cbb",
+  "source_path": "examples/instrument_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/law_mine2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f45bb819d3a27301c7f544b230b0e4b716da66c782d4b435915ae4666843cd01",
+  "source_path": "examples/law_mine2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/libenum.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "848885aa832e6de183d7118a3898389d3975e523a19e670d99c08c57449b45e8",
+  "source_path": "examples/libenum.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/libenum_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2b097c656b259bcc579c76c0a28a54f74426ecb27ee5b5ae9859c1cb79941e07",
+  "source_path": "examples/libenum_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/lifelong_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9dcc2f1b9dbc5366549d1e3d83132cb7ad0bbae2a97675a650531485bd78911e",
+  "source_path": "examples/lifelong_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/list_functions_reach.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "522e3d81b884eba75773ab04119ff2509c61f137e0a632d65216d35065a1bceb",
+  "source_path": "examples/list_functions_reach.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/long_ablation.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3753a2baaea8602f9180a26e4f2d2219387e079ca77c491e4d0a0f6c2118f8ee",
+  "source_path": "examples/long_ablation.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/loop_control.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "03ad863f1a09766feb1273c02a88a9f8edc51e55fab028f92064f513e43acb4e",
+  "source_path": "examples/loop_control.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/lower_substrate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7c997aff1b3c025f097f84d7d0f23612b9b48653d6695489212caf56c0944df7",
+  "source_path": "examples/lower_substrate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/lower_substrate_v2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2960b07b656e15b5231cb0765b102095514cfa01ddbae2717fc931df8d4173bb",
+  "source_path": "examples/lower_substrate_v2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/m4_dreaming.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "92485db64018b7e81190eabe25eb0ccc5a11afe0ef032fd8c2287ec590f2b6cc",
+  "source_path": "examples/m4_dreaming.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/m4_education.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "18da6b9c7c478e1d4703bdb3690cedce85cac4866c5225bdc96e141e403f1a69",
+  "source_path": "examples/m4_education.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/m4_pool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ea397c3953bb1b85ecb31e26b06e4c7720ad55c5d0c28aeffa7ddd3ebbbf6b5d",
+  "source_path": "examples/m4_pool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/m4_swap.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "178f0abe2276dd9acb000ca699eaf84b180d29fa1b3cc52f28d708129f8310ba",
+  "source_path": "examples/m4_swap.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/market_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "998322f24b5174826ced89943094d7070fd7f0f30fa722c622580b87c1828f85",
+  "source_path": "examples/market_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/memory_m1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a0f9dc9435f1deab398676bdef379b0eb0db9169c4a49e0cfdf6e6e1f7a99cb9",
+  "source_path": "examples/memory_m1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/memory_m3.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "265fbe7dcd944176112cbde40920398565f6e7d02b79db084d0088ccd39565a3",
+  "source_path": "examples/memory_m3.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/mock_agent.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a727cb0bf76e65e54cd63eb849de68a6ec3d64717257aba5af267bf6805749f5",
+  "source_path": "examples/mock_agent.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ms1_controller.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "afec9a5bcebaeb284954892c059f9e9c5b8187f7dc8c734a1aa04e3d431fd1ab",
+  "source_path": "examples/ms1_controller.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ms1_controller_v2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a58fb24a859e603e9611a2b837530e6523fa881cbb89f1d07552bb1935a48aa6",
+  "source_path": "examples/ms1_controller_v2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ms1_pool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6a37930cb4fc82ca2afab0c82a763c23c120530a264f7d91acc441005518f39b",
+  "source_path": "examples/ms1_pool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ms1_transfer.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cb660065ee50dfc0727bfef8ea8ac2f992b51acb271a7a3b346094e9b67c415f",
+  "source_path": "examples/ms1_transfer.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/new_case.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "98b434c3a1b8691ca197f744a195399957821509780b85faf4433625c71e328e",
+  "source_path": "examples/new_case.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ob1_diag.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "eae9285988a52b5f5825f793571c5fd1900b82699fd386c6fc102fae348cbd14",
+  "source_path": "examples/ob1_diag.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ob1_engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7260972746da52bbde28c3e5e288575314b2587b25e63087f2deafad7f32b34d",
+  "source_path": "examples/ob1_engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ob1_run.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f43d86066e55692c19fac86c8bb8c2bbcdfef9caa80b1f2fb06248c5a53858e0",
+  "source_path": "examples/ob1_run.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ob2_factorial.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "212e735d3b5300b00976f514509d94539c2d3d336b995a206b8ef16b3ae5acea",
+  "source_path": "examples/ob2_factorial.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ob2_laws.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b5a91eca6891988be0fa470e9e31e0726453934e8e9ec79fa52eebb69dda7298",
+  "source_path": "examples/ob2_laws.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ouro0_dev.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1e686144037ac1545e55992745ceb4e4a95bdf3b56a055f2222a4cc1b3bfe654",
+  "source_path": "examples/ouro0_dev.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/ouro_dev2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8804c887a8941558e33d1c42648de51c267481ca9c06c2ce34dd3fd0fa15f245",
+  "source_path": "examples/ouro_dev2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/physics_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f4e1b757fbba687683da12639b232af05e5811691656c1ea4b6431101aa9e90c",
+  "source_path": "examples/physics_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/pilots.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7c510180b5c587a1493b90ba4205bcc164b1bce4098e4596a9bc133c4e3cfbd4",
+  "source_path": "examples/pilots.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/popper_baseline.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "da21cea711ee957b3484f5c8afc6cea8c51aac045152b6984ce6cdf1679f4281",
+  "source_path": "examples/popper_baseline.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/procedure_search.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "021eb44c62656813ae8786be62f4a1e151e4c3b07ed5020866efbb99382f4954",
+  "source_path": "examples/procedure_search.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop0_bidir.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0f52a96b7d47f264d1e48c17096f9b7da797aba1300a7847c03a19897718e85f",
+  "source_path": "examples/prop0_bidir.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop0_clarify.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7c8d5fcb186afbe274b865400df75b54755118a3cb5fc302efc3a4c7aff26915",
+  "source_path": "examples/prop0_clarify.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop1_parity.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f8760b4de38c4e223d7e532902f66fcf9986b12fdffd5321d6a75bef5e322031",
+  "source_path": "examples/prop1_parity.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop1_witness.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8a61dd88b4c4653d3307e982322dcf535818c771d0f4120068ccb0d49ee0c5ed",
+  "source_path": "examples/prop1_witness.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop1a_confirm.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "061af03cb5c89e401ab52668ed1a281edb15224789cbdc1791e56c9fdab4b9c4",
+  "source_path": "examples/prop1a_confirm.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop1a_external.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7e2992893c41539e76e0636392399867be71f2407645c87f535ced6e90525c74",
+  "source_path": "examples/prop1a_external.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prop1b_discover.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6245e842ea48577d7f97c691dcfe4402f5895d2a5cc758313a9c09138755b125",
+  "source_path": "examples/prop1b_discover.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/proposal.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a41c81034ce4cd07851aaf17a3fdd3ec6e55a60fbc4f3f0150ce458bbd1b8a76",
+  "source_path": "examples/proposal.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/prune_pilot.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d4537c855f8900b991b857f0b43d9a5c0a3866e7d3a530f169c1af6523ff2c78",
+  "source_path": "examples/prune_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/pulsar_bench.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ce41660ddc43c28d65159b7804cb043b1982bd77fdbb33450d465481bf067f9e",
+  "source_path": "examples/pulsar_bench.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/pulsar_fixed_time.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ddbbb8ba84098f491ea061d3553452fc6ba715f65ea5d3ec21e33acd748629ea",
+  "source_path": "examples/pulsar_fixed_time.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/pulsar_ob1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8db72be317441b4d3ba4ac368649e9be5598adb26ce086ee6586f8f0145eeea0",
+  "source_path": "examples/pulsar_ob1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/pulsar_report.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "143d1467a3982dc7b344a57e484012df7a654226ae9d590b5ca4d887541948f4",
+  "source_path": "examples/pulsar_report.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/reach_instrument.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f45b9466195f0a22718d582bd196cc4ca4dbc727fcee88b9d41c2ad83df18e2f",
+  "source_path": "examples/reach_instrument.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/reasoning_compare.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8243884971980be0d990c3b275e66fcb865bbc7333ead8dfe0e2c37d5757bc57",
+  "source_path": "examples/reasoning_compare.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_acquire.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b7cbdac0403076137e3c2212c69e66d7d423419ad96863c726d3ce58ec74fb7c",
+  "source_path": "examples/rei_acquire.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_best_dev.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7049ea94062b74a95413bb890c574a890fcc573f641f10b9df5fa36595c38ab0",
+  "source_path": "examples/rei_best_dev.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_birth.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "70065476c498d7f2aa26b00e69446943d0b53d7a3758d03dfd6d734c28cda110",
+  "source_path": "examples/rei_birth.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_console.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "869cfe29dcb7cffb38f10b1d2ef984328dd05dd1f3bfa3536b8d0876606b6813",
+  "source_path": "examples/rei_console.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_live.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b62961d5cb24f760b5bfaf13d71adf8d94244482f8ac07c09b8537721dc42b1e",
+  "source_path": "examples/rei_live.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_recognition.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3c22dd17d3d2fdc4f980002bcb070b45df427d318b6042426a9b594245a0bc21",
+  "source_path": "examples/rei_recognition.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rei_teach.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fcb73bbe48d247c13bf90b7e2a3319ec67fc8d3157836fe64a8f0566aca1e4c3",
+  "source_path": "examples/rei_teach.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rep_diag.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4d1afe89f651931ecdbbe82dcf2e881c44eb99c23e5686275dfc06ea70c2b3f3",
+  "source_path": "examples/rep_diag.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rep_eval.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "70a7c3c7e608d3033c1deda2b0667135b53fee4a69b73a380bbdcb9b54db7fc9",
+  "source_path": "examples/rep_eval.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rep_reach.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ae1e320270b579a91acd0950c3114d7c615e1b44a18ea1512bd97ba50b3379ce",
+  "source_path": "examples/rep_reach.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs1_adapter_worlds.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5b4699f08725db90fcda8a60dfb4bf4c8f2549d4c9e4d297850072de6878374c",
+  "source_path": "examples/rs1_adapter_worlds.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs1_confirm.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "59cf81c6f9ef48e9d067557a319477cf39ccc1f54f1d0457e855d9598bcadd01",
+  "source_path": "examples/rs1_confirm.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs1_reachable.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e21f2c343edaf00862d2731b56a30c9f286e92784a729f45d11bae3fa5056fba",
+  "source_path": "examples/rs1_reachable.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs1_v2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ba00d06fd70b3d8242caa09758087d88a075880eb66ad3623e70b4f4479316e4",
+  "source_path": "examples/rs1_v2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs1_wallclock.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b129f03b0d9624fccc3310fe8cfeb2cea0938af73a0ec450e63e02ba8e7393d4",
+  "source_path": "examples/rs1_wallclock.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs2_counterfactual.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "708336bf56b33ad28f539a71cc51b52c8796c54159a485129542180ac2dc1b87",
+  "source_path": "examples/rs2_counterfactual.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rs2b_predictor.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a41b6592500ae85389bc0fb6512e7cbf4f5d9381c9d8b37ec7796835c6e55d63",
+  "source_path": "examples/rs2b_predictor.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rule_census.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9065dd66d7ac5cf7cac19f5df9e07eaf07a3688ccec084274d63715c14bf4cec",
+  "source_path": "examples/rule_census.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/rule_sanitize.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "92690c0e089a68f089272178f69bfcdad9408822ab85ea1e6b7a73b2364321f6",
+  "source_path": "examples/rule_sanitize.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sc2_analyze.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2a8d451dc529dbab18f31914c57989d352fdc2c18fccf5f3640f2baf4e5000b4",
+  "source_path": "examples/sc2_analyze.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sc2_build.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "369a9fb588ae37591d06238442354aa77515b4874c6301c1ba6519e46060d659",
+  "source_path": "examples/sc2_build.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sc2_driver.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "13e5f86b75e69cd55a6db622c8f487155d727d0e0cb72f78fcdcc5bec8a0b656",
+  "source_path": "examples/sc2_driver.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sc_fresh_tasks.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a2e639965955d14af6a1e9e005a4d3083fd95edae4b3a971c193087f9f534527",
+  "source_path": "examples/sc_fresh_tasks.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sc_study.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "96c95e1a75289c95181c039281d9e34997a2b8ea6f48ee8ca612a272089a2e58",
+  "source_path": "examples/sc_study.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sched1_fixedtime.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "31c1d01ed54411e587a48e982eb2fbc0e43e8877c75e3e248ac890fcde995558",
+  "source_path": "examples/sched1_fixedtime.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sealed_panel_dc.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "360d1779b00d03975a830cacebd9b0bf637666b41cae854c7962c984b03183de",
+  "source_path": "examples/sealed_panel_dc.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/seed_eval.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "856883a12b655a26f3d6f5cc7cab1bd039e373ea498e16776f044ada91b0fe96",
+  "source_path": "examples/seed_eval.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sel0_selection.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "05773d4f850cf495a458e38d9c7d4295b42a059fcecf7f2ff9c2bb0981328a3e",
+  "source_path": "examples/sel0_selection.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sel1_fixedtime.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5934fee2d6a6fd62eb56b49dba9dff1788e583f70b46ad27f8847f3bea13a5f6",
+  "source_path": "examples/sel1_fixedtime.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sel1_removal.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "34b7339b13bf2553cb4bc8558b3a8a2a8e63e5e09c6dc8251cd446e7ff1d19cf",
+  "source_path": "examples/sel1_removal.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sel1_selection.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2e955167b76d223fb8faae2482d0ed8aed344cd00c64f6028e8bd62986c349ac",
+  "source_path": "examples/sel1_selection.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sequences.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c6342ce9d4e6cb42f96de8eb44f389b0b8778d62f38877aea9f8b926d12c12d7",
+  "source_path": "examples/sequences.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/share0_headroom.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ab04546e90aba70f8ebcb2e5bf64d4357b33d61a8ec11a6f57ea84de3e4460dc",
+  "source_path": "examples/share0_headroom.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/share0_index.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6e6b35e1d72cd38adbc48e3485f292f41a20c9a5d3e01f42b9753dd70f18d1da",
+  "source_path": "examples/share0_index.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sigma2_meter_check.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "64c2cb0d7ba7c3c11bfc14b154cba061a96abeab4e675569e4d7adf7eed0288e",
+  "source_path": "examples/sigma2_meter_check.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sigma2_synth_vs_ref.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "988ef4ba57fcf6fdf50a124f15f48672ca0ec9cca3810ccf0509ed3c02e6ec0b",
+  "source_path": "examples/sigma2_synth_vs_ref.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/situations_backtest.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2f700556b8c7853cc3217bc82ca00d695018f7671cae47bb6a5cea391d353a84",
+  "source_path": "examples/situations_backtest.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sort_wasm.c": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3a10c4474a1f6f54889d5610ecdc99a4170d9fbfba3913c5d13c04fc93627f90",
+  "source_path": "examples/sort_wasm.c",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/sort_wasm.wasm": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3dda0b1bd06bf3f0b3948cbca5483f619a48c3fbca7d9dbc009c1dc2e5589b16",
+  "source_path": "examples/sort_wasm.wasm",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/strict_compare.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5f734332bc8786e399c13943514dadc47574106e9c242d5b8173dfc0e3666bb4",
+  "source_path": "examples/strict_compare.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/substrate_experiment.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b1f9cb38e1fa5f5761a7903c915fb6ac7757652b3fa2c604094f74dab7263b4f",
+  "source_path": "examples/substrate_experiment.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/substrates.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "982f7e82bc9ad14ccbdb2835a3a46d083226ed7245902eb2722116ba0fb83e62",
+  "source_path": "examples/substrates.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/table_demands.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "502dd8c927c361be4b3cd216b672fe9d8bb0cce069295b4be4537c546ac1830e",
+  "source_path": "examples/table_demands.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/table_world.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0b23ed4c4af1d7ead1cfb9401f72bc0e65849dc2fa6f771743f52d24dca75c91",
+  "source_path": "examples/table_world.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/teaching_m2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d064d706f67cae759bf486bca59769d7a100dd20ee69a4813b2e2e08280d8dc9",
+  "source_path": "examples/teaching_m2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/trace_census.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4889990ec49ff161547c17749938a03eb66cf823432fc93803b3f1697f28c63f",
+  "source_path": "examples/trace_census.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/transform_acquire.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b2708740f1d59a488d724d0a77d0c943462cd86585ee58e555998a7de6c0994e",
+  "source_path": "examples/transform_acquire.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/treehacks_replicate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "faa2c90d30048f8dc2adc429573c7019a478a3679d8ea28007611d232d28d50f",
+  "source_path": "examples/treehacks_replicate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/treehacks_test.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f35485742f8e524358901b46077cdc39c312159e465692d905eef5b4de122766",
+  "source_path": "examples/treehacks_test.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/tunnel_vision.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e00709c8c7e856c2bfa6d568d8c12f371f60135cacc65f1e166f45e0bd253276",
+  "source_path": "examples/tunnel_vision.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/typed_compare.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "81fdd86c27ec97bb978eff01ef14e24f221992c0c867665349a53d43dd4b86fa",
+  "source_path": "examples/typed_compare.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/aws.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ea2bdc02fc9a5cc0785c0d411ec61f1a370c4927efc1a65ccf263dab7e30e44b",
+  "source_path": "examples/v3/aws.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/benchmark.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "00af772ff3500178720a735bebf41f534e196c5951ba5cf3b87665fd7b79bc6f",
+  "source_path": "examples/v3/benchmark.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/clickhouse.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "44ff6129ed2f906617ff854cdafde3f1ff849d73f8a6005a08a5f3ac689e2501",
+  "source_path": "examples/v3/clickhouse.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/market.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9d17fb58d090355fe99f992713ee1a066fefcaf3ac34abd5afb830e29ee4a67f",
+  "source_path": "examples/v3/market.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/mongodb.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "338ec97bdf35e86e1dff7cd13571378f70a886a49df84a403c99b6cbf36a9de5",
+  "source_path": "examples/v3/mongodb.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/v3/real_corpus.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "90f0a8b428af485bf6cefb02ac88edda17eda2fdf9b7831d3adcb5726e860f9d",
+  "source_path": "examples/v3/real_corpus.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/validate_family.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "de5d3f21c1158124d5c7803de1a6eac681da56904ec3c69fed58f2198871c030",
+  "source_path": "examples/validate_family.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/examples/validate_h28_family.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3e565db40b25845398ae580518160e2fb12eafe99c9d4fc50ff69e79030dadc4",
+  "source_path": "examples/validate_h28_family.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/__init__.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "48ceb4b6b8cc328a473e8de07b3ad2fe828ba7ea1fffe90e973ab0d8466eb488",
+  "source_path": "exnihilo/__init__.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/__main__.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5a3d1e76910743fa68493bf4c1f39cf024269ee4bd2ad501adc0fa60d876d5c8",
+  "source_path": "exnihilo/__main__.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/affordances.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5261938bde745471b71e2bf0f65c75dada70b2a207450b5b07f01e56c80f6cc6",
+  "source_path": "exnihilo/affordances.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/antiunify.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d0a3766efbec3ddaf6227f1914136b041db0fd98b62d84f0680b7e9b8c7ddfe4",
+  "source_path": "exnihilo/antiunify.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/arena.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "47e8bacd4ab26c013effbe77dffeb8ca69377d4e03e85719b9e776bb0aa4bb51",
+  "source_path": "exnihilo/arena.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/arena_worker.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "bff93ed63d50796ebfdd47103bbc57289f17eeeadeb0f2e62aebaf27fd926633",
+  "source_path": "exnihilo/arena_worker.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/backward.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fb298566b9f2eaa187a87a2798b6a7c776f087325b692946c06cd9069e14a11e",
+  "source_path": "exnihilo/backward.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/campaign.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c6e1ba4a78bd30455cacd068464a46d2cf8a419fd89ea5144821135118379985",
+  "source_path": "exnihilo/campaign.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/capability_io.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "337facae36cebcd001628858b5ac32494e49bf83092bae6c7ecdd9cfac8d8ed1",
+  "source_path": "exnihilo/capability_io.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/commerce.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b2e875b1f1cd8384f43d534d073ae161001dcd457355170bdbbd0e1db56be40d",
+  "source_path": "exnihilo/commerce.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/complete.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8c79ab75c9db9ab6702cf26705fd152c49409bb5413747e47c8baaf736fcea71",
+  "source_path": "exnihilo/complete.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/concept_graph.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3af3ad8915edb5c3ec8279192db804b8f30332bc3eb777f02815e9a2cee261c2",
+  "source_path": "exnihilo/concept_graph.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/connectors.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b658e2e2989574d689fb4d972af188586e52b546034a9269e8871ccd4f2a3328",
+  "source_path": "exnihilo/connectors.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/construction.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "69b955c2c99b7c542ccdb60f5c92787c4e0a4b013bb472a60fdfd52d5ef1f463",
+  "source_path": "exnihilo/construction.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/cosmos.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2883af15c12c71fdacd5d8f5a7d4cda1b3d0eb395f167b1eab3598080f70e0d3",
+  "source_path": "exnihilo/cosmos.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/decompose.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3cc84b5d159f9d843bd3d4dada0729c1901328ca372c08b9980961568d93028e",
+  "source_path": "exnihilo/decompose.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/decompose2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c469d39e3e22e26373278bfe79f168b977e651506e8dc0cfd7fb876a1e916072",
+  "source_path": "exnihilo/decompose2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/domains.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3cf59048361f9abd5ffd33418d9b570d7dd01bb0799ac5a4ac19804a2fec6791",
+  "source_path": "exnihilo/domains.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/dsl.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "57302a848332b2548d22dbda11b9568a3dd0065a592c7e85c324634f98c30a19",
+  "source_path": "exnihilo/dsl.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/ecology.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6825f1b5614f0517241f0f1d42ca02d5c6a882196b9184e068c88a0a6803b259",
+  "source_path": "exnihilo/ecology.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/elempool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "970f9a960d4264f3d70c02ff80cb5a9c28f8d54314d7fd4680aa35f1b6852f99",
+  "source_path": "exnihilo/elempool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d30ae003eddca69122b8b7eba85db799c4a9c5ee08faf895aec99f86f7868a77",
+  "source_path": "exnihilo/engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/evaluation.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8c4dacc330c063b9a72d02b5f5a00f98602f8412f0081385524caee0de194f07",
+  "source_path": "exnihilo/evaluation.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/evidence.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4c062a0a1fec8a5d83a14898d69888f676ed2d9778df2fef00781ac30bbaba02",
+  "source_path": "exnihilo/evidence.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/exchange.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "184d295632457af36c8e10ce52d389974139aca91f82b46cc3877b67d35fab2c",
+  "source_path": "exnihilo/exchange.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/folds.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "14d82d13ac77f8234b1bc713bf8cec90be8163485373374015ed8e2d7593e44d",
+  "source_path": "exnihilo/folds.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/frontier.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3474b6cd02e41521334ece27172878fe26057bc06fa219214d8cfbee5afeaff5",
+  "source_path": "exnihilo/frontier.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/genesis.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b72d8e9b02aeaac5496832ac913bd0b431c69252820a4bf145b9b7d00aded84e",
+  "source_path": "exnihilo/genesis.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/guidance.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "04140413442faaec94951f3f160ad059ff35930d507f9246d3e4da024aab8d0e",
+  "source_path": "exnihilo/guidance.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/imagination.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b425818dc84ecb1e69b393f269e9241192509015860dc7e8139ee524c7fad560",
+  "source_path": "exnihilo/imagination.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/instruments.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6920c4771254065ef91cc6f4c1b7e6e4de1f182d1952075f98f8f369b0c3c365",
+  "source_path": "exnihilo/instruments.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/knowledge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "685020aa289607786f7a2420b525175c7c79c91ca8f44fbe371d634cde0930c3",
+  "source_path": "exnihilo/knowledge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/laboratory.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d805d892a5eef0a07ad5940cc846c90e16a6aaeb3aaa460c8fe0da0a99355b86",
+  "source_path": "exnihilo/laboratory.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/library.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b5357b536f35591f048083dcbe8489024ab452c48af424662c13b7bdb2136b9a",
+  "source_path": "exnihilo/library.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/lineage.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a1d0d746a37d263297b2034dc36276ac36b3f4468b4728de7eb6c8e38a360cad",
+  "source_path": "exnihilo/lineage.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/macfac.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "766cfba314d12e229a29456c16c3a29c33e36f4ebff14f743fa35e808135b203",
+  "source_path": "exnihilo/macfac.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/market.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b16082dbcb2ec32e0ee73ee2334da302f46dd8ae7ce68610ebb21150af21eea8",
+  "source_path": "exnihilo/market.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/market_exchange.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3628e66ccfb47f9219675c99365724fb67e380539228b0e9998e53f32afa0778",
+  "source_path": "exnihilo/market_exchange.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/memory.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "93ba9a0acb2556864ff1eb5784acad4bb7036bb2b7f5cb688db33391b610dbfb",
+  "source_path": "exnihilo/memory.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/meta_campaign.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c9537d799a7b4358ea5b81abc3ce8b73fbeda48503e99317bd1284ce95b235db",
+  "source_path": "exnihilo/meta_campaign.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/native.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "26aa7628c725981d222607a8cb0880f245e6b08a70cf18279658a3cdd0ef2cff",
+  "source_path": "exnihilo/native.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/numeric.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "560abdca8751cd7a88e8c2a272c1a1a72b8438d1f0aca8d4b9c8c64354b9008a",
+  "source_path": "exnihilo/numeric.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/organism.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "98765aa1b9e72d8c9839f5da52ebc49565c8cd52b3a0d749e4d5b7b6283f5a53",
+  "source_path": "exnihilo/organism.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/positional.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ef612b9d618ae4d61857c78329eb2938ed33d691d1a688c4baa03372970fdd70",
+  "source_path": "exnihilo/positional.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/probe.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d623bc67ae944e1ef0b4d4da0b1ef8fe9db785edcf86e8e5a8e11d16d8b44b67",
+  "source_path": "exnihilo/probe.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/procedures.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "111a7bbbd9728c14df93f917ec4f9646988ec97a195b1152303b9342d1f22b81",
+  "source_path": "exnihilo/procedures.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/product.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1983070991d3a86d29bb6216ea77099ebc732a1628937b6c81b5d5244dec9ce3",
+  "source_path": "exnihilo/product.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/profiler.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "44ae06aa93d7219ac5d78a865291b5c39944f9e0d22728cb70e5b1e1a7ba14ed",
+  "source_path": "exnihilo/profiler.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/programs.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7116d1bb18664205d6bda3dad7f4c497158a799eb1867ff0f9ce1b214b2ae4a6",
+  "source_path": "exnihilo/programs.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/pulsar.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6ec4a46722495573b50ea2683bf20ca4fd1f7ca4973c6b0888e6dcb4755ccce0",
+  "source_path": "exnihilo/pulsar.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/realdata.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1f9466d89a08ceeacf12b128395c21a2f01cb446bdd02a1d02f5b6df3dc059be",
+  "source_path": "exnihilo/realdata.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/reasoning.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0d4c720918fe7f8faeaa24fe0315753b4fca75ad107f76d5ad055d236761024b",
+  "source_path": "exnihilo/reasoning.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/retention.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e547ee411fbede74ca945ed6bb2832b45297eadd7f872a65d7c89cfa13683766",
+  "source_path": "exnihilo/retention.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/runtime.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ee4746d1f9be225537b4f5266a86d4517a639459b8aed023efb353ea158e472d",
+  "source_path": "exnihilo/runtime.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/schedule.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d61e2ad8f978211e1e7f59743a78abc7676bb23117421f281974ab7f411d5875",
+  "source_path": "exnihilo/schedule.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/search.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "399ea0e1862a4fc216037d86fe242ff96dd7eb358adc3e12c33e5954d7dc5064",
+  "source_path": "exnihilo/search.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/selfknowledge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fdbf7a465efb774a9c0a85392ade66ea56d2e6166f52d0e380880508d75208b1",
+  "source_path": "exnihilo/selfknowledge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/semantic_memory.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "68d6e87da3f68e8a80f516e4a5a9678f0fb713ce5927a721edb45a14466abb56",
+  "source_path": "exnihilo/semantic_memory.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "bbddcdd13da5bd5651ee32d13ed2ca8a9cf3033e9fce9408f4f29e1a3dfe5460",
+  "source_path": "exnihilo/sigma2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_acquire.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "68073952f7d3065ae17f51a1cca06c0396b70663f1ae37ce3390cf9f7fb0fd8f",
+  "source_path": "exnihilo/sigma2_acquire.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_from1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3eb27ccd264bdeedd140d0512ce9550d9f3f82170b0f1202add45c7e911b7035",
+  "source_path": "exnihilo/sigma2_from1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_map.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "262da531e5a8c7c5a8f0c3df5af35b1e4c978c7a748f4e5c14c310a6dad14bc8",
+  "source_path": "exnihilo/sigma2_map.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_ref.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "453aa98a11c0ad2dea7a2ca34588e57c1b29feecf246620c46fd541f4bf215db",
+  "source_path": "exnihilo/sigma2_ref.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_synth.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0cbf95d3ec15f405350b5cb731b60864c935e2d872d64cc1b2f4f942ea6f5858",
+  "source_path": "exnihilo/sigma2_synth.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/sigma2_types.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3f200f9a218228740c620953b0824a2cc4827fc9b4bce73a960f9288712365be",
+  "source_path": "exnihilo/sigma2_types.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/situations.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8336796d150e00f7596043abd038991ae78057b8b9f9af36e607438fa1fef8c3",
+  "source_path": "exnihilo/situations.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/strict.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3584b2ef8e68575f8dc943f86ace5a3921c9a5a72f3e3c9165aca9de8dd90a67",
+  "source_path": "exnihilo/strict.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/substrates.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5db75e3a9fc3a13912a40c81b3d38f6325341130f7878397b544ca54e70d11e4",
+  "source_path": "exnihilo/substrates.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/traces.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d26577165aabb3492fcf72cabb4ccaaa004a4c36cb138d7cdd22ce99704bd8aa",
+  "source_path": "exnihilo/traces.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/typed.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f8a610f6b213bd7b84b996e981296161a3dd13c8320ae425e89d77ef763fa0c8",
+  "source_path": "exnihilo/typed.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/wasm.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "97b4a34c27a42dc5c89949ea2fa93c39faf17a7b62af695c7fedce5b88c0dfdd",
+  "source_path": "exnihilo/wasm.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/witnesses.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ba06686f04fb4138bd4f28a418ac4f4863766ad3b35924a67580a2023d7358fe",
+  "source_path": "exnihilo/witnesses.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/exnihilo/worlds.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "07a2b4922100c7d8c686c94e5eceafa4157ab0b5ae3a4439bd2a42574cc1f6a5",
+  "source_path": "exnihilo/worlds.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/HEAD": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "75dd027039c258d1993543905b4a0837b9a714c0da0d7404c4f48f7ceccd12a3",
+  "source_path": "lineage/rei/HEAD",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0000-e2a835446dc5fecb.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0680e3c222904352f1933b79d8ee253ad52d2f57c7ae7d5a3f0a28735f7b3087",
+  "source_path": "lineage/rei/checkpoints/0000-e2a835446dc5fecb.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0001-88a7f815000b064b.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b9be40e138572ac2e31293edd38f0873bb9e99bfa85220746ecf1448a3e103bb",
+  "source_path": "lineage/rei/checkpoints/0001-88a7f815000b064b.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0002-391fac72f42207fe.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a18035267ee603127e8c096220d262db1a44e2da3740f4aab56276ee68aaa7c0",
+  "source_path": "lineage/rei/checkpoints/0002-391fac72f42207fe.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0003-c6ed7a0063d06f94.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e324413237da4d9dbd35f9b95ccae3b0b2d0272b7957e702ca333852358ae7eb",
+  "source_path": "lineage/rei/checkpoints/0003-c6ed7a0063d06f94.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0004-711c9d1a710bbc18.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "40737cacfdcbfa67aba39766db9f64b59aa4435ca7df9ea2e170a381c44fa3d3",
+  "source_path": "lineage/rei/checkpoints/0004-711c9d1a710bbc18.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0005-1d26a200bb1a72af.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f2d38bcd5b29c05c626923cb7d9b5e4cc48d6899a42a2d34732c8bfd6d0d744e",
+  "source_path": "lineage/rei/checkpoints/0005-1d26a200bb1a72af.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0006-8e2fbdc35563272f.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ff331ef74c5d401e632d9e762b631bf928b5a4eb16e36a21088fc3b94f5335a4",
+  "source_path": "lineage/rei/checkpoints/0006-8e2fbdc35563272f.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0007-ae66fc0c3269c860.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "7fc65e38932eb282e626e38bfd8a865c6794f1b85c77df49c13fa8e011a45d6b",
+  "source_path": "lineage/rei/checkpoints/0007-ae66fc0c3269c860.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0008-fda2b32f7de35dc3.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "3218ed5e660dae4b51868189c0fd6db7e7431864a5194ff65db8246f45ac4584",
+  "source_path": "lineage/rei/checkpoints/0008-fda2b32f7de35dc3.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0009-0bf0dea6ba81fd4b.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4bfe0e5e591361e3880c34b4bb5b974840af128eaad916c0ba31633f8108f8e8",
+  "source_path": "lineage/rei/checkpoints/0009-0bf0dea6ba81fd4b.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0010-7405ee7bd50fe7f5.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ed04218d7945e9a738b71e199f5b57721d527a36959d552084e97d785177fc87",
+  "source_path": "lineage/rei/checkpoints/0010-7405ee7bd50fe7f5.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0011-f92431c6810001ee.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8963d2c2a0a09b36b87eb14cbfcce6720d888f7c89f518af49f50e3aa817dd30",
+  "source_path": "lineage/rei/checkpoints/0011-f92431c6810001ee.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0012-6f0d87aa1c8c921b.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0f7ba292883e2d6c61c2fc0e55e101078f27f02aa569d219020ae6505a91af5a",
+  "source_path": "lineage/rei/checkpoints/0012-6f0d87aa1c8c921b.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0013-a7d5056eb6ec1a38.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c45b5f2b08b5e6d37cdda8355e3a274c4c1795ebddb61a52046755afc7799eed",
+  "source_path": "lineage/rei/checkpoints/0013-a7d5056eb6ec1a38.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/checkpoints/0014-9d40cc196b912900.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8d0c94751c8f3612eab4415f3bb9d3a30ff91e6fb365c7a1ae4b661a9d813417",
+  "source_path": "lineage/rei/checkpoints/0014-9d40cc196b912900.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/episodes.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ac5fd7ff312e4038305328ead93c75b95e5bf3a569c53918e7e9d83c982c6088",
+  "source_path": "lineage/rei/episodes.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/lineage/rei/history.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d0b57136fe89bb299d55170257e731fc8149830c1a10e3efd1bed01b287ee97a",
+  "source_path": "lineage/rei/history.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/pyproject.toml": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f5fb6b9d8b52512384aab98df6cc8ccfb63b72217961c470e1a2c9d087a3d527",
+  "source_path": "pyproject.toml",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/research/capabilities.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "65f6abd24c3f90b23078877ec8e3ffc9a3ccbbdfa17f09bdfc088055b042fc15",
+  "source_path": "research/capabilities.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/research/hypotheses.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "02f0e6ac1f2e27ddf890110b4b577bb4c001eb2adcdc76e30f32ecb48009a58a",
+  "source_path": "research/hypotheses.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/research/sealed_hashes.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "722b2e538e7026773c20e3381a9b2e0096ba33e8a090fea512d623eb81b4284b",
+  "source_path": "research/sealed_hashes.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/research/status.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "56547aab5db9f45a5edb443f4bf7fe0a81e8412336c73c96282b6af843719bfd",
+  "source_path": "research/status.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/ext1-evaluation-2026-12-07/ext1.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "076dd6dc959d5ca9527fa4fd0dc85d56ad8232d50edbeda53f09618d3fab1cc8",
+  "source_path": "results/ext1-evaluation-2026-12-07/ext1.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/ext1-evaluation-2026-12-07/rows.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0cc88dc22cb86f77a92930e634ae0eaf8c1cbef1c10eafd0d902c3d20a910a9e",
+  "source_path": "results/ext1-evaluation-2026-12-07/rows.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/ext1-evaluation-2026-12-07/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4cec7e44016cd032dcb0d7b2b88db09a416ec2840f825f12312623edafb14ee8",
+  "source_path": "results/ext1-evaluation-2026-12-07/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/ext1-evaluation-2026-12-07/verda-job.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_path": "results/ext1-evaluation-2026-12-07/verda-job.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/g3.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ac5e01f375a0eb9ffc7a31feb877413aefd79b48c1a015b1079df30809925595",
+  "source_path": "results/guidance-g3-2026-12-06/g3.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/g3u.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8d60dce021f7b2a0cf1548fbaa9f41da863e12374035c677ba7998eabbb70f74",
+  "source_path": "results/guidance-g3-2026-12-06/g3u.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/rows.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "792f7bfa8c29061d53ef3d98338010d14b4d98d6c59c4e5121c13335151e0c43",
+  "source_path": "results/guidance-g3-2026-12-06/rows.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8bc53f6c35249e1108044e1d773f506bff096d83725a7cd4c863dde376de6c9e",
+  "source_path": "results/guidance-g3-2026-12-06/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/usefulness.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b7cf5c792686521c703c4985c16ffd3526e698b17b8350268b10b7b82f64b56d",
+  "source_path": "results/guidance-g3-2026-12-06/usefulness.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/guidance-g3-2026-12-06/verda-job.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_path": "results/guidance-g3-2026-12-06/verda-job.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/headroom51-2026-12-06/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6eada86400a9d21d7247731a5e0d6cdea342161720b7ae35bdbd5ec8b9e6eaf5",
+  "source_path": "results/headroom51-2026-12-06/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/law-mine2-2026-12-06/COND.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "29c7b629fd7249c9ace591f3e86b025a7b873385ab9d55d58f58391ff164621b",
+  "source_path": "results/law-mine2-2026-12-06/COND.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/law-mine2-2026-12-06/HO.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e37b4a81c8b4457d0656a911f0f226c1abd2c5b2830b9aaa2c1add99a93f35b3",
+  "source_path": "results/law-mine2-2026-12-06/HO.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/law-mine2-2026-12-06/LIST2.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5350bfd43a0082a2eb4f19fc284b8147f20ddf3af0d928be3a227a1d99ede760",
+  "source_path": "results/law-mine2-2026-12-06/LIST2.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/law-mine2-2026-12-06/NUM.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5a6f954042a4f56b509fe8ae67c40e33a48ced9bfba68fe7eea1f1123591e980",
+  "source_path": "results/law-mine2-2026-12-06/NUM.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/ob2-factorial-2026-12-02/laws.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5e7cc5875b4aa60e4dc4c8f8a628e94054b426e17d99dd146b4dcc8e2db8a089",
+  "source_path": "results/ob2-factorial-2026-12-02/laws.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/arm-ANTICIPATED.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c7d4a8f409cc653dc88aa42c2aa1d3c80a3f79b188beff17b14e45dbce46c76f",
+  "source_path": "results/procedure-search1-2026-12-06/arm-ANTICIPATED.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/arm-EVOLUTION.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e5a1d4ce65ea1b2bb759a2583bbd090270969ded03c309faa8b85f6b8970aee3",
+  "source_path": "results/procedure-search1-2026-12-06/arm-EVOLUTION.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/arm-EXPERIENCE.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fd472ba54d97832d3664d23a90344e553edf2049cf6bac650d6f515d4876da61",
+  "source_path": "results/procedure-search1-2026-12-06/arm-EXPERIENCE.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/arm-FIXED.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "aee49456cc5ad071922642ffd3b6d7c693b11ab3e51582001b28b61a81ccc44a",
+  "source_path": "results/procedure-search1-2026-12-06/arm-FIXED.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/arm-RANDOM.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d2c8d4917f4b2e3d0417503c7fd271129ccac243bbee6c246631924163f6a4e0",
+  "source_path": "results/procedure-search1-2026-12-06/arm-RANDOM.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-ANTICIPATED.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1d4f4273f90f6fa84c69d2bbad7419aa0676184b2c1f84d6ced4004bf3448fc4",
+  "source_path": "results/procedure-search1-2026-12-06/log-ANTICIPATED.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-EVOLUTION.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "65ad49dd79c69ffa06543b79c6c129ee136b2b6415c3aadd79ecbdbf69216a2a",
+  "source_path": "results/procedure-search1-2026-12-06/log-EVOLUTION.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-EXPERIENCE.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "44b740944ccbd1f178dcf9765602d601c585f07e05ce93cab15f091ebf63ad2b",
+  "source_path": "results/procedure-search1-2026-12-06/log-EXPERIENCE.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-FIXED.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "10873548e6a40c1cd8d791042c72ae52409ffeee46ce01edde001eb39ab9a817",
+  "source_path": "results/procedure-search1-2026-12-06/log-FIXED.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-RANDOM.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "29b593c63f7fe38a07902578d876598d2da27322c31e5ad78ea75aa9e1f39de0",
+  "source_path": "results/procedure-search1-2026-12-06/log-RANDOM.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/log-judge.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8b5f77875e8660d764b9a98c77f879f127ed0a32a6f4c9674b2056aa273ac194",
+  "source_path": "results/procedure-search1-2026-12-06/log-judge.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-2026-12-06/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "0a1e19a67bf6d0b34eab885a8e7e719571665d6aa908f156468507ddbaa2ef8b",
+  "source_path": "results/procedure-search1-2026-12-06/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/arm-ANTICIPATED.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c7d4a8f409cc653dc88aa42c2aa1d3c80a3f79b188beff17b14e45dbce46c76f",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/arm-ANTICIPATED.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/arm-EVOLUTION.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e5a1d4ce65ea1b2bb759a2583bbd090270969ded03c309faa8b85f6b8970aee3",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/arm-EVOLUTION.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/arm-EXPERIENCE.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fd472ba54d97832d3664d23a90344e553edf2049cf6bac650d6f515d4876da61",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/arm-EXPERIENCE.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/arm-FIXED.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "aee49456cc5ad071922642ffd3b6d7c693b11ab3e51582001b28b61a81ccc44a",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/arm-FIXED.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/arm-RANDOM.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d2c8d4917f4b2e3d0417503c7fd271129ccac243bbee6c246631924163f6a4e0",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/arm-RANDOM.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/log-judge.txt": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1a4b4a774bcfc3d29db6ca13fcdaf7820dcdab0f57f9955d6b970dc61c491aa8",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/log-judge.txt",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/procedure-search1-rejudge-quiet-2026-12-06/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "683a374fa25cfc0d49c47fbf6251f2689cdecf7063f014ed9314474c19c2f4ab",
+  "source_path": "results/procedure-search1-rejudge-quiet-2026-12-06/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/prop1-v2-2026-12-02/run.log": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "09ddd9fbc340bca26dc64674df6971d31a6b539f023bd6f79b44eefcaabc6f5b",
+  "source_path": "results/prop1-v2-2026-12-02/run.log",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/prop1-v2-2026-12-02/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b69db6e602637f29c0157d45bcb05fb52c9c3e0666257e25bb368423019d7551",
+  "source_path": "results/prop1-v2-2026-12-02/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/prop1-v2-2026-12-02/witnesses.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4dd72670ef03a770a8ca048aa5d255036f863ca4b56c02ea33503f03e71e5a1c",
+  "source_path": "results/prop1-v2-2026-12-02/witnesses.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/rule-list-functions-manifest-2026-12-05/manifest.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4b57175ab26b1b3a4063a2ffd3f683a68153a11f331066b961e2d51b391adf0b",
+  "source_path": "results/rule-list-functions-manifest-2026-12-05/manifest.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/rule-list-functions-manifest-2026-12-05/sanitized_hashes.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "22d4ba6bd1389d82f0e5b9141172e1dce9aac356e64683f4939a7b50e44d6637",
+  "source_path": "results/rule-list-functions-manifest-2026-12-05/sanitized_hashes.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/rule-list-functions-manifest-2026-12-05/split.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f7db675198d6d4c9cc77b91fcf2c046290d037f6a91f8328fbcfeeb439e18c6d",
+  "source_path": "results/rule-list-functions-manifest-2026-12-05/split.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/sc-development-2026-12-07/rows.jsonl": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "50ed7b88e95cea65084e3628c127eef64bc5f62789e93a57a125eb3b32ae5a47",
+  "source_path": "results/sc-development-2026-12-07/rows.jsonl",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/sc-development-2026-12-07/summary.json": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "507c6eebefd5033aca2218d4f6826b2a7d52477477aec239f7c6e4d87c2040ef",
+  "source_path": "results/sc-development-2026-12-07/summary.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/v3/demo/native/native_01cd3bdb79065404.c": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a627c24b28bd05128fdba0c8cd2df572aa836ef6857a79e2e8f055627b0d27c1",
+  "source_path": "results/v3/demo/native/native_01cd3bdb79065404.c",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/results/v3/demo/native/native_01cd3bdb79065404.wasm": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "45db7d5b5fd8decd2863aef365d7b1a679b157dadf53246a57e67544822836b3",
+  "source_path": "results/v3/demo/native/native_01cd3bdb79065404.wasm",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_antiunify.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "81f3e3d9ac8bb5387f926e0bcfc4a31c046c49eebe4907bd5f47e01ebc101b1a",
+  "source_path": "tests/test_antiunify.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_audit.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4b10764b0ca05b86c6fe8fb54c6458db1fccca6e0f3e9ca639065b1af4878d1f",
+  "source_path": "tests/test_audit.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_backward.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a812ade2da709f6e13e532d3929ebb8f9c663579ab6a83eb3189b4bda59eb8e4",
+  "source_path": "tests/test_backward.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_complete.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "07011a027fbeef1a226e32eeaeb857f34a955830c25273314146c26b60b6161c",
+  "source_path": "tests/test_complete.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_construction.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "889cad7317a96037b40da97c361c138836c3138b60038dd167ca902f4f172df9",
+  "source_path": "tests/test_construction.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_cosmos.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "765b076b60367b788638520a2308f9336be6bab226489c4a5c5f611ada0605b9",
+  "source_path": "tests/test_cosmos.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_decompose.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "01f3fc8e46c2efdb7e332c569368f230ef39629e2f5fe4cff2e9ef31c189df6f",
+  "source_path": "tests/test_decompose.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_decompose2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "92f1b6b62e7ba1a487c06d1a25621372e6a4824dc27c1dd93719abb7fda8ff73",
+  "source_path": "tests/test_decompose2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_domain_checks.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a08536744f4d0db970e960148e1a5c04f820dcfe9bfcd8287e5ff0d1e577796d",
+  "source_path": "tests/test_domain_checks.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_domains.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fc8a1cde70c0b805968106e1735d2bb1c31302f082efd18dc14f572b781989d5",
+  "source_path": "tests/test_domains.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_eh2a.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c414ef60acc6d9ed5c43cb92a80224b2dd6eec8722d17748ca12c0eb2d86aec0",
+  "source_path": "tests/test_eh2a.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_eh2a1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ee0030cca934e7df6c036323b86f9597f17b8728e6a952609728c32bad273e38",
+  "source_path": "tests/test_eh2a1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_eh_robust.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1ebe4a43a8ec14f417b489eb7c52b38ab1dda5a2c019952fb5dd84d92c5d2fe9",
+  "source_path": "tests/test_eh_robust.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_elempool.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "821c943e3595e006c284c7df1a7078d781034231667cf470ebf3c8621e3535aa",
+  "source_path": "tests/test_elempool.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cfa6e41386a951b6c50804a6140ac92b751e424cf797907da43037fd6e14dd90",
+  "source_path": "tests/test_engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_evidence.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cb18d2ac59ada084db0461184c3330c4ec0b92a028f0a26d9d559bcb215771ae",
+  "source_path": "tests/test_evidence.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_exchange.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9315d6d15b46533dd579ddb08b515195dfcec50d7ee871d0a6216a1c995c0b50",
+  "source_path": "tests/test_exchange.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_folds.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "723913324b9ef41321723e15010619b234534081fecd58e41e8be47302f6b23d",
+  "source_path": "tests/test_folds.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_frontier.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "518b1207ab333f4be45405224713969f58b55aadba83436680d35d91af32a909",
+  "source_path": "tests/test_frontier.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_genesis.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e7f21bc443639fdeeab3d7c296bb1e7ae0b1ab63d9ad6ddff15640642cf43411",
+  "source_path": "tests/test_genesis.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_hidden_deps.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ddfbcbe6149ddd9dd546604e4aac6fa141a9a1effaa21cb37ee0506f8912ee17",
+  "source_path": "tests/test_hidden_deps.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ideas.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d078e79c43c778f77f5f38fe94537e11de76bd0bfbd3f58d5c66083a8739c5dc",
+  "source_path": "tests/test_ideas.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ie.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9c39357b02caec7319a1814710905b7b8aa94e6936d9393e919538109067c6bd",
+  "source_path": "tests/test_ie.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ie2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "bef2eaa7474ef36a411397a77439582f238d936e6ad8db4fef700b60f0257202",
+  "source_path": "tests/test_ie2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ie3.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "72c04a65da123fac9935295377ad510b2bd8252e703c060186a3dddcfb3e820c",
+  "source_path": "tests/test_ie3.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_imagination.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1de1179fde4cc2cdc3baa40aaf54b808661bd25e8b638db32de9588b41c00670",
+  "source_path": "tests/test_imagination.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_instruments.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "5056493ab2780d3241c898c4675b537b690652324e230c28c479a403c4136e16",
+  "source_path": "tests/test_instruments.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_lineage.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "cca9f536d1193489c63e50741366f1265d65d46f6ca312dc4a69ff8d20a3e987",
+  "source_path": "tests/test_lineage.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_m4.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "649d0acdc418b989541a4dc766bffae7d00a72a66f7b7f721db1fee29dbc0efa",
+  "source_path": "tests/test_m4.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_market_exchange.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9719e497a8907f6056d335023badcec342744215cc71deb9ccc82be95f9095a5",
+  "source_path": "tests/test_market_exchange.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_memory.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "62bcd46c052e3fa3c8d67ab90f50f7a7955a3d8ccdb1c8050121a33ba9d1b917",
+  "source_path": "tests/test_memory.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ms1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "d606c7d4a01aad9fd338729b471c19dcca3a4a5f87b6f47f9dd3aa7055520f08",
+  "source_path": "tests/test_ms1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ms1_v2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f77c9208be7bce3438fa6491756b056a745aedd3bfaf8de2cdd367654cdf9b84",
+  "source_path": "tests/test_ms1_v2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_numeric.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "762f51f2d9fa927a9321690c35bc75dd454c1ddd4c9195e93ff0e8bd19aff0e6",
+  "source_path": "tests/test_numeric.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_ob1_engine.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "06cf29b921a8c52902ef0d9e1ef41660d40254018e46023355ef135858dc2050",
+  "source_path": "tests/test_ob1_engine.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_organism.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "2b61cacaeb7b9d605dd92a3e346dbe59373ab5cc309ec371e980dedadd0e0ec7",
+  "source_path": "tests/test_organism.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_positional.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "1414e631e484e76b2e4cbef36038349e44fa12f1c2133ce43493c0f9448a7361",
+  "source_path": "tests/test_positional.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_procedures.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "4da4b43a51f8c98ad072e1a993c1a35b63560e91692286d9951495e314c68897",
+  "source_path": "tests/test_procedures.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_programs.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b6581e4c340319e36aa99ae0382b7faf5bada1e713fd54ea347c5c5c5654b19e",
+  "source_path": "tests/test_programs.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_prop1_parity.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f254e5a89ad58532c8d760df04557c420a7f37ffd168ca5d88bf2774db522799",
+  "source_path": "tests/test_prop1_parity.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_pulsar.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "150a930e7ffe8db2b0d501e208baa7f156d84641af599f809d41d214050da065",
+  "source_path": "tests/test_pulsar.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_pulsar_ob1.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "c40b466ce0ad108f6bb7883cda1ef0f7aef4c40346b0af6b463250c346c63ae5",
+  "source_path": "tests/test_pulsar_ob1.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_realdata.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "e2f7628bcb49353aebc01566bced472e06b43dee5186101baa88a3477c391290",
+  "source_path": "tests/test_realdata.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_reasoning.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f81adca5f0c7525f5701cf9bbe5e343336d18a1653b6fcc34fc4a7bf1a024e88",
+  "source_path": "tests/test_reasoning.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_recognition_peer.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "ffdad18b4a595c9f2a699173e151599a2730ae40e19708e1a0e98d93eaad5d95",
+  "source_path": "tests/test_recognition_peer.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_retention.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "8fbf715d2dffee9ca701bbbc391d86f9e5afb00590b809091fcb3639de20f3ab",
+  "source_path": "tests/test_retention.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_schedule.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b1ba0457df148ba9bdc792a1696e6adbeef355053a4c920ad8489a1e42397d72",
+  "source_path": "tests/test_schedule.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_search.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "16301c8369b8566c8b343b051eb99227ad9966bf15d17be7b3b0290bb59487fe",
+  "source_path": "tests/test_search.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_selfknowledge.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "9bf1a1cab5df6ec63dbc789a8ca6629c3190967d5ce741c6e3a4b7b385a4ae2f",
+  "source_path": "tests/test_selfknowledge.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_semantic_cognition.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "96a013ab7e4adc7a1494018d6da2a2d70228d4222871516d33ad9ae5b7961bd8",
+  "source_path": "tests/test_semantic_cognition.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_semantic_memory.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "b23e6f9b7ca18f61c0733fc03a54c22951986cee462b1ac9e7000e70dfb323c7",
+  "source_path": "tests/test_semantic_memory.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_sigma2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "6510796acf3fa4d95dbaea1f217147891d19e4cbd8de4c516bf26d9a330ff472",
+  "source_path": "tests/test_sigma2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_sigma2_synth.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "07575e3c61b549f70b4b69f4390d3d2a226d05ef2df5c7e802473568ec07e923",
+  "source_path": "tests/test_sigma2_synth.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_situations_selfrelate.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "de33650c7a72c409fd34a58e9c67897858a3ff4281c99c414d7e304cba766124",
+  "source_path": "tests/test_situations_selfrelate.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_strict.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "bff2ba52699c3e432dc00feb92ff800f6836d982f5643bd6e7b3482cb08d75ec",
+  "source_path": "tests/test_strict.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_traces.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "fafd305234e1fa6840f2530427d4c6fa2f39bfd577b857e7d2b263a79370dee3",
+  "source_path": "tests/test_traces.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_typed.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a5b311055f1256c7073d994b86854d40240f58f959ffc719fe2eab00b2055b96",
+  "source_path": "tests/test_typed.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tests/test_v2.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "f9af9a980ab9e2ed4ca847f55e5ffd925a3971e3f85ccc511f9a332c35d63146",
+  "source_path": "tests/test_v2.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "engine/tools/capabilities.py": {
+  "commit": "18a151007a81428de09617bad8f1d7f72ad897ee",
+  "ref": "explore/invention-engine",
+  "sha256": "a78dc66ca2171d408a91784a727399852fac00e3534df58ffd8c035855c9256d",
+  "source_path": "tools/capabilities.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-architecture-study/examples/arch_study/p1_policy_vs_enum.py": {
+  "commit": "cb72b9eb2fdbaffd772a1c83277e5ac44dbef5d1",
+  "ref": "explore/architecture-study",
+  "sha256": "14ea7890ce95ee1fd4316509ede0131d1de432b6bfdb4bdd2157acc862f587ac",
+  "source_path": "examples/arch_study/p1_policy_vs_enum.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-architecture-study/examples/arch_study/p1b_reweighted_enum.py": {
+  "commit": "cb72b9eb2fdbaffd772a1c83277e5ac44dbef5d1",
+  "ref": "explore/architecture-study",
+  "sha256": "0118c88471728c5a81e424962073dc0adae7f68274fb7007fad0a2e185363a1a",
+  "source_path": "examples/arch_study/p1b_reweighted_enum.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-architecture-study/results/arch-p1-2026-12-06/summary.md": {
+  "commit": "cb72b9eb2fdbaffd772a1c83277e5ac44dbef5d1",
+  "ref": "explore/architecture-study",
+  "sha256": "edafd1fb8f0869fd6dcf78dba41b703f4e1c36aa5fa4537e1b3ff65974e2a3b7",
+  "source_path": "results/arch-p1-2026-12-06/summary.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-architecture-study/results/arch-p1-2026-12-06/summary_rw.md": {
+  "commit": "cb72b9eb2fdbaffd772a1c83277e5ac44dbef5d1",
+  "ref": "explore/architecture-study",
+  "sha256": "92627360a5dc2b1cab4e018a881c47ace2ab1e591f63d58a9590bcb5653c7751",
+  "source_path": "results/arch-p1-2026-12-06/summary_rw.md",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-multihole/examples/multihole_pilot.py": {
+  "commit": "8874e9a14944c661321f96c941eb830e182eb8a4",
+  "ref": "explore/multihole",
+  "sha256": "dbc504f8bb535adefa359ad837a44ce9ca7de48c9927a896d1678d691c30c18b",
+  "source_path": "examples/multihole_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-multihole/exnihilo/cosmos.py": {
+  "commit": "8874e9a14944c661321f96c941eb830e182eb8a4",
+  "ref": "explore/multihole",
+  "sha256": "7cb9aebb17555d808a7b6c3a451ac455e7ce81a0fd028561fcf2d557c4043f09",
+  "source_path": "exnihilo/cosmos.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-multihole/results/multihole-pilot-2026-12-01/analysis.json": {
+  "commit": "8874e9a14944c661321f96c941eb830e182eb8a4",
+  "ref": "explore/multihole",
+  "sha256": "998cf7492c9b12fa090830f3310766666bc9e234ffea5cb5e9d9362b9338a51c",
+  "source_path": "results/multihole-pilot-2026-12-01/analysis.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-multihole/results/multihole-pilot-2026-12-01/protocol.json": {
+  "commit": "8874e9a14944c661321f96c941eb830e182eb8a4",
+  "ref": "explore/multihole",
+  "sha256": "bd0bb51a543407a5827a52508692e84250471dc52759d3bd13b3d3d38993262d",
+  "source_path": "results/multihole-pilot-2026-12-01/protocol.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-multihole/tests/test_multihole.py": {
+  "commit": "8874e9a14944c661321f96c941eb830e182eb8a4",
+  "ref": "explore/multihole",
+  "sha256": "a280032fe6b0feb97d909e65f2e81f5d9984329ff8484cc5ca9485a640d2bbc3",
+  "source_path": "tests/test_multihole.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/examples/scaffold_pilot.py": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "fd93adab874b32f23a56c562c6794d89348db838093635dad591ebb89b2080a1",
+  "source_path": "examples/scaffold_pilot.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/exnihilo/scaffold.py": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "4e1bd91f72d85cf7b6fc4470976dbe3464e19935ec94cf0f176fc458baefed8f",
+  "source_path": "exnihilo/scaffold.py",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/results/library-ablation-2026-12-01/analysis.json": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "bb8b4a777f2faeb8a02b19ad498a83fcb1f052337533b671b91c315356f4c8aa",
+  "source_path": "results/library-ablation-2026-12-01/analysis.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/results/library-ablation-2026-12-01/protocol.json": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "9061356c3dfdccffd62c0788389e68e45b6272b500688a0bc780a19e47e3c73f",
+  "source_path": "results/library-ablation-2026-12-01/protocol.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/results/scaffold-pilot-2026-12-01/analysis.json": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "b483c56dbbbeb4bcda2f8f54659b69fd549fcf2523bbff1c7750d2ef38fe99cb",
+  "source_path": "results/scaffold-pilot-2026-12-01/analysis.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ },
+ "imported/exnihilo-scaffolding/results/scaffold-pilot-2026-12-01/protocol.json": {
+  "commit": "744dc944a2ad7c5a324defa1dcaf8578815e2b5a",
+  "ref": "explore/scaffolding",
+  "sha256": "618c57fa0f582fb4899eb22ae9ed329b493328e9fb0f0b9d545918917108d7a3",
+  "source_path": "results/scaffold-pilot-2026-12-01/protocol.json",
+  "source_repo": "Gravital-Technologies/ex-nihilo (local clone <home>/source/repos/ex nihilo)"
+ }
+}

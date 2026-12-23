@@ -1,0 +1,30 @@
+{
+ "identity": {
+  "OFF": true,
+  "SUMMARY": true,
+  "DETAILED": true,
+  "DEEP": true
+ },
+ "wall_median_s": {
+  "OFF": 71.33,
+  "SUMMARY": 70.69,
+  "DETAILED": 70.81,
+  "DEEP": 70.98
+ },
+ "overhead_pct": {
+  "OFF": 0.0,
+  "SUMMARY": -0.9,
+  "DETAILED": -0.73,
+  "DEEP": -0.49
+ },
+ "ablation": "{\n \"episodes\": 30,\n \"reproduced_scores\": 21,\n \"replacements_recorded\": 20,\n \"top_features\": [\n  [\n   \"n_higher\",\n   {\n    \"decisions_changed\": 6,\n    \"mean_abs_dp\": 0.202908\n   }\n  ],\n  [\n   \"incumbent\",\n   {\n    \"decisions_changed\": 5,\n    \"mean_abs_dp\": 0.064735\n   }\n  ],\n  [\n   \"group_share\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.086395\n   }\n  ],\n  [\n   \"route_compose1\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.061563\n   }\n  ],\n  [\n   \"bias_task_nvis\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.041445\n   }\n  ],\n  [\n   \"agree\",\n   {\n    \"decisions_changed\": 2,\n    \"mean_abs_dp\": 0.042252\n   }\n  ],\n  [\n   \"probe_agreement\",\n   {\n    \"decisions_changed\": 2,\n    \"mean_abs_dp\": 0.034941\n   }\n  ],\n  [\n   \"log_max_const\",\n   {\n    \"decisions_changed\": 2,\n    \"mean_abs_dp\": 0.031436\n   }\n  ],\n  [\n   \"is_min_size\",\n   {\n    \"decisions_changed\": 2,\n    \"mean_abs_dp\": 0.025602\n   }\n  ],\n  [\n   \"route_bidir\",\n   {\n    \"decisions_changed\": 2,\n    \"mean_abs_dp\": 0.023902\n   }\n  ]\n ],\n \"top_units\": [\n  [\n   \"L0.1\",\n   {\n    \"decisions_changed\": 5,\n    \"mean_abs_dp\": 0.071902\n   }\n  ],\n  [\n   \"L1.0\",\n   {\n    \"decisions_changed\": 5,\n    \"mean_abs_dp\": 0.03095\n   }\n  ],\n  [\n   \"L1.12\",\n   {\n    \"decisions_changed\": 4,\n    \"mean_abs_dp\": 0.046925\n   }\n  ],\n  [\n   \"L0.27\",\n   {\n    \"decisions_changed\": 4,\n    \"mean_abs_dp\": 0.031648\n   }\n  ],\n  [\n   \"L0.10\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.119067\n   }\n  ],\n  [\n   \"L1.3\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.086578\n   }\n  ],\n  [\n   \"L0.14\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.068989\n   }\n  ],\n  [\n   \"L0.3\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.041427\n   }\n  ],\n  [\n   \"L0.18\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.034248\n   }\n  ],\n  [\n   \"L1.10\",\n   {\n    \"decisions_changed\": 3,\n    \"mean_abs_dp\": 0.030289\n   }\n  ]\n ]\n}\n",
+ "mh2v1": {
+  "episodes": 212,
+  "hypotheses": 250,
+  "support_lost": 201,
+  "multi_source_before": 217,
+  "multi_source_after": 26,
+  "group_share_after_eq_1_over_n": 212,
+  "episodes_support_differed_but_verifier_saw_equal": 23
+ }
+}

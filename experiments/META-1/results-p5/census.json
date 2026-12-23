@@ -1,0 +1,199 @@
+{
+ "familiar_memory_solves": 321,
+ "their_units_ref_s": 973.4,
+ "all_hidden_valid_units_ref_s": 2162.9,
+ "census_solves": 199,
+ "census_units_ref_s": 605.6,
+ "families": {
+  "extra<=2": {
+   "solves": 149,
+   "units_ref_s": 401.6,
+   "share_of_census_units": 0.663,
+   "share_of_all_hidden_valid_units": 0.186
+  },
+  "extra<=3": {
+   "solves": 154,
+   "units_ref_s": 433.5,
+   "share_of_census_units": 0.716,
+   "share_of_all_hidden_valid_units": 0.2
+  },
+  "extra<=4": {
+   "solves": 155,
+   "units_ref_s": 438.5,
+   "share_of_census_units": 0.724,
+   "share_of_all_hidden_valid_units": 0.203
+  },
+  "in_body": {
+   "solves": 39,
+   "units_ref_s": 178.2,
+   "share_of_census_units": 0.294,
+   "share_of_all_hidden_valid_units": 0.082
+  },
+  "m_arg": {
+   "solves": 123,
+   "units_ref_s": 362.8,
+   "share_of_census_units": 0.599,
+   "share_of_all_hidden_valid_units": 0.168
+  },
+  "m_op": {
+   "solves": 108,
+   "units_ref_s": 267.4,
+   "share_of_census_units": 0.442,
+   "share_of_all_hidden_valid_units": 0.124
+  },
+  "m_op:builtin": {
+   "solves": 52,
+   "units_ref_s": 175.2,
+   "share_of_census_units": 0.289,
+   "share_of_all_hidden_valid_units": 0.081
+  },
+  "m_op:library": {
+   "solves": 6,
+   "units_ref_s": 28.2,
+   "share_of_census_units": 0.047,
+   "share_of_all_hidden_valid_units": 0.013
+  },
+  "m_op:memory": {
+   "solves": 50,
+   "units_ref_s": 64.1,
+   "share_of_census_units": 0.106,
+   "share_of_all_hidden_valid_units": 0.03
+  },
+  "mem_mem": {
+   "solves": 44,
+   "units_ref_s": 63.3,
+   "share_of_census_units": 0.105,
+   "share_of_all_hidden_valid_units": 0.029
+  },
+  "none": {
+   "solves": 7,
+   "units_ref_s": 6.8,
+   "share_of_census_units": 0.011,
+   "share_of_all_hidden_valid_units": 0.003
+  },
+  "op_m": {
+   "solves": 55,
+   "units_ref_s": 81.1,
+   "share_of_census_units": 0.134,
+   "share_of_all_hidden_valid_units": 0.037
+  },
+  "op_m:builtin": {
+   "solves": 18,
+   "units_ref_s": 14.4,
+   "share_of_census_units": 0.024,
+   "share_of_all_hidden_valid_units": 0.007
+  },
+  "op_m:library": {
+   "solves": 5,
+   "units_ref_s": 30.9,
+   "share_of_census_units": 0.051,
+   "share_of_all_hidden_valid_units": 0.014
+  },
+  "op_m:memory": {
+   "solves": 32,
+   "units_ref_s": 35.8,
+   "share_of_census_units": 0.059,
+   "share_of_all_hidden_valid_units": 0.017
+  }
+ },
+ "program_unknown": 122,
+ "ranking": {
+  "one_step": {
+   "solves": 137,
+   "units_ref_s": 324.5,
+   "share_of_all_hidden_valid_units": 0.15
+  },
+  "one_step_top1": {
+   "solves": 53,
+   "units_ref_s": 132.4,
+   "share_of_all_hidden_valid_units": 0.061
+  },
+  "one_step_top3": {
+   "solves": 93,
+   "units_ref_s": 220.9,
+   "share_of_all_hidden_valid_units": 0.102
+  },
+  "one_step_top5": {
+   "solves": 110,
+   "units_ref_s": 249.3,
+   "share_of_all_hidden_valid_units": 0.115
+  }
+ },
+ "examples": {
+  "op_m": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_tail\", [\"d_mebab42864a\", [\"input\"]]]"
+  ],
+  "m_op:memory": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"reverse\", [\"d_m0ae2a8ef48\", [\"d_mf5065d4767\", [\"input\"]]]]"
+  ],
+  "m_arg": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_m0ae2a8ef48\", [\"d_tail\", [\"input\"]]]"
+  ],
+  "extra<=2": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_tail\", [\"d_mebab42864a\", [\"input\"]]]"
+  ],
+  "mem_mem": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_me3b3eed5d5\", [\"d_m0ae2a8ef48\", [\"input\"]]]"
+  ],
+  "extra<=4": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_tail\", [\"d_mebab42864a\", [\"input\"]]]"
+  ],
+  "m_op": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_m0ae2a8ef48\", [\"d_tail\", [\"input\"]]]"
+  ],
+  "op_m:memory": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_me3b3eed5d5\", [\"d_m0ae2a8ef48\", [\"input\"]]]"
+  ],
+  "extra<=3": [
+   "[\"d_m0ae2a8ef48\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_mebab42864a\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_tail\", [\"d_mebab42864a\", [\"input\"]]]"
+  ],
+  "op_m:builtin": [
+   "[\"d_tail\", [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"d_scan\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_tail\", [\"d_m3a6e96986e\", [\"input\"]]]"
+  ],
+  "m_op:builtin": [
+   "[\"d_m0ae2a8ef48\", [\"d_tail\", [\"input\"]]]",
+   "[\"d_every2\", [\"d_me3b3eed5d5\", [\"d_scan\", [\"input\"]]]]",
+   "[\"d_every2\", [\"d_me3b3eed5d5\", [\"unique\", [\"input\"]]]]"
+  ],
+  "m_op:library": [
+   "[\"reverse\", [\"d_snoc\", [\"reverse\", [\"d_m0ae2a8ef48\", [\"d_l2aea12a4\", [\"input\"]]]], [\"subtract\", [\"d_head\", [\"d_l2aea12a4\", [\"input\"]]], [\"d_min\", [\"input\"]]]]]",
+   "[\"h_map\", [\"d_fdiv\", [\"input\"], [\"d_k2\", [\"input\"]]], [\"d_m5dea34d377\", [\"d_le3b3eed5\", [\"input\"]]]]",
+   "[\"d_m8fcdb6350c\", [\"d_l1c758f32\", [\"input\"]]]"
+  ],
+  "none": [
+   "[\"reverse\", [\"reverse\", [\"d_cons\", [\"d_last\", [\"d_mee0d81b0b5\", [\"input\"]]], [\"d_l2aea12a4\", [\"d_m0ae2a8ef48\", [\"input\"]]]]]]",
+   "[\"reverse\", [\"d_snoc\", [\"d_cons\", [\"d_k0\", [\"input\"]], [\"d_m3ba274e845\", [\"d_m3a6e96986e\", [\"input\"]]]], [\"subtract\", [\"d_max\", [\"input\"]], [\"d_last\", [\"d_m3a6e",
+   "[\"reverse\", [\"reverse\", [\"d_cons\", [\"d_k0\", [\"input\"]], [\"d_scan\", [\"d_m3ed5384d3a\", [\"input\"]]]]]]"
+  ],
+  "in_body": [
+   "[\"h_map\", [\"d_fdiv\", [\"input\"], [\"d_k2\", [\"input\"]]], [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"h_map\", [\"add\", [\"input\"], [\"d_k4\", [\"input\"]]], [\"d_mebab42864a\", [\"input\"]]]",
+   "[\"h_map\", [\"d_mul\", [\"input\"], [\"d_k7\", [\"input\"]]], [\"d_mebab42864a\", [\"input\"]]]"
+  ],
+  "op_m:library": [
+   "[\"d_l5dea34d3\", [\"d_me3b3eed5d5\", [\"input\"]]]",
+   "[\"d_lf89c8b4c\", [\"d_m0ae2a8ef48\", [\"input\"]]]",
+   "[\"d_l5dea34d3\", [\"d_me3b3eed5d5\", [\"input\"]]]"
+  ]
+ }
+}

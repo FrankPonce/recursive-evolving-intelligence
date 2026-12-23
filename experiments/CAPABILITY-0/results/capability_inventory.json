@@ -1,0 +1,4806 @@
+{
+ "diagnostic": "CAPABILITY-0 operator inventory (machine-generated; development state)",
+ "stages": {
+  "language": {
+   "operators": 39,
+   "strict": null
+  },
+  "deduce": {
+   "operators": 66,
+   "strict": null
+  },
+  "bidir": {
+   "operators": 66,
+   "strict": null
+  },
+  "store": {
+   "operators": 66,
+   "strict": null
+  },
+  "recall": {
+   "operators": 66,
+   "strict": null
+  },
+  "consolidate": {
+   "operators": 66,
+   "strict": null
+  },
+  "reibest:macfac-v1": {
+   "operators": 76,
+   "strict": "strict-v1"
+  },
+  "reibest:conceptgraph-v1": {
+   "operators": 76,
+   "strict": "strict-v1"
+  },
+  "reibest:decompose-v1": {
+   "operators": 76,
+   "strict": "strict-v1"
+  },
+  "reibest:decompose-v2": {
+   "operators": 76,
+   "strict": "strict-v1"
+  },
+  "reibest:decompose-v2-nd": {
+   "operators": 76,
+   "strict": "strict-v1"
+  }
+ },
+ "operators": {
+  "abs": {
+   "kind": "first-order",
+   "inputs": [
+    "number"
+   ],
+   "output": "number",
+   "module": "builtins",
+   "definition": "abs",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "abs",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "add": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.cosmos",
+   "definition": "'add':(('number','number'),'number',lambda a,b:a+b),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "add",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "adjacent": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def pairs(x):return [[a,b] for a,b in zip(x,x[1:])]",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "adjacent",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "chars": {
+   "kind": "first-order",
+   "inputs": [
+    "text"
+   ],
+   "output": "list",
+   "module": "builtins",
+   "definition": "list",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "chars",
+    [
+     "render",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "columns": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "record",
+   "module": "exnihilo.cosmos",
+   "definition": "def columns(x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": null,
+   "note": "no generated witness executes in the home stage"
+  },
+  "concat": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'concat':(('list','list'),'list',lambda a,b:a+b),'intersect':(('list','list'),'list',join),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "concat",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_cons": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_cons': (('number', 'list'), 'list', lambda v, x: [v] + x),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_cons",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_div": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.strict",
+   "definition": "def run(*args):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "d_div",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "Python path (operator not native here)",
+    "reibest:conceptgraph-v1": "Python path (operator not native here)",
+    "reibest:decompose-v1": "Python path (operator not native here)",
+    "reibest:decompose-v2": "Python path (operator not native here)",
+    "reibest:decompose-v2-nd": "Python path (operator not native here)"
+   },
+   "list_to_int_list": false
+  },
+  "d_drop": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "number"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "def _drop(x, n): n = _n(n); return x[max(0, n):] if n is not None else x",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_drop",
+    [
+     "input"
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_even": {
+   "kind": "first-order",
+   "inputs": [
+    "number"
+   ],
+   "output": "bool",
+   "module": "exnihilo.substrates",
+   "definition": "'d_even': (('number',), 'bool', lambda a: a % 2 == 0),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_even",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_every2": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "rei.solver",
+   "definition": "EXTRAS = {'d_every2': (('list',), 'list', lambda x: list(x[::2])),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "d_every2",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored (already a memory: duplicate)",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_fdiv": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "number"
+   ],
+   "output": "number",
+   "module": "rei.solver",
+   "definition": "def _fdiv(a, b):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "d_fdiv",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_floor": {
+   "kind": "first-order",
+   "inputs": [
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.strict",
+   "definition": "def run(*args):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "d_floor",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "Python path (operator not native here)",
+    "reibest:conceptgraph-v1": "Python path (operator not native here)",
+    "reibest:decompose-v1": "Python path (operator not native here)",
+    "reibest:decompose-v2": "Python path (operator not native here)",
+    "reibest:decompose-v2-nd": "Python path (operator not native here)"
+   },
+   "list_to_int_list": false
+  },
+  "d_gt": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "number"
+   ],
+   "output": "bool",
+   "module": "exnihilo.substrates",
+   "definition": "'d_gt': (('number', 'number'), 'bool', lambda a, b: a > b),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_gt",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_head": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "'d_head': (('list',), 'number', lambda x: x[0] if x else (_ for _ in ()).throw(ValueError('empty'))),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_head",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_ifl": {
+   "kind": "first-order",
+   "inputs": [
+    "bool",
+    "list",
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_ifl': (('bool', 'list', 'list'), 'list', lambda c, a, b: a if c else b)}",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_ifl",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_ifn": {
+   "kind": "first-order",
+   "inputs": [
+    "bool",
+    "number",
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "'d_ifn': (('bool', 'number', 'number'), 'number', lambda c, a, b: a if c else b),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_ifn",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_init": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_init': (('list',), 'list', lambda x: x[:-1]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_init",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_k0": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k0",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k1": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k1",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k2": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k2",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k3": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k3",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k4": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k4",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k5": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k5",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k6": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k6",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k7": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k7",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k8": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k8",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_k9": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "A2 = {**A1, **{f'd_k{i}': (('*',), 'number', (lambda i: lambda _: i)(i)) for i in range(10)},",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_k9",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_last": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "'d_last': (('list',), 'number', lambda x: x[-1] if x else (_ for _ in ()).throw(ValueError('empty'))),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_last",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_nsort": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _nsort(x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "d_nsort",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored (already a memory: duplicate)",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_nth": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "def _nth(x, n):",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_nth",
+    [
+     "input"
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_product": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.substrates",
+   "definition": "'d_product': (('list',), 'number', lambda x: __import__('math').prod(_num_list(x)))}",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_product",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "d_scan": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "rei.solver",
+   "definition": "'d_scan': (('list',), 'list', lambda x: [sum(_nums(x)[:i + 1]) for i in range(len(x))]),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "d_scan",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_single": {
+   "kind": "first-order",
+   "inputs": [
+    "number"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_single': (('number',), 'list', lambda v: [v]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_single",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_snoc": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "number"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_snoc': (('list', 'number'), 'list', lambda x, v: x + [v]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_snoc",
+    [
+     "input"
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_tail": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'d_tail': (('list',), 'list', lambda x: x[1:]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_tail",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored (already a memory: duplicate)",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "d_take": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "number"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "def _take(x, n): n = _n(n); return x[:max(0, n)] if n is not None else x",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "d_take",
+    [
+     "input"
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "delta": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'sum':(('list',),'number',lambda x:sum(nums(x))), 'delta':(('list',),'list',lambda x:[b-a for a,b in zip(nums(",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "delta",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored (already a memory: duplicate)",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_filter": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "bool",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_filter",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "zip",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "e_filteri": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "bool",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _filteri(f, x): return [e for i, e in enumerate(x) if _bool(f([i, e]))]",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_filteri",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_filterw": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "bool",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _filterw(f, x): return [x[i] for i in range(len(x)) if _bool(f(_win(x, i)))]",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_filterw",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_fix": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _fix(f, x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_fix",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_fold0": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_fold0",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "e_fold2": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_fold2",
+    [
+     "pair",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "length",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "rejected: not executable in REI context",
+    "library type filter": "rejected: unknown operator",
+    "recall (context.run)": "unknown operator",
+    "activated, called from deduce": "unknown operator",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "n/a (not stored)"
+   }
+  },
+  "e_fold2h": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_fold2h",
+    [
+     "pair",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "length",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "rejected: not executable in REI context",
+    "library type filter": "rejected: unknown operator",
+    "recall (context.run)": "unknown operator",
+    "activated, called from deduce": "unknown operator",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "n/a (not stored)"
+   }
+  },
+  "e_map": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_map",
+    [
+     "input"
+    ],
+    [
+     "zip",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "e_mapi": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _mapi(f, x): return [_num(f([i, e])) for i, e in enumerate(x)]",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_mapi",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_mapn": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_mapn",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "zip",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "rejected: not executable in REI context",
+    "library type filter": "rejected: unknown operator",
+    "recall (context.run)": "unknown operator",
+    "activated, called from deduce": "unknown operator",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "n/a (not stored)"
+   }
+  },
+  "e_mapw": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _mapw(f, x): return [_num(f(_win(x, i))) for i in range(len(x))]",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_mapw",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_reduce": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_reduce",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "e_scan0": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.strict",
+   "definition": "def run(apply, *rest):",
+   "installed_in": [
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "reibest:macfac-v1",
+   "witness": [
+    "e_scan0",
+    [
+     "sum",
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "unknown operator",
+    "bidir": "unknown operator",
+    "store": "unknown operator",
+    "recall": "unknown operator",
+    "consolidate": "unknown operator",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "not installed",
+    "bidir": "not installed",
+    "store": "not installed",
+    "recall": "not installed",
+    "consolidate": "not installed",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "rejected: not executable in REI context",
+    "library type filter": "rejected: unknown operator",
+    "recall (context.run)": "unknown operator",
+    "activated, called from deduce": "unknown operator",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "n/a (not stored)"
+   }
+  },
+  "e_scan2": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _scan2(f, x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_scan2",
+    [
+     "pair",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "length",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "e_scan2h": {
+   "kind": "higher-order",
+   "body_input": "list",
+   "body_output": "list",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.positional",
+   "definition": "def _scan2h(f, x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "e_scan2h",
+    [
+     "pair",
+     [
+      "sum",
+      [
+       "input"
+      ]
+     ],
+     [
+      "length",
+      [
+       "input"
+      ]
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "equal": {
+   "kind": "first-order",
+   "inputs": [
+    "*",
+    "*"
+   ],
+   "output": "bool",
+   "module": "exnihilo.cosmos",
+   "definition": "'equal':(('*','*'),'bool',lambda a,b:dump(a)==dump(b)),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "equal",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "flatten": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'flatten':(('list',),'list',lambda x:[b for a in x for b in (a if isinstance(a,list) else [a])]),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "flatten",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "graph": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "record",
+   "module": "exnihilo.cosmos",
+   "definition": "def graph(x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "graph",
+    [
+     "zip",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "h_filter": {
+   "kind": "higher-order",
+   "body_input": "number",
+   "body_output": "bool",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'h_filter': ('number', 'bool', ('list',), 'list', lambda f, x: [e for e in x if f(e) is True]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "h_filter",
+    [
+     "equal",
+     [
+      "input"
+     ],
+     [
+      "input"
+     ]
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "h_map": {
+   "kind": "higher-order",
+   "body_input": "number",
+   "body_output": "number",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.substrates",
+   "definition": "'h_map': ('number', 'number', ('list',), 'list', lambda f, x: [f(e) for e in x]),",
+   "installed_in": [
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "deduce",
+   "witness": [
+    "h_map",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "unknown operator",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "not installed",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "histogram": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "record",
+   "module": "exnihilo.cosmos",
+   "definition": "def hist(x):return dict(collections.Counter(dump(v) for v in x))",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "histogram",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "intersect": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def join(a,b):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "intersect",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "items": {
+   "kind": "first-order",
+   "inputs": [
+    "record"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'rows':(('record',),'list',rows), 'items':(('record',),'list',lambda x:[[k,x[k]] for k in sorted(x)]),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "items",
+    [
+     "histogram",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "keys": {
+   "kind": "first-order",
+   "inputs": [
+    "record"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'keys':(('record',),'list',lambda x:sorted(x)), 'values':(('record',),'list',lambda x:[x[k] for k in sorted(x)",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "keys",
+    [
+     "histogram",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "length": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "number",
+   "module": "exnihilo.cosmos",
+   "definition": "'length':(('*',),'number',lambda x:len(x) if isinstance(x,(list,dict,str)) else 1),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "length",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "lines": {
+   "kind": "first-order",
+   "inputs": [
+    "text"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def splitlines(x):return x.splitlines()",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "lines",
+    [
+     "render",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "Python path (operator not native here)",
+    "reibest:conceptgraph-v1": "Python path (operator not native here)",
+    "reibest:decompose-v1": "Python path (operator not native here)",
+    "reibest:decompose-v2": "Python path (operator not native here)",
+    "reibest:decompose-v2-nd": "Python path (operator not native here)"
+   },
+   "list_to_int_list": false
+  },
+  "lower": {
+   "kind": "first-order",
+   "inputs": [
+    "text"
+   ],
+   "output": "text",
+   "module": "?",
+   "definition": "lower",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "lower",
+    [
+     "render",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "Python path (operator not native here)",
+    "reibest:conceptgraph-v1": "Python path (operator not native here)",
+    "reibest:decompose-v1": "Python path (operator not native here)",
+    "reibest:decompose-v2": "Python path (operator not native here)",
+    "reibest:decompose-v2-nd": "Python path (operator not native here)"
+   },
+   "list_to_int_list": false
+  },
+  "pair": {
+   "kind": "first-order",
+   "inputs": [
+    "*",
+    "*"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'pair':(('*','*'),'list',lambda a,b:[a,b]),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "pair",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "render": {
+   "kind": "first-order",
+   "inputs": [
+    "*"
+   ],
+   "output": "text",
+   "module": "exnihilo.cosmos",
+   "definition": "def dump(x): return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False)",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "render",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "reverse": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'reverse':(('list',),'list',lambda x:x[::-1]), 'unique':(('list',),'list',unique),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "reverse",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored (already a memory: duplicate)",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "rows": {
+   "kind": "first-order",
+   "inputs": [
+    "record"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def rows(x):",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": null,
+   "note": "no generated witness executes in the home stage"
+  },
+  "sort": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'sort':(('list',),'list',lambda x:sorted(x,key=dump)),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "sort",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "subtract": {
+   "kind": "first-order",
+   "inputs": [
+    "number",
+    "number"
+   ],
+   "output": "number",
+   "module": "exnihilo.cosmos",
+   "definition": "'subtract':(('number','number'),'number',lambda a,b:a-b),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "subtract",
+    [
+     "length",
+     [
+      "input"
+     ]
+    ],
+    [
+     "length",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "sum": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "number",
+   "module": "exnihilo.cosmos",
+   "definition": "'sum':(('list',),'number',lambda x:sum(nums(x))), 'delta':(('list',),'list',lambda x:[b-a for a,b in zip(nums(",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "sum",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  },
+  "unique": {
+   "kind": "first-order",
+   "inputs": [
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def unique(x):return list({dump(v):v for v in x}.values())",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "unique",
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "values": {
+   "kind": "first-order",
+   "inputs": [
+    "record"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'keys':(('record',),'list',lambda x:sorted(x)), 'values':(('record',),'list',lambda x:[x[k] for k in sorted(x)",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "values",
+    [
+     "histogram",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": true,
+   "acquisition": {
+    "store": "stored",
+    "library type filter": "passes",
+    "recall (context.run)": "ok",
+    "activated, called from deduce": "ok",
+    "activated, called from decompose-v1": "ok",
+    "checkpoint restore, recall": "ok"
+   }
+  },
+  "words": {
+   "kind": "first-order",
+   "inputs": [
+    "text"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "def token(x):return x.split()",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "words",
+    [
+     "render",
+     [
+      "input"
+     ]
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "Python path (operator not native here)",
+    "reibest:conceptgraph-v1": "Python path (operator not native here)",
+    "reibest:decompose-v1": "Python path (operator not native here)",
+    "reibest:decompose-v2": "Python path (operator not native here)",
+    "reibest:decompose-v2-nd": "Python path (operator not native here)"
+   },
+   "list_to_int_list": false
+  },
+  "zip": {
+   "kind": "first-order",
+   "inputs": [
+    "list",
+    "list"
+   ],
+   "output": "list",
+   "module": "exnihilo.cosmos",
+   "definition": "'zip':(('list','list'),'list',lambda a,b:[list(t) for t in zip(a,b)]),",
+   "installed_in": [
+    "language",
+    "deduce",
+    "bidir",
+    "store",
+    "recall",
+    "consolidate",
+    "reibest:macfac-v1",
+    "reibest:conceptgraph-v1",
+    "reibest:decompose-v1",
+    "reibest:decompose-v2",
+    "reibest:decompose-v2-nd"
+   ],
+   "home_stage": "language",
+   "witness": [
+    "zip",
+    [
+     "input"
+    ],
+    [
+     "input"
+    ]
+   ],
+   "execution": {
+    "language": "ok",
+    "deduce": "ok",
+    "bidir": "ok",
+    "store": "ok",
+    "recall": "ok",
+    "consolidate": "ok",
+    "reibest:macfac-v1": "ok",
+    "reibest:conceptgraph-v1": "ok",
+    "reibest:decompose-v1": "ok",
+    "reibest:decompose-v2": "ok",
+    "reibest:decompose-v2-nd": "ok"
+   },
+   "native": {
+    "language": "native",
+    "deduce": "native",
+    "bidir": "native",
+    "store": "native",
+    "recall": "native",
+    "consolidate": "native",
+    "reibest:macfac-v1": "native",
+    "reibest:conceptgraph-v1": "native",
+    "reibest:decompose-v1": "native",
+    "reibest:decompose-v2": "native",
+    "reibest:decompose-v2-nd": "native"
+   },
+   "list_to_int_list": false
+  }
+ },
+ "limits": {
+  "MAX_NODES": 48,
+  "MAX_DEPTH": 9,
+  "fuel per execute (node visits)": 256,
+  "expansion depth limit": 24,
+  "digit-built constant sizes": {
+   "0": 2,
+   "5": 2,
+   "9": 2,
+   "10": 5,
+   "13": 8,
+   "25": 11,
+   "37": 11,
+   "50": 8,
+   "99": 11,
+   "100": 11,
+   "128": 17,
+   "250": 17,
+   "999": 20
+  }
+ }
+}

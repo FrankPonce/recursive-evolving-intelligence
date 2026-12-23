@@ -1,0 +1,125 @@
+{
+ "design": "docs/INVENTION_ENGINE.md 52.6",
+ "experience": {
+  "CA2": {
+   "tasks": 40,
+   "fit_visible": 24
+  },
+  "NUM": {
+   "tasks": 40,
+   "fit_visible": 40
+  },
+  "LIST2": {
+   "tasks": 40,
+   "fit_visible": 39
+  },
+  "COND": {
+   "tasks": 5,
+   "fit_visible": 5
+  }
+ },
+ "judge_tasks": {
+  "in-distribution": 90,
+  "HO (withheld)": 30,
+  "RULE (diagnostic)": 50
+ },
+ "selector_cpu": 0.022,
+ "picks": {
+  "CA2->uniform": 6,
+  "CA2->CA2": 23,
+  "CA2->LIST2": 1,
+  "NUM->NUM": 25,
+  "NUM->uniform": 5,
+  "LIST2->uniform": 15,
+  "LIST2->LIST2": 11,
+  "LIST2->CA2": 4,
+  "HO->NUM": 24,
+  "HO->uniform": 3,
+  "HO->LIST2": 3,
+  "RULE->LIST2": 23,
+  "RULE->uniform": 18,
+  "RULE->CA2": 9
+ },
+ "arms": {
+  "G0": {
+   "in-distribution": 75,
+   "HO (withheld)": 24,
+   "RULE (diagnostic)": 16,
+   "by_source": {
+    "CA2": 21,
+    "NUM": 30,
+    "LIST2": 24,
+    "COND": 0,
+    "HO": 24,
+    "RULE": 16
+   },
+   "cpu": 870.3,
+   "visible_only": 6
+  },
+  "G2-ALL": {
+   "in-distribution": 77,
+   "HO (withheld)": 24,
+   "RULE (diagnostic)": 15,
+   "by_source": {
+    "CA2": 23,
+    "NUM": 30,
+    "LIST2": 24,
+    "COND": 0,
+    "HO": 24,
+    "RULE": 15
+   },
+   "cpu": 933.0,
+   "visible_only": 6
+  },
+  "G3-count": {
+   "in-distribution": 79,
+   "HO (withheld)": 24,
+   "RULE (diagnostic)": 14,
+   "by_source": {
+    "CA2": 23,
+    "NUM": 30,
+    "LIST2": 26,
+    "COND": 0,
+    "HO": 24,
+    "RULE": 14
+   },
+   "cpu": 945.1,
+   "visible_only": 4
+  },
+  "SPLIT": {
+   "in-distribution": 75,
+   "HO (withheld)": 24,
+   "RULE (diagnostic)": 15,
+   "by_source": {
+    "CA2": 21,
+    "NUM": 30,
+    "LIST2": 24,
+    "COND": 0,
+    "HO": 24,
+    "RULE": 15
+   },
+   "cpu": 846.8,
+   "visible_only": 6
+  },
+  "G0-2x": {
+   "in-distribution": 76,
+   "HO (withheld)": 24,
+   "RULE (diagnostic)": 16,
+   "by_source": {
+    "CA2": 22,
+    "NUM": 30,
+    "LIST2": 24,
+    "COND": 0,
+    "HO": 24,
+    "RULE": 16
+   },
+   "cpu": 1274.7,
+   "visible_only": 6
+  }
+ },
+ "reading": {
+  "1_in_distribution_within_5pct_of_G2": true,
+  "2_no_negative_transfer": true,
+  "3_selection_adds_value": true
+ }
+}

@@ -1,0 +1,72 @@
+
+=== 2026-12-21T08:59:09Z [0 min] 0 data
+
+=== 2026-12-21T08:59:09Z [0 min] 1 native build
+📦 Built wheel for abi3 Python ≥ 3.12 to dist/rei_native-0.0.1-cp312-abi3-manylinux_2_34_x86_64.whl
+
+=== 2026-12-21T08:59:14Z [0 min] 2 unit gate
+OK
+OK
+workers (one per physical core): 8; portfolio layout: 2 workers x 4 cores
+specialists measured: cond
+
+=== 2026-12-21T09:04:58Z [5 min] 3 no specialist, work 10 s, 8 workers x 1 core: rows vs main
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 legacy-256: tasks 592 vs 592: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+dev83 legacy-256: tasks 77 vs 77: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 28, "hidden_valid": 27, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+sm55 legacy-256: tasks 55 vs 55: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 177, "hidden_valid": 175, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+dev592 seq-8192: tasks 592 vs 592: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 24, "wrong_fit": 6, "compiled_disagree": 0, "errors": 0}}
+dev83 seq-8192: tasks 77 vs 77: ROWS IDENTICAL
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+sm55 seq-8192: tasks 55 vs 55: ROWS IDENTICAL
+
+=== 2026-12-21T09:10:53Z [11 min] 4 specialists (cond) vs none, seq-8192, 8 workers x 1 core: fixed work and fixed latency
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 176, "hidden_valid": 174, "wrong_fit": 2, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 491} accepted {'cond': 53} ; displacement > 0 in 578 rows
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 35, "hidden_valid": 23, "wrong_fit": 7, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 47} accepted {'cond': 1} ; displacement > 0 in 72 rows
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 37, "hidden_valid": 36, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 22} accepted {'cond': 4} ; displacement > 0 in 45 rows
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 198, "hidden_valid": 193, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 198, "hidden_valid": 193, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 451} accepted {'cond': 36} ; displacement > 0 in 571 rows
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 30, "wrong_fit": 12, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 37} accepted {'cond': 1} ; displacement > 0 in 70 rows
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 42, "hidden_valid": 42, "wrong_fit": 0, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 55, "visible_fit": 43, "hidden_valid": 42, "wrong_fit": 1, "compiled_disagree": 0, "errors": 0}}
+  specialists ran {'cond': 18} accepted {'cond': 6} ; displacement > 0 in 55 rows
+
+=== 2026-12-21T09:32:49Z [33 min] 5 portfolio with the selector vs serial, wall 10 s, 2 workers x 4 cores, seq-8192
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 47, "hidden_valid": 31, "wrong_fit": 11, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 50, "hidden_valid": 35, "wrong_fit": 10, "compiled_disagree": 0, "errors": 0}}
+  portfolio solves 77 / 77 ; selected 77 ; replaced by the selector 10 ; winners {'decompose-v1': 3, None: 34, 'bidir': 7, 'compose1': 28, 'deduce': 5}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 198, "hidden_valid": 193, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 592, "visible_fit": 201, "hidden_valid": 196, "wrong_fit": 5, "compiled_disagree": 0, "errors": 0}}
+  portfolio solves 592 / 592 ; selected 592 ; replaced by the selector 22 ; winners {'deduce': 68, 'compose1': 112, None: 392, 'bidir': 8, 'conceptgraph-v1': 6, 'macfac-v1': 5, 'decompose-v1': 1}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 34, "hidden_valid": 22, "wrong_fit": 7, "compiled_disagree": 0, "errors": 0}}
+{"NEW+ALL+M2r+W2": {"tasks": 77, "visible_fit": 34, "hidden_valid": 22, "wrong_fit": 7, "compiled_disagree": 0, "errors": 0}}
+portfolio determinism (fork vs seq, work budget): tasks 77 vs 77: ROWS IDENTICAL
+
+=== 2026-12-21T10:58:17Z [119 min] VERDICT
+(a) no specialist: rows identical to main on 6 runs: True
+    work dev592: hidden-valid none 175 specialists 174; wrong fits none 2 specialists 2
+    work dev83: hidden-valid none 24 specialists 23; wrong fits none 6 specialists 7
+    work sm55: hidden-valid none 36 specialists 36; wrong fits none 1 specialists 1
+(b) fixed work: not lower on any set, higher in total: False
+    wall dev592: hidden-valid none 193 specialists 193; wrong fits none 5 specialists 5
+    wall dev83: hidden-valid none 31 specialists 30; wrong fits none 11 specialists 12
+    wall sm55: hidden-valid none 42 specialists 42; wrong fits none 0 specialists 1
+(c) fixed latency (wall): not lower on any set, higher in total: False
+specialists measured: cond (POLY absent on this branch: the POLY part of the rule is pending)
+SCHEDULER VERDICT: DO NOT ADOPT (rule not met); the scheduler stays with no specialist by default
+    portfolio wall dev83: hidden-valid serial 31 portfolio 35; wrong fits serial 11 portfolio 10
+    portfolio wall dev592: hidden-valid serial 193 portfolio 196; wrong fits serial 5 portfolio 5
+(i) hidden-valid higher in total, not lower on any set: True; (ii) wrong fits not higher on any set: True; (iii) identity: True; (iv) unit gate: True
+portfolio determinism under the work budget (fork vs seq; requirement): tasks 77 vs 77: ROWS IDENTICAL
+PORTFOLIO VERDICT: PORTFOLIO (WITH THE SELECTOR) DEFAULT FOR MULTI-CORE LAYOUTS (rule met)
+SCHEDULER2 DONE in 119 min

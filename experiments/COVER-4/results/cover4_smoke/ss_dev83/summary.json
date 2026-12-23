@@ -1,0 +1,124 @@
+{
+ "arms": {
+  "NEW+ALL+M2r+W2": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 2.2,
+   "cpu_s": 2.2,
+   "units": 228355634780,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVERs)": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 0.3,
+   "cpu_s": 0.3,
+   "units": 206428339032,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  },
+  "NEW+ALL+M2r+W2+D(COVER4)": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 0.2,
+   "cpu_s": 0.2,
+   "units": 206428339032,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  },
+  "NEW+ALL+M2r+W2+COVER4": {
+   "tasks": 6,
+   "visible_fit": 4,
+   "hidden_valid": 1,
+   "wrong_fit": 3,
+   "compiled_disagree": 0,
+   "errors": 0,
+   "compile_errors": 0,
+   "wall_s": 0.3,
+   "cpu_s": 0.3,
+   "units": 206415338168,
+   "by_src": {
+    "dev_native_all.jsonl": 1
+   },
+   "via": {
+    "compose1": 1,
+    "const1": 0
+   }
+  }
+ },
+ "workers": [
+  {
+   "worker": 0,
+   "rss_peak_mb": 74.4,
+   "ok": true
+  },
+  {
+   "worker": 1,
+   "rss_peak_mb": 74.2,
+   "ok": true
+  },
+  {
+   "worker": 2,
+   "rss_peak_mb": 74.1,
+   "ok": true
+  },
+  {
+   "worker": 3,
+   "rss_peak_mb": 74.3,
+   "ok": true
+  },
+  {
+   "worker": 4,
+   "rss_peak_mb": 74.4,
+   "ok": true
+  },
+  {
+   "worker": 5,
+   "rss_peak_mb": 74.2,
+   "ok": true
+  },
+  {
+   "worker": 6,
+   "rss_peak_mb": 74.2,
+   "ok": true
+  },
+  {
+   "worker": 7,
+   "rss_peak_mb": 73.9,
+   "ok": true
+  }
+ ],
+ "wall_total_s": 7.8,
+ "energy_j": "not exposed"
+}

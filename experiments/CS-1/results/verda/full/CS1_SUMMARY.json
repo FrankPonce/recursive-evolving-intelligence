@@ -1,0 +1,853 @@
+{
+ "per_arm": {
+  "BASE": {
+   "C_hidden": 1,
+   "D_hidden": 1,
+   "wrong_fits": 1,
+   "D_wrong_fits": 1,
+   "calls_procedure": 0,
+   "hidden_ids": [
+    "cs1-C-k3",
+    "cs1-D-prefix"
+   ]
+  },
+  "FIXED": {
+   "C_hidden": 4,
+   "D_hidden": 1,
+   "wrong_fits": 1,
+   "D_wrong_fits": 1,
+   "calls_procedure": 3,
+   "hidden_ids": [
+    "cs1-C-count0",
+    "cs1-C-k3",
+    "cs1-C-maxsum",
+    "cs1-C-minsum",
+    "cs1-D-prefix"
+   ]
+  },
+  "TAUGHT": {
+   "C_hidden": 4,
+   "D_hidden": 1,
+   "wrong_fits": 1,
+   "D_wrong_fits": 1,
+   "calls_procedure": 3,
+   "hidden_ids": [
+    "cs1-C-count0",
+    "cs1-C-k3",
+    "cs1-C-maxsum",
+    "cs1-C-minsum",
+    "cs1-D-prefix"
+   ]
+  }
+ },
+ "gains_vs_BASE": {
+  "FIXED": [
+   {
+    "id": "cs1-C-maxsum",
+    "program": "[\"d_max\", [\"d_l79421355\", [\"input\"]]]",
+    "ablation_hidden": null,
+    "established": false
+   },
+   {
+    "id": "cs1-C-minsum",
+    "program": "[\"d_min\", [\"d_l79421355\", [\"input\"]]]",
+    "ablation_hidden": null,
+    "established": false
+   },
+   {
+    "id": "cs1-C-count0",
+    "program": "[\"length\", [\"h_filter\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_l79421355\", [\"input\"]]]]",
+    "ablation_hidden": null,
+    "established": false
+   }
+  ],
+  "TAUGHT": [
+   {
+    "id": "cs1-C-maxsum",
+    "program": "[\"d_max\", [\"d_l430314a4\", [\"input\"]]]",
+    "ablation_hidden": false,
+    "established": true
+   },
+   {
+    "id": "cs1-C-minsum",
+    "program": "[\"d_min\", [\"d_l430314a4\", [\"input\"]]]",
+    "ablation_hidden": false,
+    "established": true
+   },
+   {
+    "id": "cs1-C-count0",
+    "program": "[\"length\", [\"h_filter\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_l430314a4\", [\"input\"]]]]",
+    "ablation_hidden": false,
+    "established": true
+   }
+  ]
+ },
+ "decision": "TEACHING GAIN ESTABLISHED",
+ "lesson_cost": {
+  "units": 1322165407520,
+  "seconds_reference": 13.2216540752,
+  "wall_s": 4.79,
+  "name": "d_l430314a4"
+ },
+ "lesson_constructed": [
+  "loop body from the law: [\"add\", [\"subtract\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]], [\"d_nth\", [\"input\"], [\"d_k1\", [\"input\"]]]]",
+  "initial state: [\"sum\", [\"d_take\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]]",
+  "incoming stream: [\"d_drop\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+  "outgoing stream: [\"d_a0l\", [\"input\"]]",
+  "assembled and verified on all worked cases",
+  "stored as library entry d_l430314a4"
+ ],
+ "lesson_supplied": [
+  "types",
+  "worked cases (6)",
+  "one worked trace",
+  "the update law",
+  "loop form e_zscan and its slot map (language knowledge)"
+ ],
+ "per_task": {
+  "cs1-C-argmax": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-avg": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-count0": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"length\", [\"h_filter\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_l79421355\", [\"input\"]]]]"
+   },
+   "TAUGHT": {
+    "via": "decompose-v1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"length\", [\"h_filter\", [\"d_gt\", [\"input\"], [\"d_k0\", [\"input\"]]], [\"d_l430314a4\", [\"input\"]]]]"
+   }
+  },
+  "cs1-C-count10": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-digits": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-k3": {
+   "BASE": {
+    "via": "deduce",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_tail\", [\"d_init\", [\"e_mapw\", [\"sum\", [\"input\"]], [\"input\"]]]]"
+   },
+   "FIXED": {
+    "via": "deduce",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_tail\", [\"d_init\", [\"e_mapw\", [\"sum\", [\"input\"]], [\"input\"]]]]"
+   },
+   "TAUGHT": {
+    "via": "deduce",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_tail\", [\"d_init\", [\"e_mapw\", [\"sum\", [\"input\"]], [\"input\"]]]]"
+   }
+  },
+  "cs1-C-maxsum": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_max\", [\"d_l79421355\", [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_max\", [\"d_l430314a4\", [\"input\"]]]"
+   }
+  },
+  "cs1-C-minsum": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_min\", [\"d_l79421355\", [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_min\", [\"d_l430314a4\", [\"input\"]]]"
+   }
+  },
+  "cs1-C-sq": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-vowels": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-D-blocks": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-D-distinct": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-D-maxsub": {
+   "BASE": {
+    "via": "conceptgraph-v1",
+    "fit": true,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": "[\"d_max\", [\"e_fold2\", [\"pair\", [\"d_max\", [\"pair\", [\"d_k0\", [\"input\"]], [\"add\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]]]], [\"d_max\", [\"d_init\", [\"input\"]]]], [\"input\"]]]"
+   },
+   "FIXED": {
+    "via": "conceptgraph-v1",
+    "fit": true,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": "[\"d_max\", [\"e_fold2\", [\"pair\", [\"d_max\", [\"pair\", [\"d_k0\", [\"input\"]], [\"add\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]]]], [\"d_max\", [\"d_init\", [\"input\"]]]], [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "conceptgraph-v1",
+    "fit": true,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": "[\"d_max\", [\"e_fold2\", [\"pair\", [\"d_max\", [\"pair\", [\"d_k0\", [\"input\"]], [\"add\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]]]], [\"d_max\", [\"d_init\", [\"input\"]]]], [\"input\"]]]"
+   }
+  },
+  "cs1-D-prefix": {
+   "BASE": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_scan\", [\"input\"]]"
+   },
+   "FIXED": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_scan\", [\"input\"]]"
+   },
+   "TAUGHT": {
+    "via": "compose1",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": false,
+    "program": "[\"d_scan\", [\"input\"]]"
+   }
+  },
+  "cs1-D-winmax": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  }
+ },
+ "scaling_visits": {
+  "BASE": {
+   "cs1-C-k3": [
+    [
+     16,
+     null,
+     true,
+     36
+    ],
+    [
+     32,
+     null,
+     true,
+     68
+    ],
+    [
+     64,
+     null,
+     true,
+     134
+    ],
+    [
+     128,
+     null,
+     true,
+     266
+    ]
+   ],
+   "cs1-D-prefix": [
+    [
+     16,
+     null,
+     true,
+     2
+    ],
+    [
+     32,
+     null,
+     true,
+     3
+    ],
+    [
+     64,
+     null,
+     true,
+     4
+    ],
+    [
+     128,
+     null,
+     true,
+     6
+    ]
+   ],
+   "cs1-D-maxsub": [
+    [
+     16,
+     null,
+     true,
+     211
+    ],
+    [
+     32,
+     null,
+     true,
+     419
+    ],
+    [
+     64,
+     null,
+     true,
+     835
+    ],
+    [
+     128,
+     null,
+     true,
+     1667
+    ]
+   ]
+  },
+  "FIXED": {
+   "cs1-C-maxsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-minsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-k3": [
+    [
+     16,
+     null,
+     true,
+     36
+    ],
+    [
+     32,
+     null,
+     true,
+     68
+    ],
+    [
+     64,
+     null,
+     true,
+     134
+    ],
+    [
+     128,
+     null,
+     true,
+     266
+    ]
+   ],
+   "cs1-C-count0": [
+    [
+     16,
+     3,
+     true,
+     205
+    ],
+    [
+     32,
+     16,
+     true,
+     248
+    ],
+    [
+     64,
+     32,
+     true,
+     478
+    ],
+    [
+     128,
+     64,
+     true,
+     938
+    ]
+   ],
+   "cs1-D-prefix": [
+    [
+     16,
+     null,
+     true,
+     2
+    ],
+    [
+     32,
+     null,
+     true,
+     3
+    ],
+    [
+     64,
+     null,
+     true,
+     4
+    ],
+    [
+     128,
+     null,
+     true,
+     6
+    ]
+   ],
+   "cs1-D-maxsub": [
+    [
+     16,
+     null,
+     true,
+     211
+    ],
+    [
+     32,
+     null,
+     true,
+     419
+    ],
+    [
+     64,
+     null,
+     true,
+     835
+    ],
+    [
+     128,
+     null,
+     true,
+     1667
+    ]
+   ]
+  },
+  "TAUGHT": {
+   "cs1-C-maxsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-minsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-k3": [
+    [
+     16,
+     null,
+     true,
+     36
+    ],
+    [
+     32,
+     null,
+     true,
+     68
+    ],
+    [
+     64,
+     null,
+     true,
+     134
+    ],
+    [
+     128,
+     null,
+     true,
+     266
+    ]
+   ],
+   "cs1-C-count0": [
+    [
+     16,
+     3,
+     true,
+     205
+    ],
+    [
+     32,
+     16,
+     true,
+     248
+    ],
+    [
+     64,
+     32,
+     true,
+     478
+    ],
+    [
+     128,
+     64,
+     true,
+     938
+    ]
+   ],
+   "cs1-D-prefix": [
+    [
+     16,
+     null,
+     true,
+     2
+    ],
+    [
+     32,
+     null,
+     true,
+     3
+    ],
+    [
+     64,
+     null,
+     true,
+     4
+    ],
+    [
+     128,
+     null,
+     true,
+     6
+    ]
+   ],
+   "cs1-D-maxsub": [
+    [
+     16,
+     null,
+     true,
+     211
+    ],
+    [
+     32,
+     null,
+     true,
+     419
+    ],
+    [
+     64,
+     null,
+     true,
+     835
+    ],
+    [
+     128,
+     null,
+     true,
+     1667
+    ]
+   ]
+  }
+ },
+ "errors": []
+}

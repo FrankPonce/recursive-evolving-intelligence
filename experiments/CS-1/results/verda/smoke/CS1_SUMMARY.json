@@ -1,0 +1,269 @@
+{
+ "per_arm": {
+  "BASE": {
+   "C_hidden": 0,
+   "D_hidden": 0,
+   "wrong_fits": 0,
+   "D_wrong_fits": 0,
+   "calls_procedure": 0,
+   "hidden_ids": []
+  },
+  "FIXED": {
+   "C_hidden": 2,
+   "D_hidden": 0,
+   "wrong_fits": 0,
+   "D_wrong_fits": 0,
+   "calls_procedure": 2,
+   "hidden_ids": [
+    "cs1-C-maxsum",
+    "cs1-C-minsum"
+   ]
+  },
+  "TAUGHT": {
+   "C_hidden": 2,
+   "D_hidden": 0,
+   "wrong_fits": 0,
+   "D_wrong_fits": 0,
+   "calls_procedure": 2,
+   "hidden_ids": [
+    "cs1-C-maxsum",
+    "cs1-C-minsum"
+   ]
+  }
+ },
+ "gains_vs_BASE": {
+  "FIXED": [
+   {
+    "id": "cs1-C-maxsum",
+    "program": "[\"d_max\", [\"d_l79421355\", [\"input\"]]]",
+    "ablation_hidden": null,
+    "established": false
+   },
+   {
+    "id": "cs1-C-minsum",
+    "program": "[\"d_min\", [\"d_l79421355\", [\"input\"]]]",
+    "ablation_hidden": null,
+    "established": false
+   }
+  ],
+  "TAUGHT": [
+   {
+    "id": "cs1-C-maxsum",
+    "program": "[\"d_max\", [\"d_l430314a4\", [\"input\"]]]",
+    "ablation_hidden": false,
+    "established": true
+   },
+   {
+    "id": "cs1-C-minsum",
+    "program": "[\"d_min\", [\"d_l430314a4\", [\"input\"]]]",
+    "ablation_hidden": false,
+    "established": true
+   }
+  ]
+ },
+ "decision": "TEACHING GAIN ESTABLISHED",
+ "lesson_cost": {
+  "units": 1322165407520,
+  "seconds_reference": 13.2216540752,
+  "wall_s": 4.9,
+  "name": "d_l430314a4"
+ },
+ "lesson_constructed": [
+  "loop body from the law: [\"add\", [\"subtract\", [\"d_head\", [\"input\"]], [\"d_last\", [\"input\"]]], [\"d_nth\", [\"input\"], [\"d_k1\", [\"input\"]]]]",
+  "initial state: [\"sum\", [\"d_take\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]]",
+  "incoming stream: [\"d_drop\", [\"d_a0l\", [\"input\"]], [\"d_a1n\", [\"input\"]]]",
+  "outgoing stream: [\"d_a0l\", [\"input\"]]",
+  "assembled and verified on all worked cases",
+  "stored as library entry d_l430314a4"
+ ],
+ "lesson_supplied": [
+  "types",
+  "worked cases (6)",
+  "one worked trace",
+  "the update law",
+  "loop form e_zscan and its slot map (language knowledge)"
+ ],
+ "per_task": {
+  "cs1-C-count10": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "TAUGHT": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   }
+  },
+  "cs1-C-maxsum": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_max\", [\"d_l79421355\", [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_max\", [\"d_l430314a4\", [\"input\"]]]"
+   }
+  },
+  "cs1-C-minsum": {
+   "BASE": {
+    "via": null,
+    "fit": false,
+    "hidden": false,
+    "calls_procedure": false,
+    "program": null
+   },
+   "FIXED": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_min\", [\"d_l79421355\", [\"input\"]]]"
+   },
+   "TAUGHT": {
+    "via": "bidir",
+    "fit": true,
+    "hidden": true,
+    "calls_procedure": true,
+    "program": "[\"d_min\", [\"d_l430314a4\", [\"input\"]]]"
+   }
+  }
+ },
+ "scaling_visits": {
+  "BASE": {},
+  "FIXED": {
+   "cs1-C-maxsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-minsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ]
+  },
+  "TAUGHT": {
+   "cs1-C-maxsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ],
+   "cs1-C-minsum": [
+    [
+     16,
+     3,
+     true,
+     148
+    ],
+    [
+     32,
+     16,
+     true,
+     179
+    ],
+    [
+     64,
+     32,
+     true,
+     345
+    ],
+    [
+     128,
+     64,
+     true,
+     677
+    ]
+   ]
+  }
+ },
+ "errors": []
+}

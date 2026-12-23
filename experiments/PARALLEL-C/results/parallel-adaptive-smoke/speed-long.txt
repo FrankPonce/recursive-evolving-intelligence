@@ -1,0 +1,17 @@
+0 tasks, 3000 candidates, batch x threads [(256, 1), (256, 4), (256, 8)], compact True
+
+configuration: batched runs, mismatching
+batches 0, evaluated ahead 0, committed 0, discarded 0, inputs evaluated at commit 0
+TOTAL batched runs 0, mismatching 0
+
+speed: 6 deep tasks x factorial / contextual / typed, 2000 candidates per search, batch 256; elements per input 110.0-230.0 (adaptive threshold 16)
+  factorial    off 41,796/s, 2 thr 56,693/s (x1.36), 4 thr 81,844/s (x1.96), 8 thr 104,120/s (x2.49)
+  contextual   off 19,639/s, 2 thr 30,279/s (x1.54), 4 thr 46,058/s (x2.35), 8 thr 60,611/s (x3.09)
+  typed        off 18,814/s, 2 thr 24,671/s (x1.31), 4 thr 30,226/s (x1.61), 8 thr 31,900/s (x1.70)
+SPEED threads 2: 32,896 candidates/s vs 23,438 off (x1.40)
+SPEED threads 4: 44,766 candidates/s vs 23,438 off (x1.91)
+SPEED threads 8: 52,219 candidates/s vs 23,438 off (x2.23)
+SPEED-AUTO threads 2: 31,454 candidates/s vs 23,438 off (x1.342)
+SPEED-AUTO threads 4: 43,314 candidates/s vs 23,438 off (x1.848)
+SPEED-AUTO threads 8: 52,553 candidates/s vs 23,438 off (x2.242)
+speed runs mismatching: 0
